@@ -1,0 +1,143 @@
+{
+ "id": "5R11A5w3fOo",
+ "created": "2026-11-21",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video là lá thư tri ân đầy cảm xúc mà tác giả gửi tới người bạn dựng phim thân thiết Lucas để nhìn lại hành trình gắn bó 4 năm qua. Qua những kỷ niệm đồng hành, tác giả nhấn mạnh rằng sự kết nối chân thành giữa người với người là điều mà AI không bao giờ có thể thay thế.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 20.96,
+   "d": 4.58,
+   "phrase": "bring about",
+   "ipa": "/brɪŋ əˈbaʊt/",
+   "quote": "has been brought about by the arrival of",
+   "meaning_vi": "gây ra, đem lại (sự thay đổi)",
+   "usage_vi": "Dùng khi nói về nguyên nhân dẫn đến thay đổi lớn hoặc kết quả nào đó, rất thích hợp cho IELTS Writing Task 2.",
+   "example_en": "The rapid advancement of artificial intelligence will bring about significant changes in the job market.",
+   "example_vi": "Sự phát triển nhanh chóng của trí tuệ nhân tạo sẽ đem lại những thay đổi lớn trên thị trường lao động."
+  },
+  {
+   "t": 92.08,
+   "d": 6.48,
+   "phrase": "existential question",
+   "ipa": "/ˌɛɡzɪˈstɛnʃəl ˈkwɛstʃən/",
+   "quote": "these existential questions. I'd like to",
+   "meaning_vi": "câu hỏi tồn tại (về bản chất, ý nghĩa cuộc sống hoặc giá trị bản thân)",
+   "usage_vi": "Thích hợp trong IELTS Speaking Part 3 khi bàn về công nghệ, tương lai nhân loại hoặc phát triển bản thân.",
+   "example_en": "Many young adults face existential questions when choosing a career path after graduation.",
+   "example_vi": "Nhiều bạn trẻ phải đối mặt với những câu hỏi mang tính tồn tại khi lựa chọn con đường sự nghiệp sau khi tốt nghiệp."
+  },
+  {
+   "t": 144.4,
+   "d": 4.96,
+   "phrase": "push one's boundaries",
+   "ipa": "/pʊʃ wʌnz ˈbaʊndəriz/",
+   "quote": "is allowing me to continually push my own boundaries in how vulnerable I am",
+   "meaning_vi": "vượt qua giới hạn của bản thân",
+   "usage_vi": "Thường dùng khi nói về sự phát triển cá nhân, thử thách bản thân ở lĩnh vực mới hoặc bước ra khỏi vùng an toàn.",
+   "example_en": "Travelling alone to a foreign country really helped her push her boundaries and gain self-confidence.",
+   "example_vi": "Việc đi du lịch một mình đến một quốc gia xa lạ đã thực sự giúp cô ấy vượt qua giới hạn của bản thân và tự tin hơn."
+  },
+  {
+   "t": 249.12,
+   "d": 4.48,
+   "phrase": "find one's tribe",
+   "ipa": "/faɪnd wʌnz traɪb/",
+   "quote": "I had struggled to find my tribe.",
+   "meaning_vi": "tìm thấy nhóm người đồng điệu, hợp cạ với mình",
+   "usage_vi": "Cụm từ tự nhiên trong giao tiếp đời sống và Speaking Part 1/2 khi nói về bạn bè, cộng đồng hoặc đồng nghiệp.",
+   "example_en": "It took me a few years of college to finally find my tribe of fellow photography enthusiasts.",
+   "example_vi": "Tôi đã mất vài năm đại học mới cuối cùng tìm được nhóm bạn cùng chung niềm đam mê chụp ảnh."
+  },
+  {
+   "t": 257.68,
+   "d": 5.36,
+   "phrase": "pin down",
+   "ipa": "/pɪn daʊn/",
+   "quote": "reason that's harder to pin down. It's",
+   "meaning_vi": "xác định rõ, giải thích chính xác điều gì",
+   "usage_vi": "Thường dùng ở dạng phủ định 'hard to pin down' khi mô tả cảm giác, lý do hoặc khái niệm khó diễn đạt bằng lời.",
+   "example_en": "There was something subtle about his tone that was hard to pin down.",
+   "example_vi": "Có một điều gì đó rất tinh tế trong giọng điệu của anh ấy mà thật khó để xác định rõ."
+  },
+  {
+   "t": 319.68,
+   "d": 4.64,
+   "phrase": "throw someone off the deep end",
+   "ipa": "/θroʊ ˈsʌmwʌn ɒf ðə diːp ɛnd/",
+   "quote": "find our rhythm. I sort of threw you off the deep end with terabytes of footage.",
+   "meaning_vi": "đẩy ai vào thế khó/thử thách mà không báo trước",
+   "usage_vi": "Thành ngữ quen thuộc khi nói về công việc hoặc học tập khi mới bắt đầu đã phải tự xoay xở với công việc phức tạp.",
+   "example_en": "On my first day at the new marketing firm, I was thrown off the deep end with three client presentations.",
+   "example_vi": "Vào ngày đầu tiên làm việc tại công ty marketing mới, tôi đã bị đẩy vào thế khó với ba bài thuyết trình cho khách hàng."
+  },
+  {
+   "t": 435.68,
+   "d": 4.08,
+   "phrase": "work dynamic",
+   "ipa": "/wɜːrk daɪˈnæmɪk/",
+   "quote": "out as a work dynamic very quickly",
+   "meaning_vi": "tương tác/mối quan hệ trong công việc",
+   "usage_vi": "Dùng để miêu tả cách các đồng nghiệp phối hợp, tương tác và làm việc cùng nhau trong môi trường chuyên nghiệp.",
+   "example_en": "A healthy work dynamic is essential for keeping the team motivated and productive.",
+   "example_vi": "Một tương tác công việc lành mạnh là điều thiết yếu để giữ cho đội ngũ luôn có động lực và làm việc hiệu quả."
+  },
+  {
+   "t": 479.44,
+   "d": 5.04,
+   "phrase": "bond over something",
+   "ipa": "/bɒnd ˈoʊvər ˈsʌmθɪŋ/",
+   "quote": "bonded over something we both despise.",
+   "meaning_vi": "gắn kết, trở nên thân thiết nhờ có chung điểm gì đó",
+   "usage_vi": "Dùng trong chủ đề bạn bè, mối quan hệ khi có cùng sở thích, thói quen hoặc cùng trải nghiệm một sự việc.",
+   "example_en": "The two students bonded over their shared love for classical music during their stay in London.",
+   "example_vi": "Hai học sinh đã trở nên thân thiết nhờ niềm yêu thích chung với nhạc cổ điển trong thời gian ở Luân Đôn."
+  },
+  {
+   "t": 586.72,
+   "d": 3.44,
+   "phrase": "bawl one's eyes out",
+   "ipa": "/bɔːl wʌnz aɪz aʊt/",
+   "quote": "balling my eyes out in front of some of",
+   "meaning_vi": "khóc nức nở, khóc cạn nước mắt",
+   "usage_vi": "Thành ngữ tự nhiên dùng trong IELTS Speaking Part 2 khi kể lại một kỉ niệm nhiều xúc động hoặc xem một bộ phim cảm động.",
+   "example_en": "She ended up bawling her eyes out at the end of the romantic movie.",
+   "example_vi": "Cô ấy đã khóc nức nở ở đoạn cuối của bộ phim lãng mạn."
+  },
+  {
+   "t": 665.84,
+   "d": 5.12,
+   "phrase": "be intent on doing something",
+   "ipa": "/bi ɪnˈtɛnt ɒn ˈduːɪŋ ˈsʌmθɪŋ/",
+   "quote": "their own internal world, so intent on",
+   "meaning_vi": "kiên quyết, quyết tâm làm điều gì",
+   "usage_vi": "Cấu trúc ăn điểm trong IELTS Writing/Speaking khi mô tả mục tiêu cá nhân hoặc thái độ quyết tâm cao độ.",
+   "example_en": "He is intent on mastering business English before applying for the international project.",
+   "example_vi": "Anh ấy quyết tâm thành thạo tiếng Anh thương mại trước khi nộp đơn cho dự án quốc tế."
+  },
+  {
+   "t": 697.36,
+   "d": 5.2,
+   "phrase": "a stunning thing to behold",
+   "ipa": "/ə ˈstʌnɪŋ θɪŋ tuː bɪˈhoʊld/",
+   "quote": "really a stunning thing to behold, an",
+   "meaning_vi": "một điều tuyệt vời/đáng kinh ngạc khi chứng kiến",
+   "usage_vi": "Cụm từ trang trọng, giàu hình ảnh dùng để miêu tả cảnh đẹp thiên nhiên hoặc một phẩm chất cao quý, sự nỗ lực phi thường.",
+   "example_en": "The view of the northern lights over the frozen lake was truly a stunning thing to behold.",
+   "example_vi": "Khung cảnh cực quang trên mặt hồ đóng băng thực sự là một điều tuyệt vời đáng kinh ngạc khi chứng kiến."
+  },
+  {
+   "t": 866.48,
+   "d": 5.04,
+   "phrase": "become obsolete",
+   "ipa": "/bɪˈkʌm ˌɒbsəˈliːt/",
+   "quote": "Maybe as we get old, we'll become obsolete, [snorts] no longer useful or",
+   "meaning_vi": "trở nên lỗi thời, không còn được sử dụng",
+   "usage_vi": "Collocation C1 rất phổ biến trong IELTS bài viết/nói về chủ đề công nghệ, máy móc và sự phát triển của xã hội.",
+   "example_en": "With the rise of digital streaming, physical DVDs have quickly become obsolete.",
+   "example_vi": "Với sự gia tăng của phát trực tuyến kỹ thuật số, đĩa DVD vật lý đã nhanh chóng trở nên lỗi thời."
+  }
+ ]
+}

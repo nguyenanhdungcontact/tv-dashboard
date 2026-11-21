@@ -1,0 +1,143 @@
+{
+ "id": "rnofbh06UaM",
+ "created": "2026-11-21",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ 5 sai lầm phổ biến khiến người làm kinh doanh bận rộn cả ngày nhưng vẫn cảm thấy không đạt tiến độ. Bằng cách thiết lập ranh giới rõ ràng, loại bỏ xao nhãng và tập trung vào những nhiệm vụ thực sự tạo ra kết quả, bạn có thể tối ưu hóa thời gian và phát triển công việc hiệu quả hơn.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 0.08,
+   "d": 3.92,
+   "phrase": "a heck of a lot",
+   "ipa": "/ə ˈhɛk əv ə lɑːt/",
+   "quote": "Business is hard, but it gets a heck of a lot easier when you stop doing five",
+   "meaning_vi": "rất nhiều, hơn rất nhiều",
+   "usage_vi": "Dùng để nhấn mạnh mức độ của tính từ hoặc động từ trong giao tiếp tự nhiên hàng ngày.",
+   "example_en": "Learning English became a heck of a lot easier once they started practicing every evening.",
+   "example_vi": "Việc học tiếng Anh trở nên dễ dàng hơn rất nhiều khi họ bắt đầu luyện tập mỗi tối."
+  },
+  {
+   "t": 68.8,
+   "d": 3.2,
+   "phrase": "put off",
+   "ipa": "/pʊt ɑːf/",
+   "quote": "put it off. You're going to",
+   "meaning_vi": "trì hoãn",
+   "usage_vi": "Cụm động từ thông dụng dùng khi nói về việc dời một việc lại sau thay vì thực hiện ngay.",
+   "example_en": "I kept putting off preparing my IELTS Speaking answers until the final week before the exam.",
+   "example_vi": "Tôi cứ trì hoãn việc chuẩn bị câu trả lời cho phần thi IELTS Speaking cho đến tuần cuối cùng trước kỳ thi."
+  },
+  {
+   "t": 243.2,
+   "d": 3.52,
+   "phrase": "go down a rabbit hole",
+   "ipa": "/ɡoʊ daʊn ə ˈræb.ɪt hoʊl/",
+   "quote": "down some rabbit hole and I come back to",
+   "meaning_vi": "sa đà vào chuỗi việc tốn thời gian",
+   "usage_vi": "Thành ngữ mô tả việc bị sao nhãng và đắm chìm vào những thông tin hoặc công việc ngoài lề.",
+   "example_en": "I went down a rabbit hole watching cooking tutorials when I was supposed to be studying.",
+   "example_vi": "Tôi đã sa đà xem các video hướng dẫn nấu ăn trong khi lẽ ra phải đang ngồi học."
+  },
+  {
+   "t": 298.0,
+   "d": 3.44,
+   "phrase": "flow state",
+   "ipa": "/ˈfloʊ steɪt/",
+   "quote": "focus or out of your flow state, which",
+   "meaning_vi": "trạng thái tập trung cao độ",
+   "usage_vi": "Dùng khi thảo luận về năng suất làm việc, học tập hoặc khả năng sáng tạo đỉnh cao.",
+   "example_en": "Turning off all phone notifications helps me get into a flow state much faster.",
+   "example_vi": "Tắt tất cả thông báo điện thoại giúp tôi đi vào trạng thái tập trung cao độ nhanh hơn nhiều."
+  },
+  {
+   "t": 352.32,
+   "d": 3.36,
+   "phrase": "path of least resistance",
+   "ipa": "/pæθ əv liːst rɪˈzɪs.təns/",
+   "quote": "for the path of least resistance. We're",
+   "meaning_vi": "con đường dễ dàng nhất",
+   "usage_vi": "Thành ngữ chỉ xu hướng chọn cách giải quyết đơn giản, ít tốn sức thay vì đối mặt thử thách.",
+   "example_en": "When feeling tired, people often choose the path of least resistance and order fast food.",
+   "example_vi": "Khi cảm thấy mệt mỏi, mọi người thường chọn cách dễ nhất là đặt đồ ăn nhanh."
+  },
+  {
+   "t": 385.92,
+   "d": 3.84,
+   "phrase": "finite",
+   "ipa": "/ˈfaɪ.naɪt/",
+   "quote": "because willpower is finite. You're",
+   "meaning_vi": "có giới hạn",
+   "usage_vi": "Tính từ trang trọng (rất tốt cho IELTS) để miêu tả thời gian, năng lượng hoặc tài nguyên.",
+   "example_en": "Time and daily energy are finite resources, so we must prioritize what truly matters.",
+   "example_vi": "Thời gian và năng lượng mỗi ngày là những tài nguyên có hạn, vì vậy chúng ta phải ưu tiên những gì thực sự quan trọng."
+  },
+  {
+   "t": 580.96,
+   "d": 3.92,
+   "phrase": "stretch oneself thin",
+   "ipa": "/strɛtʃ wʌnˈsɛlf θɪn/",
+   "quote": "yourself thin, which will not only lead to you burning out, but it stretches",
+   "meaning_vi": "ôm đồm quá nhiều việc cùng lúc",
+   "usage_vi": "Thành ngữ diễn tả việc phân tán sức lực vào nhiều nhiệm vụ đến mức không làm tốt việc nào.",
+   "example_en": "She was stretching herself thin by taking on three separate freelance projects at once.",
+   "example_vi": "Cô ấy đang ôm đồm quá nhiều việc khi nhận tới ba dự án tự do cùng một lúc."
+  },
+  {
+   "t": 582.88,
+   "d": 3.36,
+   "phrase": "burn out",
+   "ipa": "/bɜːrn aʊt/",
+   "quote": "to you burning out, but it stretches",
+   "meaning_vi": "kiệt sức do quá tải",
+   "usage_vi": "Cụm động từ phổ biến khi thảo luận về áp lực công việc, học tập kéo dài.",
+   "example_en": "If you work twelve hours every day without resting, you will quickly burn out.",
+   "example_vi": "Nếu bạn làm việc 12 tiếng mỗi ngày mà không nghỉ ngơi, bạn sẽ nhanh chóng bị kiệt sức."
+  },
+  {
+   "t": 604.96,
+   "d": 3.92,
+   "phrase": "move the needle",
+   "ipa": "/muːv ðə ˈniː.dəl/",
+   "quote": "actually moves the needle. So when you",
+   "meaning_vi": "tạo ra thay đổi hoặc tiến triển rõ rệt",
+   "usage_vi": "Thành ngữ hữu ích cho chủ đề công việc, kinh doanh và mục tiêu cá nhân trong IELTS.",
+   "example_en": "Checking emails all morning feels productive, but it does not really move the needle for our sales.",
+   "example_vi": "Kiểm tra email suốt cả buổi sáng tạo cảm giác bận rộn, nhưng nó không thực sự tạo ra thay đổi lớn cho doanh số của chúng tôi."
+  },
+  {
+   "t": 632.16,
+   "d": 3.2,
+   "phrase": "set boundaries",
+   "ipa": "/sɛt ˈbaʊn.də.riz/",
+   "quote": "you're clear on what your boundaries",
+   "meaning_vi": "thiết lập ranh giới",
+   "usage_vi": "Cụm từ cố định dùng trong bối cảnh quản lý thời gian và cân bằng công việc - cuộc sống.",
+   "example_en": "Working from home becomes much manageable once you set clear boundaries with your family members.",
+   "example_vi": "Làm việc tại nhà sẽ dễ quản lý hơn nhiều khi bạn thiết lập ranh giới rõ ràng với các thành viên trong gia đình."
+  },
+  {
+   "t": 703.6,
+   "d": 4.4,
+   "phrase": "put into practice",
+   "ipa": "/pʊt ˈɪn.tuː ˈpræk.tɪs/",
+   "quote": "change. But it's much harder to put into practice due to reasons around ego,",
+   "meaning_vi": "áp dụng vào thực tế",
+   "usage_vi": "Cụm từ nâng cao rất ghi điểm trong IELTS khi nói về việc triển khai lý thuyết hay ý tưởng.",
+   "example_en": "It is easy to read about time management tools, but harder to put them into practice daily.",
+   "example_vi": "Đọc về các công cụ quản lý thời gian thì dễ, nhưng áp dụng chúng vào thực tế hằng ngày thì khó hơn."
+  },
+  {
+   "t": 789.84,
+   "d": 4.48,
+   "phrase": "bottleneck",
+   "ipa": "/ˈbɑː.təl.nɛk/",
+   "quote": "bottleneck and implement a solution to",
+   "meaning_vi": "điểm nghẽn, yếu tố gây chậm tiến độ",
+   "usage_vi": "Danh từ chỉ trở ngại làm tắc nghẽn quy trình làm việc, học tập hoặc kinh doanh.",
+   "example_en": "Identifying the main bottleneck in your workflow will help you finish your tasks much faster.",
+   "example_vi": "Xác định điểm nghẽn chính trong quy trình làm việc sẽ giúp bạn hoàn thành công việc nhanh hơn nhiều."
+  }
+ ]
+}

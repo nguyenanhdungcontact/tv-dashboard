@@ -1,0 +1,143 @@
+{
+ "id": "zQGOcOUBi6s",
+ "created": "2026-11-20",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích cơ chế hoạt động phức tạp nhưng kỳ diệu của hệ miễn dịch con người khi bảo vệ cơ thể khỏi sự xâm nhập của vi khuẩn. Qua đó, người xem thấy được sự phối hợp ăn ý giữa các tế bào phòng thủ để duy trì sự sống và sức khỏe.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 82.24,
+   "d": 3.62,
+   "phrase": "seize on an opportunity",
+   "ipa": "/siːz ɑːn ən ˌɑːpərˈtuːnəti/",
+   "quote": "Nearby bacteria seize on the opportunity and enter your wound.",
+   "meaning_vi": "nắm bắt cơ hội ngay lập tức",
+   "usage_vi": "Dùng khi ai đó nhanh chóng tận dụng một cơ hội bất ngờ xuất hiện.",
+   "example_en": "Tech companies seized on the opportunity to offer remote working tools during the pandemic.",
+   "example_vi": "Các công ty công nghệ đã nhanh chóng nắm bắt cơ hội để cung cấp các công cụ làm việc từ xa trong thời gian đại dịch."
+  },
+  {
+   "t": 91.2,
+   "d": 4.52,
+   "phrase": "fly under the radar",
+   "ipa": "/flaɪ ˈʌndər ðə ˈreɪdɑːr/",
+   "quote": "At first, they fly under the radar, but when a certain bacteria population is reached,",
+   "meaning_vi": "hoạt động âm thầm, tránh bị chú ý",
+   "usage_vi": "Dùng khi mô tả ai đó hoặc thứ gì đó hoạt động lặng lẽ mà không thu hút sự chú ý.",
+   "example_en": "The startup managed to fly under the radar for two years before launching its main product.",
+   "example_vi": "Công ty khởi nghiệp đã hoạt động âm thầm suốt hai năm trước khi ra mắt sản phẩm chính."
+  },
+  {
+   "t": 125.34,
+   "d": 4.8,
+   "phrase": "on top of that",
+   "ipa": "/ɑːn tɑːp əv ðæt/",
+   "quote": "On top of that, they cause inflammation by ordering the blood vessels to release water into the battlefield",
+   "meaning_vi": "thêm vào đó, hơn nữa",
+   "usage_vi": "Dùng làm từ nối để bổ sung thêm một thông tin hoặc yếu tố quan trọng vào ý trước.",
+   "example_en": "The hotel was very affordable, and on top of that, the customer service was exceptional.",
+   "example_vi": "Khách sạn giá rất hợp lý, và hơn thế nữa, dịch vụ khách hàng cực kỳ tuyệt vời."
+  },
+  {
+   "t": 136.94,
+   "d": 5.2,
+   "phrase": "call in backup",
+   "ipa": "/kɔːl ɪn ˈbækˌʌp/",
+   "quote": "they call in heavy backup by releasing messenger proteins that communicate location and urgency.",
+   "meaning_vi": "gọi lực lượng hỗ trợ",
+   "usage_vi": "Dùng khi gặp khó khăn vượt quá khả năng và cần gọi thêm sự trợ giúp.",
+   "example_en": "When the project workload expanded, the team leader had to call in backup from other departments.",
+   "example_vi": "Khi khối lượng công việc của dự án gia tăng, trưởng nhóm đã phải gọi thêm viện trợ từ các phòng ban khác."
+  },
+  {
+   "t": 162.2,
+   "d": 4.46,
+   "phrase": "kick in",
+   "ipa": "/kɪk ɪn/",
+   "quote": "If this is not enough to stop the invasion, the brain of the immune system kicks in.",
+   "meaning_vi": "bắt đầu phát huy tác dụng hoặc hoạt động",
+   "usage_vi": "Dùng khi nói về thuốc, chính sách hoặc cơ chế bắt đầu có hiệu lực.",
+   "example_en": "It usually takes about thirty minutes for the painkiller to kick in.",
+   "example_vi": "Thường mất khoảng ba mươi phút để thuốc giảm đau bắt đầu phát huy tác dụng."
+  },
+  {
+   "t": 177.08,
+   "d": 3.02,
+   "phrase": "make a crucial decision",
+   "ipa": "/meɪk ə ˈkruːʃl dɪˈsɪʒn/",
+   "quote": "Now, the dendritic cell makes a crucial decision.",
+   "meaning_vi": "đưa ra một quyết định quan trọng",
+   "usage_vi": "Collocation tự nhiên rất hữu ích trong IELTS để nói về các quyết định mang tính bước ngoặt.",
+   "example_en": "Graduating students often have to make a crucial decision regarding their career paths.",
+   "example_vi": "Các sinh viên tốt nghiệp thường phải đưa ra một quyết định quan trọng liên quan đến định hướng nghề nghiệp."
+  },
+  {
+   "t": 218.6,
+   "d": 3.48,
+   "phrase": "chain reaction",
+   "ipa": "/ˌtʃeɪn riˈækʃn/",
+   "quote": "When it finally finds one, a chain reaction takes place.",
+   "meaning_vi": "phản ứng dây chuyền",
+   "usage_vi": "Dùng để miêu tả một sự kiện khởi đầu gây ra hàng loạt sự kiện tiếp theo.",
+   "example_en": "A failure in the power grid caused a chain reaction that turned off lights across the city.",
+   "example_vi": "Sự cố mạng lưới điện đã gây ra một phản ứng dây chuyền làm mất điện toàn thành phố."
+  },
+  {
+   "t": 243.6,
+   "d": 4.3,
+   "phrase": "hell breaks loose",
+   "ipa": "/hel breɪks luːs/",
+   "quote": "and when a B cell and a T cell with the same set-up meet, hell breaks loose.",
+   "meaning_vi": "mọi thứ trở nên hỗn loạn",
+   "usage_vi": "Thành ngữ miêu tả tình huống bất ngờ bùng nổ tranh cãi hoặc hỗn loạn.",
+   "example_en": "As soon as the flight cancellation was announced, all hell broke loose at the boarding gate.",
+   "example_vi": "Ngay khi thông báo hủy chuyến bay được phát ra, mọi thứ trở nên vô cùng hỗn loạn tại cổng lên máy bay."
+  },
+  {
+   "t": 295.06,
+   "d": 4.54,
+   "phrase": "get dire",
+   "ipa": "/ɡet ˈdaɪər/",
+   "quote": "Meanwhile, at the site of infection, the situation is getting dire.",
+   "meaning_vi": "trở nên rất nghiêm trọng",
+   "usage_vi": "Dùng khi hoàn cảnh hoặc tình hình kinh tế, môi trường chuyển biến rất xấu.",
+   "example_en": "If water shortages continue, the situation in the rural areas will get dire.",
+   "example_vi": "Nếu tình trạng thiếu nước tiếp diễn, tình hình ở các khu vực nông thôn sẽ trở nên rất nghiêm trọng."
+  },
+  {
+   "t": 339.62,
+   "d": 1.78,
+   "phrase": "the balance shifts",
+   "ipa": "/ðə ˈbæləns ʃɪfts/",
+   "quote": "Now the balance shifts.",
+   "meaning_vi": "cán cân thay đổi, cục diện đảo chiều",
+   "usage_vi": "Dùng để nói về việc thế chủ động hoặc ưu thế chuyển từ bên này sang bên khác.",
+   "example_en": "When the new manager arrived, the balance shifted in favor of innovation.",
+   "example_vi": "Khi quản lý mới đến, cục diện đã thay đổi theo hướng ủng hộ sự đổi mới."
+  },
+  {
+   "t": 341.4,
+   "d": 3.0,
+   "phrase": "wipe out",
+   "ipa": "/waɪp aʊt/",
+   "quote": "In a team effort, the infection is wiped out.",
+   "meaning_vi": "quét sạch, tiêu diệt hoàn toàn",
+   "usage_vi": "Dùng khi nói về việc loại bỏ hoàn toàn mầm bệnh, nợ nần, hoặc sự đe dọa.",
+   "example_en": "Effective vaccination programs have helped wipe out several dangerous diseases.",
+   "example_vi": "Các chương trình tiêm chủng hiệu quả đã giúp quét sạch nhiều căn bệnh nguy hiểm."
+  },
+  {
+   "t": 347.6,
+   "d": 2.0,
+   "phrase": "replenish",
+   "ipa": "/rɪˈplenɪʃ/",
+   "quote": "No big deal, the losses are quickly replenished.",
+   "meaning_vi": "bổ sung, nạp lại đầy",
+   "usage_vi": "Dùng khi nói về việc nạp lại năng lượng, hàng hóa, nguồn nước hoặc tế bào.",
+   "example_en": "Athletes drink electrolyte beverages to replenish energy after intense training.",
+   "example_vi": "Các vận động viên uống nước điện giải để bổ sung lại năng lượng sau khi tập luyện cường độ cao."
+  }
+ ]
+}

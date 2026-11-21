@@ -1,0 +1,143 @@
+{
+ "id": "BIqvBPVcz7Y",
+ "created": "2026-11-21",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đánh giá chi tiết dòng iPhone 18 Pro với những cải tiến về khẩu độ biến thiên, chip A20 Pro và thời lượng pin vượt trội. Bên cạnh đó, tác giả cũng đưa ra những suy ngẫm sâu sắc về sự bùng nổ của AI và sự thay đổi vị thế của smartphone trong kỷ nguyên công nghệ mới.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 16.35,
+   "d": 0.93,
+   "phrase": "in one take",
+   "ipa": "/ɪn wʌn teɪk/",
+   "quote": "in one take",
+   "meaning_vi": "trong một lần quay/thực hiện duy nhất",
+   "usage_vi": "Dùng khi mô tả một video, cảnh quay hoặc màn trình diễn được hoàn thành liên tục mà không bị ngắt quãng hay chỉnh sửa.",
+   "example_en": "The director decided to film the entire opening scene in one take.",
+   "example_vi": "Đạo diễn đã quyết định quay toàn bộ cảnh mở màn chỉ trong một lần bấm máy."
+  },
+  {
+   "t": 172.84,
+   "d": 2.27,
+   "phrase": "depth of field",
+   "ipa": "/dɛpθ ʌv fiːld/",
+   "quote": "This range is called depth of field",
+   "meaning_vi": "độ sâu trường ảnh",
+   "usage_vi": "Thuật ngữ nhiếp ảnh rất hay gặp trong IELTS Speaking/Writing khi nói về chủ đề nhiếp ảnh, nghệ thuật hoặc công nghệ camera.",
+   "example_en": "A shallow depth of field helps blur the background and keep the focus on the main subject.",
+   "example_vi": "Độ sâu trường ảnh mỏng giúp làm mờ hậu cảnh và giữ sự tập trung vào chủ thể chính."
+  },
+  {
+   "t": 352.42,
+   "d": 1.67,
+   "phrase": "washed out",
+   "ipa": "/wɑːʃt aʊt/",
+   "quote": "It makes the image look washed out",
+   "meaning_vi": "bạc màu, nhạt nhẽo, mất độ tương phản",
+   "usage_vi": "Dùng để miêu tả hình ảnh, màu sắc bị mờ nhạt do ánh sáng quá mạnh hoặc khuôn mặt ai đó trông nhợt nhạt do mệt mỏi.",
+   "example_en": "Bright sunlight can make your photos look washed out if you don't adjust the exposure.",
+   "example_vi": "Ánh nắng gay gắt có thể khiến ảnh của bạn trông nhợt nhạt nếu bạn không điều chỉnh độ sáng."
+  },
+  {
+   "t": 526.33,
+   "d": 1.57,
+   "phrase": "a big leap",
+   "ipa": "/ə bɪɡ liːp/",
+   "quote": "A genuine big Leap",
+   "meaning_vi": "bước nhảy vọt, bước tiến lớn",
+   "usage_vi": "Diễn tả sự tiến bộ vượt bậc trong công nghệ, sự nghiệp hoặc kỹ năng cá nhân. Rất tốt cho IELTS Speaking Part 3.",
+   "example_en": "The transition from 4G to 5G represents a big leap in data transmission speed.",
+   "example_vi": "Sự chuyển dịch từ 4G sang 5G đại diện cho một bước nhảy vọt về tốc độ truyền tải dữ liệu."
+  },
+  {
+   "t": 642.98,
+   "d": 2.57,
+   "phrase": "long overdue",
+   "ipa": "/lɔːŋ ˌoʊvərˈduː/",
+   "quote": "Charging speeds finally got a long overdue a bump",
+   "meaning_vi": "đã trễ từ lâu, đáng lẽ phải có từ lâu",
+   "usage_vi": "Dùng khi nói về một sự thay đổi, cải tiến hoặc hành động cần thiết mà lẽ ra phải diễn ra từ trước đó rất lâu.",
+   "example_en": "An upgrade to the school's outdated computer lab is long overdue.",
+   "example_vi": "Nâng cấp phòng máy tính cũ kỹ của trường học là điều đáng lẽ phải làm từ lâu."
+  },
+  {
+   "t": 707.21,
+   "d": 1.33,
+   "phrase": "wear out",
+   "ipa": "/wɛr aʊt/",
+   "quote": "still wouldn’t wear it out",
+   "meaning_vi": "hao mòn, làm hỏng qua thời gian sử dụng",
+   "usage_vi": "Cụm động từ phổ biến dùng cho đồ vật (giày dép, linh kiện) bị hỏng do dùng nhiều, hoặc dùng cho con người (làm ai đó kiệt sức).",
+   "example_en": "Frequent recharging won't wear out modern phone batteries as quickly as older models.",
+   "example_vi": "Sạc pin thường xuyên sẽ không làm chai pin điện thoại hiện đại nhanh như các dòng máy cũ."
+  },
+  {
+   "t": 750.85,
+   "d": 2.04,
+   "phrase": "hold off",
+   "ipa": "/hoʊld ɒf/",
+   "quote": "so if you held off because you feared lag",
+   "meaning_vi": "trì hoãn, chờ đợi chưa làm ngay",
+   "usage_vi": "Dùng khi bạn quyết định hoãn mua sắm, đưa ra quyết định hay thực hiện kế hoạch để chờ thêm thông tin.",
+   "example_en": "I decided to hold off buying a new laptop until the black Friday sales.",
+   "example_vi": "Tôi quyết định hoãn việc mua máy tính xách tay mới cho đến đợt giảm giá Black Friday."
+  },
+  {
+   "t": 912.78,
+   "d": 1.74,
+   "phrase": "shine",
+   "ipa": "/ʃaɪn/",
+   "quote": "This where Siri really shines",
+   "meaning_vi": "thể hiện xuất sắc, tỏa sáng ở thế mạnh",
+   "usage_vi": "Dùng ẩn dụ khi một cá nhân, công cụ hoặc tính năng thể hiện vượt trội trong một hoàn cảnh cụ thể.",
+   "example_en": "This software really shines when it comes to editing high-resolution video files.",
+   "example_vi": "Phần mềm này thực sự tỏa sáng khi xử lý việc chỉnh sửa các tệp video độ phân giải cao."
+  },
+  {
+   "t": 1057.52,
+   "d": 2.17,
+   "phrase": "watch from the sidelines",
+   "ipa": "/wɑːtʃ frʌm ðə ˈsaɪdlaɪnz/",
+   "quote": "Apple may be able to watch the AI revolution from the sidelines",
+   "meaning_vi": "đứng ngoài quan sát, không trực tiếp tham gia",
+   "usage_vi": "Thành ngữ mô tả việc một người hoặc tổ chức chọn đứng ngoài quan sát sự việc thay vì nhảy vào cuộc cạnh tranh hay hành động.",
+   "example_en": "Instead of launching its own product, the company chose to watch from the sidelines.",
+   "example_vi": "Thay vì ra mắt sản phẩm riêng, công ty đã chọn đứng ngoài quan sát."
+  },
+  {
+   "t": 1068.57,
+   "d": 1.87,
+   "phrase": "stay out of harm's way",
+   "ipa": "/steɪ aʊt ʌv hɑːrmz weɪ/",
+   "quote": "can't stay out of the harm's way",
+   "meaning_vi": "tránh xa nguy hiểm, giữ bản thân an toàn",
+   "usage_vi": "Thành ngữ hay dùng trong đời sống hoặc kinh doanh khi muốn tránh rủi ro, tổn thất hoặc rắc rối.",
+   "example_en": "Investors moved their money into gold to stay out of harm's way during the market crash.",
+   "example_vi": "Các nhà đầu tư đã chuyển tiền của họ sang vàng để tránh rủi ro trong đợt sụp đổ thị trường."
+  },
+  {
+   "t": 1101.63,
+   "d": 1.37,
+   "phrase": "get one's hands on",
+   "ipa": "/ɡɛt wʌnz hændz ɑːn/",
+   "quote": "could actually get their hands on",
+   "meaning_vi": "chạm tay vào được, tiếp cận/sở hữu được",
+   "usage_vi": "Cụm từ tự nhiên mô tả việc mua được, mượn được hoặc trải nghiệm một món đồ hot hay hiếm có.",
+   "example_en": "Tech enthusiasts are eager to get their hands on the latest flagship smartphone.",
+   "example_vi": "Những người yêu công nghệ rất háo hức được chạm tay vào chiếc điện thoại cao cấp mới nhất."
+  },
+  {
+   "t": 1179.78,
+   "d": 0.73,
+   "phrase": "act of stubbornness",
+   "ipa": "/ækt ʌv ˈstʌbərnnəs/",
+   "quote": "It's a small act of stubbornness in the age of AI",
+   "meaning_vi": "hành động cố chấp, sự bướng bỉnh",
+   "usage_vi": "Dùng để mô tả một nỗ lực kiên trì làm điều gì đó theo cách riêng của mình, dù xã hội hay công nghệ đã thay đổi.",
+   "example_en": "Continuing to write letters by hand in the digital age is a poetic act of stubbornness.",
+   "example_vi": "Tiếp tục viết thư tay trong kỷ nguyên số là một hành động cố chấp mang tính thơ mộng."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "p8UurM1wvvM",
+ "created": "2026-11-21",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích nguyên lý hoạt động, cấu tạo và quy trình sản xuất của bộ nhớ băng thông cao (HBM) dành cho các chip xử lý AI cao cấp. Ngoài ra, video cũng làm rõ lý do tại sao sự bùng nổ của HBM lại ảnh hưởng trực tiếp đến nguồn cung và giá thành của bộ nhớ DRAM thông thường.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 54.1,
+   "d": 3.47,
+   "phrase": "high-end",
+   "ipa": "/ˌhaɪˈɛnd/",
+   "quote": "It is now a key part of high-end AI graphics cards",
+   "meaning_vi": "cao cấp, đắt tiền",
+   "usage_vi": "Dùng để mô tả các sản phẩm, dịch vụ hoặc công nghệ thuộc phân khúc chất lượng cao và có mức giá đắt đỏ.",
+   "example_en": "Many tech companies are focusing on high-end smartphones because of higher profit margins.",
+   "example_vi": "Nhiều công ty công nghệ đang tập trung vào điện thoại thông minh cao cấp vì tỷ suất lợi nhuận cao hơn."
+  },
+  {
+   "t": 119.47,
+   "d": 0.7,
+   "phrase": "in other words",
+   "ipa": "/ɪn ˈʌðər wɜːrdz/",
+   "quote": "In other words",
+   "meaning_vi": "nói cách khác",
+   "usage_vi": "Dùng làm từ nối khi muốn giải thích lại một ý phức tạp bằng cách diễn đạt đơn giản, dễ hiểu hơn.",
+   "example_en": "The sales figures dropped significantly; in other words, we failed to reach our quarterly target.",
+   "example_vi": "Doanh số giảm mạnh; nói cách khác, chúng ta đã không đạt được mục tiêu quý."
+  },
+  {
+   "t": 142.3,
+   "d": 3.8,
+   "phrase": "in no time",
+   "ipa": "/ɪn noʊ taɪm/",
+   "quote": "The voltage on a wire cannot go from low to high in no time",
+   "meaning_vi": "ngay lập tức, trong chớp mắt",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên để diễn tả một hành động diễn ra cực kỳ nhanh chóng.",
+   "example_en": "If you take this express train, you will arrive at the airport in no time.",
+   "example_vi": "Nếu bạn đi chuyến tàu tốc hành này, bạn sẽ đến sân bay trong chớp mắt."
+  },
+  {
+   "t": 326.83,
+   "d": 2.0,
+   "phrase": "eat away",
+   "ipa": "/iːt əˈweɪ/",
+   "quote": "The open copper is eaten away",
+   "meaning_vi": "ăn mòn, gặm nhấm dần",
+   "usage_vi": "Dùng khi nói về hóa chất hoặc một yếu tố tiêu cực làm suy giảm, phá hủy dần bề mặt hoặc tài nguyên.",
+   "example_en": "Inflation can slowly eat away your savings if you just leave the money in a basic bank account.",
+   "example_vi": "Lạm phát có thể từ từ ăn mòn tiền tiết kiệm của bạn nếu bạn chỉ để tiền trong tài khoản ngân hàng thông thường."
+  },
+  {
+   "t": 703.97,
+   "d": 0.77,
+   "phrase": "over time",
+   "ipa": "/ˈoʊvər taɪm/",
+   "quote": "Over time",
+   "meaning_vi": "theo thời gian, dần dần",
+   "usage_vi": "Cụm trạng từ diễn tả sự thay đổi hoặc tiến trình diễn ra từ từ qua một khoảng thời gian.",
+   "example_en": "Your English fluency will improve naturally over time if you practice speaking every day.",
+   "example_vi": "Khả năng nói tiếng Anh trôi chảy của bạn sẽ tự nhiên cải thiện theo thời gian nếu bạn luyện nói mỗi ngày."
+  },
+  {
+   "t": 855.28,
+   "d": 1.93,
+   "phrase": "go wrong",
+   "ipa": "/ɡoʊ rɔːŋ/",
+   "quote": "This means fewer things can go wrong",
+   "meaning_vi": "trục trặc, đi sai hướng",
+   "usage_vi": "Dùng khi một kế hoạch, máy móc hoặc công việc gặp rắc rối, không diễn ra đúng như dự định.",
+   "example_en": "We had checked all the equipment carefully beforehand, so nothing went wrong during the live presentation.",
+   "example_vi": "Chúng tôi đã kiểm tra kỹ toàn bộ thiết bị từ trước, vì vậy không có gì trục trặc trong buổi thuyết trình trực tiếp."
+  },
+  {
+   "t": 888.5,
+   "d": 2.43,
+   "phrase": "market share",
+   "ipa": "/ˈmɑːrkɪt ʃer/",
+   "quote": "Its market share is about 50%.",
+   "meaning_vi": "thị phần",
+   "usage_vi": "Thuật ngữ kinh tế - thương mại dùng trong bài nói hoặc bài viết IELTS về chủ đề doanh nghiệp, cạnh tranh thị trường.",
+   "example_en": "By offering competitive prices, the new brand quickly expanded its market share in Southeast Asia.",
+   "example_vi": "Bằng cách đưa ra mức giá cạnh tranh, thương hiệu mới đã nhanh chóng mở rộng thị phần tại Đông Nam Á."
+  },
+  {
+   "t": 927.9,
+   "d": 3.03,
+   "phrase": "at a large scale",
+   "ipa": "/æt ə lɑːrdʒ skeɪl/",
+   "quote": "HBM3E is the version used at a large scale",
+   "meaning_vi": "ở quy mô lớn, trên diện rộng",
+   "usage_vi": "Cụm từ hay (lexical resource) để miêu tả việc sản xuất, áp dụng hoặc triển khai kế hoạch ở quy mô lớn.",
+   "example_en": "Adopting renewable energy at a large scale is essential to combat climate change globally.",
+   "example_vi": "Việc áp dụng năng lượng tái tạo ở quy mô lớn là vô cùng thiết yếu để chống lại biến đổi khí hậu trên toàn cầu."
+  },
+  {
+   "t": 1002.27,
+   "d": 3.07,
+   "phrase": "take away from",
+   "ipa": "/teɪk əˈweɪ frʌm/",
+   "quote": "So making more HBM takes production space away",
+   "meaning_vi": "lấy đi, làm giảm bớt",
+   "usage_vi": "Dùng khi một hành động hoặc yếu tố này làm tiêu tốn hoặc suy giảm tài nguyên, sự chú ý từ một việc khác.",
+   "example_en": "Spending too much time on meetings can take away from the actual productive work of the staff.",
+   "example_vi": "Dành quá nhiều thời gian cho các cuộc họp có thể làm giảm bớt thời gian làm việc thực sự hiệu quả của nhân viên."
+  }
+ ]
+}

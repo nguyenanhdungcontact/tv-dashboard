@@ -1,0 +1,132 @@
+{
+ "id": "Y0-xv7bNVvU",
+ "created": "2026-11-21",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn cách sử dụng một câu lệnh AI duy nhất để sắp xếp toàn bộ cuộc sống và công việc thông qua quy trình 5 bước khoa học. Tác giả chia sẻ chi tiết từ việc lập bản đồ cuộc sống, xác định mục tiêu quý, xây dựng hệ thống đến lập lịch trình tuần giúp đạt được sự rõ ràng và hiệu quả tối đa.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 6.8,
+   "d": 3.8,
+   "phrase": "condense",
+   "ipa": "/kənˈdɛns/",
+   "quote": "it condenses quite a lot of the world of",
+   "meaning_vi": "cô đọng, tóm gọn",
+   "usage_vi": "Dùng khi nói về việc thu gọn thông tin, văn bản hoặc kiến thức phức tạp thành dạng ngắn gọn, dễ hiểu.",
+   "example_en": "The report condenses complex medical data into easily understood summary charts.",
+   "example_vi": "Báo cáo này cô đọng các dữ liệu y tế phức tạp thành các biểu đồ tóm tắt dễ hiểu."
+  },
+  {
+   "t": 55.4,
+   "d": 3.4,
+   "phrase": "brain dump",
+   "ipa": "/ˈbreɪn dʌmp/",
+   "quote": "and life. The idea is that you brain dump every area of your life without",
+   "meaning_vi": "xả hết suy nghĩ hoặc ý tưởng ra ngoài",
+   "usage_vi": "Dùng khi bạn viết hết tất cả những ý tưởng, lo lắng hay nhiệm vụ dồn nén trong đầu ra sổ để làm sạch tư duy.",
+   "example_en": "Before planning the new project, I always do a quick brain dump on a notepad.",
+   "example_vi": "Trước khi lập kế hoạch cho dự án mới, tôi luôn xả hết ý tưởng trong đầu ra sổ tay."
+  },
+  {
+   "t": 471.69,
+   "d": 4.1,
+   "phrase": "triage",
+   "ipa": "/ˈtriːɑːʒ/",
+   "quote": "prioritize and triage to figure out what",
+   "meaning_vi": "phân loại mức độ ưu tiên",
+   "usage_vi": "Thuật ngữ gốc y khoa, dùng trong công việc để lọc ra việc khẩn cấp/quan trọng cần làm ngay.",
+   "example_en": "When flooded with emails, you need to triage them to address urgent issues first.",
+   "example_vi": "Khi bị quá tải bởi email, bạn cần phân loại ưu tiên để xử lý các vấn đề khẩn cấp trước."
+  },
+  {
+   "t": 475.8,
+   "d": 2.9,
+   "phrase": "move the needle",
+   "ipa": "/muːv ðə ˈniːdəl/",
+   "quote": "each of these, does it actually move the needle for you this season or can it",
+   "meaning_vi": "tạo ra tiến triển hoặc khác biệt đáng kể",
+   "usage_vi": "Thành ngữ rất hay trong môi trường doanh nghiệp và IELTS Speaking (Topic: Work/Goals) chỉ hành động mang lại kết quả thực sự.",
+   "example_en": "Small daily habits can truly move the needle when preparing for high-stakes exams.",
+   "example_vi": "Những thói quen nhỏ hàng ngày thực sự có thể tạo ra khác biệt rõ rệt khi chuẩn bị cho các kỳ thi quan trọng."
+  },
+  {
+   "t": 550.7,
+   "d": 4.1,
+   "phrase": "force rank",
+   "ipa": "/fɔːrs ræŋk/",
+   "quote": "rank them anyway, to force yourself to",
+   "meaning_vi": "xếp hạng bắt buộc theo thứ tự ưu tiên",
+   "usage_vi": "Dùng khi bạn có quá nhiều mục tiêu và phải ép bản thân sắp xếp chúng từ quan trọng nhất đến ít quan trọng nhất.",
+   "example_en": "We had to force rank our business goals because our resources were limited.",
+   "example_vi": "Chúng tôi phải xếp hạng ưu tiên bắt buộc các mục tiêu kinh doanh vì nguồn lực có hạn."
+  },
+  {
+   "t": 564.0,
+   "d": 2.4,
+   "phrase": "make trade-offs",
+   "ipa": "/meɪk ˈtreɪdˌɔːfs/",
+   "quote": "genuinely hard to make these trade-offs",
+   "meaning_vi": "thực hiện sự đánh đổi",
+   "usage_vi": "Dùng khi thảo luận về việc chấp nhận từ bỏ một lợi ích này để đạt được lợi ích khác quan trọng hơn.",
+   "example_en": "Achieving work-life balance often requires making tough trade-offs between ambition and personal time.",
+   "example_vi": "Đạt được sự cân bằng cuộc sống và công việc thường đòi hỏi sự đánh đổi khó khăn giữa tham vọng và thời gian cá nhân."
+  },
+  {
+   "t": 714.3,
+   "d": 2.7,
+   "phrase": "to the effect of",
+   "ipa": "/tə ði ɪˈfɛkt əv/",
+   "quote": "many years ago, which is to the effect",
+   "meaning_vi": "có nội dung hoặc đại ý là",
+   "usage_vi": "Dùng khi trích dẫn gián tiếp nội dung một thông điệp hoặc quy tắc mà không nhớ chính xác từng từ ngữ.",
+   "example_en": "My manager sent a message to the effect of cancelling tomorrow's team meeting.",
+   "example_vi": "Quản lý của tôi gửi một tin nhắn với đại ý là hủy buổi họp nhóm ngày mai."
+  },
+  {
+   "t": 772.6,
+   "d": 3.3,
+   "phrase": "doom scrolling",
+   "ipa": "/ˈduːmskroʊlɪŋ/",
+   "quote": "end up wasting less time doom scrolling.",
+   "meaning_vi": "lướt mạng xã hội vô thức tiêu tốn thời gian",
+   "usage_vi": "Dùng để chỉ thói quen lướt điện thoại xem tin tức tiêu cực hoặc nội dung giải trí ngắn mà không dừng lại được.",
+   "example_en": "I stayed up late last night doom scrolling on social media instead of getting proper rest.",
+   "example_vi": "Đêm qua tôi thức khuya lướt mạng vô thức thay vì nghỉ ngơi tử tế."
+  },
+  {
+   "t": 984.7,
+   "d": 2.4,
+   "phrase": "misalignment",
+   "ipa": "/ˌmɪsəˈlaɪnmənt/",
+   "quote": "goal plan misalignment. Because if",
+   "meaning_vi": "sự lệch pha, không đồng bộ",
+   "usage_vi": "Dùng trong quản lý công việc và cuộc sống khi mục tiêu, kế hoạch và hành động thực tế không ăn khớp với nhau.",
+   "example_en": "There is a clear misalignment between the company's stated values and its actual practices.",
+   "example_vi": "Có sự lệch pha rõ ràng giữa các giá trị tuyên bố của công ty và thực tế hoạt động của nó."
+  },
+  {
+   "t": 1065.8,
+   "d": 4.0,
+   "phrase": "block out time",
+   "ipa": "/blɑːk aʊt taɪm/",
+   "quote": "idea is that you're blocking out the",
+   "meaning_vi": "dành riêng một khoảng thời gian cố định",
+   "usage_vi": "Dùng trong phương pháp quản lý thời gian (time-blocking) khi bạn chừa sẵn thời gian trên lịch chỉ cho một việc duy nhất.",
+   "example_en": "I always block out two hours every morning for deep, uninterrupted writing.",
+   "example_vi": "Tôi luôn dành riêng hai giờ mỗi sáng để tập trung viết lách mà không bị gián đoạn."
+  },
+  {
+   "t": 1136.5,
+   "d": 3.2,
+   "phrase": "commitment",
+   "ipa": "/kəˈmɪtmənt/",
+   "quote": "of commitments that you're working on",
+   "meaning_vi": "nghĩa vụ, công việc cố định",
+   "usage_vi": "Dùng để chỉ các trách nhiệm, nhiệm vụ hoặc lịch trình bạn bắt buộc phải dành thời gian thực hiện.",
+   "example_en": "Despite his busy schedule of work commitments, he still makes time for his family.",
+   "example_vi": "Dù có lịch trình bận rộn với các nghĩa vụ công việc, anh ấy vẫn dành thời gian cho gia đình."
+  }
+ ]
+}

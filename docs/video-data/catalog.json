@@ -417,8 +417,8 @@
    "dur": "6:48",
    "added": "2026-11-01",
    "published": "",
-   "n": 0,
-   "level": ""
+   "n": 12,
+   "level": "B2"
   },
   {
    "id": "JQVmkDUkZT4",
@@ -736,6 +736,138 @@
    "dur": "16:40",
    "added": "2026-11-12",
    "published": "2026-07-12",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "hW2hu9tUmlg",
+   "row": "travel",
+   "title": "I Met the Terrifying Animal Gangs of Nigeria",
+   "channel": "Drew Binsky",
+   "dur": "19:03",
+   "added": "2026-11-20",
+   "published": "2026-11-14",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "p8UurM1wvvM",
+   "row": "tech",
+   "title": "Why Memory Prices Are Crazy High",
+   "channel": "HTX Studio",
+   "dur": "16:59",
+   "added": "2026-11-20",
+   "published": "2026-09-30",
+   "level": "B2",
+   "n": 9
+  },
+  {
+   "id": "BIqvBPVcz7Y",
+   "row": "tech",
+   "title": "iPhone 18 Pro Review: I Have Mixed Feelings.",
+   "channel": "HTX Studio",
+   "dur": "20:16",
+   "added": "2026-11-20",
+   "published": "2026-09-17",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "Y0-xv7bNVvU",
+   "row": "learn",
+   "title": "This One AI Prompt Will Organise Your Entire Life",
+   "channel": "Ali Abdaal",
+   "dur": "21:37",
+   "added": "2026-11-20",
+   "published": "2026-11-20",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "5R11A5w3fOo",
+   "row": "life",
+   "title": "I told him that I love him.",
+   "channel": "Nathaniel Drew",
+   "dur": "16:48",
+   "added": "2026-11-20",
+   "published": "2025-12-11",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "VgOm8nqPlD4",
+   "row": "ted",
+   "title": "Want Someone to Change? Ask This Question | Philip Jameson | TED",
+   "channel": "TED",
+   "dur": "6:05",
+   "added": "2026-11-20",
+   "published": "2026-11-20",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "rnofbh06UaM",
+   "row": "biz",
+   "title": "Business is hard until you stop doing these 5 things",
+   "channel": "Ross Harkness",
+   "dur": "13:31",
+   "added": "2026-11-20",
+   "published": "2026-11-15",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "OPInvKC5zRc",
+   "row": "world",
+   "title": "How US intervention is changing Venezuela",
+   "channel": "Vox",
+   "dur": "10:32",
+   "added": "2026-11-20",
+   "published": "2026-11-18",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "tmHmKE1sxaI",
+   "row": "talk",
+   "title": "Are narcissists resilient?",
+   "channel": "DoctorRamani",
+   "dur": "12:06",
+   "added": "2026-11-20",
+   "published": "2026-11-15",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "fqKYSxqJoN8",
+   "row": "travel",
+   "title": "Los Angeles has a $1.8BN Olympic Headache",
+   "channel": "The B1M",
+   "dur": "16:30",
+   "added": "2026-11-20",
+   "published": "2026-11-18",
+   "level": "C1",
+   "n": 13
+  },
+  {
+   "id": "lcv-M6qBsdA",
+   "row": "travel",
+   "title": "Russia’s Desperate Fight to Stay in the Space Race",
+   "channel": "The B1M",
+   "dur": "14:05",
+   "added": "2026-11-20",
+   "published": "2026-11-16",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "nUwrjuozT5E",
+   "row": "travel",
+   "title": "Why This $13BN Desert Railway Will Transform Abu Dhabi",
+   "channel": "The B1M",
+   "dur": "14:21",
+   "added": "2026-11-20",
+   "published": "2026-11-11",
    "level": "B2",
    "n": 12
   }

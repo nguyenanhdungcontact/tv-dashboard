@@ -1,0 +1,132 @@
+{
+ "id": "VgOm8nqPlD4",
+ "created": "2026-11-21",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Bài nói chuyện phân tích lý do tại sao việc thuyết phục người khác thay đổi thường thất bại và đưa ra sự khác biệt giữa 'người mộng mơ' và 'người đóng vai thám tử'. Thay vì chỉ tập trung vào lợi ích của cái mới, chúng ta cần chủ động điều tra các lực cản, nỗi sợ và khó khăn thực tế mà người khác gặp phải để giúp họ thay đổi bền vững.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 14.72,
+   "d": 4.0,
+   "phrase": "stay with someone",
+   "ipa": "/steɪ wɪð ˈsʌmwʌn/",
+   "quote": "At the end of our conversation, he said something that stayed with me.",
+   "meaning_vi": "đọng lại trong tâm trí ai",
+   "usage_vi": "Dùng khi một lời nói, kỷ niệm hay bài học làm bạn nhớ mãi không quên.",
+   "example_en": "Her piece of advice stayed with me throughout my whole professional career.",
+   "example_vi": "Lời khuyên của cô ấy đã đọng lại trong tâm trí tôi suốt cả sự nghiệp."
+  },
+  {
+   "t": 43.16,
+   "d": 3.21,
+   "phrase": "in spirit",
+   "ipa": "/ɪn ˈspɪrɪt/",
+   "quote": "They're different in detail, but they're the same in spirit.",
+   "meaning_vi": "về bản chất, về tinh thần chung",
+   "usage_vi": "Dùng để miêu tả tính chất cốt lõi của sự việc dù chi tiết bên ngoài có thể khác nhau.",
+   "example_en": "Although the two policies sound different, they are identical in spirit.",
+   "example_vi": "Dù hai chính sách nghe có vẻ khác nhau, về bản chất chúng hoàn toàn giống nhau."
+  },
+  {
+   "t": 91.55,
+   "d": 3.13,
+   "phrase": "self-evident",
+   "ipa": "/ˌsɛlfˈɛvədənt/",
+   "quote": "They think the benefits are self-evident,",
+   "meaning_vi": "hiển nhiên, tự rõ ràng",
+   "usage_vi": "Thích hợp dùng trong văn viết và nói trang trọng (như IELTS Task 2) để chỉ sự thật không cần tranh cãi.",
+   "example_en": "The benefits of adopting renewable energy are self-evident.",
+   "example_vi": "Những lợi ích của việc áp dụng năng lượng tái tạo là điều hoàn toàn hiển nhiên."
+  },
+  {
+   "t": 115.11,
+   "d": 2.46,
+   "phrase": "get caught up in",
+   "ipa": "/ɡɛt kɔt ʌp ɪn/",
+   "quote": "Detectives don't get caught up in their own feelings",
+   "meaning_vi": "bị cuốn vào, quá bận tâm vào",
+   "usage_vi": "Dùng khi ai đó quá tập trung vào cảm xúc hoặc chi tiết nhỏ mà quên mất mục tiêu lớn hơn.",
+   "example_en": "Try not to get caught up in minor details during your presentation.",
+   "example_vi": "Hãy cố gắng đừng bị cuốn vào những chi tiết nhỏ trong bài thuyết trình của bạn."
+  },
+  {
+   "t": 124.25,
+   "d": 4.09,
+   "phrase": "disincentive",
+   "ipa": "/ˌdɪsɪnˈsɛntɪv/",
+   "quote": "the disincentives that will prevent people from changing.",
+   "meaning_vi": "yếu tố cản trở, điều làm nhụt chí",
+   "usage_vi": "Rất hay dùng trong môi trường công sở hoặc bài thi IELTS khi thảo luận về động lực và rào cản công việc.",
+   "example_en": "High taxes can act as a major disincentive for small business owners.",
+   "example_vi": "Thuế cao có thể đóng vai trò là một yếu tố cản trở lớn đối với các chủ doanh nghiệp nhỏ."
+  },
+  {
+   "t": 191.98,
+   "d": 2.42,
+   "phrase": "root out",
+   "ipa": "/rut aʊt/",
+   "quote": "This question roots out gaps in the information",
+   "meaning_vi": "tìm ra và loại bỏ tận gốc",
+   "usage_vi": "Dùng khi nói về việc truy tìm nguyên nhân gây ra rắc rối, bất cập hoặc sai sót.",
+   "example_en": "The new manager wants to root out inefficiency in the production process.",
+   "example_vi": "Quản lý mới muốn tìm ra và loại bỏ tận gốc sự kém hiệu quả trong quy trình sản xuất."
+  },
+  {
+   "t": 205.12,
+   "d": 2.46,
+   "phrase": "get in someone's way",
+   "ipa": "/ɡɛt ɪn ˈsʌmwʌnz weɪ/",
+   "quote": "What frictions will get in people's way?",
+   "meaning_vi": "cản đường, gây trở ngại cho ai",
+   "usage_vi": "Dùng trong cả đời sống thường ngày lẫn công việc khi yếu tố nào đó ngăn cản tiến trình thành công.",
+   "example_en": "Lack of self-confidence can often get in your way of achieving success.",
+   "example_vi": "Sự thiếu tự tin thường có thể cản đường bạn tiến tới thành công."
+  },
+  {
+   "t": 250.54,
+   "d": 2.13,
+   "phrase": "alleviate fears",
+   "ipa": "/əˈliviˌeɪt fɪrz/",
+   "quote": "alleviate their unfounded fears",
+   "meaning_vi": "xoa dịu / giảm bớt lo ngại",
+   "usage_vi": "Cụm từ C1 rất tốt cho IELTS khi nói về giải pháp giải tỏa tâm lý lo âu của nhân viên hoặc công chúng.",
+   "example_en": "The leader held an open meeting to alleviate employees' fears about restructuring.",
+   "example_vi": "Người lãnh đạo đã tổ chức một cuộc họp công khai để xoa dịu những lo ngại của nhân viên về việc tái cấu trúc."
+  },
+  {
+   "t": 267.26,
+   "d": 3.17,
+   "phrase": "loss of status",
+   "ipa": "/lɔs ʌv ˈstætəs/",
+   "quote": "To them, the change represents a loss of status.",
+   "meaning_vi": "sự mất đi vị thế",
+   "usage_vi": "Thường dùng trong quản trị và xã hội học khi giải thích nguyên nhân con người ngại đổi mới.",
+   "example_en": "Senior staff feared that the new automated system would lead to a loss of status.",
+   "example_vi": "Nhân viên lâu năm e ngại rằng hệ thống tự động mới sẽ dẫn đến sự mất đi vị thế của họ."
+  },
+  {
+   "t": 318.02,
+   "d": 2.21,
+   "phrase": "moralize",
+   "ipa": "/ˈmɔrəˌlaɪz/",
+   "quote": "Finally, never moralize.",
+   "meaning_vi": "phán xét đạo đức, quy chụp phẩm chất",
+   "usage_vi": "Dùng khi ai đó vội vã chỉ trích đạo đức hay thái độ của người khác thay vì phân tích thực tế.",
+   "example_en": "Instead of moralizing about late arrivals, we should figure out why traffic is delayed.",
+   "example_vi": "Thay vì quy chụp đạo đức về việc đi trễ, chúng ta nên tìm hiểu lý do tại sao giao thông bị nghẽn."
+  },
+  {
+   "t": 329.41,
+   "d": 2.17,
+   "phrase": "sustained change",
+   "ipa": "/səˈsteɪnd tʃeɪndʒ/",
+   "quote": "a successful, sustained change.",
+   "meaning_vi": "sự thay đổi bền vững, lâu dài",
+   "usage_vi": "Cụm từ ăn điểm Lexical Resource trong IELTS Speaking/Writing khi nói về giải pháp dài hạn.",
+   "example_en": "True education reform requires sustained change rather than quick temporary fixes.",
+   "example_vi": "Cải cách giáo dục thực sự đòi hỏi sự thay đổi bền vững thay vì những giải pháp tạm thời nhanh chóng."
+  }
+ ]
+}

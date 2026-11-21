@@ -1,0 +1,143 @@
+{
+ "id": "lcv-M6qBsdA",
+ "created": "2026-11-21",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video mô tả quá trình Nga vượt qua vô vàn thách thức về địa lý, thời tiết khắc nghiệt và bê bối quản lý để xây dựng sân bay vũ trụ Vostochny ở vùng xa xôi Amur Oblast. Dự án thể hiện nỗ lực phi thường nhằm giảm phụ thuộc vào trạm Baikonur ở Kazakhstan và khẳng định lại vị thế của Nga trong ngành vũ trụ toàn cầu.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 3.52,
+   "d": 5.68,
+   "phrase": "in the middle of nowhere",
+   "ipa": "/ɪn ðə ˈmɪd.əl əv ˈnoʊ.wɛr/",
+   "quote": "How do you build something in the middle of nowhere…?",
+   "meaning_vi": "ở nơi hẻo lánh, xa xôi",
+   "usage_vi": "Dùng khi miêu tả một địa điểm cách rất xa thành phố hoặc khu dân cư, giao thông khó khăn.",
+   "example_en": "They decided to build a massive solar power plant in the middle of nowhere.",
+   "example_vi": "Họ quyết định xây dựng một nhà máy điện mặt trời đồ sộ ở nơi hẻo lánh."
+  },
+  {
+   "t": 53.44,
+   "d": 4.88,
+   "phrase": "a walk in the park",
+   "ipa": "/ə wɔːk ɪn ðə pɑːrk/",
+   "quote": "and supply chains so long they make the trip to space look like a walk in the park.",
+   "meaning_vi": "dễ như ăn bánh, việc rất dễ dàng",
+   "usage_vi": "Dùng trong giao tiếp hoặc IELTS Speaking để so sánh một việc dễ hơn nhiều so với việc khác.",
+   "example_en": "Passing the internal assessment was a walk in the park compared to the final exam.",
+   "example_vi": "Vượt qua bài đánh giá nội bộ dễ như ăn bánh so với kỳ thi tốt nghiệp."
+  },
+  {
+   "t": 84.88,
+   "d": 4.8,
+   "phrase": "someone's/something's days are numbered",
+   "ipa": "/ˈsʌm.wʌnz deɪz ɑːr ˈnʌm.bɚd/",
+   "quote": "But its days are numbered. After over 70 years of blasting rockets into the",
+   "meaning_vi": "chẳng còn tồn tại được bao lâu nữa",
+   "usage_vi": "Dùng khi nói về một mô hình, vị trí hoặc thiết bị sắp bị thay thế hoặc khai tử.",
+   "example_en": "With the rise of streaming services, physical DVD rental stores' days are numbered.",
+   "example_vi": "Với sự trỗi dậy của dịch vụ xem phim trực tuyến, những cửa hàng cho thuê đĩa DVD không còn tồn tại được lâu nữa."
+  },
+  {
+   "t": 134.16,
+   "d": 5.12,
+   "phrase": "go stratospheric",
+   "ipa": "/ɡoʊ ˌstrætəˈsfɪrɪk/",
+   "quote": "sector has gone stratospheric thanks to companies like SpaceX and Blue Origin.",
+   "meaning_vi": "tăng vọt, phát triển vượt bậc",
+   "usage_vi": "Dùng để mô tả sự gia tăng cực kỳ nhanh chóng về giá cả, nhu cầu hoặc sự thành công.",
+   "example_en": "Demand for renewable energy technologies has gone stratospheric in recent years.",
+   "example_vi": "Nhu cầu đối với các công nghệ năng lượng tái tạo đã tăng vọt trong những năm gần đây."
+  },
+  {
+   "t": 145.04,
+   "d": 5.04,
+   "phrase": "fall behind",
+   "ipa": "/fɔːl bɪˈhaɪnd/",
+   "quote": "was such a huge source of national pride, has kind of fallen behind.",
+   "meaning_vi": "tụt hậu, không theo kịp",
+   "usage_vi": "Thường dùng trong bối cảnh công nghệ, kinh tế hoặc học tập khi bị đối thủ vượt xa.",
+   "example_en": "Companies that fail to adopt artificial intelligence risk falling behind their competitors.",
+   "example_vi": "Các công ty không chịu ứng dụng trí tuệ nhân tạo có nguy cơ tụt hậu so với các đối thủ cạnh tranh."
+  },
+  {
+   "t": 267.04,
+   "d": 4.96,
+   "phrase": "go through the motions",
+   "ipa": "/ɡoʊ θruː ðə ˈmoʊ.ʃənz/",
+   "quote": "app and it just feels like I’m going through the motions, but because I can chat to Koji,",
+   "meaning_vi": "làm việc qua ngày lấy lệ",
+   "usage_vi": "Diễn tả hành động làm việc theo thói quen thụ động mà không thực sự chú tâm hay có động lực.",
+   "example_en": "After years in the same role, she felt like she was just going through the motions.",
+   "example_vi": "Sau nhiều năm làm cùng một vị trí, cô ấy cảm thấy mình chỉ đang làm việc qua ngày lấy lệ."
+  },
+  {
+   "t": 359.28,
+   "d": 6.0,
+   "phrase": "wreak havoc on",
+   "ipa": "/riːk ˈhævək ɑːn/",
+   "quote": "also brought fog and other weather liable to wreak havoc on launches.",
+   "meaning_vi": "tàn phá, gây thiệt hại nặng nề cho",
+   "usage_vi": "Rất hay dùng trong IELTS Writing Task 2 để nói về tác động của thời tiết, thiên tai hoặc dịch bệnh.",
+   "example_en": "Unpredictable storm patterns can wreak havoc on agricultural output.",
+   "example_vi": "Thời tiết bão lũ thất thường có thể gây thiệt hại nặng nề cho sản lượng nông nghiệp."
+  },
+  {
+   "t": 455.92,
+   "d": 4.08,
+   "phrase": "as much of a curse as a blessing",
+   "ipa": "/æz mʌtʃ əv ə kɝːs æz ə ˈblɛs.ɪŋ/",
+   "quote": "remoteness is as much of a curse as it is a blessing.",
+   "meaning_vi": "vừa là bất lợi vừa là lợi thế",
+   "usage_vi": "Dùng để phân tích tính chất hai mặt của một hoàn cảnh, công nghệ hay đặc điểm địa lý.",
+   "example_en": "Working remotely can be as much of a curse as a blessing for work-life balance.",
+   "example_vi": "Làm việc từ xa có thể vừa là bất lợi vừa là lợi thế đối với việc cân bằng cuộc sống và công việc."
+  },
+  {
+   "t": 460.0,
+   "d": 5.44,
+   "phrase": "hard to overstate",
+   "ipa": "/hɑːrd tə ˌoʊvərˈsteɪt/",
+   "quote": "And it’s hard to overstate just how remote this area is.",
+   "meaning_vi": "không thể nào nói quá (cực kỳ quan trọng/rõ rệt)",
+   "usage_vi": "Dùng để nhấn mạnh tầm quan trọng đặc biệt của một yếu tố hoặc sự thật nào đó.",
+   "example_en": "It is hard to overstate the impact of digital communication on modern business.",
+   "example_vi": "Không thể nào nói quá tầm ảnh hưởng của giao tiếp kỹ thuật số đối với doanh nghiệp hiện đại."
+  },
+  {
+   "t": 592.4,
+   "d": 3.84,
+   "phrase": "contend with",
+   "ipa": "/kənˈtend wɪð/",
+   "quote": "But it wasn’t just distance that the construction crews had to contend with,",
+   "meaning_vi": "phải đối mặt, vật lộn với (khó khăn)",
+   "usage_vi": "Dùng khi mô tả quá trình nỗ lực xử lý các thách thức lớn như thời tiết, quy định hay chi phí.",
+   "example_en": "The construction crew had to contend with freezing temperatures throughout winter.",
+   "example_vi": "Đội thi công đã phải vật lộn với nhiệt độ đóng băng suốt mùa đông."
+  },
+  {
+   "t": 608.32,
+   "d": 6.08,
+   "phrase": "temperamental",
+   "ipa": "/ˌtem.prəˈmen.təl/",
+   "quote": "it’s temperamental stuff and casting it in large quantities is a highly skilled job.",
+   "meaning_vi": "thất thường, khó chiều",
+   "usage_vi": "Dùng để mô tả máy móc, hóa chất hoặc con người có tính chất dễ thay đổi, khó quản lý.",
+   "example_en": "The factory relies on older machinery that can be quite temperamental at times.",
+   "example_vi": "Nhà máy phụ thuộc vào máy móc cũ đôi khi hoạt động rất thất thường."
+  },
+  {
+   "t": 785.28,
+   "d": 7.12,
+   "phrase": "a herculean achievement",
+   "ipa": "/ə ˌhɝː.kjəˈliː.ən əˈtʃiːv.mənt/",
+   "quote": "herculean achievement of construction, logistics and cutting edge science.",
+   "meaning_vi": "thành tựu phi thường, đòi hỏi nỗ lực khổng lồ",
+   "usage_vi": "Dùng để khen ngợi một công trình đại dự án hoặc một thành tựu cá nhân cực kỳ gian khó.",
+   "example_en": "Completing the transcontinental tunnel five months early was a herculean achievement.",
+   "example_vi": "Hoàn thành đường hầm xuyên lục địa sớm hơn năm tháng là một thành tựu phi thường."
+  }
+ ]
+}

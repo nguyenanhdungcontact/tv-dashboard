@@ -1,0 +1,154 @@
+{
+ "id": "fqKYSxqJoN8",
+ "created": "2026-11-21",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video kể về lịch sử và số phận thăng trầm của Oceanwide Plaza, một dự án bất động sản tỷ đô bị bỏ dở tại trung tâm Los Angeles và trở thành điểm nóng vẽ graffiti. Mặc dù có chủ sở hữu mới cố gắng hoàn thiện trước Kỳ Thế vận hội 2028, dự án vẫn đối mặt với nhiều thách thức tài chính và phản ánh cuộc khủng hoảng nhà ở trầm trọng của thành phố.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 17.04,
+   "d": 6.72,
+   "phrase": "achieve legendary status",
+   "ipa": "/əˈtʃiːv ˈlɛdʒənˌdɛri ˈstætəs/",
+   "quote": "has long since achieved legendary status. Sitting right in the heart of Downtown LA, it's neighbours",
+   "meaning_vi": "đạt đến vị thế huyền thoại",
+   "usage_vi": "Dùng khi nói về một địa điểm, nhân vật hoặc công trình trở nên cực kỳ nổi tiếng và mang tính biểu tượng.",
+   "example_en": "Through decades of consistent innovation, the tech firm managed to achieve legendary status.",
+   "example_vi": "Nhờ hàng thập kỷ liên tục đổi mới, công ty công nghệ này đã đạt đến vị thế huyền thoại."
+  },
+  {
+   "t": 56.08,
+   "d": 6.64,
+   "phrase": "keep a low profile",
+   "ipa": "/kiːp ə loʊ ˈproʊfaɪl/",
+   "quote": "Historically, LA is a city known for keeping a low profile, at least in terms of its buildings.",
+   "meaning_vi": "giữ kín tiếng, tránh sự chú ý",
+   "usage_vi": "Thường dùng để diễn tả việc ai đó hoặc tổ chức nào đó cố tình không thu hút sự chú ý của công chúng.",
+   "example_en": "After the publicity scandal, the CEO decided to keep a low profile for a few months.",
+   "example_vi": "Sau bê bối truyền thông, vị giám đốc điều hành quyết định giữ kín tiếng trong vài tháng."
+  },
+  {
+   "t": 126.32,
+   "d": 5.2,
+   "phrase": "spearhead",
+   "ipa": "/ˈspɪrhɛd/",
+   "quote": "spearheaded a revitalisation of the area which has kind of continued into the present day.",
+   "meaning_vi": "tiên phong, dẫn đầu (dự án, chiến dịch)",
+   "usage_vi": "Rất hữu ích trong IELTS Writing/Speaking khi nói về vai trò lãnh đạo hoặc khởi xướng cải cách.",
+   "example_en": "She was chosen to spearhead the new environmental initiative across the region.",
+   "example_vi": "Cô ấy được chọn để dẫn đầu sáng kiến môi trường mới trên toàn khu vực."
+  },
+  {
+   "t": 255.84,
+   "d": 5.12,
+   "phrase": "nuts and bolts",
+   "ipa": "/nʌts ənd boʊlts/",
+   "quote": "look at Rayon. Now it's time to get back into the nuts and bolts, or rather the concrete and steel,",
+   "meaning_vi": "chi tiết cơ bản và thực tế của một vấn đề",
+   "usage_vi": "Dùng cụm 'the nuts and bolts of something' để nói về khía cạnh kỹ thuật, vận hành thực tế.",
+   "example_en": "Before launching the project, we need to understand the nuts and bolts of the new software.",
+   "example_vi": "Trước khi khởi chạy dự án, chúng tôi cần hiểu rõ chi tiết vận hành thực tế của phần mềm mới."
+  },
+  {
+   "t": 349.36,
+   "d": 6.08,
+   "phrase": "no easy feat",
+   "ipa": "/noʊ ˈiːzi fiːt/",
+   "quote": "was no easy feat. The towers feature a custom-built curtain wall, an external structure that's used by",
+   "meaning_vi": "không phải là một nhiệm vụ dễ dàng",
+   "usage_vi": "Dùng để nhấn mạnh độ khó của một thành tựu đòi hỏi nhiều nỗ lực và kỹ năng.",
+   "example_en": "Balancing a full-time job with master's degree studies is no easy feat.",
+   "example_vi": "Cân bằng công việc toàn thời gian với việc học thạc sĩ không phải là một việc dễ dàng."
+  },
+  {
+   "t": 385.28,
+   "d": 4.8,
+   "phrase": "on track",
+   "ipa": "/ɑːn træk/",
+   "quote": "tallest residential building in LA. Everything was on track for a grand opening the following",
+   "meaning_vi": "đúng tiến độ, đi đúng hướng",
+   "usage_vi": "Thường kết hợp với 'be on track for/to' trong quản lý dự án hoặc mục tiêu cá nhân.",
+   "example_en": "Despite initial delays, the construction project is now back on track.",
+   "example_vi": "Dù gặp trễ hạn ban đầu, dự án xây dựng hiện đã đi đúng tiến độ trở lại."
+  },
+  {
+   "t": 542.48,
+   "d": 5.68,
+   "phrase": "reverse course",
+   "ipa": "/rɪˈvɜːrs kɔːrs/",
+   "quote": "reversed course slightly and ended up spending just over a quarter of that initial allocation on",
+   "meaning_vi": "đảo ngược quyết định hoặc chính sách",
+   "usage_vi": "Dùng khi chính quyền, doanh nghiệp hoặc cá nhân thay đổi hoàn toàn hướng đi so với trước đó.",
+   "example_en": "Facing intense opposition, the council was forced to reverse course on the tax increase.",
+   "example_vi": "Đối mặt với sự phản đối gay gắt, hội đồng buộc phải đảo ngược quyết định tăng thuế."
+  },
+  {
+   "t": 600.88,
+   "d": 4.88,
+   "phrase": "turnoff",
+   "ipa": "/ˈtɜːrnˌɔːf/",
+   "quote": "wouldn't be good. So, there's already a big turnoff right up front for most developers,",
+   "meaning_vi": "yếu tố gây mất hứng hoặc làm nản lòng",
+   "usage_vi": "Dùng để chỉ một đặc điểm xấu làm người mua hoặc đối tác không còn muốn đầu tư/hợp tác.",
+   "example_en": "The high maintenance cost proved to be a major turnoff for potential buyers.",
+   "example_vi": "Chi phí bảo trì cao đã trở thành yếu tố chính khiến người mua tiềm năng mất hứng."
+  },
+  {
+   "t": 640.08,
+   "d": 8.32,
+   "phrase": "in limbo",
+   "ipa": "/ɪn ˈlɪmboʊ/",
+   "quote": "the lot sat in limbo and was abandoned for more than seven years. Then, in July 2026, a federal",
+   "meaning_vi": "ở trạng thái vô định, chưa được giải quyết",
+   "usage_vi": "Diễn tả dự án, kế hoạch hoặc hồ sơ bị đình trệ, không thể tiến triển tiếp.",
+   "example_en": "His visa application has been sitting in limbo for over six months.",
+   "example_vi": "Đơn xin thị thực của anh ấy đã rơi vào trạng thái vô định hơn sáu tháng."
+  },
+  {
+   "t": 734.88,
+   "d": 8.4,
+   "phrase": "Hollywood ending",
+   "ipa": "/ˈhɑːliwʊd ˈɛndɪŋ/",
+   "quote": "to see you guys in 2028. Yeah, right. If only there was such a thing as a Hollywood ending",
+   "meaning_vi": "kết thúc có hậu như trong phim",
+   "usage_vi": "Thường dùng để ví von hoặc mỉa mai rằng thực tế không dễ dàng có một kết quả hoàn hảo.",
+   "example_en": "Not every business startup gets a Hollywood ending after facing financial difficulties.",
+   "example_vi": "Không phải công ty khởi nghiệp nào cũng có một kết thúc có hậu sau khi gặp khó khăn tài chính."
+  },
+  {
+   "t": 842.8,
+   "d": 6.56,
+   "phrase": "sleep rough",
+   "ipa": "/sliːp rʌf/",
+   "quote": "It's a state of affairs which also means that LA has around 45,000 people sleeping rough,",
+   "meaning_vi": "ngủ ngoài đường, sống vô gia cư",
+   "usage_vi": "Cụm từ chuẩn dùng khi thảo luận về vấn đề xã hội, đặc biệt là tình trạng vô gia cư.",
+   "example_en": "The charity provides warm shelter for people forced to sleep rough during winter.",
+   "example_vi": "Tổ chức từ thiện cung cấp chỗ ở ấm áp cho những người buộc phải ngủ ngoài đường trong mùa đông."
+  },
+  {
+   "t": 930.88,
+   "d": 7.04,
+   "phrase": "back to square one",
+   "ipa": "/bæk tə skwɛr wʌn/",
+   "quote": "be right back to square one and will regain its status as LA's most unavoidable white elephant.",
+   "meaning_vi": "trở lại vạch xuất phát",
+   "usage_vi": "Dùng khi một kế hoạch thất bại hoàn toàn và phải làm lại từ đầu.",
+   "example_en": "When the lead investor pulled out at the last minute, we were right back to square one.",
+   "example_vi": "Khi nhà đầu tư chính rút lui vào phút cuối, chúng tôi đành phải trở lại vạch xuất phát."
+  },
+  {
+   "t": 930.88,
+   "d": 7.04,
+   "phrase": "white elephant",
+   "ipa": "/waɪt ˈɛləfənt/",
+   "quote": "be right back to square one and will regain its status as LA's most unavoidable white elephant.",
+   "meaning_vi": "công trình tốn kém nhưng vô dụng",
+   "usage_vi": "Rất hay dùng trong bài thi IELTS Writing Task 2 chủ đề Urban Planning / Infrastructure.",
+   "example_en": "The massive airport built in the remote area soon became an expensive white elephant.",
+   "example_vi": "Sân bay khổng lồ được xây ở vùng hẻo lánh sớm trở thành một công trình tốn kém nhưng vô dụng."
+  }
+ ]
+}

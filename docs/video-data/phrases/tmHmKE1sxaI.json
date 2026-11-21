@@ -1,0 +1,143 @@
+{
+ "id": "tmHmKE1sxaI",
+ "created": "2026-11-21",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video phân tích khả năng phục hồi tinh thần của những người có tính cách tự phụ, chỉ ra rằng họ rất dễ sụp đổ khi gặp biến cố do thiếu sự khiêm tốn và linh hoạt. Khác với những người bình thường có thể kiên cường vươn lên sau nghịch cảnh, người tự phụ thường chọn cách đổ lỗi, tức giận hoặc thu mình lại khi mất đi địa vị và sự chú ý.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 26.0,
+   "d": 3.7,
+   "phrase": "grapple with",
+   "ipa": "/ˈɡræp.əl wɪð/",
+   "quote": "and was grappling with his own",
+   "meaning_vi": "vật lộn, trăn trở giải quyết vấn đề khó khăn",
+   "usage_vi": "Dùng khi mô tả ai đó đang nỗ lực giải quyết thách thức lớn trong công việc hoặc cuộc sống.",
+   "example_en": "Many tech startups grapple with severe cash flow problems in their first year.",
+   "example_vi": "Nhiều công ty khởi nghiệp công nghệ phải vật lộn với những khó khăn nghiêm trọng về dòng tiền trong năm đầu tiên."
+  },
+  {
+   "t": 29.7,
+   "d": 6.2,
+   "phrase": "the upshot of something",
+   "ipa": "/ði ˈʌp.ʃɑːt əv ˈsʌm.θɪŋ/",
+   "quote": "The upshot of it all was that she said",
+   "meaning_vi": "kết quả cuối cùng của một sự việc",
+   "usage_vi": "Thích hợp dùng trong IELTS Writing Task 2 hoặc Speaking Part 3 khi nêu kết luận của một chuỗi sự kiện.",
+   "example_en": "The upshot of the lengthy negotiations was a mutually beneficial trade agreement.",
+   "example_vi": "Kết quả cuối cùng của cuộc đàm phán kéo dài là một hiệp định thương mại cùng có lợi."
+  },
+  {
+   "t": 46.8,
+   "d": 3.0,
+   "phrase": "give someone props",
+   "ipa": "/ɡɪv ˈsʌm.wʌn prɑːps/",
+   "quote": "I almost had to give the character some props for her insight because she's",
+   "meaning_vi": "khen ngợi, công nhận nỗ lực của ai",
+   "usage_vi": "Thành ngữ thân mật, thích hợp dùng trong IELTS Speaking Part 1 và Part 2 khi muốn tán thưởng ai đó.",
+   "example_en": "I have to give my colleague props for delivering an outstanding presentation under pressure.",
+   "example_vi": "Tôi phải dành lời khen cho đồng nghiệp của mình vì đã có một bài thuyết trình xuất sắc dưới áp lực lớn."
+  },
+  {
+   "t": 137.39,
+   "d": 5.2,
+   "phrase": "bounce back",
+   "ipa": "/baʊns bæk/",
+   "quote": "is the ability to bounce back from",
+   "meaning_vi": "phục hồi nhanh chóng sau thất bại hoặc khó khăn",
+   "usage_vi": "Cụm động từ phổ biến mô tả sức bền tinh thần (resilience) hoặc sự phục hồi kinh tế.",
+   "example_en": "The tourism industry is expected to bounce back rapidly after the travel restrictions are lifted.",
+   "example_vi": "Ngành du lịch được kỳ vọng sẽ phục hồi nhanh chóng sau khi các hạn chế đi lại được dỡ bỏ."
+  },
+  {
+   "t": 145.39,
+   "d": 4.1,
+   "phrase": "in the face of adversity",
+   "ipa": "/ɪn ðə feɪs əv ədˈvɜːr.sə.ti/",
+   "quote": "face of adversity,",
+   "meaning_vi": "đối mặt với nghịch cảnh, khó khăn trắc trở",
+   "usage_vi": "Cụm giới từ nâng cao, ăn điểm cao trong bài thi IELTS Speaking/Writing khi nói về lòng kiên cường.",
+   "example_en": "She showed remarkable courage and determination in the face of adversity.",
+   "example_vi": "Cô ấy đã thể hiện sự dũng cảm và quyết tâm đáng kinh ngạc khi đối mặt với nghịch cảnh."
+  },
+  {
+   "t": 200.89,
+   "d": 5.5,
+   "phrase": "facade",
+   "ipa": "/fəˈsɑːd/",
+   "quote": "Their perfect facade gets dented. The",
+   "meaning_vi": "vẻ bề ngoài hào nhoáng để che đậy bản chất thật",
+   "usage_vi": "Danh từ trình độ C2 dùng để tả sự ngụy trang về cảm xúc hoặc hình ảnh bên ngoài.",
+   "example_en": "Behind his confident facade lies a deeply insecure individual.",
+   "example_vi": "Đằng sau vẻ ngoài tự tin đó là một cá nhân đầy tự ti."
+  },
+  {
+   "t": 253.09,
+   "d": 5.9,
+   "phrase": "throw a tantrum",
+   "ipa": "/θroʊ ə ˈtæn.trəm/",
+   "quote": "while, they will throw tantrums,",
+   "meaning_vi": "nổi giận đùng đùng, ăn vạ (như trẻ con)",
+   "usage_vi": "Thường dùng mô tả trẻ con hờn dỗi hoặc người lớn cư xử thiếu chín chắn khi không đạt mục đích.",
+   "example_en": "The customer threw a tantrum when the store refused to offer a refund.",
+   "example_vi": "Vị khách hàng đã nổi giận đùng đùng khi cửa hàng từ chối hoàn tiền."
+  },
+  {
+   "t": 274.19,
+   "d": 4.1,
+   "phrase": "talk smack",
+   "ipa": "/tɔːk smæk/",
+   "quote": "that they will continue to talk smack",
+   "meaning_vi": "nói xấu, lăng mạ người khác",
+   "usage_vi": "Thành ngữ thân mật, thích hợp dùng trong IELTS Speaking khi kể về mối quan hệ xã hội hoặc tranh chấp.",
+   "example_en": "It is unprofessional to talk smack about your former employers during a job interview.",
+   "example_vi": "Nói xấu người sử dụng lao động cũ trong buổi phỏng vấn xin việc là thiếu chuyên nghiệp."
+  },
+  {
+   "t": 425.5,
+   "d": 5.1,
+   "phrase": "larger than life",
+   "ipa": "/ˌlɑːrdʒ.ɚ ðən ˈlaɪf/",
+   "quote": "on average larger than life people,",
+   "meaning_vi": "nổi bật, có sức hút mạnh mẽ và đầy cá tính",
+   "usage_vi": "Tính từ ghép dùng để tả nhân vật nổi tiếng, nhà lãnh đạo hoặc người có sức ảnh hưởng lớn.",
+   "example_en": "Steve Jobs was remembered as a larger-than-life figure who revolutionized the technology industry.",
+   "example_vi": "Steve Jobs được nhớ đến như một nhân vật kiệt xuất đã cách mạng hóa ngành công nghiệp công nghệ."
+  },
+  {
+   "t": 501.3,
+   "d": 4.4,
+   "phrase": "my way or the highway",
+   "ipa": "/maɪ weɪ ɔːr ðə ˈhaɪ.weɪ/",
+   "quote": "of my way or the highway of way of being",
+   "meaning_vi": "thái độ độc đoán (hoặc làm theo ý tôi hoặc biến đi)",
+   "usage_vi": "Thành ngữ mô tả phong cách quản lý hoặc tính cách áp đặt, không chấp nhận thương lượng.",
+   "example_en": "Our manager has a 'my way or the highway' attitude, which repels creative employees.",
+   "example_vi": "Quản lý của chúng tôi có thái độ vô cùng độc đoán, điều này xua đuổi những nhân viên sáng tạo."
+  },
+  {
+   "t": 513.4,
+   "d": 5.2,
+   "phrase": "fall from grace",
+   "ipa": "/fɔːl frəm ɡreɪs/",
+   "quote": "And it's not just big falls from grace,",
+   "meaning_vi": "sự mất đi vị thế, uy tín hoặc danh tiếng",
+   "usage_vi": "Cụm danh từ dùng khi người nổi tiếng, chính trị gia hoặc công ty lớn gặp bê bối và mất vị trí đỉnh cao.",
+   "example_en": "The CEO experienced a sudden fall from grace following the financial fraud scandal.",
+   "example_vi": "Vị giám đốc điều hành đã trải qua sự sụp đổ danh tiếng đột ngột sau scandal gian lận tài chính."
+  },
+  {
+   "t": 600.5,
+   "d": 5.1,
+   "phrase": "lash out",
+   "ipa": "/læʃ aʊt/",
+   "quote": "forward without lashing out at everyone",
+   "meaning_vi": "xung đột, chửi mắng hoặc tấn công ai đó do bộc phát giận dữ",
+   "usage_vi": "Cụm động từ chỉ phản ứng giận dữ bộc phát khi ai đó chịu áp lực hoặc bị chỉ trích.",
+   "example_en": "When cornered by reporters, the politician lashed out at the press.",
+   "example_vi": "Khi bị các phóng viên dồn vào chân tường, vị chính trị gia đã nổi giận mắng chửi giới truyền thông."
+  }
+ ]
+}

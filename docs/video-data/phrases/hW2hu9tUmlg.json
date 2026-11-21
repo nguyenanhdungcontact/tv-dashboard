@@ -1,0 +1,143 @@
+{
+ "id": "hW2hu9tUmlg",
+ "created": "2026-11-21",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video theo chân vlogger du lịch khám phá văn hóa độc đáo nhưng đầy tranh cãi của những người đàn ông nuôi linh cẩu ở miền Bắc Nigeria. Qua hành trình vượt qua các chốt kiểm soát nguy hiểm, người xem thấy được sự phức tạp giữa truyền thống lâu đời, sinh kế địa phương và các mối quan ngại về phúc lợi động vật.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 45.01,
+   "d": 3.72,
+   "phrase": "commerce hub",
+   "ipa": "/ˈkɑːmɜːrs hʌb/",
+   "quote": "It's one of those places that we consider a commerce hub.",
+   "meaning_vi": "trung tâm thương mại, giao thương",
+   "usage_vi": "Dùng để tả thành phố hoặc khu vực có hoạt động kinh doanh, giao lưu hàng hóa sầm uất (rất hữu ích cho IELTS Speaking/Writing Task 2).",
+   "example_en": "Singapore has transformed into a major global commerce hub over the past few decades.",
+   "example_vi": "Singapore đã biến thành một trung tâm thương mại toàn cầu lớn trong vài thập kỷ qua."
+  },
+  {
+   "t": 69.54,
+   "d": 4.82,
+   "phrase": "lingua franca",
+   "ipa": "/ˌlɪŋɡwə ˈfræŋkə/",
+   "quote": "The Hausa language has become one of those languages that is like a lingua franca in the north of Nigeria.",
+   "meaning_vi": "ngôn ngữ chung",
+   "usage_vi": "Dùng khi nói về một ngôn ngữ được sử dụng chung để giao tiếp giữa những cộng đồng có ngôn ngữ mẹ đẻ khác nhau.",
+   "example_en": "English serves as a global lingua franca in international business and academics.",
+   "example_vi": "Tiếng Anh đóng vai trò là ngôn ngữ chung toàn cầu trong kinh doanh quốc tế và học thuật."
+  },
+  {
+   "t": 106.61,
+   "d": 1.86,
+   "phrase": "keep a low profile",
+   "ipa": "/kiːp ə loʊ ˈproʊfaɪl/",
+   "quote": "So, I'm trying to keep a low profile,",
+   "meaning_vi": "giữ kín tiếng, tránh gây chú ý",
+   "usage_vi": "Dùng khi muốn khuyên ai đó hoặc mô tả hành động tránh làm bản thân nổi bật trong hoàn cảnh nguy hiểm hoặc riêng tư.",
+   "example_en": "During the crisis, the company decided to keep a low profile until the controversy blew over.",
+   "example_vi": "Trong suốt cuộc khủng hoảng, công ty quyết định giữ kín tiếng cho đến khi tranh cãi lắng xuống."
+  },
+  {
+   "t": 251.44,
+   "d": 3.78,
+   "phrase": "edge of no return",
+   "ipa": "/ɛʤ ʌv noʊ rɪˈtɜːrn/",
+   "quote": "We are going to, literally, the edge of no return.",
+   "meaning_vi": "bờ vực không thể quay đầu",
+   "usage_vi": "Hình ảnh ẩn dụ chỉ giai đoạn hoặc vị trí mà một khi đã vượt qua thì không thể hoãn lại hay quay trở lại trạng thái ban đầu.",
+   "example_en": "When they entered the remote jungle without a map, they felt like they were on the edge of no return.",
+   "example_vi": "Khi tiến vào khu rừng rậm hẻo lánh mà không có bản đồ, họ cảm thấy như đang đứng trước bờ vực không thể quay đầu."
+  },
+  {
+   "t": 267.2,
+   "d": 3.78,
+   "phrase": "marginalized group",
+   "ipa": "/ˈmɑːrʤənəlaɪzd ɡruːp/",
+   "quote": "a marginalized group in Nigeria that probably a bit uneducated.",
+   "meaning_vi": "nhóm người yếu thế / bị gạt ra bên lề xã hội",
+   "usage_vi": "Thuật ngữ nâng cao dùng trong bài viết hoặc nói IELTS khi thảo luận về bất bình đẳng xã hội và chính sách phát triển.",
+   "example_en": "Governments should launch special training programs to support marginalized groups.",
+   "example_vi": "Chính phủ nên triển khai các chương trình đào tạo đặc biệt để hỗ trợ các nhóm người yếu thế."
+  },
+  {
+   "t": 297.16,
+   "d": 3.47,
+   "phrase": "make progress on",
+   "ipa": "/meɪk ˈprɑːɡrɛs ɑːn/",
+   "quote": "I'm really happy that we are making progress on that plan.",
+   "meaning_vi": "đạt tiến triển trong công việc / kế hoạch",
+   "usage_vi": "Collocation tự nhiên dùng khi báo cáo tiến độ công việc, dự án hoặc việc học tập.",
+   "example_en": "We are finally making progress on the new software development project.",
+   "example_vi": "Cuối cùng chúng tôi cũng đang đạt được tiến triển trong dự án phát triển phần mềm mới."
+  },
+  {
+   "t": 351.65,
+   "d": 1.13,
+   "phrase": "touch down",
+   "ipa": "/tʌʧ daʊn/",
+   "quote": "as soon as you touch down.",
+   "meaning_vi": "hạ cánh (máy bay) / đặt chân tới nơi",
+   "usage_vi": "Phrasal verb rất tự nhiên dùng khi nói về hành trình du lịch, điểm mốc thời gian vừa tiếp đất hoặc vừa đến nơi.",
+   "example_en": "Text me as soon as your flight touches down in London.",
+   "example_vi": "Nhắn tin cho mình ngay khi chuyến bay của bạn hạ cánh xuống Luân Đôn nhé."
+  },
+  {
+   "t": 395.33,
+   "d": 1.94,
+   "phrase": "no man's land",
+   "ipa": "/noʊ mænz lænd/",
+   "quote": "Out here, the desert is no man's land.",
+   "meaning_vi": "vùng đất vô chủ / vùng nguy hiểm không ai kiểm soát",
+   "usage_vi": "Dùng tả khu vực vùng biên giới hẻo lánh hoặc tình thế lấp lửng không thuộc quyền quản lý của ai.",
+   "example_en": "The strip of land between the two border posts is a dangerous no man's land.",
+   "example_vi": "Dải đất nằm giữa hai trạm biên giới là một vùng đất vô chủ nguy hiểm."
+  },
+  {
+   "t": 548.71,
+   "d": 3.44,
+   "phrase": "secluded area",
+   "ipa": "/sɪˈkluːdɪd ˈɛriə/",
+   "quote": "they actually find a pretty secluded area to keep the animals and",
+   "meaning_vi": "khu vực biệt lập, hẻo lánh và yên tĩnh",
+   "usage_vi": "Collocation điểm cao trong IELTS Speaking Part 2 khi miêu tả nơi nghỉ dưỡng hoặc một địa điểm riêng tư.",
+   "example_en": "They chose a secluded area in the mountains for their weekend getaway.",
+   "example_vi": "Họ chọn một khu vực hẻo lánh trên núi cho chuyến nghỉ dưỡng cuối tuần của mình."
+  },
+  {
+   "t": 727.88,
+   "d": 2.0,
+   "phrase": "animal cruelty",
+   "ipa": "/ˈænɪml ˈkruːəlti/",
+   "quote": "Aren't you worried about animal cruelty?",
+   "meaning_vi": "hành vi ngược đãi / bạo hành động vật",
+   "usage_vi": "Từ vựng quan trọng thuộc chủ đề môi trường và quyền động vật trong bài thi IELTS Writing Task 2.",
+   "example_en": "Many animal welfare organizations actively fight against animal cruelty in circuses.",
+   "example_vi": "Nhiều tổ chức bảo vệ động vật tích cực đấu tranh chống lại hành vi ngược đãi động vật trong rạp xiếc."
+  },
+  {
+   "t": 1058.7,
+   "d": 3.78,
+   "phrase": "come across",
+   "ipa": "/kʌm əˈkrɔːs/",
+   "quote": "they sell a medicine to farmers and hunters who come across",
+   "meaning_vi": "tình cờ gặp / bắt gặp",
+   "usage_vi": "Phrasal verb thông dụng trong giao tiếp lẫn IELTS Speaking khi chia sẻ trải nghiệm tình cờ phát hiện ra điều gì.",
+   "example_en": "While walking through the market, I came across a rare vintage camera.",
+   "example_vi": "Trong lúc đi dạo qua khu chợ, tôi vô tình bắt gặp một chiếc máy ảnh cổ hiếm có."
+  },
+  {
+   "t": 1092.46,
+   "d": 2.6,
+   "phrase": "do something for a living",
+   "ipa": "/duː ˈsʌmθɪŋ fər ə ˈlɪvɪŋ/",
+   "quote": "a verification badge about what he does for a living.",
+   "meaning_vi": "làm nghề gì để kiếm sống",
+   "usage_vi": "Cấu trúc giao tiếp cực kỳ tự nhiên khi hỏi hoặc giới thiệu về nghề nghiệp và phương thức mưu sinh.",
+   "example_en": "What does your brother do for a living after graduating from university?",
+   "example_vi": "Anh trai bạn làm nghề gì để kiếm sống sau khi tốt nghiệp đại học?"
+  }
+ ]
+}

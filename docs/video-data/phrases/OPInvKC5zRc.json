@@ -1,0 +1,132 @@
+{
+ "id": "OPInvKC5zRc",
+ "created": "2026-11-21",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích bối cảnh Mỹ can thiệp quân sự bắt giữ cựu Tổng thống Venezuela Nicolás Maduro và những hệ lụy chính trị, kinh tế sau đó. Dù việc lật đổ ông Maduro đem lại hy vọng ban đầu, các thỏa thuận khai thác dầu mỏ của Mỹ cùng sự chậm trễ cải cách đang khiến người dân hoài nghi về cam kết mang lại dân chủ.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 142.16,
+   "d": 6.08,
+   "phrase": "come apart at the seams",
+   "ipa": "/kʌm əˈpɑːrt æt ðə siːmz/",
+   "quote": "house of cards that was the Venezuelan economy came apart at the seams and the country went into",
+   "meaning_vi": "sụp đổ hoàn toàn, vỡ vụn",
+   "usage_vi": "Dùng khi một hệ thống, tổ chức hoặc nền kinh tế bị suy yếu nghiêm trọng và sụp đổ không thể kiểm soát.",
+   "example_en": "The company's operations began to come apart at the seams after key executives resigned.",
+   "example_vi": "Các hoạt động của công ty bắt đầu sụp đổ hoàn toàn sau khi các lãnh đạo chủ chốt từ chức."
+  },
+  {
+   "t": 193.12,
+   "d": 4.72,
+   "phrase": "ramp up",
+   "ipa": "/ræmp ʌp/",
+   "quote": "of immigrants came into the country. The US had been ramping up its efforts to challenge Maduro's",
+   "meaning_vi": "tăng cường, gia tăng tốc độ",
+   "usage_vi": "Dùng khi nói về việc đẩy mạnh nỗ lực, quy mô hoặc tần suất của một hoạt động.",
+   "example_en": "Local authorities decided to ramp up security measures before the international summit.",
+   "example_vi": "Chính quyền địa phương quyết định tăng cường các biện pháp an ninh trước hội nghị thượng đỉnh quốc tế."
+  },
+  {
+   "t": 204.4,
+   "d": 4.96,
+   "phrase": "reach a breaking point",
+   "ipa": "/riːtʃ ə ˈbreɪkɪŋ pɔɪnt/",
+   "quote": "narcoterrorism in 2020. Things reached a breaking point in Venezuela after their 2024",
+   "meaning_vi": "đạt đến điểm giới hạn, đỉnh điểm căng thẳng",
+   "usage_vi": "Dùng khi một tình huống trở nên quá căng thẳng đến mức không thể chịu đựng thêm được nữa.",
+   "example_en": "Negotiations reached a breaking point when neither side was willing to compromise on taxes.",
+   "example_vi": "Các cuộc đàm phán đã đạt đến điểm giới hạn khi không bên nào chịu nhượng bộ về thuế."
+  },
+  {
+   "t": 261.44,
+   "d": 6.72,
+   "phrase": "stand trial",
+   "ipa": "/stænd ˈtraɪəl/",
+   "quote": "and his wife Cilia Flores, and transporting them back to the US to stand trial for drug trafficking",
+   "meaning_vi": "ra tòa xét xử",
+   "usage_vi": "Cụm từ cố định trong pháp lý, chỉ việc ai đó phải đối mặt với sự xét xử của tòa án.",
+   "example_en": "The former director will stand trial next month on charges of financial fraud.",
+   "example_vi": "Cựu giám đốc sẽ phải ra tòa xét xử vào tháng tới với các cáo buộc gian lận tài chính."
+  },
+  {
+   "t": 365.44,
+   "d": 5.28,
+   "phrase": "come under scrutiny",
+   "ipa": "/kʌm ˈʌndər ˈskruːtəni/",
+   "quote": "has come under scrutiny for its structure and for who stands to benefit. So the US government",
+   "meaning_vi": "bị soi xét, kiểm tra kỹ lưỡng",
+   "usage_vi": "Rất hữu ích cho IELTS Writing Task 2 khi thảo luận về chính sách, dự luật hoặc hành động của chính phủ/công ty.",
+   "example_en": "The new environmental policy came under scrutiny after experts pointed out several loopholes.",
+   "example_vi": "Chính sách môi trường mới đã bị soi xét kỹ lưỡng sau khi các chuyên gia chỉ ra nhiều kẽ hở."
+  },
+  {
+   "t": 428.88,
+   "d": 4.48,
+   "phrase": "court of public opinion",
+   "ipa": "/kɔːrt əv ˈpʌblɪk əˈpɪnjən/",
+   "quote": "authorities and through the legislative authority and through the court of public opinion. The deal",
+   "meaning_vi": "tòa án dư luận, sự phán xét của công chúng",
+   "usage_vi": "Dùng khi thảo luận về phản ứng dư luận và sức ép từ truyền thông đối với một vấn đề.",
+   "example_en": "Even if he avoids legal penalties, his reputation has been destroyed in the court of public opinion.",
+   "example_vi": "Dù có tránh được hình phạt pháp lý, tiếng tăm của anh ta đã bị hủy hoại hoàn toàn trước tòa án dư luận."
+  },
+  {
+   "t": 450.08,
+   "d": 5.6,
+   "phrase": "lift up",
+   "ipa": "/lɪft ʌp/",
+   "quote": "these issues, any kind of oil boom would lift up the greater Venezuelan economy. But this is where",
+   "meaning_vi": "nâng đỡ, thúc đẩy phát triển",
+   "usage_vi": "Thường dùng trong bối cảnh kinh tế - xã hội khi nói về việc cải thiện đời sống hoặc nền kinh tế.",
+   "example_en": "Strategic investments in renewable energy could lift up the entire regional economy.",
+   "example_vi": "Các khoản đầu tư chiến lược vào năng lượng tái tạo có thể nâng đỡ toàn bộ nền kinh tế vùng."
+  },
+  {
+   "t": 484.72,
+   "d": 6.48,
+   "phrase": "be tasked with",
+   "ipa": "/biː tæskt wɪð/",
+   "quote": "but kept the dictatorship in place. Secretary of State Marco Rubio has been tasked with managing a",
+   "meaning_vi": "được giao nhiệm vụ làm gì",
+   "usage_vi": "Dùng ở dạng bị động trang trọng để miêu tả trách nhiệm được phân công cho cá nhân hoặc tổ chức.",
+   "example_en": "A specialized committee was tasked with evaluating the impact of climate change on coastal towns.",
+   "example_vi": "Một ủy ban chuyên trách đã được giao nhiệm vụ đánh giá tác động của biến đổi khí hậu đối với các thị trấn ven biển."
+  },
+  {
+   "t": 554.4,
+   "d": 5.28,
+   "phrase": "overhaul",
+   "ipa": "/ˈoʊvərˌhɔːl/",
+   "quote": "of delayed promises in Venezuela, with no official timetable set for overhauling the",
+   "meaning_vi": "cải tổ toàn diện, tái cấu trúc",
+   "usage_vi": "Dùng như động từ hoặc danh từ khi nói về việc thay đổi triệt để một hệ thống, quy trình hay chính sách.",
+   "example_en": "The government promises to overhaul the healthcare system to ensure better access for low-income families.",
+   "example_vi": "Chính phủ hứa hẹn sẽ cải tổ toàn diện hệ thống y tế để đảm bảo khả năng tiếp cận tốt hơn cho các gia đình thu nhập thấp."
+  },
+  {
+   "t": 572.0,
+   "d": 4.24,
+   "phrase": "clamor for",
+   "ipa": "/ˈklæmər fɔːr/",
+   "quote": "desire of a people who want elections now, who are clamoring for political change now, who just",
+   "meaning_vi": "đòi hỏi rầm rộ, mưu cầu quyết liệt",
+   "usage_vi": "Dùng khi đám đông hoặc công chúng lớn tiếng và quyết liệt yêu cầu một sự thay đổi hay quyền lợi.",
+   "example_en": "Citizens are clamoring for immediate reform after the corruption scandal came to light.",
+   "example_vi": "Người dân đang đòi hỏi cải cách ngay lập tức sau khi bê bối tham nhũng bị phanh phui."
+  },
+  {
+   "t": 592.48,
+   "d": 6.32,
+   "phrase": "have a heavy hand in",
+   "ipa": "/hæv ə ˈhevi hænd ɪn/",
+   "quote": "which now has a heavy hand in its politics and prosperity. And the latest 2026 poll from",
+   "meaning_vi": "có sự can thiệp mạnh mẽ/áp đặt vào",
+   "usage_vi": "Dùng để miêu tả sự can thiệp hoặc ảnh hưởng lớn mang tính kiểm soát trực tiếp vào một lĩnh vực hay tiến trình.",
+   "example_en": "International advisors had a heavy hand in drafting the country's new economic policies.",
+   "example_vi": "Các cố vấn quốc tế đã có sự can thiệp mạnh mẽ vào việc dự thảo các chính sách kinh tế mới của quốc gia."
+  }
+ ]
+}
