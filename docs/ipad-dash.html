@@ -199,7 +199,8 @@
   #cd .tev { position: absolute; top: 50%; width: 0; height: 0; }
   #cd .tev i { position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px rgba(255,107,44,.6); }
   #cd .tev span { position: absolute; left: -2px; bottom: 6px; white-space: nowrap; font-size: 13px; color: var(--ink); }
-  #cd .tev span em { font-style: normal; font-family: var(--num); font-weight: 500; color: var(--accent); margin-left: 6px; }
+  #cd .tev span em { font-style: normal; font-family: var(--num); font-size: 12px; color: var(--accent); margin-right: 7px; }
+  #cd .tev span em b { font-size: 15px; font-weight: 700; }
   #cd .tev span small { color: var(--ink3); font-family: var(--num); font-size: 11px; margin-left: 6px; }
   #cd .tev.lo span { bottom: auto; top: 6px; }
   #cd .tev.r span { left: auto; right: -2px; }
@@ -251,7 +252,9 @@
   .story .c { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--c, var(--accent)); }
   .story h3 { margin: 6px 0 0; font-weight: 600; font-size: 18px; line-height: 1.3; }
   .story p { margin: 7px 0 0; color: var(--ink2); font-size: 14.5px; line-height: 1.55; }
-  .story .src { font-size: 12px; color: var(--ink3); }
+  .story .src { font-size: 12px; color: var(--ink3); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .story .orig { margin-left: auto; color: var(--accent); text-decoration: none; font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,107,44,.45); }
+  .story .orig:active { background: rgba(255,107,44,.12); }
   .story.hl { margin: 0 -14px; padding: 14px; border-radius: 16px; background: rgba(255,107,44,.08); box-shadow: inset 0 0 0 1px rgba(255,107,44,.35); }
   .gio { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .gio b { flex: 1; font-weight: 500; }
@@ -646,8 +649,8 @@
       const n = Math.round((e.d - today) / 864e5), x = n / span;
       const lo = lastHi >= 0 && x - lastHi < 0.3;                 // hai mốc sát nhau thì mốc sau ghi xuống dưới
       if (!lo) lastHi = x;
-      const left = n === 0 ? "hôm nay" : n === 1 ? "ngày mai" : `còn ${n} ngày`;
-      h += `<div class="tev${lo ? " lo" : ""}${x > 0.62 ? " r" : ""}" style="left:${X(n)}"><i></i><span>${esc(e.name)}<em>${left}</em><small>${DOWS[e.d.getDay()]} ${e.d.getDate()}/${e.d.getMonth() + 1}</small></span></div>`;
+      const left = n === 0 ? `<b>Hôm nay</b>` : n === 1 ? `<b>Ngày mai</b>` : `<b>${n}</b> ngày`;
+      h += `<div class="tev${lo ? " lo" : ""}${x > 0.62 ? " r" : ""}" style="left:${X(n)}"><i></i><span><em>${left}</em>${esc(e.name)}<small>${DOWS[e.d.getDay()]} ${e.d.getDate()}/${e.d.getMonth() + 1}</small></span></div>`;
     });
     $("cd").innerHTML = h + `</div>`;
   }
@@ -831,7 +834,7 @@
     fillTicker();
     $("newsStamp").textContent = `${brief.updated || ""} · ${items.length} tin`;
     $("newsBody").innerHTML = items.map(({ s, it }, i) => `<div class="story" id="st${i}" style="--c:${CAT[s.color] || "#ff6b2c"}"><div class="c">${esc(s.name)}</div>
-      <h3>${esc(it.title)}</h3><p>${esc(it.summary)}</p>${it.why ? `<p>${esc(it.why)}</p>` : ""}<p class="src">${esc(it.source || "")}${it.date ? ", " + esc(it.date) : ""}${it.time ? " " + esc(it.time) : ""}</p></div>`).join("");
+      <h3>${esc(it.title)}</h3><p>${esc(it.summary)}</p>${it.why ? `<p>${esc(it.why)}</p>` : ""}<p class="src">${esc(it.source || "")}${it.date ? ", " + esc(it.date) : ""}${it.time ? " " + esc(it.time) : ""}${/^https?:\/\//.test(it.link || "") ? `<a class="orig" href="${esc(it.link)}" target="_blank" rel="noopener">Đọc bài gốc ↗</a>` : ""}</p></div>`).join("");
   }
   // Tin chạy theo thứ tự ngẫu nhiên, mỗi vòng xáo lại; chỉ lấy 12 tin mỗi vòng cho dải chữ không quá dài
   let newsItems = [];
