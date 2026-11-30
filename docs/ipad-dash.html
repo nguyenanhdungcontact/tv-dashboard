@@ -193,8 +193,6 @@
   #cd .n small { font-size: 11px; font-weight: 500; color: var(--ink3); margin-left: 3px; letter-spacing: .04em; }
   #cd .t { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 13.5px; color: var(--ink); }
   #cd .t span { font-size: 11.5px; color: var(--ink3); font-family: var(--num); margin-left: 6px; }
-  #cd .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(255,255,255,.04); }
-  #cd .bar i { display: block; height: 100%; width: var(--p); background: linear-gradient(90deg, rgba(255,107,44,.15), var(--accent)); }
   .music { flex: none; display: flex; align-items: center; gap: 10px; padding-left: 14px; border-left: 1px solid var(--line); }
   .mbtn { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px 0 12px; border-radius: 999px; border: 1px solid var(--line2); color: var(--ink2); font-size: 13.5px; white-space: nowrap; }
   body.playing .mbtn { border-color: rgba(255,107,44,.55); color: var(--ink); }
@@ -615,10 +613,8 @@
     const l = liveCd().map(e => Object.assign(e, { d: parseD(e.date) })).filter(e => e.d >= today).slice(0, 4);
     $("cd").innerHTML = l.length ? `<span class="lbl">CÒN</span>` + l.map(e => {
       const n = Math.round((e.d - today) / 864e5);
-      const made = e.t ? dayStart(new Date(e.t)) : new Date(2026, 10, 1);          // tiến độ tính từ lúc thêm mốc
-      const p = Math.max(4, Math.min(100, 100 * (1 - n / Math.max(1, Math.round((e.d - made) / 864e5)))));
       const num = n === 0 ? `Hôm nay` : n === 1 ? `Mai` : `${n}<small>ngày</small>`;
-      return `<div class="it${n <= 30 ? " soon" : ""}"><span class="n">${num}</span><span class="t">${esc(e.name)}<span>${DOWS[e.d.getDay()]} ${e.d.getDate()}/${e.d.getMonth() + 1}</span></span><span class="bar"><i style="--p:${p}%"></i></span></div>`;
+      return `<div class="it${n <= 30 ? " soon" : ""}"><span class="n">${num}</span><span class="t">${esc(e.name)}<span>${DOWS[e.d.getDay()]} ${e.d.getDate()}/${e.d.getMonth() + 1}</span></span></div>`;
     }).join("") : "";
   }
 
