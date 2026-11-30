@@ -581,7 +581,20 @@
   const EVK = "dash.events.v1";
   let events = store.get(EVK, {});
   const allLive = () => Object.entries(events).filter(([, v]) => v && !v.del).map(([id, v]) => Object.assign({ id }, v));
-  const liveEvents = () => allLive().filter(e => e.kind !== "cd");          // ngày giỗ (âm lịch)
+  // Ngày giỗ bên nhà (âm lịch) có sẵn trong mã; xoá trong Cài đặt thì lưu cờ del vào kho chung
+  const GIO_DEFAULT = {
+    "g-ongco": { name: "Giỗ ông cố", d: 16, m: 3 },
+    "g-baco": { name: "Giỗ bà cố", d: 11, m: 6 },
+    "g-ongngoai": { name: "Giỗ ông ngoại", d: 2, m: 2 },
+    "g-ongnoi": { name: "Giỗ ông nội", d: 2, m: 6 },
+    "g-baquai": { name: "Giỗ bà quại", d: 1, m: 12 },
+    "g-banoi": { name: "Giỗ bà nội", d: 22, m: 12 },
+  };
+  const liveEvents = () => {                                                // ngày giỗ (âm lịch)
+    const l = allLive().filter(e => e.kind !== "cd");
+    for (const [id, v] of Object.entries(GIO_DEFAULT)) if (!events[id]) l.push(Object.assign({ id }, v));
+    return l;
+  };
   // Mốc đếm ngược mặc định; xoá trong Cài đặt thì lưu cờ del vào kho chung
   const CD_DEFAULT = {
     "cd-nhagai": { kind: "cd", name: "Cưới nhà gái", date: "2026-12-26" },
@@ -823,7 +836,7 @@
   }
   $("gioList").addEventListener("click", e => {
     const b = e.target.closest("[data-del]"); if (!b) return;
-    const id = b.dataset.del, ev = events[id]; if (!ev) return;
+    const id = b.dataset.del, ev = events[id] || GIO_DEFAULT[id]; if (!ev) return;
     if (!confirm(`Xoá “${ev.name}”?`)) return;
     putEvent(id, Object.assign({}, ev, { del: true }));
   });
