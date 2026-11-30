@@ -54,18 +54,19 @@
   #app {
     position: fixed; inset: 0; z-index: 1;
     padding: calc(env(safe-area-inset-top, 0px) + 22px) calc(env(safe-area-inset-right, 0px) + 26px)
-             calc(env(safe-area-inset-bottom, 0px) + 14px) calc(env(safe-area-inset-left, 0px) + 26px);
+             max(env(safe-area-inset-bottom, 0px), 10px) calc(env(safe-area-inset-left, 0px) + 26px);
     display: grid; gap: 18px 30px;
     grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-    grid-template-rows: minmax(0, 1fr) auto;
-    grid-template-areas: "clock side" "tick tick";
+    grid-template-rows: minmax(0, 1fr) auto auto;
+    grid-template-areas: "clock side" "tick tick" "cd cd";
     transition: transform 2s ease;
   }
   #clockCol { grid-area: clock; min-height: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; }
   #faceWrap { flex: 1; min-height: 0; width: 100%; display: grid; place-items: center; }
   #face { display: block; touch-action: manipulation; }
-  #side { grid-area: side; min-height: 0; display: flex; flex-direction: column; gap: 14px; }
+  #side { grid-area: side; min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: 14px; }
   #tick { grid-area: tick; min-width: 0; }
+  #cd { grid-area: cd; min-width: 0; }
 
   /* ---------- ngày giờ + thời tiết ---------- */
   .head { display: flex; align-items: flex-start; gap: 16px; }
@@ -180,6 +181,20 @@
   #tick .run span i { font-style: normal; color: var(--c, var(--accent)); margin-right: 8px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
   @keyframes run { to { transform: translateX(-50%); } }
   #tick { transition: opacity 1s ease; }
+  /* ---------- đếm ngược sự kiện lớn ---------- */
+  #cd { display: flex; align-items: center; gap: 10px; margin-top: -10px; height: 34px; }
+  #cd:empty { display: none; }
+  #cd .lbl { flex: none; font-family: var(--num); font-weight: 600; font-size: 11px; letter-spacing: .18em; color: var(--accent);
+    border: 1px solid rgba(255,107,44,.5); border-radius: 999px; padding: 4px 10px 3px; }
+  #cd .it { flex: 1 1 0; min-width: 0; height: 100%; position: relative; display: flex; align-items: center; gap: 10px; padding: 0 14px; border-radius: 12px;
+    background: linear-gradient(180deg, var(--panel2), var(--panel)); border: 1px solid var(--line); overflow: hidden; white-space: nowrap; }
+  #cd .it.soon { border-color: rgba(255,107,44,.4); }
+  #cd .n { font-family: var(--num); font-weight: 400; font-size: 20px; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
+  #cd .n small { font-size: 11px; font-weight: 500; color: var(--ink3); margin-left: 3px; letter-spacing: .04em; }
+  #cd .t { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 13.5px; color: var(--ink); }
+  #cd .t span { font-size: 11.5px; color: var(--ink3); font-family: var(--num); margin-left: 6px; }
+  #cd .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(255,255,255,.04); }
+  #cd .bar i { display: block; height: 100%; width: var(--p); background: linear-gradient(90deg, rgba(255,107,44,.15), var(--accent)); }
   .music { flex: none; display: flex; align-items: center; gap: 10px; padding-left: 14px; border-left: 1px solid var(--line); }
   .mbtn { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px 0 12px; border-radius: 999px; border: 1px solid var(--line2); color: var(--ink2); font-size: 13.5px; white-space: nowrap; }
   body.playing .mbtn { border-color: rgba(255,107,44,.55); color: var(--ink); }
@@ -210,8 +225,8 @@
 
   /* ---------- AOD: ban đêm chỉ còn đồng hồ, mờ ---------- */
   body.aod #side, body.aod .word { display: none; }
-  body.aod #tick { visibility: hidden; }
-  body.aod #app { grid-template-columns: minmax(0, 1fr); grid-template-areas: "clock" "tick"; }
+  body.aod #tick, body.aod #cd { visibility: hidden; }
+  body.aod #app { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto auto; grid-template-areas: "clock" "tick" "cd"; }
   body.aod #face { animation: aodIn 1.4s ease; }
   @keyframes aodIn { from { opacity: 0; } to { opacity: 1; } }
 
@@ -251,12 +266,12 @@
 
   /* ---------- iPad dọc ---------- */
   @media (max-aspect-ratio: 1/1) {
-    #app { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1.05fr) minmax(0, 1fr) auto; grid-template-areas: "clock" "side" "tick"; gap: 16px; }
+    #app { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1.05fr) minmax(0, 1fr) auto auto; grid-template-areas: "clock" "side" "tick" "cd"; gap: 16px; }
     #side { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 14px 18px; }
     #side .head, #side .focus { grid-column: 1 / -1; }
     #side .cal { grid-row: 3; grid-column: 1; align-self: start; }
     #side .up { grid-row: 3; grid-column: 2; }
-    body.aod #app { grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: "clock" "tick"; }
+    body.aod #app { grid-template-rows: minmax(0, 1fr) auto auto; grid-template-areas: "clock" "tick" "cd"; }
   }
   /* Màn nhỏ (điện thoại) vẫn xem được, nhưng trang này làm cho iPad */
   @media (max-width: 700px) {
@@ -332,6 +347,7 @@
       <input type="range" id="mVol" min="0" max="100" value="55" aria-label="Âm lượng">
     </div>
   </footer>
+  <div id="cd"></div>
 <div class="mmenu" id="mMenu"></div>
 <div id="mini"><div id="ytm"></div><div class="cover"></div></div>
 </div>
@@ -356,6 +372,14 @@
       <button class="btn" type="submit">Thêm</button>
     </form>
     <p class="note">Nhập ngày và tháng theo âm lịch. Ngày giỗ được lưu vào kho chung nên mọi máy mở trang này đều thấy.</p>
+    <h5>Đếm ngược (dương lịch)</h5>
+    <div id="cdList"></div>
+    <form class="gform" id="cdForm" autocomplete="off">
+      <input name="name" placeholder="Ví dụ: Cưới ở quê" required>
+      <input name="date" type="date" required>
+      <button class="btn" type="submit">Thêm</button>
+    </form>
+    <p class="note">Hiện ở hàng dưới cùng, tối đa 4 sự kiện gần nhất; qua ngày thì tự ẩn. Cũng lưu vào kho chung.</p>
     <h5>Hiển thị</h5>
     <div class="row"><label for="tog24">Đồng hồ 24 giờ</label><button class="tog" type="button" id="tog24" aria-pressed="false"></button></div>
     <div class="row"><label for="togAod">Ban đêm (23:00–5:30) chỉ hiện đồng hồ mờ</label><button class="tog" type="button" id="togAod" aria-pressed="false"></button></div>
@@ -480,14 +504,15 @@
       else { ctx.fillStyle = `rgba(165,157,148,${a * 0.75})`; ctx.beginPath(); ctx.arc(x, y, R * 0.0085, 0, Math.PI * 2); ctx.fill(); }
     }
     // vòng giờ
-    const pm = d.getHours() >= 12;
     ctx.font = `500 ${fH}px Outfit, sans-serif`;
     // Vòng giờ đứng yên cả giờ (giờ hiện tại nằm đúng trong khung), chỉ xoay sang giờ mới trong 20 giây cuối
     const step = Math.min(1, Math.max(0, (min - (60 - 1 / 3)) * 3)), hv = (d.getHours() % 12) + step * step * (3 - 2 * step);
     for (let i = 0; i < 12; i++) {
       const th = ((i - hv) / 12) * Math.PI * 2 - spin * 0.7;
       const k = clear(th, rH, fH * 0.55); if (!k) continue;
-      const lab = prefs.h24 ? pad(i + (pm ? 12 : 0)) : String(i === 0 ? 12 : i);
+      let o = ((i - (d.getHours() % 12)) % 12 + 12) % 12; if (o > 6) o -= 12;   // vị trí so với giờ hiện tại: -5..+6
+      const hr = (d.getHours() + o + 24) % 24;
+      const lab = prefs.h24 ? pad(hr) : String(hr % 12 || 12);
       ctx.fillStyle = `rgba(243,237,230,${vis(th) * 0.95 * dim * k})`;
       ctx.fillText(lab, c + Math.cos(th) * rH, c + Math.sin(th) * rH);
     }
@@ -521,7 +546,7 @@
     if (!prefs.h24) {
       ctx.font = `600 ${fM * 0.62}px Outfit, sans-serif`;
       ctx.fillStyle = `rgba(165,157,148,${dim})`;
-      ctx.fillText(pm ? "PM" : "AM", c + rH, c - ph / 2 - fM * 0.55);
+      ctx.fillText(H >= 12 ? "PM" : "AM", c + rH, c - ph / 2 - fM * 0.55);
     }
 
     // cửa sổ ngày ở 9 giờ: thứ · ngày dương · ngày âm
@@ -557,7 +582,20 @@
   /* ======================= NGÀY GIỖ (đồng bộ mọi máy) ======================= */
   const EVK = "dash.events.v1";
   let events = store.get(EVK, {});
-  const liveEvents = () => Object.entries(events).filter(([, v]) => v && !v.del).map(([id, v]) => Object.assign({ id }, v));
+  const allLive = () => Object.entries(events).filter(([, v]) => v && !v.del).map(([id, v]) => Object.assign({ id }, v));
+  const liveEvents = () => allLive().filter(e => e.kind !== "cd");          // ngày giỗ (âm lịch)
+  // Mốc đếm ngược mặc định; xoá trong Cài đặt thì lưu cờ del vào kho chung
+  const CD_DEFAULT = {
+    "cd-nhagai": { kind: "cd", name: "Cưới nhà gái", date: "2026-12-26" },
+    "cd-que": { kind: "cd", name: "Cưới ở quê · Bình Định", date: "2026-12-27" },
+    "cd-hcm": { kind: "cd", name: "Báo hỷ ở TP.HCM", date: "2027-01-16" },
+  };
+  const parseD = s => { const [y, m, d] = String(s).split("-").map(Number); return new Date(y, m - 1, d); };
+  const liveCd = () => {
+    const l = allLive().filter(e => e.kind === "cd");
+    for (const [id, v] of Object.entries(CD_DEFAULT)) if (!events[id]) l.push(Object.assign({ id }, v));
+    return l.filter(e => e.date).sort((a, b) => a.date < b.date ? -1 : 1);
+  };
   const evUrl = () => LC && LC.Sync.db && LC.Sync.code ? `${LC.Sync.db}/sync/${LC.Sync.code}/events.json` : null;
   async function syncEvents() {
     const url = evUrl(); if (!url) return;
@@ -568,10 +606,21 @@
       for (const [k, v] of Object.entries(rem)) if (v && typeof v.t === "number" && (!events[k] || v.t > events[k].t)) { events[k] = v; changed = true; }
       for (const [k, v] of Object.entries(events)) if (!rem[k] || rem[k].t < v.t) push[k] = v;
       if (Object.keys(push).length) await fetch(url, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(push) });
-      if (changed) { store.set(EVK, events); paintCalendar(); paintUpcoming(); renderGio(); }
+      if (changed) { store.set(EVK, events); paintCalendar(); paintUpcoming(); renderGio(); paintCd(); }
     } catch (e) { /* mất mạng: giữ bản trên máy */ }
   }
-  function putEvent(id, v) { events[id] = Object.assign({}, v, { t: Date.now() }); store.set(EVK, events); syncEvents(); paintCalendar(); paintUpcoming(); renderGio(); }
+  function putEvent(id, v) { events[id] = Object.assign({}, v, { t: Date.now() }); store.set(EVK, events); syncEvents(); paintCalendar(); paintUpcoming(); renderGio(); paintCd(); }
+  function paintCd() {
+    const today = dayStart(new Date());
+    const l = liveCd().map(e => Object.assign(e, { d: parseD(e.date) })).filter(e => e.d >= today).slice(0, 4);
+    $("cd").innerHTML = l.length ? `<span class="lbl">CÒN</span>` + l.map(e => {
+      const n = Math.round((e.d - today) / 864e5);
+      const made = e.t ? dayStart(new Date(e.t)) : new Date(2026, 10, 1);          // tiến độ tính từ lúc thêm mốc
+      const p = Math.max(4, Math.min(100, 100 * (1 - n / Math.max(1, Math.round((e.d - made) / 864e5)))));
+      const num = n === 0 ? `Hôm nay` : n === 1 ? `Mai` : `${n}<small>ngày</small>`;
+      return `<div class="it${n <= 30 ? " soon" : ""}"><span class="n">${num}</span><span class="t">${esc(e.name)}<span>${DOWS[e.d.getDay()]} ${e.d.getDate()}/${e.d.getMonth() + 1}</span></span><span class="bar"><i style="--p:${p}%"></i></span></div>`;
+    }).join("") : "";
+  }
 
   /* ======================= LỄ, RẰM, MÙNG 1 ======================= */
   const LUNAR_FEST = [
@@ -595,6 +644,8 @@
     if (!L.leap) for (const [dd, mm, n] of LUNAR_FEST) if (dd === L.d && mm === L.m) out.push({ kind: "fest", name: n, ld: `${dd}/${mm} ÂL` });
     if (L.m === 12 && lastDayOfLunar && !L.leap) out.push({ kind: "fest", name: "Giao thừa", ld: `${L.d}/12 ÂL` });
     for (const [dd, mm, n] of SOLAR_FEST) if (dd === date.getDate() && mm === date.getMonth() + 1) out.push({ kind: "solar", name: n });
+    const ymd = `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+    for (const e of liveCd()) if (e.date === ymd) out.push({ kind: "gio", name: e.name });
     return { L, out };
   }
 
@@ -621,7 +672,7 @@
       h += `<button type="button" class="${cls.join(" ")}" data-t="${+d}"><span class="s">${d.getDate()}</span><span class="l${L.d === 1 || L.d === 15 ? " m1" : ""}">${lab}</span>${dots ? `<span class="dots">${dots}</span>` : ""}</button>`;
     }
     $("grid").innerHTML = h;
-    $("grid").style.setProperty("--cellH", rows > 5 ? "34px" : "39px");
+    $("grid").style.setProperty("--cellH", rows > 5 ? "32px" : "37px");
     paintDetail();
   }
   function paintDetail() {
@@ -764,7 +815,7 @@
   document.querySelector("#tick .lbl").addEventListener("click", () => openSheet("newsSheet"));
 
   /* ======================= BẢNG + CÀI ĐẶT ======================= */
-  function openSheet(id) { $(id).classList.add("open"); if (id === "setSheet") renderGio(); }
+  function openSheet(id) { $(id).classList.add("open"); if (id === "setSheet") { renderGio(); renderCd(); } }
   document.querySelectorAll(".sheet").forEach(s => s.addEventListener("click", e => {
     if (e.target === s || e.target.closest("[data-close]")) s.classList.remove("open");
   }));
@@ -779,6 +830,24 @@
     const id = b.dataset.del, ev = events[id]; if (!ev) return;
     if (!confirm(`Xoá “${ev.name}”?`)) return;
     putEvent(id, Object.assign({}, ev, { del: true }));
+  });
+  function renderCd() {
+    const l = liveCd();
+    $("cdList").innerHTML = l.length ? l.map(e => { const d = parseD(e.date); return `<div class="gio"><b>${esc(e.name)}</b><span>${d.getDate()}/${d.getMonth() + 1}/${d.getFullYear()}</span><button type="button" data-cdel="${esc(e.id)}">Xoá</button></div>`; }).join("")
+      : `<p class="note">Chưa có mốc nào.</p>`;
+  }
+  $("cdList").addEventListener("click", e => {
+    const b = e.target.closest("[data-cdel]"); if (!b) return;
+    const id = b.dataset.cdel, ev = events[id] || CD_DEFAULT[id]; if (!ev) return;
+    if (!confirm(`Xoá “${ev.name}”?`)) return;
+    putEvent(id, Object.assign({}, ev, { del: true })); renderCd();
+  });
+  $("cdForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target, name = f.name.value.trim(), date = f.date.value;
+    if (!name || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return;
+    putEvent("cd" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), { kind: "cd", name, date, del: false });
+    f.reset(); renderCd();
   });
   $("gioForm").addEventListener("submit", e => {
     e.preventDefault();
@@ -989,14 +1058,14 @@
     if (m !== lastMin) {
       const dayChanged = lastMin === -1 || (m === 0 && new Date().getHours() === 0);
       lastMin = m; paintDate(); checkAod();
-      if (dayChanged) { sel = dayStart(new Date()); view = new Date(sel.getFullYear(), sel.getMonth(), 1); paintCalendar(); paintUpcoming(); }
+      if (dayChanged) { sel = dayStart(new Date()); view = new Date(sel.getFullYear(), sel.getMonth(), 1); paintCalendar(); paintUpcoming(); paintCd(); }
     }
     requestAnimationFrame(frame);
   }
   function resizeAll() { sizeFace(); if (words.length) ghost(words[wi].w); }
   window.addEventListener("resize", () => { resizeAll(); setTimeout(resizeAll, 400); });
   resizeAll();
-  paintDate(); paintCalendar(); paintUpcoming(); paintWeather(); loadNews(); loadWords();
+  paintDate(); paintCalendar(); paintUpcoming(); paintCd(); paintWeather(); loadNews(); loadWords();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(resizeAll);
   if (LC) { LC.Sync.on(w => { if (w === "data") loadWords(); }); LC.Sync.start(); }
   syncEvents();
