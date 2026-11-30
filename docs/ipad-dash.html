@@ -63,13 +63,6 @@
   }
   #clockCol { grid-area: clock; min-height: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; }
   #faceWrap { flex: 1; min-height: 0; width: 100%; display: grid; place-items: center; }
-  #faceWrap { position: relative; }
-  #ember { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
-  /* Ember: quầng lửa cam rất mờ chạy theo giây quanh viền đồng hồ (vẽ phía sau, không chạm vào mặt số) */
-  #ember { pointer-events: none; }
-  #face { position: relative; z-index: 1; }
-  body.focusing .card { border-color: rgba(255,107,44,.22); animation: breathe 4s ease-in-out infinite; }
-  @keyframes breathe { 50% { box-shadow: 0 0 0 1px rgba(255,107,44,.12), 0 0 36px rgba(255,107,44,.10); } }
   #face { display: block; touch-action: manipulation; }
   #side { grid-area: side; min-height: 0; display: flex; flex-direction: column; gap: 14px; }
   #tick { grid-area: tick; min-width: 0; }
@@ -205,6 +198,15 @@
   .mmenu button.on::before { background: var(--accent); border-color: var(--accent); }
   .mmenu button:active { background: var(--panel2); }
   .mmenu p { margin: 6px 12px 4px; font-size: 11.5px; color: var(--ink3); line-height: 1.45; }
+  /* Trình phát YouTube nhỏ góc phải dưới (YouTube yêu cầu tối thiểu 200x113), mờ khi đang phát */
+  #mini { position: fixed; right: calc(env(safe-area-inset-right, 0px) + 26px); bottom: calc(env(safe-area-inset-bottom, 0px) + 66px); z-index: 30;
+    width: 200px; height: 113px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line2); background: #000;
+    opacity: .28; transition: opacity .8s ease; display: none; }
+  #mini.show { display: block; }
+  #mini.peek, body:not(.playing) #mini { opacity: 1; }
+  #mini .cover { position: absolute; inset: 0; display: none; }
+  body.playing #mini:not(.peek) .cover { display: block; }
+  body.aod #mini { opacity: .08; }
 
   /* ---------- AOD: ban đêm chỉ còn đồng hồ, mờ ---------- */
   body.aod #side, body.aod .word { display: none; }
@@ -270,7 +272,7 @@
 
 <div id="app">
   <section id="clockCol">
-    <div id="faceWrap"><canvas id="ember" aria-hidden="true"></canvas><canvas id="face" aria-label="Đồng hồ"></canvas></div>
+    <div id="faceWrap"><canvas id="face" aria-label="Đồng hồ"></canvas></div>
     <article class="card word" id="word">
       <div class="wbody">
         <h4>Từ đang trôi</h4>
@@ -331,7 +333,7 @@
     </div>
   </footer>
 <div class="mmenu" id="mMenu"></div>
-
+<div id="mini"><div id="ytm"></div><div class="cover"></div></div>
 </div>
 
 <div class="sheet" id="newsSheet">
@@ -400,64 +402,8 @@
     S = s;
     face.style.width = face.style.height = s + "px";
     face.width = face.height = Math.round(s * DPR);
-    const E = $("ember"), es = Math.round(s * EMBER_PAD);
-    E.style.width = E.style.height = es + "px";
-    E.width = E.height = Math.round(es * DPR);
   }
   const t0 = performance.now();
-
-  /* ======================= EMBER ======================= */
-  const EMBER_PAD = 1.22;                                  // vùng vẽ rộng hơn mặt đồng hồ để quầng sáng tràn ra ngoài
-  const ex = $("ember").getContext("2d");
-  let sparks = [], sparkT = 0;
-  function drawEmber(now, dt) {
-    if (!S) return;
-    const ES = S * EMBER_PAD, c = ES / 2, R = S / 2, d = new Date();
-    ex.setTransform(DPR, 0, 0, DPR, 0, 0);
-    ex.clearRect(0, 0, ES, ES);
-    const k = aod ? 0.3 : 1;
-    const sec = d.getSeconds() + d.getMilliseconds() / 1000;
-    const th = (sec / 60) * Math.PI * 2 - Math.PI / 2;     // chạy một vòng mỗi phút, như kim giây
-    const breath = 0.5 + 0.5 * Math.sin(now / 2600);
-    ex.globalCompositeOperation = "lighter";
-    // quầng sáng tĩnh quanh viền, thở chậm
-    const halo = ex.createRadialGradient(c, c, R * 0.96, c, c, R * 1.2);
-    halo.addColorStop(0, `rgba(255,107,44,${(0.07 + 0.04 * breath) * k})`);
-    halo.addColorStop(1, "rgba(255,107,44,0)");
-    ex.fillStyle = halo; ex.beginPath(); ex.arc(c, c, R * 1.2, 0, Math.PI * 2); ex.fill();
-    // vệt lửa chạy theo giây
-    const steps = 48, tail = 1.5;
-    for (let i = 0; i < steps; i++) {
-      const f = i / steps, a0 = th - tail * (1 - f), a1 = a0 + tail / steps + 0.01;
-      ex.strokeStyle = `rgba(255,${110 + 60 * f | 0},${50 + 30 * f | 0},${0.5 * f * f * k})`;
-      ex.lineWidth = R * (0.006 + 0.014 * f);
-      ex.beginPath(); ex.arc(c, c, R * 1.005, a0, a1); ex.stroke();
-    }
-    const hx = c + Math.cos(th) * R * 1.005, hy = c + Math.sin(th) * R * 1.005;
-    const head = ex.createRadialGradient(hx, hy, 0, hx, hy, R * 0.22);
-    head.addColorStop(0, `rgba(255,170,110,${0.55 * k})`);
-    head.addColorStop(0.25, `rgba(255,107,44,${0.22 * k})`);
-    head.addColorStop(1, "rgba(255,107,44,0)");
-    ex.fillStyle = head; ex.beginPath(); ex.arc(hx, hy, R * 0.22, 0, Math.PI * 2); ex.fill();
-    // tàn lửa bay ra từ đầu vệt sáng
-    if (!aod && !reduce) {
-      sparkT += dt;
-      while (sparkT > 0.12) {
-        sparkT -= 0.12;
-        const ang = th + (Math.random() - 0.5) * 0.15, sp = R * (0.04 + Math.random() * 0.08);
-        sparks.push({ x: hx, y: hy, vx: Math.cos(ang) * sp + (Math.random() - 0.5) * R * 0.03, vy: Math.sin(ang) * sp - R * 0.03,
-          life: 0, max: 1.4 + Math.random() * 1.6, r: 0.6 + Math.random() * 1.4 });
-      }
-    }
-    sparks = sparks.filter(p => (p.life += dt) < p.max);
-    for (const p of sparks) {
-      p.x += p.vx * dt; p.y += p.vy * dt; p.vy -= R * 0.02 * dt; p.vx *= 0.99;
-      const a = Math.sin(Math.PI * p.life / p.max) * 0.8 * k;
-      ex.fillStyle = `rgba(255,${150 + (p.r * 40 | 0)},90,${a})`;
-      ex.beginPath(); ex.arc(p.x, p.y, p.r, 0, Math.PI * 2); ex.fill();
-    }
-    ex.globalCompositeOperation = "source-over";
-  }
   const easeOut = x => 1 - Math.pow(1 - x, 4);
   function rr(ctx, x, y, w, h, r) {
     ctx.beginPath();
@@ -879,7 +825,6 @@
     $("fTime").textContent = `${pad(Math.floor(sec / 60))}:${pad(sec % 60)}`;
     const busy = focus.run || focus.left;
     $("focus").classList.toggle("run", !!focus.run);
-    document.body.classList.toggle("focusing", !!focus.run);
     $("fSub").textContent = focus.run ? `Đang tập trung ${focus.min}′` : focus.left ? "Tạm dừng" : "Tập trung";
     const log = focusLog(), mins = log.reduce((a, x) => a + x, 0);
     const p = busy ? (1 - ms / (focus.min * 60000)) * 100 : 0;
@@ -921,25 +866,23 @@
   $("fReset").onclick = () => { focus = { min: focus.min, end: 0, left: 0, run: false }; saveFocus(); paintFocusBtns(); paintFocus(); };
   paintFocusBtns(); paintFocus();
 
-  /* ======================= NHẠC NỀN (chỉ có tiếng) ======================= */
-  // Âm thanh tạo ngay trên máy + radio SomaFM (đài nghe miễn phí, không quảng cáo, chỉ có tiếng)
+  /* ======================= NHẠC NỀN ======================= */
   const TRACKS = [
     { id: "off", name: "Không phát" },
-    { id: "rain", name: "Mưa nhẹ", note: "tạo ngay trên iPad · không cần mạng" },
-    { id: "fire", name: "Lửa lách tách", note: "tạo ngay trên iPad · hợp giao diện Ember" },
+    { id: "rain", name: "Mưa nhẹ", note: "tạo ngay trên máy, không quảng cáo" },
     { id: "brown", name: "Tiếng ồn nâu", note: "êm, che tiếng ồn xung quanh" },
-    { id: "fluid", name: "Lofi / hip hop không lời", radio: "fluid-128-mp3", note: "radio SomaFM Fluid" },
-    { id: "jazz", name: "Jazz", radio: "sonicuniverse-128-mp3", note: "radio SomaFM Sonic Universe" },
-    { id: "bossa", name: "Bossa nova", radio: "bossa-256-mp3", note: "radio SomaFM Bossa Beyond" },
-    { id: "groove", name: "Chill điện tử", radio: "groovesalad-256-mp3", note: "radio SomaFM Groove Salad" },
-    { id: "drone", name: "Ambient sâu", radio: "dronezone-256-mp3", note: "radio SomaFM Drone Zone" }
+    { id: "lofi", name: "Lofi học tập", yt: "jfKfPfyJRdk", note: "Lofi Girl · live" },
+    { id: "jazzlofi", name: "Jazz lofi", yt: "HuFYqnbVbzY", note: "live" },
+    { id: "piano", name: "Jazz piano chậm", yt: "Dx5qFachd3A", note: "Cafe Music BGM · live" },
+    { id: "cafe", name: "Quán cà phê ngày mưa", yt: "NJuSStkIZBg", note: "jazz + tiếng mưa" },
+    { id: "synth", name: "Synthwave", yt: "4xDzrJKXOOY", note: "Lofi Girl · live" },
+    { id: "sleep", name: "Lofi êm buổi tối", yt: "rUxyKA_-grg", note: "live" }
   ];
-  const HOSTS = ["ice6", "ice1", "ice2", "ice4"];
-  let music = "off", vol = +(store.get("dash.vol", 55)), ac = null, gen = null, radio = null;
+  let music = "off", vol = +(store.get("dash.vol", 55)), ac = null, gen = null, yt = null, ytReady = null, peekT = null;
   $("mVol").value = vol;
   function audioCtx() { if (!ac) ac = new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === "suspended") ac.resume(); return ac; }
-  function noiseBuffer(kind, secs) {
-    const a = audioCtx(), len = Math.round(a.sampleRate * (secs || 4)), buf = a.createBuffer(2, len, a.sampleRate);
+  function noiseBuffer(kind) {
+    const a = audioCtx(), len = a.sampleRate * 4, buf = a.createBuffer(2, len, a.sampleRate);
     for (let ch = 0; ch < 2; ch++) {
       const d = buf.getChannelData(ch); let last = 0;
       for (let i = 0; i < len; i++) {
@@ -949,81 +892,67 @@
     }
     return buf;
   }
-  const genLevel = kind => (vol / 100) * (kind === "rain" ? 0.5 : kind === "fire" ? 0.7 : 0.8);
   function startGen(kind) {
     const a = audioCtx(), src = a.createBufferSource(), g = a.createGain();
-    src.buffer = noiseBuffer(kind === "rain" ? "white" : "brown"); src.loop = true;
+    src.buffer = noiseBuffer(kind); src.loop = true;
     g.gain.value = 0;
-    const out = { src, g, kind, timer: null };
+    let node = src;
     if (kind === "rain") {
       const hp = a.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 500;
       const lp = a.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 5200;
       const lfo = a.createOscillator(), lg = a.createGain();
       lfo.frequency.value = 0.13; lg.gain.value = 0.12; lfo.connect(lg).connect(g.gain); lfo.start();
-      src.connect(hp); hp.connect(lp); lp.connect(g);
-    } else if (kind === "fire") {
-      // tiếng lửa: nền trầm ấm + những tiếng nổ lách tách ngẫu nhiên
-      const lp = a.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 380;
-      const bed = a.createGain(); bed.gain.value = 0.55;
-      src.connect(lp); lp.connect(bed); bed.connect(g);
-      const click = noiseBuffer("white", 0.05);
-      const pop = () => {
-        if (!gen || gen !== out) return;
-        const n = a.createBufferSource(), bp = a.createBiquadFilter(), cg = a.createGain(), t = a.currentTime;
-        n.buffer = click; bp.type = "bandpass"; bp.frequency.value = 1200 + Math.random() * 3800; bp.Q.value = 1.5;
-        const peak = 0.15 + Math.random() * (Math.random() < 0.15 ? 0.9 : 0.35);
-        cg.gain.setValueAtTime(peak, t); cg.gain.exponentialRampToValueAtTime(0.001, t + 0.02 + Math.random() * 0.05);
-        n.connect(bp).connect(cg).connect(g); n.start(t); n.stop(t + 0.08);
-        out.timer = setTimeout(pop, 40 + Math.random() * (Math.random() < 0.3 ? 600 : 180));
-      };
-      out.timer = setTimeout(pop, 300);
+      node.connect(hp); hp.connect(lp); node = lp;
     } else {
-      const lp = a.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 900; src.connect(lp); lp.connect(g);
+      const lp = a.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 900; node.connect(lp); node = lp;
     }
-    g.connect(a.destination);
+    node.connect(g).connect(a.destination);
     src.start();
-    g.gain.linearRampToValueAtTime(genLevel(kind), a.currentTime + 2);
-    gen = out;
+    g.gain.linearRampToValueAtTime((vol / 100) * (kind === "rain" ? 0.5 : 0.8), a.currentTime + 2);
+    gen = { src, g, kind };
   }
   function stopGen() {
     if (!gen) return;
-    const { src, g, timer } = gen, a = audioCtx(); gen = null;
-    clearTimeout(timer);
+    const { src, g } = gen, a = audioCtx(); gen = null;
     g.gain.cancelScheduledValues(a.currentTime); g.gain.setValueAtTime(g.gain.value, a.currentTime);
     g.gain.linearRampToValueAtTime(0, a.currentTime + 0.8); setTimeout(() => { try { src.stop(); } catch (e) {} }, 900);
   }
-  function stopRadio() { if (radio) { radio.pause(); radio.removeAttribute("src"); radio.load(); } }
-  function playRadio(path, hostIdx = 0) {
-    if (!radio) {
-      radio = new Audio(); radio.preload = "none";
-      radio.addEventListener("playing", () => { document.body.classList.add("playing"); $("mName").textContent = (TRACKS.find(t => t.id === music) || {}).name || "Nhạc nền"; });
-      radio.addEventListener("pause", () => { if (music !== "off" && !gen) document.body.classList.remove("playing"); });
-    }
-    const t = music;
-    radio.onerror = () => {
-      if (music !== t) return;
-      if (hostIdx + 1 < HOSTS.length) playRadio(path, hostIdx + 1);   // thử máy chủ dự phòng
-      else { $("mName").textContent = "Không kết nối được đài"; document.body.classList.remove("playing"); }
-    };
-    radio.src = `https://${HOSTS[hostIdx]}.somafm.com/${path}`;
-    radio.volume = vol / 100;
-    $("mName").textContent = "Đang kết nối…";
-    radio.play().catch(() => {});
+  function loadYT() {
+    if (ytReady) return ytReady;
+    ytReady = new Promise(res => {
+      window.onYouTubeIframeAPIReady = () => res();
+      const sc = document.createElement("script"); sc.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(sc);
+    });
+    return ytReady;
+  }
+  async function playYT(id) {
+    $("mini").classList.add("show");
+    await loadYT();
+    if (yt && yt.loadVideoById) { yt.loadVideoById(id); yt.setVolume(vol); yt.playVideo(); return; }
+    yt = new YT.Player("ytm", {
+      width: 200, height: 113, videoId: id,
+      playerVars: { autoplay: 1, playsinline: 1, controls: 1, rel: 0, modestbranding: 1 },
+      events: {
+        onReady: e => { e.target.setVolume(vol); e.target.playVideo(); },
+        onStateChange: e => document.body.classList.toggle("playing", e.data === 1 || (e.data === 3 && music !== "off"))
+      }
+    });
   }
   function setMusic(id) {
     music = id;
     const t = TRACKS.find(x => x.id === id) || TRACKS[0];
-    stopGen(); stopRadio();
-    document.body.classList.remove("playing");
-    if (t.radio) playRadio(t.radio);
-    else if (id !== "off") { startGen(id); document.body.classList.add("playing"); }
-    if (!t.radio) $("mName").textContent = id === "off" ? "Nhạc nền" : t.name;
+    stopGen();
+    if (yt && yt.stopVideo && !t.yt) { yt.stopVideo(); $("mini").classList.remove("show"); }
+    if (t.yt) playYT(t.yt);
+    else if (id === "rain" || id === "brown") startGen(id);
+    document.body.classList.toggle("playing", id !== "off" && !t.yt);
+    $("mName").textContent = id === "off" ? "Nhạc nền" : t.name;
     store.set("dash.music", id);
     paintMenu();
   }
   function paintMenu() {
     $("mMenu").innerHTML = TRACKS.map(t => `<button type="button" data-m="${t.id}" class="${t.id === music ? "on" : ""}"><span>${t.name}${t.note ? `<small>${t.note}</small>` : ""}</span></button>`).join("") +
-      `<p>Tất cả đều chỉ có tiếng, không có hình và không quảng cáo. Muốn nghe Apple Music, Spotify hay âm thanh nền có sẵn của iPad (Cài đặt › Trợ năng › Âm thanh › Âm thanh nền) thì cứ bật ở đó, trang này vẫn chạy bình thường.</p>`;
+      `<p>Nhạc YouTube có thể có quảng cáo; nếu không tự chạy, chạm vào khung nhỏ góc phải. Muốn nghe Apple Music, Spotify hay âm thanh nền có sẵn của iPad (Cài đặt › Trợ năng › Âm thanh › Âm thanh nền) thì cứ bật ở đó, trang này vẫn chạy bình thường.</p>`;
   }
   paintMenu();
   $("mBtn").onclick = e => { e.stopPropagation(); $("mMenu").classList.toggle("open"); };
@@ -1031,16 +960,19 @@
   document.addEventListener("click", e => { if (!e.target.closest("#mMenu") && !e.target.closest("#mBtn")) $("mMenu").classList.remove("open"); });
   $("mVol").addEventListener("input", e => {
     vol = +e.target.value; store.set("dash.vol", vol);
-    if (radio) radio.volume = vol / 100;
-    if (gen) gen.g.gain.setTargetAtTime(genLevel(gen.kind), audioCtx().currentTime, 0.2);
+    if (yt && yt.setVolume) yt.setVolume(vol);
+    if (gen) gen.g.gain.setTargetAtTime((vol / 100) * (gen.kind === "rain" ? 0.5 : 0.8), audioCtx().currentTime, 0.2);
   });
+  // Đang phát thì thanh dưới mờ đi; chạm vào thì sáng lại vài giây
+  function peek(el) { el.classList.add("peek"); clearTimeout(el._pt); el._pt = setTimeout(() => el.classList.remove("peek"), 7000); }
+  $("tick").addEventListener("pointerdown", () => peek($("tick")));
+  document.querySelector("#mini .cover").addEventListener("click", () => peek($("mini")));
 
   /* ======================= VÒNG LẶP ======================= */
   let last = performance.now(), lastMin = -1;
   function frame(now) {
     const dt = Math.min(0.1, (now - last) / 1000); last = now;
     drawFace(now);
-    drawEmber(now, dt);
     wordClock += dt;
     if (focus.run) { if (Date.now() >= focus.end) finishFocus(); else if ((now | 0) % 250 < 20) paintFocus(); }
     if (wordClock > WORD_SECS && !aod) showWord(wi + 1);
