@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#000000">
+<title>Bàn đêm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="learn-core.js"></script>
+<script src="amlich.js"></script>
+<style>
+  :root {
+    --bg: #000;
+    --panel: #0b0a09;
+    --panel2: #12100e;
+    --line: rgba(255, 244, 230, 0.075);
+    --line2: rgba(255, 244, 230, 0.14);
+    --ink: #f3ede6;
+    --ink2: #a59d94;
+    --ink3: #5f5952;
+    --accent: #ff6b2c;
+    --accent-soft: rgba(255, 107, 44, 0.14);
+    --gold: #e7b75f;
+    --rose: #e0798a;
+    --num: "Outfit", "Be Vietnam Pro", system-ui, sans-serif;
+    color-scheme: dark;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink); overflow: hidden;
+    font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none;
+  }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  #bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+
+  #app {
+    position: fixed; inset: 0; z-index: 1;
+    padding: calc(env(safe-area-inset-top, 0px) + 22px) calc(env(safe-area-inset-right, 0px) + 26px)
+             calc(env(safe-area-inset-bottom, 0px) + 14px) calc(env(safe-area-inset-left, 0px) + 26px);
+    display: grid; gap: 18px 30px;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-areas: "clock side" "tick tick";
+    transition: transform 2s ease;
+  }
+  #clockCol { grid-area: clock; min-height: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  #faceWrap { flex: 1; min-height: 0; width: 100%; display: grid; place-items: center; }
+  #face { display: block; touch-action: manipulation; }
+  #side { grid-area: side; min-height: 0; display: flex; flex-direction: column; gap: 14px; }
+  #tick { grid-area: tick; min-width: 0; }
+
+  /* ---------- ngày giờ + thời tiết ---------- */
+  .head { display: flex; align-items: flex-start; gap: 16px; }
+  .dateblock { flex: 1; min-width: 0; }
+  .dow { font-family: var(--num); font-weight: 600; font-size: 15px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+  .dbig { font-family: var(--num); font-weight: 300; font-size: 40px; line-height: 1.05; margin-top: 4px; letter-spacing: -.01em; }
+  .dbig b { font-weight: 600; }
+  .lunar { margin-top: 6px; font-size: 14px; color: var(--ink2); }
+  .lunar b { color: var(--gold); font-weight: 600; }
+  .wx { text-align: right; min-width: 120px; }
+  .wx .temp { font-family: var(--num); font-weight: 300; font-size: 40px; line-height: 1.05; }
+  .wx .temp i { font-style: normal; font-size: 22px; color: var(--ink2); margin-right: 6px; vertical-align: 6px; }
+  .wx .wd { font-size: 13px; color: var(--ink2); margin-top: 4px; }
+  .wx .sun { font-family: var(--num); font-size: 12.5px; color: var(--ink3); margin-top: 3px; letter-spacing: .02em; }
+  .gear { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line2); color: var(--ink2); font-size: 17px; flex: none;
+    display: grid; place-items: center; }
+  .gear:active { background: var(--panel2); }
+
+  .prog { display: flex; gap: 18px; }
+  .prog > div { flex: 1; }
+  .prog span { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--ink3); letter-spacing: .04em; margin-bottom: 5px; }
+  .prog span b { font-family: var(--num); font-weight: 500; color: var(--ink2); }
+  .prog i { display: block; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
+  .prog i::after { content: ""; display: block; height: 100%; width: var(--p, 0%); background: linear-gradient(90deg, rgba(255,107,44,.35), var(--accent)); border-radius: 3px; }
+
+  /* ---------- lịch tháng ---------- */
+  .card { background: linear-gradient(180deg, var(--panel2), var(--panel)); border: 1px solid var(--line); border-radius: 22px; }
+  .cal { padding: 14px 16px 12px; }
+  .cal-h { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .cal-h h3 { margin: 0; flex: 1; font-family: var(--num); font-weight: 500; font-size: 17px; letter-spacing: .01em; }
+  .cal-h h3 small { color: var(--ink3); font-weight: 400; margin-left: 6px; font-size: 13px; }
+  .cal-h button { width: 30px; height: 30px; border-radius: 50%; color: var(--ink2); font-size: 18px; }
+  .cal-h button:active { background: var(--line); }
+  .cal-h .today { width: auto; padding: 0 12px; font-size: 12px; border: 1px solid var(--line2); border-radius: 999px; }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
+  .grid .wd { text-align: center; font-size: 11px; color: var(--ink3); letter-spacing: .08em; padding-bottom: 4px; }
+  .grid .wd.sun { color: rgba(255,107,44,.6); }
+  .day { position: relative; height: var(--cellH, 44px); border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+  .day .s { font-family: var(--num); font-size: 17px; font-weight: 400; }
+  .day .l { font-family: var(--num); font-size: 10px; color: var(--ink3); margin-top: 3px; }
+  .day .l.m1 { color: var(--gold); }
+  .day.other { opacity: .28; }
+  .day.sun .s { color: #ffa47c; }
+  .day.today { background: var(--accent); }
+  .day.today .s { color: #120700; font-weight: 600; }
+  .day.today .l { color: rgba(18, 7, 0, .7); }
+  .day.sel:not(.today) { box-shadow: inset 0 0 0 1px var(--line2); background: var(--panel2); }
+  .day .dots { position: absolute; top: 5px; right: 7px; display: flex; gap: 2px; }
+  .day .dots i { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+  .day .dots i.g { background: var(--gold); }
+  .day.today .dots i { background: #120700; }
+  .detail { margin-top: 8px; padding-top: 9px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink2); min-height: 1.5em; line-height: 1.45; }
+  .detail b { color: var(--ink); font-weight: 500; }
+  .detail em { font-style: normal; color: var(--gold); }
+
+  /* ---------- sắp tới ---------- */
+  .up { padding: 12px 16px; flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; }
+  .up h4, .word h4 { margin: 0 0 6px; font-size: 11.5px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink3); }
+  #upList { overflow-y: auto; min-height: 0; scrollbar-width: none; }
+  #upList::-webkit-scrollbar { display: none; }
+  .ev { display: flex; align-items: center; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+  .ev:last-child { border-bottom: 0; }
+  .ev .ic { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+  .ev .ic.g { background: var(--gold); box-shadow: 0 0 12px rgba(231,183,95,.55); }
+  .ev .ic.m { background: transparent; border: 1.5px solid var(--ink2); }
+  .ev .t { flex: 1; min-width: 0; }
+  .ev .t b { display: block; font-weight: 500; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ev .t span { font-size: 12px; color: var(--ink3); }
+  .ev .n { font-family: var(--num); text-align: right; flex: none; color: var(--ink2); font-size: 12px; }
+  .ev .n b { display: block; font-size: 22px; font-weight: 400; color: var(--ink); line-height: 1; }
+  .ev.now .n b { color: var(--accent); font-size: 15px; font-weight: 600; }
+  .ev.g .t b { color: var(--gold); }
+  .hint { font-size: 12.5px; color: var(--ink3); padding: 6px 0; }
+  .hint button { color: var(--accent); }
+
+  /* ---------- từ vựng ---------- */
+  .word { width: min(100%, 560px); padding: 14px 18px; display: flex; gap: 14px; align-items: center; }
+  .word .wbody { flex: 1; min-width: 0; }
+  .word .ww { font-family: var(--num); font-weight: 600; font-size: 30px; letter-spacing: -.01em; line-height: 1.05; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .word .wm { font-size: 13px; color: var(--ink3); margin-top: 3px; }
+  .word .wv { font-size: 16px; color: var(--accent); margin-top: 6px; font-weight: 500; }
+  .word .we { font-size: 13px; color: var(--ink2); margin-top: 5px; font-style: italic; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .word .wbtn { display: flex; flex-direction: column; gap: 8px; }
+  .word .wbtn button { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line2); color: var(--ink2); font-size: 16px; }
+  .word .wbtn button:active { background: var(--accent-soft); color: var(--accent); }
+  .word.flip .wbody { animation: wflip .7s ease; }
+  @keyframes wflip { from { opacity: 0; transform: translateY(8px); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+
+  /* ---------- tin chạy ---------- */
+  #tick { display: flex; align-items: center; gap: 14px; height: 44px; border-top: 1px solid var(--line); padding-top: 10px; }
+  #tick .lbl { flex: none; font-family: var(--num); font-weight: 600; font-size: 11px; letter-spacing: .18em; color: #120700; background: var(--accent); border-radius: 999px; padding: 5px 10px 4px; }
+  #tick .vp { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+  #tick .run { display: inline-flex; white-space: nowrap; will-change: transform; animation: run var(--dur, 120s) linear infinite; }
+  #tick .run span { font-size: 14.5px; color: var(--ink2); padding-right: 46px; }
+  #tick .run span b { color: var(--ink); font-weight: 500; }
+  #tick .run span i { font-style: normal; color: var(--c, var(--accent)); margin-right: 8px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
+  @keyframes run { to { transform: translateX(-50%); } }
+
+  /* ---------- AOD: ban đêm chỉ còn đồng hồ, mờ ---------- */
+  body.aod #side, body.aod .word { display: none; }
+  body.aod #tick { visibility: hidden; }
+  body.aod #app { grid-template-columns: minmax(0, 1fr); grid-template-areas: "clock" "tick"; }
+  body.aod #face { animation: aodIn 1.4s ease; }
+  @keyframes aodIn { from { opacity: 0; } to { opacity: 1; } }
+  body.aod #bg { opacity: .35; }
+  #bg { transition: opacity 1.5s ease; }
+
+  /* ---------- bảng: tin, cài đặt ---------- */
+  .sheet { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.72);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); padding: 30px; }
+  .sheet.open { display: flex; }
+  .sheet .box { width: min(720px, 100%); max-height: 100%; overflow-y: auto; background: #0d0c0b; border: 1px solid var(--line2); border-radius: 26px; padding: 22px 24px 26px; -webkit-user-select: text; user-select: text; }
+  .sheet .bh { display: flex; align-items: center; margin-bottom: 10px; }
+  .sheet h2 { margin: 0; flex: 1; font-family: var(--num); font-weight: 500; font-size: 24px; }
+  .sheet .x { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line2); color: var(--ink2); font-size: 16px; }
+  .sheet h5 { margin: 20px 0 8px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink3); font-weight: 500; }
+  .story { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .story .c { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--c, var(--accent)); }
+  .story h3 { margin: 6px 0 0; font-weight: 600; font-size: 18px; line-height: 1.3; }
+  .story p { margin: 7px 0 0; color: var(--ink2); font-size: 14.5px; line-height: 1.55; }
+  .story .src { font-size: 12px; color: var(--ink3); }
+  .gio { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .gio b { flex: 1; font-weight: 500; }
+  .gio span { color: var(--gold); font-family: var(--num); }
+  .gio button { color: var(--ink3); padding: 6px 10px; border-radius: 10px; border: 1px solid var(--line); font-size: 13px; }
+  .gform { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+  .gform input, .gform select, .row select { min-height: 42px; border-radius: 12px; border: 1px solid var(--line2); background: #15130f; color: var(--ink); padding: 0 12px; font: inherit; font-size: 16px; }
+  .gform input[name=name] { flex: 1 1 220px; }
+  .gform input[type=number] { width: 84px; }
+  .btn { min-height: 42px; padding: 0 18px; border-radius: 12px; background: var(--accent); color: #120700; font-weight: 600; }
+  .btn.ghost { background: none; border: 1px solid var(--line2); color: var(--ink); font-weight: 500; }
+  .row { display: flex; align-items: center; gap: 12px; padding: 8px 0; }
+  .row label { flex: 1; color: var(--ink2); }
+  .tog { width: 52px; height: 30px; border-radius: 999px; background: #2a2622; position: relative; flex: none; transition: background .2s; }
+  .tog::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #d8d0c6; transition: transform .2s; }
+  .tog.on { background: var(--accent); }
+  .tog.on::after { transform: translateX(22px); background: #fff; }
+  .links { display: flex; gap: 8px; flex-wrap: wrap; }
+  .links a { color: var(--ink); text-decoration: none; border: 1px solid var(--line2); border-radius: 999px; padding: 8px 14px; font-size: 14px; }
+  .note { color: var(--ink3); font-size: 12.5px; line-height: 1.5; margin: 6px 0 0; }
+
+  /* ---------- iPad dọc ---------- */
+  @media (max-aspect-ratio: 1/1) {
+    #app { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1.05fr) minmax(0, 1fr) auto; grid-template-areas: "clock" "side" "tick"; gap: 16px; }
+    #side { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 14px 18px; }
+    #side .head, #side .prog { grid-column: 1 / -1; }
+    #side .cal { grid-row: 3; grid-column: 1; align-self: start; }
+    #side .up { grid-row: 3; grid-column: 2; }
+    body.aod #app { grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: "clock" "tick"; }
+  }
+  /* Màn nhỏ (điện thoại) vẫn xem được, nhưng trang này làm cho iPad */
+  @media (max-width: 700px) {
+    #app { overflow-y: auto; display: flex; flex-direction: column; }
+    #faceWrap { min-height: 82vw; }
+    #side { display: flex; }
+    .dbig { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<div id="app">
+  <section id="clockCol">
+    <div id="faceWrap"><canvas id="face" aria-label="Đồng hồ"></canvas></div>
+    <article class="card word" id="word">
+      <div class="wbody">
+        <h4>Từ đang trôi</h4>
+        <div class="ww" id="wW"></div>
+        <div class="wm" id="wM"></div>
+        <div class="wv" id="wV"></div>
+        <div class="we" id="wE"></div>
+      </div>
+      <div class="wbtn">
+        <button type="button" id="wSay" aria-label="Đọc từ">🔊</button>
+        <button type="button" id="wNext" aria-label="Từ khác">›</button>
+      </div>
+    </article>
+  </section>
+
+  <section id="side">
+    <div class="head">
+      <div class="dateblock">
+        <div class="dow" id="dow"></div>
+        <div class="dbig" id="dbig"></div>
+        <div class="lunar" id="lunarLine"></div>
+      </div>
+      <div class="wx" id="wx"></div>
+      <button class="gear" type="button" id="gear" aria-label="Cài đặt">⚙</button>
+    </div>
+    <div class="prog" id="prog"></div>
+    <div class="card cal">
+      <div class="cal-h">
+        <h3 id="calTitle"></h3>
+        <button type="button" class="today" id="calToday">Hôm nay</button>
+        <button type="button" id="calPrev" aria-label="Tháng trước">‹</button>
+        <button type="button" id="calNext" aria-label="Tháng sau">›</button>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="detail" id="detail"></div>
+    </div>
+    <div class="card up">
+      <h4>Sắp tới</h4>
+      <div id="upList"></div>
+    </div>
+  </section>
+
+  <footer id="tick">
+    <span class="lbl">TIN</span>
+    <div class="vp"><div class="run" id="run"></div></div>
+  </footer>
+</div>
+
+<div class="sheet" id="newsSheet">
+  <div class="box">
+    <div class="bh"><h2>Bản tin</h2><button class="x" type="button" data-close>✕</button></div>
+    <p class="note" id="newsStamp"></p>
+    <div id="newsBody"></div>
+  </div>
+</div>
+
+<div class="sheet" id="setSheet">
+  <div class="box">
+    <div class="bh"><h2>Cài đặt</h2><button class="x" type="button" data-close>✕</button></div>
+    <h5>Ngày giỗ (âm lịch)</h5>
+    <div id="gioList"></div>
+    <form class="gform" id="gioForm" autocomplete="off">
+      <input name="name" placeholder="Ví dụ: Giỗ ông nội" required>
+      <input name="d" type="number" min="1" max="30" placeholder="Ngày" required inputmode="numeric">
+      <input name="m" type="number" min="1" max="12" placeholder="Tháng" required inputmode="numeric">
+      <button class="btn" type="submit">Thêm</button>
+    </form>
+    <p class="note">Nhập ngày và tháng theo âm lịch. Ngày giỗ được lưu vào kho chung nên mọi máy mở trang này đều thấy.</p>
+    <h5>Hiển thị</h5>
+    <div class="row"><label for="tog24">Đồng hồ 24 giờ</label><button class="tog" type="button" id="tog24" aria-pressed="false"></button></div>
+    <div class="row"><label for="togAod">Ban đêm (23:00–5:30) chỉ hiện đồng hồ mờ</label><button class="tog" type="button" id="togAod" aria-pressed="false"></button></div>
+    <div class="row"><label for="city">Thời tiết ở</label>
+      <select id="city">
+        <option value="hcm">TP.HCM</option><option value="hn">Hà Nội</option><option value="dn">Đà Nẵng</option><option value="ct">Cần Thơ</option><option value="dl">Đà Lạt</option>
+      </select></div>
+    <h5>Trang khác</h5>
+    <div class="links">
+      <a href="ipad.html?stay=1">▶ Video học</a>
+      <a href="index.html">✦ Sao băng</a>
+      <a href="game.html">☄︎ Thiên thạch</a>
+      <a href="bricks.html">▦ Gạch</a>
+    </div>
+    <p class="note">Mẹo: chạm đồng hồ để bật/tắt chế độ chỉ xem đồng hồ. Trong Safari bấm Chia sẻ → Thêm vào MH chính để mở toàn màn hình.</p>
+  </div>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const LC = window.LearnCore;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const pad = n => String(n).padStart(2, "0");
+  const DOW = ["Chủ nhật", "Thứ hai", "Thứ ba", "Thứ tư", "Thứ năm", "Thứ sáu", "Thứ bảy"];
+  const DOWS = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  const prefs = Object.assign({ h24: true, aod: true, city: "hcm" }, store.get("dash.prefs", {}));
+  const savePrefs = () => store.set("dash.prefs", prefs);
+  const dayStart = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+  const esc = t => String(t == null ? "" : t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+  /* ======================= ĐỒNG HỒ CONCENTRIC ======================= */
+  const face = $("face"), fx = face.getContext("2d");
+  let S = 0, DPR = 1;
+  function sizeFace() {
+    const w = $("faceWrap"), s = Math.floor(Math.min(w.clientWidth, w.clientHeight));
+    if (!s) return;
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    S = s;
+    face.style.width = face.style.height = s + "px";
+    face.width = face.height = Math.round(s * DPR);
+  }
+  const t0 = performance.now();
+  const easeOut = x => 1 - Math.pow(1 - x, 4);
+  function rr(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function moon(ctx, x, y, r, p, dim) {
+    // p: 0 trăng mới → 0.5 trăng tròn → 1
+    ctx.save();
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fillStyle = "#16130f"; ctx.fill();
+    ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,244,230,.12)"; ctx.stroke();
+    const k = Math.cos(2 * Math.PI * p), H = Math.PI / 2;
+    ctx.beginPath();
+    if (p < 0.5) { ctx.arc(x, y, r, -H, H); ctx.ellipse(x, y, r * Math.abs(k), r, 0, H, -H, k > 0); }
+    else { ctx.arc(x, y, r, H, 3 * H); ctx.ellipse(x, y, r * Math.abs(k), r, 0, -H, H, k > 0); }
+    ctx.fillStyle = `rgba(240,228,206,${dim ? 0.45 : 0.92})`;
+    ctx.shadowColor = "rgba(255,220,170,.5)"; ctx.shadowBlur = dim ? 0 : r * 0.8;
+    ctx.fill();
+    ctx.restore();
+  }
+  let aod = false;
+  function drawFace(now) {
+    if (!S) return;
+    const ctx = fx, R = S / 2, c = R, d = new Date();
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    ctx.clearRect(0, 0, S, S);
+    const ms = d.getMilliseconds(), sec = d.getSeconds() + ms / 1000;
+    const min = d.getMinutes() + sec / 60, hr = d.getHours() + min / 60;
+    const intro = reduce ? 1 : easeOut(Math.min(1, (now - t0) / 2200));
+    const spin = (1 - intro) * Math.PI * 1.6;
+    const dim = aod ? 0.55 : 1;
+
+    // mặt đồng hồ
+    const g = ctx.createRadialGradient(c, c * 0.92, R * 0.05, c, c, R);
+    g.addColorStop(0, "#0d0b0a"); g.addColorStop(0.75, "#050404"); g.addColorStop(1, "#000");
+    ctx.beginPath(); ctx.arc(c, c, R - 1, 0, Math.PI * 2); ctx.fillStyle = g; ctx.fill();
+    ctx.lineWidth = 1; ctx.strokeStyle = "rgba(255,244,230,.07)"; ctx.stroke();
+
+    const rS = R * 0.9, rM = R * 0.72, rH = R * 0.47;
+    const fH = R * 0.1, fM = R * 0.068;
+    const ph = R * 0.205;                                  // chiều cao "cửa sổ" ở 3 giờ
+    const vis = th => 0.12 + 0.88 * Math.pow((1 + Math.cos(th)) / 2, 1.7);
+    const hidden = (th, r, half) => Math.cos(th) > 0 && Math.abs(Math.sin(th) * r) < half;
+
+    // vòng giây: vạch nhỏ quay liên tục
+    for (let i = 0; i < 60; i++) {
+      const th = ((i - sec) / 60) * Math.PI * 2 + spin * 1.3;
+      if (hidden(th, rS, ph / 2 + 2)) continue;
+      const big = i % 5 === 0, len = big ? R * 0.05 : R * 0.022;
+      const a = vis(th) * (big ? 0.85 : 0.5) * dim;
+      ctx.strokeStyle = `rgba(243,237,230,${a})`;
+      ctx.lineWidth = big ? 2 : 1.2;
+      ctx.beginPath();
+      ctx.moveTo(c + Math.cos(th) * (rS - len / 2), c + Math.sin(th) * (rS - len / 2));
+      ctx.lineTo(c + Math.cos(th) * (rS + len / 2), c + Math.sin(th) * (rS + len / 2));
+      ctx.stroke();
+    }
+    // vòng phút: số mỗi 5 phút, chấm cho từng phút
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.font = `400 ${fM}px Outfit, sans-serif`;
+    for (let i = 0; i < 60; i++) {
+      const th = ((i - min) / 60) * Math.PI * 2 + spin;
+      if (hidden(th, rM, ph / 2 + fM * 0.4)) continue;
+      const x = c + Math.cos(th) * rM, y = c + Math.sin(th) * rM, a = vis(th) * dim;
+      if (i % 5 === 0) { ctx.fillStyle = `rgba(243,237,230,${a})`; ctx.fillText(pad(i), x, y); }
+      else { ctx.fillStyle = `rgba(165,157,148,${a * 0.75})`; ctx.beginPath(); ctx.arc(x, y, R * 0.0085, 0, Math.PI * 2); ctx.fill(); }
+    }
+    // vòng giờ
+    const pm = d.getHours() >= 12;
+    ctx.font = `500 ${fH}px Outfit, sans-serif`;
+    for (let i = 0; i < 12; i++) {
+      const th = ((i - (hr % 12)) / 12) * Math.PI * 2 - spin * 0.7;
+      if (hidden(th, rH, ph / 2 + fH * 0.3)) continue;
+      const lab = prefs.h24 ? pad(i + (pm ? 12 : 0)) : String(i === 0 ? 12 : i);
+      ctx.fillStyle = `rgba(243,237,230,${vis(th) * 0.95 * dim})`;
+      ctx.fillText(lab, c + Math.cos(th) * rH, c + Math.sin(th) * rH);
+    }
+
+    // cửa sổ ở 3 giờ: giờ | phút | giây
+    const x0 = c + rH - fH * 1.25, x1 = c + R * 0.985;
+    ctx.save();
+    rr(ctx, x0, c - ph / 2, x1 - x0, ph, ph / 2);
+    ctx.fillStyle = "#000"; ctx.fill();
+    ctx.shadowColor = "rgba(255,107,44,.55)"; ctx.shadowBlur = aod ? 0 : R * 0.05;
+    ctx.lineWidth = Math.max(1.5, R * 0.009); ctx.strokeStyle = aod ? "rgba(255,107,44,.6)" : "#ff6b2c"; ctx.stroke();
+    ctx.restore();
+    const H = d.getHours(), M = d.getMinutes(), Sx = d.getSeconds();
+    const hLab = prefs.h24 ? pad(H) : String(H % 12 || 12);
+    ctx.font = `600 ${fH * 1.42}px Outfit, sans-serif`;
+    ctx.fillStyle = `rgba(255,255,255,${dim})`;
+    ctx.fillText(hLab, c + rH, c + fH * 0.05);
+    // phút trong khung nhỏ
+    const bw = fM * 2.35, bh = ph * 0.66;
+    rr(ctx, c + rM - bw / 2, c - bh / 2, bw, bh, bh * 0.32);
+    ctx.lineWidth = Math.max(1.2, R * 0.006); ctx.strokeStyle = aod ? "rgba(255,107,44,.5)" : "rgba(255,107,44,.85)"; ctx.stroke();
+    ctx.font = `600 ${fM * 1.45}px Outfit, sans-serif`;
+    ctx.fillStyle = `rgba(255,255,255,${dim})`;
+    ctx.fillText(pad(M), c + rM, c + fM * 0.04);
+    // giây: số nhỏ màu cam (ẩn khi AOD)
+    if (!aod) {
+      ctx.font = `500 ${fM * 0.92}px Outfit, sans-serif`;
+      ctx.fillStyle = "#ff6b2c";
+      ctx.fillText(pad(Sx), c + rS + R * 0.005, c + 1);
+    }
+    if (!prefs.h24) {
+      ctx.font = `600 ${fM * 0.62}px Outfit, sans-serif`;
+      ctx.fillStyle = `rgba(165,157,148,${dim})`;
+      ctx.fillText(pm ? "PM" : "AM", c + rH, c - ph / 2 - fM * 0.55);
+    }
+
+    // cửa sổ ngày ở 9 giờ: thứ · ngày dương · ngày âm
+    const L = AmLich.lunar(d);
+    const wx = c - (rH + rM) / 2 - R * 0.02, ww = R * 0.235, wh = R * 0.3;
+    ctx.save();
+    rr(ctx, wx - ww / 2, c - wh / 2, ww, wh, R * 0.06);
+    ctx.fillStyle = "#000"; ctx.fill();
+    ctx.lineWidth = Math.max(1.2, R * 0.006); ctx.strokeStyle = aod ? "rgba(255,107,44,.35)" : "rgba(255,107,44,.75)"; ctx.stroke();
+    ctx.restore();
+    ctx.font = `600 ${fM * 0.72}px Outfit, sans-serif`;
+    ctx.fillStyle = `rgba(255,107,44,${dim})`;
+    ctx.fillText(DOWS[d.getDay()], wx, c - wh * 0.29);
+    ctx.font = `500 ${fM * 1.35}px Outfit, sans-serif`;
+    ctx.fillStyle = `rgba(255,255,255,${dim})`;
+    ctx.fillText(pad(d.getDate()), wx, c + wh * 0.01);
+    ctx.font = `400 ${fM * 0.66}px Outfit, sans-serif`;
+    ctx.fillStyle = `rgba(231,183,95,${dim})`;
+    ctx.fillText(`${L.d}/${L.m}`, wx, c + wh * 0.3);
+
+    // trăng ở giữa theo ngày âm
+    moon(ctx, c, c, R * 0.085, ((L.d - 1) + (d.getHours() / 24)) / 29.53, aod);
+  }
+
+  /* ======================= NGÀY GIỜ, TIẾN ĐỘ ======================= */
+  function paintDate() {
+    const d = new Date(), L = AmLich.lunar(d);
+    $("dow").textContent = DOW[d.getDay()];
+    $("dbig").innerHTML = `<b>${d.getDate()}</b> tháng ${d.getMonth() + 1}, ${d.getFullYear()}`;
+    $("lunarLine").innerHTML = `Âm lịch <b>${L.d}/${L.m}${L.leap ? " nhuận" : ""}</b> · năm ${AmLich.canChiYear(L.y)} · ngày ${AmLich.canChiDay(L.jd)}`;
+    const startY = new Date(d.getFullYear(), 0, 1), endY = new Date(d.getFullYear() + 1, 0, 1);
+    const pDay = (d - dayStart(d)) / 864e5, pYear = (d - startY) / (endY - startY);
+    const wd = (d.getDay() + 6) % 7, pWeek = (wd + pDay) / 7;
+    const ld = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(), pMonth = (d.getDate() - 1 + pDay) / ld;
+    const bar = (n, p) => `<div><span>${n}<b>${Math.floor(p * 100)}%</b></span><i style="--p:${(p * 100).toFixed(1)}%"></i></div>`;
+    $("prog").innerHTML = bar("Hôm nay", pDay) + bar("Tuần", pWeek) + bar("Tháng", pMonth) + bar(`Năm ${d.getFullYear()}`, pYear);
+  }
+
+  /* ======================= NGÀY GIỖ (đồng bộ mọi máy) ======================= */
+  const EVK = "dash.events.v1";
+  let events = store.get(EVK, {});
+  const liveEvents = () => Object.entries(events).filter(([, v]) => v && !v.del).map(([id, v]) => Object.assign({ id }, v));
+  const evUrl = () => LC && LC.Sync.db && LC.Sync.code ? `${LC.Sync.db}/sync/${LC.Sync.code}/events.json` : null;
+  async function syncEvents() {
+    const url = evUrl(); if (!url) return;
+    try {
+      const r = await fetch(url, { cache: "no-store" }); if (!r.ok) return;
+      const rem = (await r.json()) || {};
+      let changed = false; const push = {};
+      for (const [k, v] of Object.entries(rem)) if (v && typeof v.t === "number" && (!events[k] || v.t > events[k].t)) { events[k] = v; changed = true; }
+      for (const [k, v] of Object.entries(events)) if (!rem[k] || rem[k].t < v.t) push[k] = v;
+      if (Object.keys(push).length) await fetch(url, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(push) });
+      if (changed) { store.set(EVK, events); paintCalendar(); paintUpcoming(); renderGio(); }
+    } catch (e) { /* mất mạng: giữ bản trên máy */ }
+  }
+  function putEvent(id, v) { events[id] = Object.assign({}, v, { t: Date.now() }); store.set(EVK, events); syncEvents(); paintCalendar(); paintUpcoming(); renderGio(); }
+
+  /* ======================= LỄ, RẰM, MÙNG 1 ======================= */
+  const LUNAR_FEST = [
+    [1, 1, "Tết Nguyên đán"], [2, 1, "Mùng 2 Tết"], [3, 1, "Mùng 3 Tết"], [15, 1, "Rằm tháng Giêng"],
+    [10, 3, "Giỗ Tổ Hùng Vương"], [15, 4, "Lễ Phật đản"], [5, 5, "Tết Đoan ngọ"], [15, 7, "Vu Lan"],
+    [15, 8, "Tết Trung thu"], [23, 12, "Ông Công Ông Táo"]
+  ];
+  const SOLAR_FEST = [
+    [1, 1, "Tết Dương lịch"], [14, 2, "Valentine"], [8, 3, "Quốc tế Phụ nữ"], [30, 4, "Giải phóng miền Nam"],
+    [1, 5, "Quốc tế Lao động"], [1, 6, "Quốc tế Thiếu nhi"], [2, 9, "Quốc khánh"], [20, 10, "Phụ nữ Việt Nam"],
+    [20, 11, "Nhà giáo Việt Nam"], [24, 12, "Đêm Giáng sinh"], [25, 12, "Giáng sinh"], [31, 12, "Đêm Giao thừa dương lịch"]
+  ];
+  // Ngày 30 âm không có trong tháng thiếu: giỗ ngày 30 thì làm vào ngày cuối tháng (29)
+  function marksFor(date) {
+    const L = AmLich.lunar(date), out = [];
+    const lastDayOfLunar = AmLich.lunar(addDays(date, 1)).d === 1;
+    for (const e of liveEvents()) {
+      if (L.leap || +e.m !== L.m) continue;
+      if (+e.d === L.d || (+e.d === 30 && L.d === 29 && lastDayOfLunar)) out.push({ kind: "gio", name: e.name, ld: `${e.d}/${e.m} ÂL` });
+    }
+    if (!L.leap) for (const [dd, mm, n] of LUNAR_FEST) if (dd === L.d && mm === L.m) out.push({ kind: "fest", name: n, ld: `${dd}/${mm} ÂL` });
+    if (L.m === 12 && lastDayOfLunar && !L.leap) out.push({ kind: "fest", name: "Giao thừa", ld: `${L.d}/12 ÂL` });
+    for (const [dd, mm, n] of SOLAR_FEST) if (dd === date.getDate() && mm === date.getMonth() + 1) out.push({ kind: "solar", name: n });
+    return { L, out };
+  }
+
+  /* ======================= LỊCH THÁNG ======================= */
+  let view = dayStart(new Date()); view.setDate(1);
+  let sel = dayStart(new Date());
+  function paintCalendar() {
+    const today = dayStart(new Date());
+    const y = view.getFullYear(), m = view.getMonth();
+    const L1 = AmLich.lunar(new Date(y, m, 1)), L2 = AmLich.lunar(new Date(y, m + 1, 0));
+    $("calTitle").innerHTML = `Tháng ${m + 1}, ${y}<small>ÂL ${L1.m === L2.m ? L1.m : L1.m + "–" + L2.m} · ${AmLich.canChiYear(L2.y)}</small>`;
+    const first = new Date(y, m, 1), lead = (first.getDay() + 6) % 7;
+    const rows = Math.ceil((lead + new Date(y, m + 1, 0).getDate()) / 7);
+    let h = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"].map((n, i) => `<div class="wd${i === 6 ? " sun" : ""}">${n}</div>`).join("");
+    for (let i = 0; i < rows * 7; i++) {
+      const d = addDays(first, i - lead), { L, out } = marksFor(d);
+      const cls = ["day"];
+      if (d.getMonth() !== m) cls.push("other");
+      if (d.getDay() === 0) cls.push("sun");
+      if (+d === +today) cls.push("today");
+      if (+d === +sel) cls.push("sel");
+      const dots = out.map(o => `<i class="${o.kind === "gio" ? "g" : ""}"></i>`).slice(0, 3).join("");
+      const lab = L.d === 1 ? `${L.d}/${L.m}` : L.d;
+      h += `<button type="button" class="${cls.join(" ")}" data-t="${+d}"><span class="s">${d.getDate()}</span><span class="l${L.d === 1 || L.d === 15 ? " m1" : ""}">${lab}</span>${dots ? `<span class="dots">${dots}</span>` : ""}</button>`;
+    }
+    $("grid").innerHTML = h;
+    $("grid").style.setProperty("--cellH", rows > 5 ? "38px" : "44px");
+    paintDetail();
+  }
+  function paintDetail() {
+    const { L, out } = marksFor(sel);
+    const today = dayStart(new Date()), diff = Math.round((sel - today) / 864e5);
+    const when = diff === 0 ? "Hôm nay" : diff === 1 ? "Ngày mai" : diff === -1 ? "Hôm qua" : diff > 0 ? `${diff} ngày nữa` : `${-diff} ngày trước`;
+    const marks = out.map(o => o.kind === "gio" ? `<em>${esc(o.name)}</em>` : esc(o.name)).join(" · ");
+    $("detail").innerHTML = `<b>${DOW[sel.getDay()]} ${sel.getDate()}/${sel.getMonth() + 1}</b> · ${when} · âm lịch ${L.d}/${L.m}${L.leap ? " nhuận" : ""}, ngày ${AmLich.canChiDay(L.jd)}${marks ? `<br>${marks}` : ""}`;
+  }
+  $("grid").addEventListener("click", e => {
+    const b = e.target.closest(".day"); if (!b) return;
+    sel = new Date(+b.dataset.t);
+    if (sel.getMonth() !== view.getMonth()) { view = new Date(sel.getFullYear(), sel.getMonth(), 1); }
+    paintCalendar();
+  });
+  $("calPrev").onclick = () => { view = new Date(view.getFullYear(), view.getMonth() - 1, 1); paintCalendar(); };
+  $("calNext").onclick = () => { view = new Date(view.getFullYear(), view.getMonth() + 1, 1); paintCalendar(); };
+  $("calToday").onclick = () => { sel = dayStart(new Date()); view = new Date(sel.getFullYear(), sel.getMonth(), 1); paintCalendar(); };
+
+  /* ======================= SẮP TỚI ======================= */
+  function paintUpcoming() {
+    const today = dayStart(new Date()), list = [];
+    let gotM1 = false, got15 = false;
+    for (let i = 0; i < 400 && list.length < 40; i++) {
+      const d = addDays(today, i), { L, out } = marksFor(d);
+      out.forEach(o => list.push(Object.assign({ d, i }, o)));
+      if (!gotM1 && L.d === 1 && !out.some(o => o.kind === "fest")) { gotM1 = true; list.push({ d, i, kind: "moon", name: `Mùng 1 tháng ${L.m}${L.leap ? " nhuận" : ""}`, ld: "trăng non" }); }
+      if (!got15 && L.d === 15 && !out.some(o => o.kind === "fest")) { got15 = true; list.push({ d, i, kind: "moon", name: `Rằm tháng ${L.m}${L.leap ? " nhuận" : ""}`, ld: "trăng tròn" }); }
+    }
+    const gios = list.filter(o => o.kind === "gio");
+    const others = list.filter(o => o.kind !== "gio").slice(0, 8);
+    const show = gios.concat(others).sort((a, b) => a.i - b.i).slice(0, 9);
+    let h = show.map(o => {
+      const n = o.i === 0 ? `<b>Hôm nay</b>` : o.i === 1 ? `<b>Mai</b>` : `<b>${o.i}</b>ngày`;
+      const sub = `${DOWS[o.d.getDay()]} ${o.d.getDate()}/${o.d.getMonth() + 1}${o.ld ? " · " + o.ld : ""}`;
+      return `<div class="ev${o.kind === "gio" ? " g" : ""}${o.i <= 1 ? " now" : ""}"><span class="ic ${o.kind === "gio" ? "g" : o.kind === "moon" ? "m" : ""}"></span>
+        <span class="t"><b>${esc(o.name)}</b><span>${sub}</span></span><span class="n">${n}</span></div>`;
+    }).join("");
+    if (!liveEvents().length) h = `<div class="hint">Chưa có ngày giỗ nào. <button type="button" id="addGio">+ Thêm ngày giỗ ông bà</button></div>` + h;
+    $("upList").innerHTML = h;
+    const a = $("addGio"); if (a) a.onclick = () => openSheet("setSheet");
+  }
+
+  /* ======================= THỜI TIẾT (Open-Meteo, không cần khóa) ======================= */
+  const CITIES = { hcm: [10.823, 106.63, "TP.HCM"], hn: [21.028, 105.854, "Hà Nội"], dn: [16.054, 108.202, "Đà Nẵng"], ct: [10.045, 105.747, "Cần Thơ"], dl: [11.94, 108.458, "Đà Lạt"] };
+  function wmo(c) {
+    if (c === 0) return ["☀︎", "Trời quang"];
+    if (c <= 2) return ["◐", "Ít mây"];
+    if (c === 3) return ["☁︎", "Nhiều mây"];
+    if (c <= 48) return ["≋", "Sương mù"];
+    if (c <= 57) return ["☂︎", "Mưa phùn"];
+    if (c <= 67) return ["☂︎", "Mưa"];
+    if (c <= 77) return ["❄︎", "Tuyết"];
+    if (c <= 82) return ["☂︎", "Mưa rào"];
+    return ["ϟ", "Dông"];
+  }
+  async function paintWeather() {
+    const [lat, lon, name] = CITIES[prefs.city] || CITIES.hcm;
+    try {
+      const u = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code,relative_humidity_2m&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=Asia%2FBangkok&forecast_days=1`;
+      const r = await fetch(u); if (!r.ok) throw 0;
+      const j = await r.json(), cur = j.current, dl = j.daily, [ic, txt] = wmo(cur.weather_code);
+      const tm = s => (s || "").slice(11, 16);
+      $("wx").innerHTML = `<div class="temp"><i>${ic}</i>${Math.round(cur.temperature_2m)}°</div>
+        <div class="wd">${txt} · ${Math.round(dl.temperature_2m_min[0])}–${Math.round(dl.temperature_2m_max[0])}° · ẩm ${cur.relative_humidity_2m}%</div>
+        <div class="sun">${name} · ↑${tm(dl.sunrise[0])} ↓${tm(dl.sunset[0])}</div>`;
+    } catch (e) { $("wx").innerHTML = `<div class="wd">${name}<br>chưa lấy được thời tiết</div>`; }
+  }
+
+  /* ======================= TỪ VỰNG TRÔI ======================= */
+  let words = [], wi = 0;
+  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  async function loadWords() {
+    let base = [];
+    try { const r = await fetch("words.json", { cache: "no-store" }); if (r.ok) base = await r.json(); } catch (e) {}
+    const saved = LC ? LC.Sync.words() : [];
+    const have = new Set(saved.map(o => String(o.w).toLowerCase()));
+    words = shuffle(saved.concat((Array.isArray(base) ? base : []).filter(o => o && o.w && !have.has(String(o.w).toLowerCase())))
+      .filter(o => !(LC && LC.Sync.isHidden(o.w))));
+    seedParticles();
+    if (words.length) showWord(0);
+  }
+  function showWord(i) {
+    if (!words.length) return;
+    wi = (i + words.length) % words.length;
+    const o = words[wi];
+    $("wW").textContent = o.w;
+    $("wM").textContent = [o.ipa, o.pos].filter(Boolean).join("  ·  ");
+    $("wV").textContent = o.vi || "";
+    $("wE").textContent = o.ex || "";
+    const card = $("word"); card.classList.remove("flip"); void card.offsetWidth; card.classList.add("flip");
+    litWord = o.w;
+    const p = parts.find(q => q.o.w === o.w);
+    if (!p && parts.length) { const q = parts[Math.floor(Math.random() * parts.length)]; q.o = o; q.a = 0; q.x = BW * (0.15 + Math.random() * 0.6); }
+    wordClock = 0;
+  }
+  $("wNext").onclick = () => showWord(wi + 1);
+  $("wSay").onclick = () => { const o = words[wi]; if (o && LC) LC.speak(o.w); };
+
+  // các chữ mờ trôi ngang nền đen; chữ đang học sáng màu cam
+  const bg = $("bg"), bx = bg.getContext("2d");
+  let BW = 0, BH = 0, BD = 1, parts = [], litWord = "", wordClock = 0;
+  function sizeBg() {
+    BD = Math.min(window.devicePixelRatio || 1, 1.5);
+    BW = innerWidth; BH = innerHeight;
+    bg.width = BW * BD; bg.height = BH * BD;
+  }
+  function seedParticles() {
+    if (!words.length) return;
+    const n = Math.min(26, words.length);
+    parts = Array.from({ length: n }, (_, k) => {
+      const z = 0.35 + Math.random() * 0.65;
+      return { o: words[(k * 7) % words.length], z, x: Math.random() * BW, y: BH * (0.04 + Math.random() * 0.92), ph: Math.random() * 6.28, a: Math.random() };
+    });
+  }
+  function drawBg(dt, now) {
+    bx.setTransform(BD, 0, 0, BD, 0, 0);
+    bx.clearRect(0, 0, BW, BH);
+    bx.textBaseline = "middle";
+    for (const p of parts) {
+      const lit = p.o.w === litWord;
+      const size = 14 + p.z * 30;
+      p.x -= (6 + p.z * 16) * dt * (lit ? 0.4 : 1) * (reduce ? 0.3 : 1);
+      p.a = Math.min(1, p.a + dt * 0.25);
+      const y = p.y + Math.sin(now / 4000 + p.ph) * 10 * p.z;
+      bx.font = `${lit ? 600 : 500} ${size}px Outfit, sans-serif`;
+      const w = bx.measureText(p.o.w).width;
+      if (p.x < -w - 40) {
+        p.x = BW + 20 + Math.random() * 200; p.y = BH * (0.04 + Math.random() * 0.92); p.a = 0;
+        if (!lit && words.length) p.o = words[Math.floor(Math.random() * words.length)];
+      }
+      if (lit) {
+        bx.shadowColor = "rgba(255,107,44,.7)"; bx.shadowBlur = 18;
+        bx.fillStyle = `rgba(255,107,44,${0.85 * p.a})`;
+        bx.fillText(p.o.w, p.x, y);
+        bx.shadowBlur = 0;
+        if (p.o.vi) { bx.font = `400 ${12 + p.z * 4}px "Be Vietnam Pro", sans-serif`; bx.fillStyle = `rgba(243,237,230,${0.55 * p.a})`; bx.fillText(p.o.vi, p.x, y + size * 0.85); }
+      } else {
+        bx.fillStyle = `rgba(243,237,230,${(0.02 + p.z * 0.05) * p.a})`;
+        bx.fillText(p.o.w, p.x, y);
+      }
+    }
+  }
+
+  /* ======================= TIN ======================= */
+  const CAT = { "--c-hot": "#ff6b2c", "--c-work": "#e7b75f", "--c-life": "#c9b79c", "--c-heart": "#e0798a" };
+  let brief = null;
+  async function loadNews() {
+    try { const r = await fetch("brief.json", { cache: "no-store" }); if (r.ok) brief = await r.json(); } catch (e) {}
+    if (!brief || !Array.isArray(brief.sections)) { $("run").innerHTML = `<span>Chưa tải được bản tin.</span>`; return; }
+    const items = [];
+    brief.sections.forEach(s => (s.items || []).forEach(it => items.push({ s, it })));
+    const one = items.map(({ s, it }) => `<span style="--c:${CAT[s.color] || "#ff6b2c"}"><i>${esc(s.name)}</i><b>${esc(it.title)}</b></span>`).join("");
+    $("run").innerHTML = one + one;
+    requestAnimationFrame(() => { const w = $("run").scrollWidth / 2; $("run").style.setProperty("--dur", Math.max(40, w / 55) + "s"); });
+    $("newsStamp").textContent = brief.updated || "";
+    $("newsBody").innerHTML = items.map(({ s, it }) => `<div class="story" style="--c:${CAT[s.color] || "#ff6b2c"}"><div class="c">${esc(s.name)}</div>
+      <h3>${esc(it.title)}</h3><p>${esc(it.summary)}</p>${it.why ? `<p>${esc(it.why)}</p>` : ""}<p class="src">${esc(it.source || "")}${it.date ? ", " + esc(it.date) : ""}</p></div>`).join("");
+  }
+  $("tick").addEventListener("click", () => openSheet("newsSheet"));
+
+  /* ======================= BẢNG + CÀI ĐẶT ======================= */
+  function openSheet(id) { $(id).classList.add("open"); if (id === "setSheet") renderGio(); }
+  document.querySelectorAll(".sheet").forEach(s => s.addEventListener("click", e => {
+    if (e.target === s || e.target.closest("[data-close]")) s.classList.remove("open");
+  }));
+  $("gear").onclick = () => openSheet("setSheet");
+  function renderGio() {
+    const l = liveEvents().sort((a, b) => a.m - b.m || a.d - b.d);
+    $("gioList").innerHTML = l.length ? l.map(e => `<div class="gio"><b>${esc(e.name)}</b><span>${e.d}/${e.m} ÂL</span><button type="button" data-del="${esc(e.id)}">Xoá</button></div>`).join("")
+      : `<p class="note">Chưa có ngày giỗ nào.</p>`;
+  }
+  $("gioList").addEventListener("click", e => {
+    const b = e.target.closest("[data-del]"); if (!b) return;
+    const id = b.dataset.del, ev = events[id]; if (!ev) return;
+    if (!confirm(`Xoá “${ev.name}”?`)) return;
+    putEvent(id, Object.assign({}, ev, { del: true }));
+  });
+  $("gioForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = e.target, name = f.name.value.trim(), d = +f.d.value, m = +f.m.value;
+    if (!name || !(d >= 1 && d <= 30) || !(m >= 1 && m <= 12)) return;
+    putEvent("e" + Date.now().toString(36) + Math.random().toString(36).slice(2, 5), { name, d, m, del: false });
+    f.reset(); f.name.focus();
+  });
+  const paintTogs = () => {
+    $("tog24").classList.toggle("on", prefs.h24); $("tog24").setAttribute("aria-pressed", prefs.h24);
+    $("togAod").classList.toggle("on", prefs.aod); $("togAod").setAttribute("aria-pressed", prefs.aod);
+    $("city").value = prefs.city;
+  };
+  $("tog24").onclick = () => { prefs.h24 = !prefs.h24; savePrefs(); paintTogs(); };
+  $("togAod").onclick = () => { prefs.aod = !prefs.aod; savePrefs(); paintTogs(); checkAod(); };
+  $("city").onchange = e => { prefs.city = e.target.value; savePrefs(); paintWeather(); };
+  paintTogs();
+
+  /* ======================= AOD + CHỐNG LƯU ẢNH MÀN HÌNH ======================= */
+  let manualAod = null, wakeUntil = 0;
+  function nightNow() { const d = new Date(), m = d.getHours() * 60 + d.getMinutes(); return m >= 23 * 60 || m < 5 * 60 + 30; }
+  function checkAod() {
+    const want = manualAod != null ? manualAod : (prefs.aod && nightNow() && Date.now() > wakeUntil);
+    if (want !== aod) { aod = want; document.body.classList.toggle("aod", aod); sizeFace(); }
+  }
+  face.addEventListener("click", () => { manualAod = !aod; checkAod(); });
+  document.addEventListener("pointerdown", e => {
+    if (aod && manualAod == null && !e.target.closest("#face")) { wakeUntil = Date.now() + 120000; checkAod(); }
+  });
+  setInterval(() => {                                     // dịch nhẹ vài pixel mỗi 2 phút để màn hình không bị lưu ảnh
+    const app = $("app"); app.style.transform = `translate(${(Math.random() * 6 - 3).toFixed(1)}px, ${(Math.random() * 6 - 3).toFixed(1)}px)`;
+  }, 120000);
+  // giữ màn hình sáng khi đang mở trang (Safari iPadOS 16.4+)
+  let lock = null;
+  async function keepAwake() { try { if ("wakeLock" in navigator && !lock) { lock = await navigator.wakeLock.request("screen"); lock.addEventListener("release", () => lock = null); } } catch (e) {} }
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { keepAwake(); syncEvents(); } });
+  document.addEventListener("pointerdown", keepAwake, { once: true });
+
+  /* ======================= VÒNG LẶP ======================= */
+  let last = performance.now(), lastMin = -1;
+  function frame(now) {
+    const dt = Math.min(0.1, (now - last) / 1000); last = now;
+    drawFace(now);
+    drawBg(dt, now);
+    wordClock += dt;
+    if (wordClock > 20 && !aod) showWord(wi + 1);
+    const m = new Date().getMinutes();
+    if (m !== lastMin) {
+      const dayChanged = lastMin === -1 || (m === 0 && new Date().getHours() === 0);
+      lastMin = m; paintDate(); checkAod();
+      if (dayChanged) { sel = dayStart(new Date()); view = new Date(sel.getFullYear(), sel.getMonth(), 1); paintCalendar(); paintUpcoming(); }
+    }
+    requestAnimationFrame(frame);
+  }
+  function resizeAll() { sizeFace(); sizeBg(); }
+  window.addEventListener("resize", () => { resizeAll(); setTimeout(resizeAll, 400); });
+  resizeAll();
+  paintDate(); paintCalendar(); paintUpcoming(); paintWeather(); loadNews(); loadWords();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(resizeAll);
+  if (LC) { LC.Sync.on(w => { if (w === "data") loadWords(); }); LC.Sync.start(); }
+  syncEvents();
+  setInterval(syncEvents, 5 * 60000);
+  setInterval(paintWeather, 30 * 60000);
+  setInterval(loadNews, 30 * 60000);
+  requestAnimationFrame(frame);
+  window.__dash = { AmLich, marksFor, events: () => events, prefs };
+})();
+</script>
+</body>
+</html>
