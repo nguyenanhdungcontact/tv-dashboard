@@ -396,7 +396,7 @@
   const face = $("face"), fx = face.getContext("2d");
   let S = 0, DPR = 1;
   function sizeFace() {
-    const w = $("faceWrap"), s = Math.floor(Math.min(w.clientWidth, w.clientHeight));
+    const w = $("faceWrap"), s = Math.floor(Math.min(w.clientWidth, w.clientHeight) * 0.9);   // chừa khoảng trống với thẻ từ vựng
     if (!s) return;
     DPR = Math.min(window.devicePixelRatio || 1, 2);
     S = s;
