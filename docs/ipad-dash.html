@@ -123,6 +123,11 @@
   .day .s { font-family: var(--num); font-size: 17px; font-weight: 400; }
   .day .l { font-family: var(--num); font-size: 10px; color: var(--ink3); margin-top: 3px; }
   .day .l.m1 { color: var(--gold); }
+  .day .stk { margin-top: 2px; max-width: calc(100% - 4px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    font-size: 9.5px; font-weight: 600; line-height: 1.35; padding: 0 5px; border-radius: 5px; color: #1a0a00; background: var(--gold); }
+  .day .stk.cd { background: var(--accent); }
+  .day.today .stk { background: #1a0a00; color: var(--gold); }
+  .day.other .stk { opacity: .8; }
   .day.other { opacity: .28; }
   .day.sun .s { color: #ffa47c; }
   .day.today { background: var(--accent); }
@@ -182,17 +187,22 @@
   @keyframes run { to { transform: translateX(-50%); } }
   #tick { transition: opacity 1s ease; }
   /* ---------- đếm ngược sự kiện lớn ---------- */
-  #cd { display: flex; align-items: center; gap: 10px; margin-top: -10px; height: 34px; }
+  #cd { display: flex; align-items: center; margin-top: -10px; height: 46px; padding: 0 4px; }
   #cd:empty { display: none; }
-  #cd .lbl { flex: none; font-family: var(--num); font-weight: 600; font-size: 11px; letter-spacing: .18em; color: var(--accent);
-    border: 1px solid rgba(255,107,44,.5); border-radius: 999px; padding: 4px 10px 3px; }
-  #cd .it { flex: 1 1 0; min-width: 0; height: 100%; position: relative; display: flex; align-items: center; gap: 10px; padding: 0 14px; border-radius: 12px;
-    background: linear-gradient(180deg, var(--panel2), var(--panel)); border: 1px solid var(--line); overflow: hidden; white-space: nowrap; }
-  #cd .it.soon { border-color: rgba(255,107,44,.4); }
-  #cd .n { font-family: var(--num); font-weight: 400; font-size: 20px; line-height: 1; color: var(--accent); font-variant-numeric: tabular-nums; }
-  #cd .n small { font-size: 11px; font-weight: 500; color: var(--ink3); margin-left: 3px; letter-spacing: .04em; }
-  #cd .t { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 13.5px; color: var(--ink); }
-  #cd .t span { font-size: 11.5px; color: var(--ink3); font-family: var(--num); margin-left: 6px; }
+  #cd .tl { flex: 1; position: relative; height: 100%; margin: 0 6px 0 6px; }
+  #cd .ln { position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: linear-gradient(90deg, rgba(255,255,255,.5), rgba(255,107,44,.5) 30%, var(--line2)); }
+  #cd .wk { position: absolute; top: calc(50% - 3px); width: 1px; height: 7px; background: var(--line2); }
+  #cd .mo { position: absolute; top: calc(50% - 6px); width: 1px; height: 13px; background: var(--ink3); }
+  #cd .now { position: absolute; left: 0; top: 50%; width: 0; height: 0; }
+  #cd .now i { position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: #fff; box-shadow: 0 0 10px rgba(255,255,255,.5); }
+  #cd .now span { position: absolute; left: -2px; top: 7px; font: 500 10.5px var(--num); letter-spacing: .08em; color: var(--ink3); white-space: nowrap; text-transform: uppercase; }
+  #cd .tev { position: absolute; top: 50%; width: 0; height: 0; }
+  #cd .tev i { position: absolute; width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px rgba(255,107,44,.6); }
+  #cd .tev span { position: absolute; left: -2px; bottom: 6px; white-space: nowrap; font-size: 13px; color: var(--ink); }
+  #cd .tev span em { font-style: normal; font-family: var(--num); font-weight: 500; color: var(--accent); margin-left: 6px; }
+  #cd .tev span small { color: var(--ink3); font-family: var(--num); font-size: 11px; margin-left: 6px; }
+  #cd .tev.lo span { bottom: auto; top: 6px; }
+  #cd .tev.r span { left: auto; right: -2px; }
   .music { flex: none; display: flex; align-items: center; gap: 10px; padding-left: 14px; border-left: 1px solid var(--line); }
   .mbtn { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px 0 12px; border-radius: 999px; border: 1px solid var(--line2); color: var(--ink2); font-size: 13.5px; white-space: nowrap; }
   body.playing .mbtn { border-color: rgba(255,107,44,.55); color: var(--ink); }
@@ -242,6 +252,7 @@
   .story h3 { margin: 6px 0 0; font-weight: 600; font-size: 18px; line-height: 1.3; }
   .story p { margin: 7px 0 0; color: var(--ink2); font-size: 14.5px; line-height: 1.55; }
   .story .src { font-size: 12px; color: var(--ink3); }
+  .story.hl { margin: 0 -14px; padding: 14px; border-radius: 16px; background: rgba(255,107,44,.08); box-shadow: inset 0 0 0 1px rgba(255,107,44,.35); }
   .gio { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
   .gio b { flex: 1; font-weight: 500; }
   .gio span { color: var(--gold); font-family: var(--num); }
@@ -597,9 +608,8 @@
   };
   // Mốc đếm ngược mặc định; xoá trong Cài đặt thì lưu cờ del vào kho chung
   const CD_DEFAULT = {
-    "cd-nhagai": { kind: "cd", name: "Cưới nhà gái", date: "2026-12-26" },
-    "cd-que": { kind: "cd", name: "Cưới ở quê · Bình Định", date: "2026-12-27" },
-    "cd-hcm": { kind: "cd", name: "Báo hỷ ở TP.HCM", date: "2027-01-16" },
+    "cd-que2": { kind: "cd", name: "Cưới ở quê", short: "Cưới quê", date: "2026-12-26" },
+    "cd-hcm": { kind: "cd", name: "Báo hỷ TP.HCM", short: "Báo hỷ", date: "2027-01-16" },
   };
   const parseD = s => { const [y, m, d] = String(s).split("-").map(Number); return new Date(y, m - 1, d); };
   const liveCd = () => {
@@ -623,13 +633,25 @@
   function putEvent(id, v) { events[id] = Object.assign({}, v, { t: Date.now() }); store.set(EVK, events); syncEvents(); paintCalendar(); paintUpcoming(); renderGio(); paintCd(); }
   function paintCd() {
     const today = dayStart(new Date());
-    const l = liveCd().map(e => Object.assign(e, { d: parseD(e.date) })).filter(e => e.d >= today).slice(0, 4);
-    $("cd").innerHTML = l.length ? `<span class="lbl">CÒN</span>` + l.map(e => {
-      const n = Math.round((e.d - today) / 864e5);
-      const num = n === 0 ? `Hôm nay` : n === 1 ? `Mai` : `${n}<small>ngày</small>`;
-      return `<div class="it${n <= 30 ? " soon" : ""}"><span class="n">${num}</span><span class="t">${esc(e.name)}<span>${DOWS[e.d.getDay()]} ${e.d.getDate()}/${e.d.getMonth() + 1}</span></span></div>`;
-    }).join("") : "";
+    const l = liveCd().map(e => Object.assign(e, { d: parseD(e.date) })).filter(e => e.d >= today).slice(0, 5);
+    if (!l.length) { $("cd").innerHTML = ""; return; }
+    const span = Math.max(30, Math.round((l[l.length - 1].d - today) / 864e5)) * 1.03;
+    const X = n => (100 * n / span).toFixed(2) + "%";
+    let h = `<div class="tl"><div class="ln"></div>`;
+    for (let n = 7; n < span; n += 7) h += `<div class="wk" style="left:${X(n)}"></div>`;
+    for (let k = 1; k < 24; k++) { const n = Math.round((new Date(today.getFullYear(), today.getMonth() + k, 1) - today) / 864e5); if (n >= span) break; h += `<div class="mo" style="left:${X(n)}"></div>`; }
+    h += `<div class="now"><i></i><span>Hôm nay</span></div>`;
+    let lastHi = -1;
+    l.forEach(e => {
+      const n = Math.round((e.d - today) / 864e5), x = n / span;
+      const lo = lastHi >= 0 && x - lastHi < 0.3;                 // hai mốc sát nhau thì mốc sau ghi xuống dưới
+      if (!lo) lastHi = x;
+      const left = n === 0 ? "hôm nay" : n === 1 ? "ngày mai" : `còn ${n} ngày`;
+      h += `<div class="tev${lo ? " lo" : ""}${x > 0.62 ? " r" : ""}" style="left:${X(n)}"><i></i><span>${esc(e.name)}<em>${left}</em><small>${DOWS[e.d.getDay()]} ${e.d.getDate()}/${e.d.getMonth() + 1}</small></span></div>`;
+    });
+    $("cd").innerHTML = h + `</div>`;
   }
+
 
   /* ======================= LỄ, RẰM, MÙNG 1 ======================= */
   const LUNAR_FEST = [
@@ -648,13 +670,13 @@
     const lastDayOfLunar = AmLich.lunar(addDays(date, 1)).d === 1;
     for (const e of liveEvents()) {
       if (L.leap || +e.m !== L.m) continue;
-      if (+e.d === L.d || (+e.d === 30 && L.d === 29 && lastDayOfLunar)) out.push({ kind: "gio", name: e.name, ld: `${e.d}/${e.m} ÂL` });
+      if (+e.d === L.d || (+e.d === 30 && L.d === 29 && lastDayOfLunar)) out.push({ kind: "gio", name: e.name, short: e.name.replace(/^giỗ\s+/i, "").replace(/^./, c => c.toUpperCase()), ld: `${e.d}/${e.m} ÂL` });
     }
     if (!L.leap) for (const [dd, mm, n] of LUNAR_FEST) if (dd === L.d && mm === L.m) out.push({ kind: "fest", name: n, ld: `${dd}/${mm} ÂL` });
     if (L.m === 12 && lastDayOfLunar && !L.leap) out.push({ kind: "fest", name: "Giao thừa", ld: `${L.d}/12 ÂL` });
     for (const [dd, mm, n] of SOLAR_FEST) if (dd === date.getDate() && mm === date.getMonth() + 1) out.push({ kind: "solar", name: n });
     const ymd = `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
-    for (const e of liveCd()) if (e.date === ymd) out.push({ kind: "gio", name: e.name });
+    for (const e of liveCd()) if (e.date === ymd) out.push({ kind: "gio", cd: true, name: e.name, short: e.short || e.name });
     return { L, out };
   }
 
@@ -676,9 +698,12 @@
       if (d.getDay() === 0) cls.push("sun");
       if (+d === +today) cls.push("today");
       if (+d === +sel) cls.push("sel");
-      const dots = out.map(o => `<i class="${o.kind === "gio" ? "g" : ""}"></i>`).slice(0, 3).join("");
+      // Giỗ và mốc lớn: dán nhãn tên ngay trên ô ngày; các ngày lễ khác vẫn là chấm nhỏ
+      const stk = out.find(o => o.kind === "gio");
+      const dots = out.filter(o => o !== stk).map(() => `<i></i>`).slice(0, 3).join("");
       const lab = L.d === 1 ? `${L.d}/${L.m}` : L.d;
-      h += `<button type="button" class="${cls.join(" ")}" data-t="${+d}"><span class="s">${d.getDate()}</span><span class="l${L.d === 1 || L.d === 15 ? " m1" : ""}">${lab}</span>${dots ? `<span class="dots">${dots}</span>` : ""}</button>`;
+      const sub = stk ? `<span class="stk${stk.cd ? " cd" : ""}">${esc(stk.short)}</span>` : `<span class="l${L.d === 1 || L.d === 15 ? " m1" : ""}">${lab}</span>`;
+      h += `<button type="button" class="${cls.join(" ")}${stk ? " has-stk" : ""}" data-t="${+d}"><span class="s">${d.getDate()}</span>${sub}${dots ? `<span class="dots">${dots}</span>` : ""}</button>`;
     }
     $("grid").innerHTML = h;
     $("grid").style.setProperty("--cellH", rows > 5 ? "32px" : "37px");
@@ -805,22 +830,28 @@
     newsItems = items;
     fillTicker();
     $("newsStamp").textContent = `${brief.updated || ""} · ${items.length} tin`;
-    $("newsBody").innerHTML = items.map(({ s, it }) => `<div class="story" style="--c:${CAT[s.color] || "#ff6b2c"}"><div class="c">${esc(s.name)}</div>
+    $("newsBody").innerHTML = items.map(({ s, it }, i) => `<div class="story" id="st${i}" style="--c:${CAT[s.color] || "#ff6b2c"}"><div class="c">${esc(s.name)}</div>
       <h3>${esc(it.title)}</h3><p>${esc(it.summary)}</p>${it.why ? `<p>${esc(it.why)}</p>` : ""}<p class="src">${esc(it.source || "")}${it.date ? ", " + esc(it.date) : ""}${it.time ? " " + esc(it.time) : ""}</p></div>`).join("");
   }
   // Tin chạy theo thứ tự ngẫu nhiên, mỗi vòng xáo lại; chỉ lấy 12 tin mỗi vòng cho dải chữ không quá dài
   let newsItems = [];
   function fillTicker() {
     if (!newsItems.length) return;
-    const pick = shuffle(newsItems.slice()).slice(0, 12);
-    const one = pick.map(({ s, it }) => `<span style="--c:${CAT[s.color] || "#ff6b2c"}"><i>${esc(s.name)}</i><b>${esc(it.title)}</b>${it.summary ? " — " + esc(it.summary) : ""}</span>`).join("");
+    const pick = shuffle(newsItems.map((x, i) => Object.assign({ i }, x))).slice(0, 14);
+    // Chỉ một câu ý chính để lướt nhanh; chạm vào tin để đọc thêm
+    const one = pick.map(({ s, it, i }) => `<span data-i="${i}" style="--c:${CAT[s.color] || "#ff6b2c"}"><i>${esc(s.name)}</i><b>${esc(it.title)}</b></span>`).join("");
     const run = $("run");
     run.innerHTML = one + one;
     run.style.animation = "none"; void run.offsetWidth; run.style.animation = "";
     requestAnimationFrame(() => run.style.setProperty("--dur", Math.max(60, run.scrollWidth / 2 / 60) + "s"));
   }
   $("run").addEventListener("animationiteration", fillTicker);
-  $("tickVp").addEventListener("click", () => openSheet("newsSheet"));
+  $("tickVp").addEventListener("click", e => {
+    openSheet("newsSheet");
+    const sp = e.target.closest("[data-i]"), st = sp && $("st" + sp.dataset.i);
+    document.querySelectorAll(".story.hl").forEach(x => x.classList.remove("hl"));
+    if (st) { st.classList.add("hl"); st.scrollIntoView({ block: "center" }); }
+  });
   document.querySelector("#tick .lbl").addEventListener("click", () => openSheet("newsSheet"));
 
   /* ======================= BẢNG + CÀI ĐẶT ======================= */

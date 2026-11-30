@@ -87,8 +87,13 @@ hot (thời sự lớn VN & thế giới), money (kinh tế, giá cả, lãi su�
 work (Google Ads, quảng cáo, đo lường, AI trong marketing), life (sức khỏe, gia đình, du lịch, đời sống TP.HCM),
 heart (câu chuyện tích cực, truyền cảm hứng).
 Bỏ tin giật gân, tin trùng nội dung, tin hình sự, tai nạn.
-Với mỗi tin: viết "title" tiếng Việt ngắn gọn (tối đa 90 ký tự) và "summary" 1–2 câu tiếng Việt (tối đa 220 ký tự),
-chỉ tóm tắt sự việc, không bình luận, không thêm số liệu không có trong tin. Tin tiếng Anh thì dịch sang tiếng Việt.
+Với mỗi tin:
+- "title": MỘT câu tiếng Việt nói thẳng ý chính (ai/cái gì + chuyện gì xảy ra), tối đa 95 ký tự, để lướt là hiểu ngay.
+  Không giật tít, không đặt câu hỏi, không dùng dấu hai chấm kiểu tiêu đề báo, không mở đầu bằng "Tin:".
+  Ví dụ tốt: "CEO Telegram cảnh báo iPhone chạy iOS cũ có nguy cơ bị xâm nhập".
+  Ví dụ tốt: "Ngân hàng Nhà nước giữ nguyên lãi suất điều hành đến hết năm".
+- "summary": 1–2 câu tiếng Việt (tối đa 220 ký tự) bổ sung chi tiết cho ai muốn đọc thêm, không lặp lại "title".
+Chỉ nêu sự việc, không bình luận, không thêm số liệu không có trong tin. Tin tiếng Anh thì dịch sang tiếng Việt.
 Chỉ trả về JSON.
 
 Danh sách (id | nhóm gợi ý | nguồn | tiêu đề — mô tả):
