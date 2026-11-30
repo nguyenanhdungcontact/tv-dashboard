@@ -449,14 +449,19 @@
     // phần tư bên trái (quanh 9 giờ): số trên các vòng mờ dần tới mức không thấy
     const leftFade = th => { const x = Math.min(1, Math.max(0, (Math.cos(th) + 1) / (1 - Math.SQRT1_2))); return x * x * (3 - 2 * x); };
     const vis = th => (0.12 + 0.88 * Math.pow((1 + Math.cos(th)) / 2, 1.7)) * leftFade(th);
-    const hidden = (th, r, half) => Math.cos(th) > 0 && Math.abs(Math.sin(th) * r) < half;
+    // Độ hiện của một số theo khoảng cách tới khung 3 giờ: chạm khung thì ẩn hẳn, ra xa thì hiện dần (không dính vào khung)
+    const clear = (th, r, half) => {
+      if (Math.cos(th) <= 0) return 1;
+      const gap = Math.abs(Math.sin(th) * r) - (ph / 2 + half);
+      return Math.min(1, Math.max(0, gap / (half * 1.4)));
+    };
 
     // vòng giây: vạch nhỏ quay liên tục
     for (let i = 0; i < 60; i++) {
       const th = ((i - sec) / 60) * Math.PI * 2 + spin * 1.3;
-      if (hidden(th, rS, ph / 2 + 2)) continue;
       const big = i % 5 === 0, len = big ? R * 0.05 : R * 0.022;
-      const a = vis(th) * (big ? 0.85 : 0.5) * dim;
+      const k = clear(th, rS, R * 0.012); if (!k) continue;
+      const a = vis(th) * (big ? 0.85 : 0.5) * dim * k;
       ctx.strokeStyle = `rgba(243,237,230,${a})`;
       ctx.lineWidth = big ? 2 : 1.2;
       ctx.beginPath();
@@ -469,19 +474,21 @@
     ctx.font = `400 ${fM}px Outfit, sans-serif`;
     for (let i = 0; i < 60; i++) {
       const th = ((i - min) / 60) * Math.PI * 2 + spin;
-      if (hidden(th, rM, ph / 2 + fM * 0.4)) continue;
-      const x = c + Math.cos(th) * rM, y = c + Math.sin(th) * rM, a = vis(th) * dim;
+      const k = clear(th, rM, i % 5 === 0 ? fM * 0.55 : R * 0.01); if (!k) continue;
+      const x = c + Math.cos(th) * rM, y = c + Math.sin(th) * rM, a = vis(th) * dim * k;
       if (i % 5 === 0) { ctx.fillStyle = `rgba(243,237,230,${a})`; ctx.fillText(pad(i), x, y); }
       else { ctx.fillStyle = `rgba(165,157,148,${a * 0.75})`; ctx.beginPath(); ctx.arc(x, y, R * 0.0085, 0, Math.PI * 2); ctx.fill(); }
     }
     // vòng giờ
     const pm = d.getHours() >= 12;
     ctx.font = `500 ${fH}px Outfit, sans-serif`;
+    // Vòng giờ đứng yên cả giờ (giờ hiện tại nằm đúng trong khung), chỉ xoay sang giờ mới trong 20 giây cuối
+    const step = Math.min(1, Math.max(0, (min - (60 - 1 / 3)) * 3)), hv = (d.getHours() % 12) + step * step * (3 - 2 * step);
     for (let i = 0; i < 12; i++) {
-      const th = ((i - (hr % 12)) / 12) * Math.PI * 2 - spin * 0.7;
-      if (hidden(th, rH, ph / 2 + fH * 0.3)) continue;
+      const th = ((i - hv) / 12) * Math.PI * 2 - spin * 0.7;
+      const k = clear(th, rH, fH * 0.55); if (!k) continue;
       const lab = prefs.h24 ? pad(i + (pm ? 12 : 0)) : String(i === 0 ? 12 : i);
-      ctx.fillStyle = `rgba(243,237,230,${vis(th) * 0.95 * dim})`;
+      ctx.fillStyle = `rgba(243,237,230,${vis(th) * 0.95 * dim * k})`;
       ctx.fillText(lab, c + Math.cos(th) * rH, c + Math.sin(th) * rH);
     }
 
