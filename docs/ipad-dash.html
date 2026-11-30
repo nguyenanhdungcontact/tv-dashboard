@@ -37,7 +37,19 @@
     -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none;
   }
   button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
-  #bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+  /* Từ đang học hiện mờ, phóng to chậm kiểu điện ảnh phía sau thẻ từ, rồi tan đi */
+  #ghost { position: fixed; left: 0; top: 0; z-index: 0; pointer-events: none; }
+  #ghost span { position: absolute; left: 0; top: 0; white-space: nowrap; font-family: var(--num); font-weight: 600;
+    font-size: var(--gs, 120px); letter-spacing: -.03em; color: #ffe6d6; opacity: 0;
+    transform: translate(-50%, -50%) scale(.9); filter: blur(16px); text-shadow: 0 0 40px rgba(255,107,44,.35);
+    animation: ghost var(--gd, 20s) cubic-bezier(.4,0,.2,1) forwards; }
+  @keyframes ghost {
+    0%   { opacity: 0;   transform: translate(-50%, -50%) scale(.88); filter: blur(18px); }
+    16%  { opacity: .2;  filter: blur(4px); }
+    72%  { opacity: .14; filter: blur(3px); }
+    100% { opacity: 0;   transform: translate(-50%, -50%) scale(1.3);  filter: blur(20px); }
+  }
+  body.aod #ghost { display: none; }
 
   #app {
     position: fixed; inset: 0; z-index: 1;
@@ -59,7 +71,7 @@
   .head { display: flex; align-items: flex-start; gap: 16px; }
   .dateblock { flex: 1; min-width: 0; }
   .dow { font-family: var(--num); font-weight: 600; font-size: 15px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
-  .dbig { font-family: var(--num); font-weight: 300; font-size: 40px; line-height: 1.05; margin-top: 4px; letter-spacing: -.01em; }
+  .dbig { font-family: var(--num); font-weight: 300; font-size: 36px; line-height: 1.05; margin-top: 4px; letter-spacing: -.01em; }
   .dbig b { font-weight: 600; }
   .lunar { margin-top: 6px; font-size: 14px; color: var(--ink2); }
   .lunar b { color: var(--gold); font-weight: 600; }
@@ -72,12 +84,27 @@
     display: grid; place-items: center; }
   .gear:active { background: var(--panel2); }
 
-  .prog { display: flex; gap: 18px; }
-  .prog > div { flex: 1; }
-  .prog span { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--ink3); letter-spacing: .04em; margin-bottom: 5px; }
-  .prog span b { font-family: var(--num); font-weight: 500; color: var(--ink2); }
-  .prog i { display: block; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
-  .prog i::after { content: ""; display: block; height: 100%; width: var(--p, 0%); background: linear-gradient(90deg, rgba(255,107,44,.35), var(--accent)); border-radius: 3px; }
+  /* ---------- đồng hồ tập trung ---------- */
+  .focus { padding: 10px 14px; display: flex; align-items: center; gap: 14px; transition: box-shadow .6s ease, border-color .6s ease; }
+  .focus.run { border-color: rgba(255,107,44,.45); box-shadow: 0 0 0 1px rgba(255,107,44,.15), 0 0 40px rgba(255,107,44,.12); }
+  .focus.done { animation: fdone 1.2s ease 3; }
+  @keyframes fdone { 50% { box-shadow: 0 0 0 2px var(--accent), 0 0 60px rgba(255,107,44,.45); } }
+  .ft { min-width: 96px; }
+  .fclock { font-family: var(--num); font-weight: 300; font-size: 34px; line-height: 1; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+  .focus.run .fclock { color: #fff; }
+  .fsub { font-size: 11.5px; color: var(--ink3); margin-top: 4px; letter-spacing: .04em; white-space: nowrap; }
+  .fbtns { display: flex; gap: 6px; }
+  .fbtns button { min-width: 40px; height: 36px; padding: 0 10px; border-radius: 12px; border: 1px solid var(--line2); color: var(--ink2); font-family: var(--num); font-size: 14px; }
+  .fbtns button.on { border-color: var(--accent); color: var(--accent); }
+  .fbtns .go { background: var(--accent); border-color: var(--accent); color: #120700; font-size: 13px; min-width: 46px; }
+  .fdone { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+  .sq { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; max-height: 34px; overflow: hidden; }
+  .sq i { width: 14px; height: 14px; border-radius: 3px; background: var(--accent); box-shadow: 0 0 10px rgba(255,107,44,.35); }
+  .sq i.w { width: 32px; }
+  .sq i.cur { background: linear-gradient(0deg, var(--accent) var(--p, 0%), transparent var(--p, 0%)); box-shadow: inset 0 0 0 1.5px var(--accent); }
+  .sq i.empty { background: none; box-shadow: inset 0 0 0 1px var(--line2); }
+  .fcount { font-size: 12px; color: var(--ink3); font-family: var(--num); white-space: nowrap; }
+  .fcount b { color: var(--ink); font-weight: 500; }
 
   /* ---------- lịch tháng ---------- */
   .card { background: linear-gradient(180deg, var(--panel2), var(--panel)); border: 1px solid var(--line); border-radius: 22px; }
@@ -130,7 +157,8 @@
   .hint button { color: var(--accent); }
 
   /* ---------- từ vựng ---------- */
-  .word { width: min(100%, 560px); padding: 14px 18px; display: flex; gap: 14px; align-items: center; }
+  .word { width: min(100%, 560px); padding: 14px 18px; position: relative; z-index: 1;
+    background: linear-gradient(180deg, rgba(18,16,14,.5), rgba(11,10,9,.42)); -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px); display: flex; gap: 14px; align-items: center; }
   .word .wbody { flex: 1; min-width: 0; }
   .word .ww { font-family: var(--num); font-weight: 600; font-size: 30px; letter-spacing: -.01em; line-height: 1.05; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .word .wm { font-size: 13px; color: var(--ink3); margin-top: 3px; }
@@ -151,6 +179,35 @@
   #tick .run span b { color: var(--ink); font-weight: 500; }
   #tick .run span i { font-style: normal; color: var(--c, var(--accent)); margin-right: 8px; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
   @keyframes run { to { transform: translateX(-50%); } }
+  #tick { transition: opacity 1s ease; }
+  body.playing #tick:not(.peek) { opacity: .4; }
+  .music { flex: none; display: flex; align-items: center; gap: 10px; padding-left: 14px; border-left: 1px solid var(--line); }
+  .mbtn { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 14px 0 12px; border-radius: 999px; border: 1px solid var(--line2); color: var(--ink2); font-size: 13.5px; white-space: nowrap; }
+  body.playing .mbtn { border-color: rgba(255,107,44,.55); color: var(--ink); }
+  .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 12px; }
+  .eq i { width: 3px; height: 4px; background: var(--ink3); border-radius: 1px; }
+  body.playing .eq i { background: var(--accent); animation: eq 1s ease-in-out infinite; }
+  body.playing .eq i:nth-child(2) { animation-delay: -.35s; } body.playing .eq i:nth-child(3) { animation-delay: -.7s; }
+  @keyframes eq { 0%, 100% { height: 3px; } 50% { height: 12px; } }
+  #mVol { width: 90px; accent-color: var(--accent); }
+  .mmenu { position: fixed; right: calc(env(safe-area-inset-right, 0px) + 26px); bottom: calc(env(safe-area-inset-bottom, 0px) + 66px); z-index: 40;
+    width: 300px; padding: 8px; border-radius: 20px; background: #0f0d0c; border: 1px solid var(--line2); box-shadow: 0 20px 60px rgba(0,0,0,.7); display: none; }
+  .mmenu.open { display: block; }
+  .mmenu button { display: flex; width: 100%; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; text-align: left; font-size: 14.5px; color: var(--ink); }
+  .mmenu button span { flex: 1; } .mmenu button small { display: block; color: var(--ink3); font-size: 11.5px; margin-top: 2px; }
+  .mmenu button::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--ink3); flex: none; }
+  .mmenu button.on::before { background: var(--accent); border-color: var(--accent); }
+  .mmenu button:active { background: var(--panel2); }
+  .mmenu p { margin: 6px 12px 4px; font-size: 11.5px; color: var(--ink3); line-height: 1.45; }
+  /* Trình phát YouTube nhỏ góc phải dưới (YouTube yêu cầu tối thiểu 200x113), mờ khi đang phát */
+  #mini { position: fixed; right: calc(env(safe-area-inset-right, 0px) + 26px); bottom: calc(env(safe-area-inset-bottom, 0px) + 66px); z-index: 30;
+    width: 200px; height: 113px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line2); background: #000;
+    opacity: .28; transition: opacity .8s ease; display: none; }
+  #mini.show { display: block; }
+  #mini.peek, body:not(.playing) #mini { opacity: 1; }
+  #mini .cover { position: absolute; inset: 0; display: none; }
+  body.playing #mini:not(.peek) .cover { display: block; }
+  body.aod #mini { opacity: .08; }
 
   /* ---------- AOD: ban đêm chỉ còn đồng hồ, mờ ---------- */
   body.aod #side, body.aod .word { display: none; }
@@ -158,8 +215,6 @@
   body.aod #app { grid-template-columns: minmax(0, 1fr); grid-template-areas: "clock" "tick"; }
   body.aod #face { animation: aodIn 1.4s ease; }
   @keyframes aodIn { from { opacity: 0; } to { opacity: 1; } }
-  body.aod #bg { opacity: .35; }
-  #bg { transition: opacity 1.5s ease; }
 
   /* ---------- bảng: tin, cài đặt ---------- */
   .sheet { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,.72);
@@ -199,7 +254,7 @@
   @media (max-aspect-ratio: 1/1) {
     #app { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1.05fr) minmax(0, 1fr) auto; grid-template-areas: "clock" "side" "tick"; gap: 16px; }
     #side { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 14px 18px; }
-    #side .head, #side .prog { grid-column: 1 / -1; }
+    #side .head, #side .focus { grid-column: 1 / -1; }
     #side .cal { grid-row: 3; grid-column: 1; align-self: start; }
     #side .up { grid-row: 3; grid-column: 2; }
     body.aod #app { grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: "clock" "tick"; }
@@ -214,7 +269,7 @@
 </style>
 </head>
 <body>
-<canvas id="bg" aria-hidden="true"></canvas>
+<div id="ghost" aria-hidden="true"></div>
 
 <div id="app">
   <section id="clockCol">
@@ -244,7 +299,16 @@
       <div class="wx" id="wx"></div>
       <button class="gear" type="button" id="gear" aria-label="Cài đặt">⚙</button>
     </div>
-    <div class="prog" id="prog"></div>
+    <div class="card focus" id="focus">
+      <div class="ft"><div class="fclock" id="fTime">25:00</div><div class="fsub" id="fSub">Tập trung</div></div>
+      <div class="fbtns">
+        <button type="button" data-min="25" class="on">25′</button>
+        <button type="button" data-min="50">50′</button>
+        <button type="button" class="go" id="fGo" aria-label="Bắt đầu">▶</button>
+        <button type="button" id="fReset" aria-label="Huỷ phiên">↺</button>
+      </div>
+      <div class="fdone"><div class="sq" id="fSq"></div><div class="fcount" id="fCount"></div></div>
+    </div>
     <div class="card cal">
       <div class="cal-h">
         <h3 id="calTitle"></h3>
@@ -263,8 +327,14 @@
 
   <footer id="tick">
     <span class="lbl">TIN</span>
-    <div class="vp"><div class="run" id="run"></div></div>
+    <div class="vp" id="tickVp"><div class="run" id="run"></div></div>
+    <div class="music">
+      <button type="button" class="mbtn" id="mBtn"><span class="eq"><i></i><i></i><i></i></span><span id="mName">Nhạc nền</span></button>
+      <input type="range" id="mVol" min="0" max="100" value="55" aria-label="Âm lượng">
+    </div>
   </footer>
+<div class="mmenu" id="mMenu"></div>
+<div id="mini"><div id="ytm"></div><div class="cover"></div></div>
 </div>
 
 <div class="sheet" id="newsSheet">
@@ -474,12 +544,6 @@
     $("dow").textContent = DOW[d.getDay()];
     $("dbig").innerHTML = `<b>${d.getDate()}</b> tháng ${d.getMonth() + 1}, ${d.getFullYear()}`;
     $("lunarLine").innerHTML = `Âm lịch <b>${L.d}/${L.m}${L.leap ? " nhuận" : ""}</b> · năm ${AmLich.canChiYear(L.y)} · ngày ${AmLich.canChiDay(L.jd)}`;
-    const startY = new Date(d.getFullYear(), 0, 1), endY = new Date(d.getFullYear() + 1, 0, 1);
-    const pDay = (d - dayStart(d)) / 864e5, pYear = (d - startY) / (endY - startY);
-    const wd = (d.getDay() + 6) % 7, pWeek = (wd + pDay) / 7;
-    const ld = new Date(d.getFullYear(), d.getMonth() + 1, 0).getDate(), pMonth = (d.getDate() - 1 + pDay) / ld;
-    const bar = (n, p) => `<div><span>${n}<b>${Math.floor(p * 100)}%</b></span><i style="--p:${(p * 100).toFixed(1)}%"></i></div>`;
-    $("prog").innerHTML = bar("Hôm nay", pDay) + bar("Tuần", pWeek) + bar("Tháng", pMonth) + bar(`Năm ${d.getFullYear()}`, pYear);
   }
 
   /* ======================= NGÀY GIỖ (đồng bộ mọi máy) ======================= */
@@ -549,7 +613,7 @@
       h += `<button type="button" class="${cls.join(" ")}" data-t="${+d}"><span class="s">${d.getDate()}</span><span class="l${L.d === 1 || L.d === 15 ? " m1" : ""}">${lab}</span>${dots ? `<span class="dots">${dots}</span>` : ""}</button>`;
     }
     $("grid").innerHTML = h;
-    $("grid").style.setProperty("--cellH", rows > 5 ? "38px" : "44px");
+    $("grid").style.setProperty("--cellH", rows > 5 ? "34px" : "39px");
     paintDetail();
   }
   function paintDetail() {
@@ -629,7 +693,6 @@
     const have = new Set(saved.map(o => String(o.w).toLowerCase()));
     words = shuffle(saved.concat((Array.isArray(base) ? base : []).filter(o => o && o.w && !have.has(String(o.w).toLowerCase())))
       .filter(o => !(LC && LC.Sync.isHidden(o.w))));
-    seedParticles();
     if (words.length) showWord(0);
   }
   function showWord(i) {
@@ -641,58 +704,27 @@
     $("wV").textContent = o.vi || "";
     $("wE").textContent = o.ex || "";
     const card = $("word"); card.classList.remove("flip"); void card.offsetWidth; card.classList.add("flip");
-    litWord = o.w;
-    const p = parts.find(q => q.o.w === o.w);
-    if (!p && parts.length) { const q = parts[Math.floor(Math.random() * parts.length)]; q.o = o; q.a = 0; q.x = BW * (0.15 + Math.random() * 0.6); }
     wordClock = 0;
+    ghost(o.w);
   }
+  // chữ lớn mờ phía sau thẻ: hiện dần, phóng to chậm rồi tan (đúng 1 từ đang trên thẻ)
+  function ghost(w) {
+    const g = $("ghost"), r = $("word").getBoundingClientRect();
+    if (!r.width) return;
+    const size = Math.max(54, Math.min(170, (r.width * 1.25) / Math.max(4, w.length * 0.56)));
+    g.innerHTML = "";
+    const sp = document.createElement("span");
+    sp.textContent = w;
+    sp.style.setProperty("--gs", size + "px");
+    sp.style.setProperty("--gd", WORD_SECS + "s");
+    g.style.left = (r.left + r.width / 2) + "px";
+    g.style.top = (r.top + r.height * 0.42) + "px";
+    g.appendChild(sp);
+  }
+  const WORD_SECS = 20;
+  let wordClock = 0;
   $("wNext").onclick = () => showWord(wi + 1);
   $("wSay").onclick = () => { const o = words[wi]; if (o && LC) LC.speak(o.w); };
-
-  // các chữ mờ trôi ngang nền đen; chữ đang học sáng màu cam
-  const bg = $("bg"), bx = bg.getContext("2d");
-  let BW = 0, BH = 0, BD = 1, parts = [], litWord = "", wordClock = 0;
-  function sizeBg() {
-    BD = Math.min(window.devicePixelRatio || 1, 1.5);
-    BW = innerWidth; BH = innerHeight;
-    bg.width = BW * BD; bg.height = BH * BD;
-  }
-  function seedParticles() {
-    if (!words.length) return;
-    const n = Math.min(26, words.length);
-    parts = Array.from({ length: n }, (_, k) => {
-      const z = 0.35 + Math.random() * 0.65;
-      return { o: words[(k * 7) % words.length], z, x: Math.random() * BW, y: BH * (0.04 + Math.random() * 0.92), ph: Math.random() * 6.28, a: Math.random() };
-    });
-  }
-  function drawBg(dt, now) {
-    bx.setTransform(BD, 0, 0, BD, 0, 0);
-    bx.clearRect(0, 0, BW, BH);
-    bx.textBaseline = "middle";
-    for (const p of parts) {
-      const lit = p.o.w === litWord;
-      const size = 14 + p.z * 30;
-      p.x -= (6 + p.z * 16) * dt * (lit ? 0.4 : 1) * (reduce ? 0.3 : 1);
-      p.a = Math.min(1, p.a + dt * 0.25);
-      const y = p.y + Math.sin(now / 4000 + p.ph) * 10 * p.z;
-      bx.font = `${lit ? 600 : 500} ${size}px Outfit, sans-serif`;
-      const w = bx.measureText(p.o.w).width;
-      if (p.x < -w - 40) {
-        p.x = BW + 20 + Math.random() * 200; p.y = BH * (0.04 + Math.random() * 0.92); p.a = 0;
-        if (!lit && words.length) p.o = words[Math.floor(Math.random() * words.length)];
-      }
-      if (lit) {
-        bx.shadowColor = "rgba(255,107,44,.7)"; bx.shadowBlur = 18;
-        bx.fillStyle = `rgba(255,107,44,${0.85 * p.a})`;
-        bx.fillText(p.o.w, p.x, y);
-        bx.shadowBlur = 0;
-        if (p.o.vi) { bx.font = `400 ${12 + p.z * 4}px "Be Vietnam Pro", sans-serif`; bx.fillStyle = `rgba(243,237,230,${0.55 * p.a})`; bx.fillText(p.o.vi, p.x, y + size * 0.85); }
-      } else {
-        bx.fillStyle = `rgba(243,237,230,${(0.02 + p.z * 0.05) * p.a})`;
-        bx.fillText(p.o.w, p.x, y);
-      }
-    }
-  }
 
   /* ======================= TIN ======================= */
   const CAT = { "--c-hot": "#ff6b2c", "--c-work": "#e7b75f", "--c-life": "#c9b79c", "--c-heart": "#e0798a" };
@@ -702,14 +734,26 @@
     if (!brief || !Array.isArray(brief.sections)) { $("run").innerHTML = `<span>Chưa tải được bản tin.</span>`; return; }
     const items = [];
     brief.sections.forEach(s => (s.items || []).forEach(it => items.push({ s, it })));
-    const one = items.map(({ s, it }) => `<span style="--c:${CAT[s.color] || "#ff6b2c"}"><i>${esc(s.name)}</i><b>${esc(it.title)}</b></span>`).join("");
-    $("run").innerHTML = one + one;
-    requestAnimationFrame(() => { const w = $("run").scrollWidth / 2; $("run").style.setProperty("--dur", Math.max(40, w / 55) + "s"); });
-    $("newsStamp").textContent = brief.updated || "";
+    newsItems = items;
+    fillTicker();
+    $("newsStamp").textContent = `${brief.updated || ""} · ${items.length} tin`;
     $("newsBody").innerHTML = items.map(({ s, it }) => `<div class="story" style="--c:${CAT[s.color] || "#ff6b2c"}"><div class="c">${esc(s.name)}</div>
-      <h3>${esc(it.title)}</h3><p>${esc(it.summary)}</p>${it.why ? `<p>${esc(it.why)}</p>` : ""}<p class="src">${esc(it.source || "")}${it.date ? ", " + esc(it.date) : ""}</p></div>`).join("");
+      <h3>${esc(it.title)}</h3><p>${esc(it.summary)}</p>${it.why ? `<p>${esc(it.why)}</p>` : ""}<p class="src">${esc(it.source || "")}${it.date ? ", " + esc(it.date) : ""}${it.time ? " " + esc(it.time) : ""}</p></div>`).join("");
   }
-  $("tick").addEventListener("click", () => openSheet("newsSheet"));
+  // Tin chạy theo thứ tự ngẫu nhiên, mỗi vòng xáo lại; chỉ lấy 12 tin mỗi vòng cho dải chữ không quá dài
+  let newsItems = [];
+  function fillTicker() {
+    if (!newsItems.length) return;
+    const pick = shuffle(newsItems.slice()).slice(0, 12);
+    const one = pick.map(({ s, it }) => `<span style="--c:${CAT[s.color] || "#ff6b2c"}"><i>${esc(s.name)}</i><b>${esc(it.title)}</b>${it.summary ? " — " + esc(it.summary) : ""}</span>`).join("");
+    const run = $("run");
+    run.innerHTML = one + one;
+    run.style.animation = "none"; void run.offsetWidth; run.style.animation = "";
+    requestAnimationFrame(() => run.style.setProperty("--dur", Math.max(60, run.scrollWidth / 2 / 60) + "s"));
+  }
+  $("run").addEventListener("animationiteration", fillTicker);
+  $("tickVp").addEventListener("click", () => openSheet("newsSheet"));
+  document.querySelector("#tick .lbl").addEventListener("click", () => openSheet("newsSheet"));
 
   /* ======================= BẢNG + CÀI ĐẶT ======================= */
   function openSheet(id) { $(id).classList.add("open"); if (id === "setSheet") renderGio(); }
@@ -765,14 +809,174 @@
   document.addEventListener("visibilitychange", () => { if (!document.hidden) { keepAwake(); syncEvents(); } });
   document.addEventListener("pointerdown", keepAwake, { once: true });
 
+  /* ======================= ĐỒNG HỒ TẬP TRUNG ======================= */
+  const FK = "dash.focus.v1", FLOG = "dash.focus.log";
+  let focus = Object.assign({ min: 25, end: 0, left: 0, run: false }, store.get(FK, {}));
+  const todayKey = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
+  const focusLog = () => (store.get(FLOG, {})[todayKey()] || []);
+  const saveFocus = () => store.set(FK, focus);
+  const leftMs = () => focus.run ? Math.max(0, focus.end - Date.now()) : (focus.left || focus.min * 60000);
+  function paintFocusBtns() {
+    document.querySelectorAll("#focus [data-min]").forEach(b => b.classList.toggle("on", +b.dataset.min === focus.min));
+    $("fGo").textContent = focus.run ? "❚❚" : "▶";
+    $("fGo").setAttribute("aria-label", focus.run ? "Tạm dừng" : "Bắt đầu");
+  }
+  function paintFocus() {
+    const ms = leftMs(), sec = Math.ceil(ms / 1000);
+    $("fTime").textContent = `${pad(Math.floor(sec / 60))}:${pad(sec % 60)}`;
+    const busy = focus.run || focus.left;
+    $("focus").classList.toggle("run", !!focus.run);
+    $("fSub").textContent = focus.run ? `Đang tập trung ${focus.min}′` : focus.left ? "Tạm dừng" : "Tập trung";
+    const log = focusLog(), mins = log.reduce((a, x) => a + x, 0);
+    const p = busy ? (1 - ms / (focus.min * 60000)) * 100 : 0;
+    $("fSq").innerHTML = log.map(m => `<i class="${m >= 50 ? "w" : ""}" title="${m}′"></i>`).join("") +
+      (busy ? `<i class="cur ${focus.min >= 50 ? "w" : ""}" style="--p:${p.toFixed(1)}%"></i>` : (log.length ? "" : `<i class="empty"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i>`));
+    $("fCount").innerHTML = log.length ? `<b>${log.length}</b> phiên · ${mins >= 60 ? Math.floor(mins / 60) + "h" + pad(mins % 60) : mins + "′"} hôm nay` : "Chưa có phiên nào hôm nay";
+  }
+  function chime() {
+    try {
+      const ac = audioCtx(), t = ac.currentTime;
+      [0, 0.28, 0.56].forEach((d, i) => {
+        const o = ac.createOscillator(), g = ac.createGain();
+        o.type = "sine"; o.frequency.value = [880, 1174.7, 1568][i];
+        g.gain.setValueAtTime(0, t + d); g.gain.linearRampToValueAtTime(0.25, t + d + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + d + 1.6);
+        o.connect(g).connect(ac.destination); o.start(t + d); o.stop(t + d + 1.7);
+      });
+    } catch (e) {}
+  }
+  function finishFocus() {
+    const all = store.get(FLOG, {}), k = todayKey();
+    all[k] = (all[k] || []).concat(focus.min);
+    Object.keys(all).sort().slice(0, -60).forEach(x => delete all[x]);   // giữ 60 ngày gần nhất
+    store.set(FLOG, all);
+    focus = { min: focus.min, end: 0, left: 0, run: false }; saveFocus();
+    chime();
+    const f = $("focus"); f.classList.remove("done"); void f.offsetWidth; f.classList.add("done");
+    paintFocusBtns(); paintFocus();
+  }
+  $("focus").addEventListener("click", e => {
+    const b = e.target.closest("[data-min]");
+    if (b && !focus.run && !focus.left) { focus.min = +b.dataset.min; saveFocus(); paintFocusBtns(); paintFocus(); }
+  });
+  $("fGo").onclick = () => {
+    audioCtx();                                           // mở khoá âm thanh trên iPad (cần một lần chạm)
+    if (focus.run) { focus.left = Math.max(0, focus.end - Date.now()); focus.run = false; }
+    else { focus.end = Date.now() + (focus.left || focus.min * 60000); focus.left = 0; focus.run = true; }
+    saveFocus(); paintFocusBtns(); paintFocus();
+  };
+  $("fReset").onclick = () => { focus = { min: focus.min, end: 0, left: 0, run: false }; saveFocus(); paintFocusBtns(); paintFocus(); };
+  paintFocusBtns(); paintFocus();
+
+  /* ======================= NHẠC NỀN ======================= */
+  const TRACKS = [
+    { id: "off", name: "Không phát" },
+    { id: "rain", name: "Mưa nhẹ", note: "tạo ngay trên máy, không quảng cáo" },
+    { id: "brown", name: "Tiếng ồn nâu", note: "êm, che tiếng ồn xung quanh" },
+    { id: "lofi", name: "Lofi học tập", yt: "jfKfPfyJRdk", note: "Lofi Girl · live" },
+    { id: "jazzlofi", name: "Jazz lofi", yt: "HuFYqnbVbzY", note: "live" },
+    { id: "piano", name: "Jazz piano chậm", yt: "Dx5qFachd3A", note: "Cafe Music BGM · live" },
+    { id: "cafe", name: "Quán cà phê ngày mưa", yt: "NJuSStkIZBg", note: "jazz + tiếng mưa" },
+    { id: "synth", name: "Synthwave", yt: "4xDzrJKXOOY", note: "Lofi Girl · live" },
+    { id: "sleep", name: "Lofi êm buổi tối", yt: "rUxyKA_-grg", note: "live" }
+  ];
+  let music = "off", vol = +(store.get("dash.vol", 55)), ac = null, gen = null, yt = null, ytReady = null, peekT = null;
+  $("mVol").value = vol;
+  function audioCtx() { if (!ac) ac = new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === "suspended") ac.resume(); return ac; }
+  function noiseBuffer(kind) {
+    const a = audioCtx(), len = a.sampleRate * 4, buf = a.createBuffer(2, len, a.sampleRate);
+    for (let ch = 0; ch < 2; ch++) {
+      const d = buf.getChannelData(ch); let last = 0;
+      for (let i = 0; i < len; i++) {
+        const w = Math.random() * 2 - 1;
+        if (kind === "brown") { last = (last + 0.02 * w) / 1.02; d[i] = last * 3.2; } else d[i] = w;
+      }
+    }
+    return buf;
+  }
+  function startGen(kind) {
+    const a = audioCtx(), src = a.createBufferSource(), g = a.createGain();
+    src.buffer = noiseBuffer(kind); src.loop = true;
+    g.gain.value = 0;
+    let node = src;
+    if (kind === "rain") {
+      const hp = a.createBiquadFilter(); hp.type = "highpass"; hp.frequency.value = 500;
+      const lp = a.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 5200;
+      const lfo = a.createOscillator(), lg = a.createGain();
+      lfo.frequency.value = 0.13; lg.gain.value = 0.12; lfo.connect(lg).connect(g.gain); lfo.start();
+      node.connect(hp); hp.connect(lp); node = lp;
+    } else {
+      const lp = a.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 900; node.connect(lp); node = lp;
+    }
+    node.connect(g).connect(a.destination);
+    src.start();
+    g.gain.linearRampToValueAtTime((vol / 100) * (kind === "rain" ? 0.5 : 0.8), a.currentTime + 2);
+    gen = { src, g, kind };
+  }
+  function stopGen() {
+    if (!gen) return;
+    const { src, g } = gen, a = audioCtx(); gen = null;
+    g.gain.cancelScheduledValues(a.currentTime); g.gain.setValueAtTime(g.gain.value, a.currentTime);
+    g.gain.linearRampToValueAtTime(0, a.currentTime + 0.8); setTimeout(() => { try { src.stop(); } catch (e) {} }, 900);
+  }
+  function loadYT() {
+    if (ytReady) return ytReady;
+    ytReady = new Promise(res => {
+      window.onYouTubeIframeAPIReady = () => res();
+      const sc = document.createElement("script"); sc.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(sc);
+    });
+    return ytReady;
+  }
+  async function playYT(id) {
+    $("mini").classList.add("show");
+    await loadYT();
+    if (yt && yt.loadVideoById) { yt.loadVideoById(id); yt.setVolume(vol); yt.playVideo(); return; }
+    yt = new YT.Player("ytm", {
+      width: 200, height: 113, videoId: id,
+      playerVars: { autoplay: 1, playsinline: 1, controls: 1, rel: 0, modestbranding: 1 },
+      events: {
+        onReady: e => { e.target.setVolume(vol); e.target.playVideo(); },
+        onStateChange: e => document.body.classList.toggle("playing", e.data === 1 || (e.data === 3 && music !== "off"))
+      }
+    });
+  }
+  function setMusic(id) {
+    music = id;
+    const t = TRACKS.find(x => x.id === id) || TRACKS[0];
+    stopGen();
+    if (yt && yt.stopVideo && !t.yt) { yt.stopVideo(); $("mini").classList.remove("show"); }
+    if (t.yt) playYT(t.yt);
+    else if (id === "rain" || id === "brown") startGen(id);
+    document.body.classList.toggle("playing", id !== "off" && !t.yt);
+    $("mName").textContent = id === "off" ? "Nhạc nền" : t.name;
+    store.set("dash.music", id);
+    paintMenu();
+  }
+  function paintMenu() {
+    $("mMenu").innerHTML = TRACKS.map(t => `<button type="button" data-m="${t.id}" class="${t.id === music ? "on" : ""}"><span>${t.name}${t.note ? `<small>${t.note}</small>` : ""}</span></button>`).join("") +
+      `<p>Nhạc YouTube có thể có quảng cáo; nếu không tự chạy, chạm vào khung nhỏ góc phải. Muốn nghe Apple Music, Spotify hay âm thanh nền có sẵn của iPad (Cài đặt › Trợ năng › Âm thanh › Âm thanh nền) thì cứ bật ở đó, trang này vẫn chạy bình thường.</p>`;
+  }
+  paintMenu();
+  $("mBtn").onclick = e => { e.stopPropagation(); $("mMenu").classList.toggle("open"); };
+  $("mMenu").addEventListener("click", e => { const b = e.target.closest("[data-m]"); if (!b) return; audioCtx(); setMusic(b.dataset.m); $("mMenu").classList.remove("open"); });
+  document.addEventListener("click", e => { if (!e.target.closest("#mMenu") && !e.target.closest("#mBtn")) $("mMenu").classList.remove("open"); });
+  $("mVol").addEventListener("input", e => {
+    vol = +e.target.value; store.set("dash.vol", vol);
+    if (yt && yt.setVolume) yt.setVolume(vol);
+    if (gen) gen.g.gain.setTargetAtTime((vol / 100) * (gen.kind === "rain" ? 0.5 : 0.8), audioCtx().currentTime, 0.2);
+  });
+  // Đang phát thì thanh dưới mờ đi; chạm vào thì sáng lại vài giây
+  function peek(el) { el.classList.add("peek"); clearTimeout(el._pt); el._pt = setTimeout(() => el.classList.remove("peek"), 7000); }
+  $("tick").addEventListener("pointerdown", () => peek($("tick")));
+  document.querySelector("#mini .cover").addEventListener("click", () => peek($("mini")));
+
   /* ======================= VÒNG LẶP ======================= */
   let last = performance.now(), lastMin = -1;
   function frame(now) {
     const dt = Math.min(0.1, (now - last) / 1000); last = now;
     drawFace(now);
-    drawBg(dt, now);
     wordClock += dt;
-    if (wordClock > 20 && !aod) showWord(wi + 1);
+    if (focus.run) { if (Date.now() >= focus.end) finishFocus(); else if ((now | 0) % 250 < 20) paintFocus(); }
+    if (wordClock > WORD_SECS && !aod) showWord(wi + 1);
     const m = new Date().getMinutes();
     if (m !== lastMin) {
       const dayChanged = lastMin === -1 || (m === 0 && new Date().getHours() === 0);
@@ -781,7 +985,7 @@
     }
     requestAnimationFrame(frame);
   }
-  function resizeAll() { sizeFace(); sizeBg(); }
+  function resizeAll() { sizeFace(); if (words.length) ghost(words[wi].w); }
   window.addEventListener("resize", () => { resizeAll(); setTimeout(resizeAll, 400); });
   resizeAll();
   paintDate(); paintCalendar(); paintUpcoming(); paintWeather(); loadNews(); loadWords();

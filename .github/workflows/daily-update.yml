@@ -2,12 +2,12 @@ name: Daily content update
 
 on:
   schedule:
-    - cron: "0 23 * * *"   # once a day, 06:00 Vietnam time – news + 10 new words
+    - cron: "0 23 * * *"   # once a day, 06:00 Vietnam time – 10 new words (news moved to news.yml)
   workflow_dispatch:
     inputs:
       tasks:
         description: "What to update"
-        default: "news words"
+        default: "words"
       force:
         description: "Run again even if today's content already exists"
         type: boolean
@@ -36,7 +36,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           TASKS="${{ inputs.tasks }}"
-          [ -z "$TASKS" ] && TASKS="news words"
+          [ -z "$TASKS" ] && TASKS="words"
           FLAGS=""
           [ "${{ inputs.force }}" = "true" ] && FLAGS="--force"
           python scripts/daily_update.py $TASKS $FLAGS

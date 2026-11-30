@@ -1,0 +1,44 @@
+name: News brief (twice a day)
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 06:00 giờ Việt Nam
+    - cron: "0 10 * * *"   # 17:00 giờ Việt Nam
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-commit          # cùng nhóm với các workflow khác, để các lần đẩy không đè nhau
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build brief (RSS + Gemini Flash-Lite, falls back to RSS summaries)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NEWS_MODEL: ${{ vars.NEWS_MODEL }}
+        run: python scripts/news_daily.py
+
+      - name: Commit
+        run: |
+          git config user.name "tv-dashboard-bot"
+          git config user.email "tv-dashboard-bot@users.noreply.github.com"
+          git add docs/brief.json
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git commit -m "Bản tin $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1
