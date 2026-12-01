@@ -2828,5 +2828,135 @@
       "remain open-minded about"
     ],
     "added": "2026-11-15"
+  },
+  {
+    "w": "segmentation",
+    "ipa": "/ˌseɡmenˈteɪʃn/",
+    "pos": "noun",
+    "vi": "sự phân khúc (chia nhỏ đối tượng khách hàng)",
+    "ex": "Better segmentation will lower our cost per click significantly.",
+    "col": [
+      "market segmentation",
+      "customer segmentation",
+      "segmentation strategy"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "throttle",
+    "ipa": "/ˈθrɒtl/",
+    "pos": "verb",
+    "vi": "giới hạn, kiềm chế (chi tiêu, lưu lượng hiển thị)",
+    "ex": "Google throttled our budget after the campaign spent too quickly.",
+    "col": [
+      "throttle back",
+      "throttle spending",
+      "throttled delivery"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "overspend",
+    "ipa": "/ˌəʊvəˈspend/",
+    "pos": "verb",
+    "vi": "chi tiêu vượt mức, vượt ngân sách",
+    "ex": "We overspent by fifteen percent, so finance wants answers.",
+    "col": [
+      "overspend on something",
+      "overspend the budget",
+      "avoid overspending"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "quantitative",
+    "ipa": "/ˈkwɒntɪtətɪv/",
+    "pos": "adjective",
+    "vi": "mang tính định lượng",
+    "ex": "The qualitative feedback is useful, but we need quantitative evidence.",
+    "col": [
+      "quantitative data",
+      "quantitative analysis",
+      "quantitative research"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "turnaround",
+    "ipa": "/ˈtɜːnəraʊnd/",
+    "pos": "noun",
+    "vi": "thời gian xử lý, thời gian hoàn thành",
+    "ex": "Can you give me a quick turnaround on the creative revisions?",
+    "col": [
+      "quick turnaround",
+      "fast turnaround",
+      "turnaround time"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "cost-effective",
+    "ipa": "/ˌkɒst ɪˈfektɪv/",
+    "pos": "adjective",
+    "vi": "hiệu quả về mặt chi phí",
+    "ex": "Video ads are cost-effective when they target the right audience.",
+    "col": [
+      "cost-effective solution",
+      "cost-effective approach",
+      "highly cost-effective"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "tolerate",
+    "ipa": "/ˈtɒləreɪt/",
+    "pos": "verb",
+    "vi": "chịu đựng, khoan dung",
+    "ex": "I can’t tolerate people who interrupt others during meetings.",
+    "col": [
+      "tolerate criticism",
+      "tolerate delays",
+      "barely tolerate"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "reminisce",
+    "ipa": "/ˌremɪˈnɪs/",
+    "pos": "verb",
+    "vi": "hồi tưởng, ôn lại kỷ niệm",
+    "ex": "We reminisced about our college days over coffee last weekend.",
+    "col": [
+      "reminisce about the past",
+      "reminisce with friends",
+      "reminisce about old times"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "grieve",
+    "ipa": "/ɡriːv/",
+    "pos": "verb",
+    "vi": "đau buồn, thương tiếc",
+    "ex": "She’s still grieving her father, even months after the funeral.",
+    "col": [
+      "grieve for someone",
+      "grieve over a loss",
+      "grieve openly"
+    ],
+    "added": "2026-12-01"
+  },
+  {
+    "w": "withdrawn",
+    "ipa": "/wɪðˈdrɔːn/",
+    "pos": "adjective",
+    "vi": "trầm lặng, thu mình, ít giao tiếp",
+    "ex": "After the layoffs, he became quiet and withdrawn at work.",
+    "col": [
+      "socially withdrawn",
+      "withdrawn personality",
+      "become withdrawn"
+    ],
+    "added": "2026-12-01"
   }
 ]
