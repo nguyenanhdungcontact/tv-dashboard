@@ -139,6 +139,9 @@
     border-radius: 14px 0 0 14px; background: rgba(19,17,15,.9); border: 1px solid var(--line2); border-right: 0;
     display: none; place-items: center; color: var(--accent); font-size: 18px; touch-action: pan-y; }
   body.yt.tucked #miniTab { display: grid; }
+  /* mấu kéo video mờ hẳn để không phân tâm; chạm vào màn hình thì sáng lại vài giây */
+  #miniTab { opacity: .18; transition: opacity 1s ease; color: var(--ink2); background: rgba(19,17,15,.6); border-color: var(--line); }
+  body.awake #miniTab { opacity: .6; }
   .vbtn { flex: none; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line2); color: var(--ink2); display: none; place-items: center; }
   .vbtn svg { width: 18px; height: 18px; }
   body.yt .vbtn { display: grid; }
