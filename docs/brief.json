@@ -1,180 +1,73 @@
 {
- "date": "2026-11-30",
- "updated": "Cập nhật 23:55 thứ Hai, 30/11/2026",
- "generated_at": "2026-11-30T23:55+07:00",
- "model": "rss",
+ "date": "2026-12-01",
+ "updated": "Cập nhật 18:33 thứ Ba, 01/12/2026",
+ "generated_at": "2026-12-01T18:33+07:00",
+ "model": "gemini-flash-lite-latest",
  "sections": [
-  {
-   "id": "hot",
-   "name": "Nổi bật",
-   "color": "--c-hot",
-   "items": [
-    {
-     "title": "Nguyên Thủ tướng Phạm Minh Chính nhận danh hiệu tiến sĩ danh dự",
-     "summary": "Đại học Kỹ thuật Xây dựng Bucharest (Romania) trao danh hiệu tiến sĩ danh dự cho nguyên Thủ tướng Phạm Minh Chính vì những đóng góp cho sự phát triển của Việt Nam và quan hệ hữu nghị hai nước.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "20:33",
-     "link": "https://vnexpress.net/nguyen-thu-tuong-pham-minh-chinh-nhan-danh-hieu-tien-si-danh-du-5150727.html"
-    },
-    {
-     "title": "Highlight U.17 Uruguay 2-2 U.17 Croatia (luân lưu 5-6): Rượt đuổi nghẹt thở, định đoạt trên chấm 11 m",
-     "summary": "Cú đúp của Jona Benkotic (41', 81') giúp U.17 Croatia cầm hòa U.17 Uruguay 2-2 sau 90 phút thi đấu chính thức ở vòng 32 đội FIFA U.17 World Cup Qatar 2026 tối 30.11.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "30/11",
-     "time": "23:15",
-     "link": "https://thanhnien.vn/highlight-u17-uruguay-2-2-u17-croatia-luan-luu-5-6-ruot-duoi-nghet-tho-dinh-doat-tren-cham-11-m-185261130231528883.htm"
-    },
-    {
-     "title": "Kỹ sư IT ngoài 40 tuổi giảm lương để bám nghề",
-     "summary": "Từng tin công nghệ là \"vùng an toàn\" suốt hai thập kỷ, nhiều kỹ sư IT ngoài 40 tuổi nay bị sa thải, phải chấp nhận giảm lương để tiếp tục theo nghề.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "06:28",
-     "link": "https://vnexpress.net/ky-su-it-ngoai-40-tuoi-giam-luong-de-bam-nghe-5147998.html"
-    },
-    {
-     "title": "Vụ Jensen Huang bộc lộ nỗi lo Mỹ mất nhân tài sang Trung Quốc",
-     "summary": "Việc Jensen Huang trở lại làm CEO Nvidia được đánh giá thể hiện sự coi trọng nhân tài của Mỹ giữa lúc Trung Quốc tích cực lôi kéo chuyên gia AI.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "05:00",
-     "link": "https://vnexpress.net/vu-jensen-huang-boc-lo-noi-lo-my-mat-nhan-tai-sang-trung-quoc-5149364.html"
-    },
-    {
-     "title": "Đến ‘đêm thiêng Ngọa Vân’ đúng thời khắc Phật hoàng Trần Nhân Tông nhập niết bàn",
-     "summary": "Trong lễ tưởng niệm Phật hoàng Trần Nhân Tông nhập niết bàn tối 8-12, chương trình ‘Đêm thiêng Ngọa Vân’ sẽ được tổ chức tại am, chùa Ngọa Vân.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/den-dem-thieng-ngoa-van-dung-thoi-khac-phat-hoang-tran-nhan-tong-nhap-niet-ban-100261130203222449.htm"
-    },
-    {
-     "title": "Kế hoạch năm 2027: Kiên định mục tiêu, phấn đấu tăng trưởng 10% trở lên",
-     "summary": "Kết luận của Thủ tướng yêu cầu kiên định mục tiêu phấn đấu tăng trưởng kinh tế 10% trở lên gắn với giữ vững ổn định kinh tế vĩ mô, kiểm soát lạm phát, bảo đảm các cân đối lớn của nền kinh tế trong năm 2027.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/ke-hoach-nam-2027-kien-dinh-muc-tieu-phan-dau-tang-truong-10-tro-len-100261130192226376.htm"
-    },
-    {
-     "title": "Vì sao nhạc cũ lấn át nhạc mới?",
-     "summary": "Nhờ các ứng dụng nghe nhạc trực tuyến và mạng xã hội, nhiều ca khúc phát hành từ vài năm đến vài chục năm trước đang quay lại dẫn đầu bảng xếp hạng.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "30/11",
-     "time": "20:18",
-     "link": "https://thanhnien.vn/vi-sao-nhac-cu-lan-at-nhac-moi-185261130201817109.htm"
-    },
-    {
-     "title": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Thủ tướng Vanuatu Jotham Napa",
-     "summary": "Chiều 30.11, Chủ tịch Quốc hội Trần Thanh Mẫn đã hội kiến Thủ tướng Vanuatu Jotham Napat.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "30/11",
-     "time": "21:22",
-     "link": "https://thanhnien.vn/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-thu-tuong-vanuatu-jotham-napa-185261130210825202.htm"
-    }
-   ]
-  },
   {
    "id": "money",
    "name": "Kinh tế",
    "color": "--c-work",
    "items": [
     {
-     "title": "TP.HCM sắp có xe buýt theo nhu cầu, gọi xe qua ứng dụng",
-     "summary": "UBND TP.HCM vừa ban hành quy định hoạt động xe buýt theo nhu cầu, có thể hiểu xe này hoạt động thông qua ứng dụng giúp gom khách, kết nối với giao thông công cộng.",
+     "title": "Ngành thuế dùng dữ liệu thương mại điện tử để cảnh báo sai sót",
+     "summary": "Cơ quan thuế áp dụng công nghệ tự động rà soát hàng chục tỷ giao dịch nhằm hỗ trợ người kinh doanh online tuân thủ pháp luật.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/tphcm-sap-co-xe-buyt-theo-nhu-cau-goi-xe-qua-ung-dung-10026113016174226.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/nganh-thue-se-chu-dong-canh-bao-sai-sot-cho-nguoi-kinh-doanh-online-100261201153001558.htm"
     },
     {
-     "title": "Thủ tướng Singapore: Không đánh đổi lợi ích quốc gia để đổi lấy thuế thấp hơn từ Mỹ",
-     "summary": "Theo Thủ tướng Lawrence Wong, Singapore sẽ theo đuổi tất cả phương án đàm phán với Mỹ, nhưng chỉ chấp nhận thỏa thuận phù hợp lợi ích quốc gia.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "18:08",
-     "link": "https://vnexpress.net/thu-tuong-singapore-khong-danh-doi-loi-ich-quoc-gia-de-doi-lay-thue-thap-hon-tu-my-5150691.html"
-    },
-    {
-     "title": "TP.HCM tìm cách gỡ vướng nhiều dự án bất động sản nằm im hơn 20 năm",
-     "summary": "Tính đến tháng 9, TP.HCM còn 674 dự án thuộc tình trạng 'đang xử lý', trong đó có những dự án bất động sản kéo dài hơn 20 năm.",
+     "title": "Nvidia áp dụng loạt hạn chế mới với khách hàng mua chip nước ngoài",
+     "summary": "Hãng sản xuất chất bán dẫn siết chặt quy định quyền tiếp cận các dòng vi xử lý trí tuệ nhân tạo tiên tiến từ bên ngoài.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/tphcm-tim-cach-go-vuong-nhieu-du-an-bat-dong-san-nam-im-hon-20-nam-100261130183057633.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/nvidia-cong-bo-loat-han-che-moi-voi-khach-hang-mua-chip-tu-nuoc-ngoai-100261201101131956.htm"
     },
     {
-     "title": "Nhà rông Tây Nguyên, nhà sàn Tây Bắc, phố cổ Hà Nội lộ diện trên phố Nguyễn Huệ",
-     "summary": "Khoảng 200 công nhân đang chạy đua với thời gian, thi công ngày đêm để hoàn thiện các hạng mục cuối cùng tại phố đi bộ Nguyễn Huệ (TP.HCM), chuẩn bị cho Festival OCOP Việt Nam 2026 khai mạc ngày 3-12.",
+     "title": "Techcombank lập ngân hàng con tại Trung tâm Tài chính Quốc tế Việt Nam",
+     "summary": "Cổ đông thông qua kế hoạch thành lập nhà băng trực thuộc 100% vốn điều lệ hoạt động tại đặc khu tài chính VIFC.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/nha-rong-tay-nguyen-nha-san-tay-bac-pho-co-ha-noi-lo-dien-tren-pho-nguyen-hue-100261130151705878.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/techcombank-duoc-thong-qua-ke-hoach-thanh-lap-ngan-hang-tai-vifc-100261201112926457.htm"
     },
     {
-     "title": "Hải Phòng huy động hơn 4.000 tỉ đồng phát triển nông nghiệp quy mô lớn",
-     "summary": "Hải Phòng đặt mục tiêu đến năm 2030 có khoảng 600 hợp tác xã, 120 doanh nghiệp và 1.800 trang trại tham gia sản xuất nông nghiệp hàng hóa quy mô lớn.",
+     "title": "ACB huy động thành công khoản vay hợp vốn quốc tế 500 triệu USD",
+     "summary": "Ngân hàng ký kết gói tài chính kỳ hạn ba năm với sự tham gia của 20 định chế tài chính lớn trên thế giới.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "01/12",
+     "time": "18:23",
+     "link": "https://thanhnien.vn/acb-huy-dong-500-trieu-usd-tu-nuoc-ngoai-185261201180752294.htm"
+    },
+    {
+     "title": "Đề xuất lập hóa đơn theo tháng cho người bán hàng thương mại điện tử",
+     "summary": "Chuyên gia kiến nghị cho phép gộp đơn hàng đối soát theo kỳ để giảm tải thủ tục hành chính cho tiểu thương.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "01/12",
+     "time": "17:16",
+     "link": "https://thanhnien.vn/de-xuat-lap-hoa-don-theo-thang-khi-ban-hang-tren-san-thuong-mai-dien-tu-185261201163347355.htm"
+    },
+    {
+     "title": "Dòng tiền đổ mạnh vào cổ phiếu ngân hàng đẩy VN-Index tăng cao",
+     "summary": "Thanh khoản thị trường chứng khoán khởi sắc trong phiên đầu tháng với giá trị giao dịch trên sàn HoSE tăng trưởng hai chữ số.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/hai-phong-huy-dong-hon-4000-ti-dong-phat-trien-nong-nghiep-quy-mo-lon-100261130131314348.htm"
-    },
-    {
-     "title": "Bộ Tài chính yêu cầu công khai cách tính GRDP",
-     "summary": "Bộ Tài chính yêu cầu Cục Thống kê công khai phương pháp tính tổng sản phẩm trên địa bàn (GRDP), giải trình rõ lý do khi điều chỉnh số liệu tăng trưởng của địa phương.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "10:58",
-     "link": "https://vnexpress.net/bo-tai-chinh-yeu-cau-cong-khai-cach-tinh-grdp-5150456.html"
-    },
-    {
-     "title": "Việt Nam là thị trường duy nhất Đông Nam Á tăng số thương vụ IPO",
-     "summary": "Trong bối cảnh hoạt động chào bán cổ phiếu lần đầu ra công chúng (IPO) tại Đông Nam Á chững lại, Việt Nam là thị trường duy nhất trong khu vực ghi nhận số thương vụ IPO tăng trong năm 2026.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/viet-nam-la-thi-truong-duy-nhat-dong-nam-a-tang-so-thuong-vu-ipo-100261130141526991.htm"
-    },
-    {
-     "title": "Doanh nghiệp đặt vấn đề về trách nhiệm hình sự khi Công ty cổ phần Quỹ đầu tư mạo hiểm thua lỗ",
-     "summary": "Đề xuất thành lập Công ty cổ phần Quỹ đầu tư mạo hiểm 500 tỉ đồng tại Cần Thơ thu hút sự quan tâm của doanh nghiệp, nhất là cơ chế huy động vốn và trách nhiệm khi xảy ra thua lỗ, mất vốn.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/doanh-nghiep-dat-van-de-ve-trach-nhiem-hinh-su-khi-cong-ty-co-phan-quy-dau-tu-mao-hiem-thua-lo-100261130181523887.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/tien-do-vao-co-phieu-ngan-hang-chung-khoan-khoi-sac-dau-thang-12-100261201151450996.htm"
     }
    ]
   },
@@ -184,84 +77,74 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Hơn 130.000 người dân vùng biên giới, vùng sâu có sóng di động",
-     "summary": "Sau hơn 7 tháng triển khai với 1.337 trạm phát sóng mới, khoảng 130.000 người dân tại 788 thôn, bản và 1.068 cụm dân cư vùng sâu, vùng xa, biên giới đã chính thức có sóng di động tốc độ cao.",
+     "title": "CEO Telegram cảnh báo iPhone chạy iOS cũ có nguy cơ bị xâm nhập",
+     "summary": "Pavel Durov khuyến cáo người dùng cập nhật hệ điều hành để tránh lỗ hổng bảo mật nghiêm trọng có thể bị khai thác khi duyệt web.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/hon-130000-nguoi-dan-vung-bien-gioi-vung-sau-co-song-di-dong-100261120152749384.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
     },
     {
-     "title": "Viettel đẩy mạnh kết nối, xóa lõm sóng tại những bản làng năm 2026",
-     "summary": "Năm 2026, Viettel bước vào cuộc chạy đua xóa 1.856 điểm lõm sóng trên cả nước và về đích sớm hai tháng.",
+     "title": "Mã độc ngụy trang công cụ AI để vô hiệu hóa phần mềm bảo mật",
+     "summary": "Loại mã độc mới núp bóng ứng dụng Ollama để âm thầm xâm nhập máy tính Windows và tắt các tính năng diệt virus.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/viettel-day-manh-ket-noi-xoa-lom-song-tai-nhung-ban-lang-nam-2026-100261126142744007.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/phat-hien-ma-doc-nup-bong-ai-vo-hieu-hoa-hang-loat-phan-mem-bao-mat-100261124180050267.htm"
     },
     {
-     "title": "Hé lộ lỗ hổng giúp tin tặc tấn công tủ lạnh, kho máu ở châu Âu",
-     "summary": "Từ hàng trăm siêu thị đến các cơ sở bảo quản máu tại châu Âu, tin tặc đang khai thác lỗ hổng thiết bị kết nối Internet để chiếm quyền điều khiển và can thiệp hệ thống từ xa.",
+     "title": "Tin tặc tăng cường dùng AI tấn công khiến công ty an ninh quá tải",
+     "summary": "Nhiều doanh nghiệp ghi nhận số sự cố mạng tăng gấp ba lần trong tháng khi tội phạm mạng tận dụng trí tuệ nhân tạo.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/he-lo-lo-hong-giup-tin-tac-tan-cong-tu-lanh-kho-mau-o-chau-au-100261105144503586.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-don-dap-cong-ty-an-ninh-mang-qua-tai-phai-tu-choi-khach-100261201111900908.htm"
     },
     {
-     "title": "Microsoft gặp sự cố toàn cầu, kéo theo cả nền tảng AI của OpenAI và Anthropic",
-     "summary": "Sự cố Microsoft khiến hàng chục nghìn người dùng không thể truy cập Outlook, Teams, Microsoft 365, đồng thời ảnh hưởng đến các nền tảng AI.",
+     "title": "Sự cố Microsoft toàn cầu gây gián đoạn Outlook Teams và nền tảng AI",
+     "summary": "Hàng chục nghìn người dùng không thể truy cập các dịch vụ cốt lõi trong hơn 24 giờ do lỗi hạ tầng quy mô lớn.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
+     "date": "01/12",
+     "time": "18:33",
      "link": "https://tuoitre.vn/microsoft-gap-su-co-toan-cau-keo-theo-ca-nen-tang-ai-cua-openai-va-anthropic-10026111309442104.htm"
     },
     {
-     "title": "Trải nghiệm MacBook Pro màn hình OLED cảm ứng",
-     "summary": "MacBook Pro PROLED XDR là laptop đầu tiên của Apple trang bị màn hình OLED cảm ứng đi cùng kích thước gọn nhẹ hơn, vi xử lý mạnh M5 Pro và M5 Max.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "09:00",
-     "link": "https://vnexpress.net/trai-nghiem-macbook-pro-man-hinh-oled-cam-ung-5150310.html"
-    },
-    {
-     "title": "Phát hiện mã độc mới tinh vi tấn công hệ điều hành Windows",
-     "summary": "Không phát tán tập tin đáng ngờ theo cách thông thường, tin tặc lợi dụng các chương trình hợp pháp để đưa mã độc vào hệ thống Windows của cơ quan chính phủ.",
+     "title": "Malaysia kiện Google yêu cầu bồi thường gần 146 triệu USD",
+     "summary": "Ủy ban Truyền thông và Đa phương tiện Malaysia khởi kiện hãng công nghệ trong hai vụ việc liên quan đến trách nhiệm nền tảng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/phat-hien-ma-doc-moi-tinh-vi-tan-cong-he-dieu-hanh-windows-100261105151024494.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/malaysia-kien-google-yeu-cau-boi-thuong-gan-146-trieu-usd-vi-sao-100261126082020519.htm"
     },
     {
-     "title": "'Mẹ đẻ' giọng đọc AI review phim chia sẻ cách đưa nghiên cứu khoa học ra thị trường",
-     "summary": "Tiến sĩ Nguyễn Thị Thu Trang, giảng viên Đại học Bách khoa Hà Nội, người phát triển giọng đọc AI 'quốc dân' review phim, chia sẻ với sinh viên cách đưa nghiên cứu khoa học ra thị trường.",
+     "title": "Nhật Bản sử dụng AI soạn dự thảo trả lời chất vấn tại Quốc hội",
+     "summary": "Chính phủ nước này triển khai công nghệ mới nhằm giúp công chức giảm thời gian chuẩn bị tài liệu giải trình.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/me-de-giong-doc-ai-review-phim-chia-se-cach-dua-nghien-cuu-khoa-hoc-ra-thi-truong-100261110193415365.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/nhat-ban-dung-ai-soan-du-thao-tra-loi-chat-van-tai-quoc-hoi-100261124112646695.htm"
     },
     {
-     "title": "CEO Telegram báo động với người dùng iPhone",
-     "summary": "CEO Telegram Pavel Durov cảnh báo iPhone chạy phiên bản iOS cũ có nguy cơ bị tin tặc xâm nhập, thậm chí chỉ cần truy cập một website.",
+     "title": "Ra mắt sổ tay hướng dẫn giáo viên ứng dụng AI vào lớp học",
+     "summary": "Tài liệu điện tử cung cấp các câu lệnh mẫu và tình huống thực tế giúp thầy cô soạn bài và quản lý học sinh.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "30/11",
-     "time": "23:55",
-     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/ra-mat-so-tay-ai-huong-dan-giao-vien-soan-bai-quan-ly-lop-hoc-100261117150120428.htm"
     }
    ]
   },
@@ -271,84 +154,54 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Google Search AI Mode Toggle Seems Yahoo Pivot Like",
-     "summary": "Last week, Google changed the home page search box AI Mode button behavior to toggle back and forth from Google Search to AI Mode interfaces.",
+     "title": "TP.HCM tung hơn 150 ưu đãi kích cầu du lịch dịp cuối năm",
+     "summary": "Tuần lễ Du lịch lần thứ sáu triển khai hàng loạt chương trình giảm giá từ doanh nghiệp để thu hút khách và tăng chi tiêu.",
      "points": [],
      "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "19:11",
-     "link": "https://www.seroundtable.com/google-search-ai-mode-pivot-42631.html"
+     "source": "Tuổi Trẻ",
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/tphcm-mo-rong-khong-gian-le-hoi-tung-hon-150-uu-dai-kich-cau-du-lich-cuoi-nam-1002612011646004.htm"
     },
     {
-     "title": "Google Ads Refreshes Performance Max Asset Group Section",
-     "summary": "Google Ads has refreshed and redesigned the Performance Max Asset Group section. This is not live for all accounts yet but it seems to be rolling out slowly to advertisers now.",
+     "title": "Doanh nghiệp hiến kế đưa TP.HCM thành trung tâm logistics quốc tế",
+     "summary": "Giới chuyên gia đề xuất tận dụng nguồn hàng xuất nhập khẩu sẵn có để duy trì lịch tàu đều đặn cạnh tranh với khu vực.",
      "points": [],
      "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "19:31",
-     "link": "https://www.seroundtable.com/google-ads-refreshes-performance-max-asset-group-42632.html"
+     "source": "Tuổi Trẻ",
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/doanh-nghiep-hien-ke-de-tphcm-tro-thanh-trung-tam-logistics-quoc-te-100261201094657094.htm"
     },
     {
-     "title": "Google Search Hanukkah Menorah Is Live For 2026",
-     "summary": "Google Search has once again added an easter egg for Hanukkah/Chanuakh this year. I believe it is almost the same easter egg as in the past few years, and it is live again this year.",
+     "title": "Tổ chức hội thảo chiến lược định vị thương hiệu Đà Nẵng toàn cầu",
+     "summary": "Sự kiện hợp tác giữa địa phương và cơ quan báo chí nhằm tìm giải pháp quảng bá du lịch và kinh tế ra thế giới.",
      "points": [],
      "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "08:45",
-     "link": "https://www.seroundtable.com/google-hanukkah-menorah-easter-egg-42641.html"
+     "source": "Tuổi Trẻ",
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/bao-tuoi-tre-to-chuc-hoi-thao-chien-luoc-truyen-thong-dinh-vi-thuong-hieu-da-nang-tren-toan-cau-100261201091945639.htm"
     },
     {
-     "title": "Daily Search Forum Recap: November 30, 2026",
-     "summary": "Here is a recap of what happened in the search forums today...",
+     "title": "Hải Phòng chuẩn bị mở kênh kết nối việc làm trực tuyến miễn phí",
+     "summary": "Nền tảng mới ra đời nhằm đáp ứng nhu cầu tuyển dụng hàng chục nghìn lao động cho các khu công nghiệp địa phương.",
      "points": [],
      "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "22:00",
-     "link": "https://www.seroundtable.com/recap-11-30-2026-42642.html"
+     "source": "Tuổi Trẻ",
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/hai-phong-sap-mo-kenh-ket-noi-viec-lam-truc-tuyen-mien-phi-100261201162400266.htm"
     },
     {
-     "title": "Google Tests New Loading Interfaces For AI Overviews & AI Mode",
-     "summary": "Google is testing a number of new loading interfaces and animations for the AI Overviews and AI Mode responses.",
+     "title": "Người làm công ăn lương cần lưu ý đăng ký giảm trừ gia cảnh thuế",
+     "summary": "Cá nhân có thu nhập chịu thuế cần chủ động hoàn thiện hồ sơ người phụ thuộc trước thời hạn quyết toán.",
      "points": [],
      "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "19:05",
-     "link": "https://www.seroundtable.com/google-loading-interfaces-ai-42636.html"
-    },
-    {
-     "title": "Reddit Continues To Decline In Google & Stock Price",
-     "summary": "Reddit continues to decline in Google Search results, ranking for fewer and fewer queries and receiving fewer visits from Google Search.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "19:51",
-     "link": "https://www.seroundtable.com/reddit-continues-to-decline-42637.html"
-    },
-    {
-     "title": "Google AI Mode Questionnaire Style Follow-Up Responses",
-     "summary": "Google has been placing follow-up questions in AI Mode for a long time and has even tested the ability to select responses from predefined answers.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "19:41",
-     "link": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html"
-    },
-    {
-     "title": "Report: Googlebot Can Render Up To 249 Files Per Page",
-     "summary": "A new report says that Google Search and Googlebot can render up to 249 files per page and not go beyond that.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "30/11",
-     "time": "19:21",
-     "link": "https://www.seroundtable.com/googlebot-250-files-per-page-42633.html"
+     "source": "Thanh Niên",
+     "date": "01/12",
+     "time": "18:24",
+     "link": "https://thanhnien.vn/luu-y-thoi-han-dang-ky-nguoi-phu-thuoc-de-giam-tru-gia-canh-185261201094100712.htm"
     }
    ]
   },
@@ -358,84 +211,81 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "5 loại rau củ nên ăn trong bữa tối để ngủ ngon",
-     "summary": "Nếu thường xuyên trằn trọc ban đêm, bạn có thể bổ sung cải bó xôi, khoai lang, đậu nành non và cải xoăn vào thực đơn bữa tối để hỗ trợ giấc ngủ.",
+     "title": "Hà Nội đứng thứ ba thế giới về mức độ ô nhiễm không khí",
+     "summary": "Chỉ số chất lượng không khí ghi nhận vào đầu ngày ở ngưỡng rất xấu ảnh hưởng trực tiếp đến sức khỏe người dân.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "30/11",
-     "time": "16:00",
-     "link": "https://vnexpress.net/5-loai-rau-cu-nen-an-trong-bua-toi-de-ngu-ngon-5150416.html"
+     "date": "01/12",
+     "time": "10:15",
+     "link": "https://vnexpress.net/ha-noi-dung-thu-ba-the-gioi-ve-o-nhiem-khong-khi-5150870.html"
     },
     {
-     "title": "Nhiều trẻ nhỏ sốc tim, suy gan cấp vì sốt xuất huyết",
-     "summary": "Các bệnh viện nhi liên tiếp hồi sức, lọc máu, chạy ECMO cứu trẻ từ 17 ngày đến 3 tuổi nguy kịch khi thành phố vượt 51.000 ca mắc.",
+     "title": "Mùa mưa Nam Bộ kết thúc sớm và diện rộng nắng nóng gia tăng",
+     "summary": "Hiện tượng thời tiết cực đoan đến sớm hơn mọi năm khiến lượng mưa giảm mạnh và nhiệt độ tăng cao trong tháng.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "13:40",
-     "link": "https://vnexpress.net/nhieu-tre-nho-soc-tim-suy-gan-cap-vi-sot-xuat-huyet-5150458.html"
+     "source": "Thanh Niên",
+     "date": "01/12",
+     "time": "18:24",
+     "link": "https://thanhnien.vn/mua-mua-ket-thuc-som-thoi-tiet-nam-bo-thang-12-the-nao-185261201150055905.htm"
     },
     {
-     "title": "7 thói quen 'tự sát' dạ dày vào mùa đông nhiều dân văn phòng mắc",
-     "summary": "Uống ít nước, ăn nhiều đồ chiên rán hay dùng bữa tối muộn vào mùa lạnh dễ gây đầy hơi, táo bón và làm trầm trọng thêm chứng trào ngược dạ dày.",
+     "title": "Bệnh viện phẫu thuật thay khớp háng thành công cho cụ bà 80 tuổi",
+     "summary": "Ca đại phẫu giúp người bệnh nhiều năm chịu đau đớn vì bệnh lý xương khớp nay đã có thể phục hồi khả năng vận động.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "17:00",
-     "link": "https://vnexpress.net/7-thoi-quen-tu-sat-da-day-vao-mua-dong-nhieu-dan-van-phong-mac-5150373.html"
+     "source": "Thanh Niên",
+     "date": "01/12",
+     "time": "16:56",
+     "link": "https://thanhnien.vn/thay-khop-hang-cho-cu-ba-80-tuoi-co-nhieu-benh-nen-185261201170211543.htm"
     },
     {
-     "title": "Người bệnh xin ngừng điều trị, bác sĩ lúng túng",
-     "summary": "Bệnh nhân ngoài 70 tuổi mắc ung thư phổi di căn tiên lượng xấu nên chủ động xin dừng điều trị, song bác sĩ lúng túng không biết dựa vào đâu để thực hiện nguyện vọng này.",
+     "title": "CSGT TP.HCM xử lý gần 2.000 trường hợp dừng đỗ xe trên cầu Ba Son",
+     "summary": "Lực lượng chức năng lập biên bản hàng loạt phương tiện vi phạm lỗi dừng đỗ để hóng mát gây cản trở giao thông.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "06:00",
-     "link": "https://vnexpress.net/nguoi-benh-duoc-tu-choi-dieu-tri-bac-si-lung-tung-vi-thieu-quy-trinh-5149443.html"
+     "source": "Thanh Niên",
+     "date": "01/12",
+     "time": "17:34",
+     "link": "https://thanhnien.vn/csgt-tphcm-xu-phat-gan-2000-truong-hop-dung-do-xe-tren-cau-ba-son-185261201170634488.htm"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "name": "Ý nghĩa",
+   "color": "--c-heart",
+   "items": [
+    {
+     "title": "Đại kiện tướng Lê Quang Liêm trở lại top 15 cờ vua thế giới",
+     "summary": "Kỳ thủ số một Việt Nam tăng một bậc trên bảng xếp hạng tháng của Liên đoàn Cờ vua quốc tế ở nội dung tiêu chuẩn.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/le-quang-liem-tro-lai-top-15-co-vua-the-gioi-100261201140423934.htm"
     },
     {
-     "title": "Quán phở dùng cần cẩu vớt xương hầm nước dùng lúc 4h sáng",
-     "summary": "4h sáng, trong con hẻm thuộc cư xá Hàng không cũ, sọt xương bò được cần cẩu nhấc khỏi nồi nước dùng, trong mẻ khoảng 400 kg xương quán phở Dậu ninh bằng than, củi mỗi ngày.",
+     "title": "Ba giáo viên mầm non được khen thưởng vì đưa đón bé mồ côi",
+     "summary": "Nhóm thầy cô tại địa phương nhận bằng khen vì hành động đẹp tình nguyện thay nhau chăm sóc học sinh có hoàn cảnh khó khăn.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "30/11",
-     "time": "10:58",
-     "link": "https://vnexpress.net/quan-pho-dung-can-cau-vot-xuong-ham-nuoc-dung-luc-4h-sang-5150062.html"
+     "date": "01/12",
+     "time": "10:05",
+     "link": "https://vnexpress.net/ba-co-giao-cho-be-gai-mo-coi-den-truong-duoc-khen-thuong-5150869.html"
     },
     {
-     "title": "8 thói quen tưởng vô hại âm thầm 'bức tử' thận mỗi ngày",
-     "summary": "Ăn mặn, uống ít nước, thức khuya hay ngồi lâu đều có thể âm thầm tạo gánh nặng cho thận, buộc người dân sớm điều chỉnh nếp sống để bảo vệ chức năng cơ quan này.",
+     "title": "Hai nữ hiệu trưởng bạn thân tại TP.HCM có buổi chuyển giao công tác",
+     "summary": "Khoảnh khắc bàn giao nhiệm vụ tại hai trường THPT diễn ra nhiều cảm xúc sau nhiều năm gắn bó trong ngành giáo dục.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "08:06",
-     "link": "https://vnexpress.net/8-thoi-quen-tuong-vo-hai-am-tham-buc-tu-than-moi-ngay-5150320.html"
-    },
-    {
-     "title": "Mẹ ghi lại video 11 ngày cuối đời của con trai 2 tuổi mắc bệnh hiếm",
-     "summary": "Vợ chồng khỏe mạnh nhưng cùng mang gene lặn khiến con trai mắc bệnh rối loạn chuyển hóa hiếm gặp, người mẹ trẻ đưa bé vào chăm sóc giảm nhẹ và ghi lại 11 ngày kiên cường cuối đời của con.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "14:00",
-     "link": "https://vnexpress.net/me-ghi-lai-video-11-ngay-cuoi-doi-cua-con-trai-2-tuoi-mac-benh-hiem-5150322.html"
-    },
-    {
-     "title": "4 bệnh tiêu hóa gây đau bụng dưới sườn trái",
-     "summary": "Khó tiêu, trào ngược dạ dày thực quản hay hội chứng ruột kích thích đều có thể gây đau âm ỉ hoặc dữ dội vùng bụng trên bên trái, kèm buồn nôn.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/11",
-     "time": "17:00",
-     "link": "https://vnexpress.net/4-benh-tieu-hoa-gay-dau-bung-duoi-suon-trai-5150378.html"
+     "source": "Tuổi Trẻ",
+     "date": "01/12",
+     "time": "18:33",
+     "link": "https://tuoitre.vn/cuoc-chuyen-giao-day-cam-xuc-cua-hai-nu-hieu-truong-la-doi-ban-than-o-tphcm-100261201160459338.htm"
     }
    ]
   }
