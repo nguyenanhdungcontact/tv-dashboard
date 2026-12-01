@@ -200,14 +200,15 @@
 
   /* ======================= ĐỒNG HỒ CONCENTRIC ======================= */
   const face = $("face"), fx = face.getContext("2d");
-  let S = 0, DPR = 1;
+  let S = 0, DPR = 1, P = 0;
   function sizeFace() {
     const w = $("faceWrap"), s = Math.floor(Math.min(w.clientWidth, w.clientHeight));
     if (!s) return;
     DPR = Math.min(window.devicePixelRatio || 1, 2);
-    S = s;
-    face.style.width = face.style.height = s + "px";
-    face.width = face.height = Math.round(s * DPR);
+    S = s; P = Math.round(s * 0.09);
+    face.style.width = face.style.height = (s + 2 * P) + "px";
+    face.style.margin = -P + "px";
+    face.width = face.height = Math.round((s + 2 * P) * DPR);
   }
   const t0 = performance.now();
   const easeOut = x => 1 - Math.pow(1 - x, 4);
@@ -235,8 +236,8 @@
   function drawFace(now) {
     if (!S) return;
     const ctx = fx, R = S / 2, c = R, d = new Date();
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-    ctx.clearRect(0, 0, S, S);
+    ctx.setTransform(DPR, 0, 0, DPR, P * DPR, P * DPR);
+    ctx.clearRect(-P, -P, S + 2 * P, S + 2 * P);
     const ms = d.getMilliseconds(), sec = d.getSeconds() + ms / 1000;
     const min = d.getMinutes() + sec / 60, hr = d.getHours() + min / 60;
     const intro = reduce ? 1 : easeOut(Math.min(1, (now - t0) / 2200));
@@ -352,23 +353,70 @@
     // trăng ở giữa theo ngày âm
     moon(ctx, c, c, R * 0.085, ((L.d - 1) + (d.getHours() / 24)) / 29.53, aod);
 
-    // vòng tiến độ phiên tập trung chạy quanh mép mặt đồng hồ
+    // Vòng tập trung kiểu dây cháy chậm: phía trước là dây chưa cháy, phía sau là vệt cháy, đầu dây toé lửa
     const busy = focus.run || focus.left;
     const pr = busy ? Math.min(1, 1 - leftMs() / (focus.min * 60000)) : 0;
     ringP += ((busy ? pr : 0) - ringP) * 0.08;
-    if (ringP > 0.0005) {
-      const rr2 = R - Math.max(2, R * 0.012), a0 = -Math.PI / 2, a1 = a0 + ringP * Math.PI * 2;
-      ctx.save();
-      ctx.lineCap = "round"; ctx.lineWidth = Math.max(2, R * 0.012);
-      ctx.strokeStyle = "rgba(255,107,44,.14)"; ctx.beginPath(); ctx.arc(c, c, rr2, 0, Math.PI * 2); ctx.stroke();
-      ctx.strokeStyle = "#ff6b2c"; ctx.shadowColor = "rgba(255,107,44,.9)"; ctx.shadowBlur = R * 0.06;
-      ctx.beginPath(); ctx.arc(c, c, rr2, a0, a1); ctx.stroke();
+    const dt = Math.min(0.05, (now - (lastNow || now)) / 1000); lastNow = now;
+    if (ringP > 0.0005 || sparks.length) {
+      const rr2 = R - Math.max(2, R * 0.014), lw = Math.max(2, R * 0.011), a0 = -Math.PI / 2, a1 = a0 + ringP * Math.PI * 2;
       const hx = c + Math.cos(a1) * rr2, hy = c + Math.sin(a1) * rr2;
-      ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(hx, hy, Math.max(2.5, R * 0.016), 0, Math.PI * 2); ctx.fill();
+      ctx.save();
+      ctx.lineCap = "butt";
+      if (ringP > 0.0005) {
+        // dây chưa cháy: sợi bện màu ngà, nét đứt
+        ctx.setLineDash([lw * 1.1, lw * 0.7]); ctx.lineWidth = lw;
+        ctx.strokeStyle = "rgba(214,196,168,.38)";
+        ctx.beginPath(); ctx.arc(c, c, rr2, a1 + 0.03, a0 + Math.PI * 2); ctx.stroke();
+        ctx.setLineDash([]);
+        // phần đã cháy: than tối, ánh cam mờ
+        ctx.lineWidth = lw * 0.8; ctx.strokeStyle = "rgba(255,107,44,.22)";
+        ctx.beginPath(); ctx.arc(c, c, rr2, a0, a1); ctx.stroke();
+        // vệt nóng ngay sau đầu lửa, nguội dần
+        const trail = Math.min(a1 - a0, 0.45), N = 18;
+        ctx.globalCompositeOperation = "lighter";
+        for (let i = 0; i < N; i++) {
+          const t = i / N, sa = a1 - trail * (t + 1 / N), ea = a1 - trail * t;
+          ctx.lineWidth = lw * (1.25 - t * 0.5);
+          ctx.strokeStyle = `rgba(255,${Math.round(150 - t * 90)},${Math.round(60 - t * 40)},${(1 - t) * (1 - t) * 0.9})`;
+          ctx.beginPath(); ctx.arc(c, c, rr2, sa, ea); ctx.stroke();
+        }
+      }
+      // tia lửa: bắn ra từ đầu dây khi đang chạy, rơi theo trọng lực
+      if (focus.run && ringP > 0.0005 && !reduce) {
+        sparkAcc += dt * 190;
+        const tx = -Math.sin(a1), ty = Math.cos(a1);              // hướng dây đang cháy tới
+        while (sparkAcc >= 1) {
+          sparkAcc -= 1;
+          const ang = Math.atan2(-ty, -tx) + (Math.random() - 0.5) * 2.6, sp = R * (0.35 + Math.random() * 1.1);
+          sparks.push({ x: hx, y: hy, vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - R * 0.25, life: 0, max: 0.18 + Math.random() * 0.5 });
+        }
+      }
+      ctx.globalCompositeOperation = "lighter";
+      for (let i = sparks.length - 1; i >= 0; i--) {
+        const p = sparks[i];
+        p.life += dt; if (p.life >= p.max) { sparks.splice(i, 1); continue; }
+        p.vy += R * 1.6 * dt; p.vx *= 1 - 1.5 * dt; p.vy *= 1 - 1.5 * dt;
+        p.x += p.vx * dt; p.y += p.vy * dt;
+        const k = 1 - p.life / p.max;
+        ctx.strokeStyle = `rgba(255,${Math.round(140 + 115 * k)},${Math.round(60 + 160 * k * k)},${k})`;
+        ctx.lineWidth = Math.max(0.8, R * 0.006 * (0.4 + k));
+        ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - p.vx * 0.035, p.y - p.vy * 0.035); ctx.stroke();
+      }
+      if (ringP > 0.0005) {
+        // lõi lửa chập chờn
+        const fl = focus.run ? 0.75 + Math.random() * 0.5 : 0.5;
+        const gr = ctx.createRadialGradient(hx, hy, 0, hx, hy, R * 0.09 * fl);
+        gr.addColorStop(0, `rgba(255,250,235,${0.95 * fl})`); gr.addColorStop(0.18, `rgba(255,200,110,${0.7 * fl})`);
+        gr.addColorStop(0.5, `rgba(255,107,44,${0.28 * fl})`); gr.addColorStop(1, "rgba(255,80,20,0)");
+        ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(hx, hy, R * 0.09 * fl, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(hx, hy, Math.max(1.8, R * 0.011), 0, Math.PI * 2); ctx.fill();
+      }
       ctx.restore();
     }
   }
-  let ringP = 0;
+  let ringP = 0, lastNow = 0, sparkAcc = 0;
+  const sparks = [];
 
 
   /* ======================= NGÀY ======================= */
