@@ -2958,5 +2958,135 @@
       "become withdrawn"
     ],
     "added": "2026-12-01"
+  },
+  {
+    "w": "viewability",
+    "ipa": "/ˌvjuːəˈbɪləti/",
+    "pos": "noun",
+    "vi": "khả năng quảng cáo hiển thị thực sự trong màn hình người dùng",
+    "ex": "Our viewability rate’s dropped below 50% on that placement.",
+    "col": [
+      "viewability rate",
+      "improve viewability",
+      "measure viewability"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "wasted spend",
+    "ipa": "/ˈweɪstɪd spend/",
+    "pos": "noun phrase",
+    "vi": "ngân sách chi tiêu lãng phí, không mang lại kết quả",
+    "ex": "We cut wasted spend by pausing keywords with zero conversions.",
+    "col": [
+      "reduce wasted spend",
+      "eliminate wasted spend",
+      "identify wasted spend"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "cross-functional",
+    "ipa": "/ˌkrɒs ˈfʌŋkʃənl/",
+    "pos": "adjective",
+    "vi": "liên phòng ban, có sự phối hợp giữa nhiều bộ phận",
+    "ex": "The launch needs a cross-functional team from product and sales.",
+    "col": [
+      "cross-functional team",
+      "cross-functional collaboration",
+      "cross-functional alignment"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "in-house",
+    "ipa": "/ˌɪn ˈhaʊs/",
+    "pos": "adjective",
+    "vi": "thuộc nội bộ công ty, tự làm thay vì thuê ngoài",
+    "ex": "Should we build the analytics dashboard in-house or outsource it?",
+    "col": [
+      "in-house team",
+      "in-house expertise",
+      "bring in-house"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "ad copy",
+    "ipa": "/æd ˈkɒpi/",
+    "pos": "noun phrase",
+    "vi": "nội dung chữ trong quảng cáo",
+    "ex": "Rewriting the ad copy lifted our click-through rate noticeably.",
+    "col": [
+      "write ad copy",
+      "punchy ad copy",
+      "test ad copy"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "guardrails",
+    "ipa": "/ˈɡɑːdreɪlz/",
+    "pos": "noun",
+    "vi": "rào chắn, quy tắc kiểm soát để tránh rủi ro",
+    "ex": "We set spending guardrails so no campaign exceeds its daily cap.",
+    "col": [
+      "set guardrails",
+      "put guardrails in place",
+      "within guardrails"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "wistful",
+    "ipa": "/ˈwɪstfl/",
+    "pos": "adjective",
+    "vi": "buồn man mác, thoáng tiếc nuối",
+    "ex": "She gave a wistful smile when we talked about our university days.",
+    "col": [
+      "wistful smile",
+      "wistful look",
+      "sound wistful"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "exasperated",
+    "ipa": "/ɪɡˈzæspəreɪtɪd/",
+    "pos": "adjective",
+    "vi": "bực bội, kiệt sức vì phải chịu đựng điều gì đó lặp đi lặp lại",
+    "ex": "I was exasperated after explaining the same fix for the third time.",
+    "col": [
+      "sound exasperated",
+      "exasperated sigh",
+      "increasingly exasperated"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "make peace with",
+    "ipa": "/meɪk piːs wɪð/",
+    "pos": "phrasal verb",
+    "vi": "làm hòa, chấp nhận điều gì để trong lòng thanh thản hơn",
+    "ex": "It took years, but he finally made peace with his father.",
+    "col": [
+      "make peace with the past",
+      "make peace with a decision",
+      "make peace with someone"
+    ],
+    "added": "2026-12-03"
+  },
+  {
+    "w": "cut someone some slack",
+    "ipa": "/kʌt ˈsʌmwʌn sʌm slæk/",
+    "pos": "idiom",
+    "vi": "nương tay, bỏ qua lỗi của ai đó",
+    "ex": "Cut her some slack, she’s covering two roles this month.",
+    "col": [
+      "cut someone some slack",
+      "cut yourself some slack",
+      "give someone some slack"
+    ],
+    "added": "2026-12-03"
   }
 ]
