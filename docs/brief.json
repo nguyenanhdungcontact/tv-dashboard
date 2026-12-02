@@ -1,7 +1,7 @@
 {
- "date": "2026-12-02",
- "updated": "Cập nhật 14:35 thứ Tư, 02/12/2026",
- "generated_at": "2026-12-02T14:35+07:00",
+ "date": "2026-12-03",
+ "updated": "Cập nhật 01:00 thứ Năm, 03/12/2026",
+ "generated_at": "2026-12-03T01:00+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -11,7 +11,7 @@
    "items": [
     {
      "title": "Vietnam Airlines, Vietjet và Vietravel đề xuất lùi khai thác sân bay Long Thành",
-     "summary": "Các hãng hàng không kiến nghị lùi thời điểm khai thác thương mại tại Long Thành để chờ hoàn thiện hạ tầng giao thông và dịch vụ đồng bộ.",
+     "summary": "Các hãng hàng không kiến nghị lùi thời điểm khai thác thương mại tại sân bay Long Thành để chờ hạ tầng và dịch vụ hoàn thiện đồng bộ.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -20,34 +20,24 @@
      "link": "https://vnexpress.net/vietnam-airlines-vietjet-vietravel-de-xuat-lui-khai-thac-thuong-mai-o-long-thanh-5151297.html"
     },
     {
-     "title": "Huyền thoại đầu tư Warren Buffett qua đời ở tuổi 96",
-     "summary": "Tập đoàn Berkshire Hathaway xác nhận tỷ phú Warren Buffett đã qua đời, để lại di sản khổng lồ và triết lý đầu tư kinh điển cho Phố Wall.",
+     "title": "Hà Nội lắp đặt bốn trạm cân điện tử tự động tại các cửa ngõ thành phố",
+     "summary": "Hệ thống trạm cân tích hợp camera AI nhận diện biển số giúp tự động ghi nhận phương tiện quá tải để xử phạt nguội mà không cần dừng xe.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "02/12",
-     "time": "06:30",
-     "link": "https://vnexpress.net/huyen-thoai-dau-tu-warren-buffett-qua-doi-5151220.html"
+     "time": "13:14",
+     "link": "https://vnexpress.net/ha-noi-lap-4-tram-can-dien-tu-tai-cac-cua-ngo-de-xu-ly-xe-qua-tai-5151337.html"
     },
     {
-     "title": "Nhiều trạm khí tượng trên cả nước lập kỷ lục nhiệt độ cao trong tháng 11",
-     "summary": "Nhiệt độ trung bình nhiều nơi đạt mức cao nhất lịch sử, trong khi dự báo tháng 12 tiếp tục duy trì thời tiết nắng nóng trái mùa.",
+     "title": "Đề xuất chuyển đổi một trăm phần trăm xe công nghệ sang xe điện tại chín thành phố",
+     "summary": "Bộ Xây dựng đặt mục tiêu từ nay đến năm 2030, chín đô thị lớn phấn đấu chuyển đổi toàn bộ taxi và xe máy công nghệ sang sử dụng điện.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
+     "source": "Thanh Niên",
      "date": "02/12",
-     "time": "10:34",
-     "link": "https://vnexpress.net/90-tram-khi-tuong-lap-ky-luc-nhiet-do-trong-thang-11-5151311.html"
-    },
-    {
-     "title": "Nga phóng hàng chục tên lửa và UAV tấn công quy mô lớn vào Ukraine",
-     "summary": "Đợt tập kích ban ngày khiến nhiều người thương vong và làm sập một nhịp cầu huyết mạch quan trọng tại quốc gia này.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "01/12",
-     "time": "21:26",
-     "link": "https://vnexpress.net/nga-phong-40-ten-lua-vao-ukraine-danh-sap-cau-huyet-mach-5151165.html"
+     "time": "21:22",
+     "link": "https://thanhnien.vn/de-xuat-chuyen-100-xe-om-cong-nghe-sang-xe-dien-tai-9-thanh-pho-lon-185261202203040814.htm"
     }
    ]
   },
@@ -57,64 +47,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Tập đoàn giáo dục của Shark Thủy ghi nhận hơn 2.300 tỷ đồng doanh thu từ thẻ điện thoại",
-     "summary": "Doanh nghiệp này ký nhiều hợp đồng khống bán thẻ điện thoại dù không có nhu cầu kinh doanh mặt hàng này nhằm ghi nhận doanh thu.",
+     "title": "Ngân hàng Nhà nước bơm gần năm mươi nghìn tỷ đồng hỗ trợ thanh khoản cuối năm",
+     "summary": "Cơ quan quản lý thực hiện hoán đổi hai tỷ USD kỳ hạn sáu tháng nhằm bổ sung nguồn vốn ngắn hạn cho hệ thống ngân hàng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "02/12",
-     "time": "09:00",
-     "link": "https://vnexpress.net/vi-sao-tap-doan-giao-duc-cua-shark-thuy-ghi-nhan-70-doanh-thu-tu-ban-the-dien-thoai-5151198.html"
+     "time": "21:28",
+     "link": "https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html"
     },
     {
-     "title": "Miễn thuế nhập khẩu cho đơn hàng thương mại điện tử dưới một triệu đồng",
-     "summary": "Quy định áp dụng từ tháng 3 năm 2027 với mức trần tổng giá trị miễn thuế hàng năm là 48 triệu đồng cho mỗi tổ chức, cá nhân.",
+     "title": "Tỷ giá trung tâm và giá USD tự do tăng lên mức cao nhất trong ba tháng qua",
+     "summary": "Mỗi đô la Mỹ tại các ngân hàng thương mại đồng loạt tăng mạnh trong hai ngày, đẩy tỷ giá lên mốc cao nhất kể từ cuối tháng tám.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "02/12",
+     "time": "15:34",
+     "link": "https://vnexpress.net/gia-usd-tang-nhanh-len-cao-nhat-3-thang-5151448.html"
+    },
+    {
+     "title": "Thị trường mua bán sáp nhập ghi nhận dòng vốn nội địa vượt trội",
+     "summary": "Dù tổng giá trị giao dịch giảm, dòng vốn M&A tại Việt Nam tập trung vào các thương vụ lớn với sự vươn lên mạnh mẽ của nhà đầu tư trong nước.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "02/12",
-     "time": "14:35",
-     "link": "https://tuoitre.vn/mien-thue-nhap-khau-cho-don-hang-online-tri-gia-khong-qua-1-trieu-dong-100261202123204012.htm"
+     "date": "03/12",
+     "time": "01:00",
+     "link": "https://tuoitre.vn/thi-truong-mua-ban-sap-nhap-von-tap-trung-vao-thuong-vu-lon-nha-dau-tu-noi-lan-at-100261202192302594.htm"
     },
     {
-     "title": "Triệt phá đường dây rửa tiền hơn 67.000 tỷ đồng lập hàng trăm công ty ma",
-     "summary": "Các đối tượng mua bán hàng nghìn tài khoản ngân hàng để giao dịch dòng tiền phi pháp móc nối với tội phạm ở Campuchia.",
+     "title": "Mặt bằng bán lẻ đường Đồng Khởi giữ mức giá cao nhất toàn cầu",
+     "summary": "Giá thuê không gian bán lẻ tại khu vực lõi trung tâm TP.HCM đạt gần bốn nghìn USD mỗi mét vuông một năm nhưng tỷ lệ lấp đầy vẫn rất cao.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "02/12",
-     "time": "14:35",
-     "link": "https://tuoitre.vn/duong-day-rua-tien-hon-67000-ti-moc-noi-toi-pham-campuchia-nhieu-nhan-vien-ngan-hang-tiep-tay-100261202112749194.htm"
-    },
-    {
-     "title": "Nhiều khách hàng sập bẫy thuê căn hộ dài hạn không có thật tại TP.HCM",
-     "summary": "Nhóm lừa đảo chiếm đoạt gần 32 tỷ đồng thông qua thủ đoạn cho thuê trùng một căn hộ hoặc cho thuê dự án sai phép.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "02/12",
-     "time": "13:07",
-     "link": "https://thanhnien.vn/30-nguoi-sap-bay-thue-can-ho-dai-han-50-nam-o-tphcm-185261202113449769.htm"
-    },
-    {
-     "title": "PNJ nới rộng chênh lệch giá mua và bán vàng nhẫn lên mức sáu triệu đồng",
-     "summary": "Doanh nghiệp hạ giá mua vào nhẫn trơn để đẩy biên độ chênh lệch giữa hai chiều lên mức cao kỷ lục trên thị trường.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "11:32",
-     "link": "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html"
-    },
-    {
-     "title": "Sàn giao dịch Binance chuyển toàn bộ Bitcoin khỏi quỹ bảo vệ người dùng",
-     "summary": "Đơn vị này thay thế bằng stablecoin và giảm một nửa quy mô quỹ so với mục tiêu ban đầu được thiết lập trước đó.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "00:30",
-     "link": "https://vnexpress.net/quy-bao-ve-nguoi-dung-cua-binance-can-bitcoin-5151199.html"
+     "date": "03/12",
+     "time": "01:00",
+     "link": "https://tuoitre.vn/mat-bang-duong-dong-khoi-gan-4000-usd-m-nam-van-kin-khach-thue-100261202160646615.htm"
     }
    ]
   },
@@ -124,121 +94,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Hà Nội lắp đặt bốn trạm cân điện tử tích hợp camera AI tại các cửa ngõ",
-     "summary": "Hệ thống tự động ghi nhận biển số và vi phạm mà không cần phương tiện dừng lại, làm cơ sở xử phạt nguội chính xác.",
+     "title": "Hệ sinh thái công nghệ khép kín giữa các doanh nghiệp của tỷ phú Elon Musk",
+     "summary": "Mạng lưới hợp tác chặt chẽ giữa Tesla, SpaceX và các công ty thành viên tạo nên một chuỗi giá trị công nghệ hoàn chỉnh trên toàn cầu.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "03/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/de-che-cong-nghe-cua-elon-musk-5151096.html"
+    },
+    {
+     "title": "Trung Quốc hoàn thành vành đai sinh thái bao quanh sa mạc lớn nhất nước",
+     "summary": "Dự án trồng cây chắn cát dài hơn ba nghìn kilômet đã khép kín toàn bộ vòng quanh sa mạc Taklimakan nhằm ngăn chặn tình trạng sa mạc hóa.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "02/12",
-     "time": "13:14",
-     "link": "https://vnexpress.net/ha-noi-lap-4-tram-can-dien-tu-tai-cac-cua-ngo-5151337.html"
-    },
-    {
-     "title": "Thiết lập nguồn điện trên Windows có thể làm laptop tiếp tục hao pin khi tắt",
-     "summary": "Máy tính xách tay vẫn tiêu thụ điện năng sau khi tắt nguồn do cấu hình cổng USB cấp điện hoặc tính năng khởi động nhanh.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "02/12",
-     "time": "13:46",
-     "link": "https://thanhnien.vn/mot-thiet-lap-windows-co-the-khien-laptop-hao-pin-ngay-ca-khi-tat-185261202112807441.htm"
-    },
-    {
-     "title": "Tập đoàn Điện lực Việt Nam ban hành quy trình nghiệm thu điện mặt trời mái nhà",
-     "summary": "Quy định mới áp dụng cho hệ thống tự sản xuất tự tiêu đấu nối lên lưới với tám bước kỹ thuật và giám sát điều khiển.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "02/12",
-     "time": "14:35",
-     "link": "https://tuoitre.vn/lap-dien-mat-troi-mai-nha-tren-cong-xuong-ban-len-luoi-evn-ra-quy-dinh-moi-yeu-cau-nghiem-thu-8-buoc-100261201114751681.htm"
-    },
-    {
-     "title": "Startup chatbot AI Character.AI rao bán dữ liệu người dùng sau phá sản",
-     "summary": "Công ty từng được định giá tỷ đô này đang nhận các đề nghị mua lại dữ liệu với giá khoảng mười triệu đô la.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "13:00",
-     "link": "https://vnexpress.net/startup-ai-ty-usd-ban-du-lieu-nguoi-dung-sau-pha-san-5151292.html"
-    },
-    {
-     "title": "Apple kiện OpenAI chiếm đoạt hàng trăm bí mật thương mại",
-     "summary": "Hãng công nghệ lớn cáo buộc đối thủ thu thập trái phép tài liệu thông qua một cựu nhân sự cấp cao từng làm việc tại hãng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "11:00",
-     "link": "https://vnexpress.net/apple-cao-buoc-openai-danh-cap-481-bi-mat-thuong-mai-5151193.html"
-    },
-    {
-     "title": "Dòng iPhone giá rẻ thế hệ mới dự kiến loại bỏ hoàn toàn thiết kế tai thỏ",
-     "summary": "Mẫu điện thoại phổ thông sắp tới của Apple sẽ chuyển sang sử dụng công nghệ màn hình đục lỗ Dynamic Island quen thuộc.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "08:51",
-     "link": "https://vnexpress.net/iphone-18e-co-the-bo-tai-tho-5151195.html"
-    }
-   ]
-  },
-  {
-   "id": "work",
-   "name": "Quảng cáo & AI",
-   "color": "--c-work",
-   "items": [
-    {
-     "title": "Nhiều doanh nghiệp lên kế hoạch tăng lương 5-10% trong năm 2027",
-     "summary": "Các công ty chuẩn bị phương án điều chỉnh thu nhập và mở rộng tuyển dụng để bù đắp chi phí sinh hoạt và giữ chân người lao động.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "06:00",
-     "link": "https://vnexpress.net/doanh-nghiep-ruc-rich-tang-luong-nam-2027-5151143.html"
-    },
-    {
-     "title": "Nhiều công ty an ninh mạng quá tải vì làn sóng tấn công bằng trí tuệ nhân tạo",
-     "summary": "Ngành an ninh mạng đối mặt tình trạng kiệt sức, phải từ chối hỗ trợ nạn nhân khi các cuộc tấn công hỗ trợ bởi AI gia tăng mạnh.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "05:00",
-     "link": "https://vnexpress.net/gioi-an-ninh-mang-kiet-suc-vi-ai-5151057.html"
-    },
-    {
-     "title": "Mức thưởng Tết Nguyên đán 2027 cao nhất tại TP.HCM đạt hơn 1,8 tỷ đồng",
-     "summary": "Thưởng Tết bình quân đạt gần 9 triệu đồng mỗi người, tăng 4% so với năm trước và ghi nhận mức cao kỷ lục tại doanh nghiệp FDI.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "02/12",
-     "time": "12:52",
-     "link": "https://vnexpress.net/thuong-tet-nguyen-dan-2027-cao-nhat-hon-1-8-ty-dong-5151407.html"
-    },
-    {
-     "title": "Sở Xây dựng TP.HCM yêu cầu không đặt thêm thủ tục khi miễn giấy phép xây dựng",
-     "summary": "Các địa phương được hướng dẫn thực hiện đúng điều kiện miễn giấy phép, tránh gây phiền hà thêm cho người dân và doanh nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "02/12",
-     "time": "14:35",
-     "link": "https://tuoitre.vn/trien-khai-mien-giay-phep-xay-dung-so-xay-dung-tphcm-de-nghi-xa-phuong-khong-dat-them-thu-tuc-100261130160613028.htm"
-    },
-    {
-     "title": "Cá nhân làm tiếp thị liên kết có doanh thu nhỏ vẫn phải thông báo với cơ quan thuế",
-     "summary": "Dù không phải nộp thuế do doanh thu thấp dưới ngưỡng chịu thuế, người làm affiliate tại Đà Nẵng vẫn bắt buộc phải kê khai.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "02/12",
-     "time": "12:22",
-     "link": "https://thanhnien.vn/lam-tiep-thi-lien-ket-duoc-hon-13-trieu-nam-cung-phai-thong-bao-toi-thue-18526120211411204.htm"
+     "time": "22:35",
+     "link": "https://vnexpress.net/trung-quoc-hoan-thanh-vanh-dai-xanh-quanh-sa-mac-lon-nhat-nuoc-5151578.html"
     }
    ]
   },
@@ -248,34 +121,61 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Tuyến metro Bến Thành - Suối Tiên tăng chuyến và kéo dài thời gian chạy",
-     "summary": "Tàu điện tăng thêm đến 20 chuyến mỗi ngày và kéo dài giờ hoạt động vào cuối tuần để đáp ứng nhu cầu đi lại tăng cao của người dân.",
+     "title": "Thành phố Hồ Chí Minh thông xe tuyến đường trong khu đô thị Thủ Thiêm",
+     "summary": "Đoạn đường Trần Bạch Đằng dài một kilômet chính thức đưa vào sử dụng, giúp giảm tải áp lực giao thông cho đại lộ Mai Chí Thọ.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "02/12",
+     "date": "03/12",
      "time": "00:00",
-     "link": "https://vnexpress.net/metro-ben-thanh-suoi-tien-tang-chuyen-keo-dai-gio-chay-5151207.html"
+     "link": "https://vnexpress.net/tp-hcm-thong-xe-duong-trong-thu-thiem-giam-un-tac-dai-lo-mai-chi-tho-5151642.html"
     },
     {
-     "title": "Bệnh võng mạc đái tháo đường tiến triển âm thầm dù thị lực vẫn bình thường",
-     "summary": "Biến chứng nguy hiểm này có thể gây suy giảm thị lực nặng nếu người bệnh không phát hiện và điều trị kịp thời từ sớm.",
+     "title": "Phố đi bộ Nguyễn Huệ chuẩn bị khai mạc không gian lễ hội đặc sản vùng miền",
+     "summary": "Hàng ngàn sản vật OCOP từ các tỉnh thành quy tụ về trung tâm TP.HCM, thu hút đông đảo người dân và du khách đến tham quan, trải nghiệm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "03/12",
+     "time": "01:00",
+     "link": "https://tuoitre.vn/khong-gian-le-hoi-festival-ocop-thu-hut-dong-dao-nguoi-dan-du-khach-truoc-gio-khai-mac-10026120221182897.htm"
+    },
+    {
+     "title": "Những nguyên nhân bất ngờ khiến chỉ số huyết áp tăng giảm thất thường",
+     "summary": "Việc nắm bắt các yếu tố tác động đến huyết áp giúp mỗi người chủ động hơn trong việc theo dõi và bảo vệ sức khỏe tim mạch.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
-     "date": "02/12",
-     "time": "14:00",
-     "link": "https://thanhnien.vn/vong-mac-dai-thao-duong-ton-thuong-tiem-an-du-mat-van-nhin-ro-185261202092751161.htm"
-    },
+     "date": "03/12",
+     "time": "00:23",
+     "link": "https://thanhnien.vn/huyet-ap-tang-giam-that-thuong-nhung-nguyen-nhan-it-ai-ngo-toi-185261202115755551.htm"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "name": "Ý nghĩa",
+   "color": "--c-heart",
+   "items": [
     {
-     "title": "TP.HCM định hướng quảng bá du lịch thông qua ẩm thực hẻm và hàng rong",
-     "summary": "Thành phố khai thác các video sáng tạo từ cộng đồng để giới thiệu nét văn hóa ẩm thực đặc trưng đến du khách trong và ngoài nước.",
+     "title": "Cô học trò mồ côi cùng cô giáo nhận học bổng tiếp bước đến trường",
+     "summary": "Vượt qua hoàn cảnh éo le khi mất cả cha lẫn mẹ, em học sinh nhận được sự chở che của cô giáo và vinh dự đón nhận học bổng tiếp sức.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
-     "date": "02/12",
-     "time": "12:59",
-     "link": "https://thanhnien.vn/tphcm-quang-ba-du-lich-tu-nhung-ganh-hang-rong-quan-an-trong-hem-185261202105310122.htm"
+     "source": "Tuổi Trẻ",
+     "date": "03/12",
+     "time": "01:00",
+     "link": "https://tuoitre.vn/co-hoc-tro-mo-coi-goi-co-giao-bang-me-nay-2-co-tro-cung-di-nhan-hoc-bong-100261202211910844.htm"
+    },
+    {
+     "title": "Lễ an táng đầy xúc động đưa người lính trở về quê hương sau nhiều thập kỷ",
+     "summary": "Hài cốt liệt sĩ hy sinh trong chiến tranh đã được người thân và người dân địa phương đón về nghĩa trang quê nhà với tất cả lòng biết ơn.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "03/12",
+     "time": "01:00",
+     "link": "https://tuoitre.vn/xuc-dong-ngay-tro-ve-cua-nguoi-linh-sau-47-nam-hy-sinh-100261202201127783.htm"
     }
    ]
   }
