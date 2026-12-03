@@ -3088,5 +3088,135 @@
       "give someone some slack"
     ],
     "added": "2026-12-03"
+  },
+  {
+    "w": "backlog",
+    "ipa": "/ˈbæklɒɡ/",
+    "pos": "noun",
+    "vi": "danh sách công việc tồn đọng, chưa xử lý",
+    "ex": "We need to clear the backlog before starting the new campaign.",
+    "col": [
+      "clear the backlog",
+      "product backlog",
+      "work through the backlog"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "exposure",
+    "ipa": "/ɪkˈspəʊʒə(r)/",
+    "pos": "noun",
+    "vi": "mức độ được nhìn thấy, tiếp cận (của thương hiệu, quảng cáo)",
+    "ex": "The brand gained significant exposure after the video went viral.",
+    "col": [
+      "brand exposure",
+      "limited exposure",
+      "increase exposure"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "dependency",
+    "ipa": "/dɪˈpendənsi/",
+    "pos": "noun",
+    "vi": "sự phụ thuộc, hạng mục phụ thuộc",
+    "ex": "Let’s flag any dependencies before we lock the timeline.",
+    "col": [
+      "external dependency",
+      "technical dependency",
+      "reduce dependency on"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "retrospective",
+    "ipa": "/ˌretrəˈspektɪv/",
+    "pos": "noun",
+    "vi": "buổi rà soát, đánh giá sau một dự án hoặc giai đoạn",
+    "ex": "Let’s schedule a retrospective to review what worked this sprint.",
+    "col": [
+      "sprint retrospective",
+      "hold a retrospective",
+      "project retrospective"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "consensus",
+    "ipa": "/kənˈsensəs/",
+    "pos": "noun",
+    "vi": "sự đồng thuận, nhất trí",
+    "ex": "We reached consensus on the budget after a long discussion.",
+    "col": [
+      "reach consensus",
+      "broad consensus",
+      "build consensus"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "sentiment",
+    "ipa": "/ˈsentɪmənt/",
+    "pos": "noun",
+    "vi": "cảm xúc, thái độ chung của người dùng hoặc công chúng",
+    "ex": "Customer sentiment improved noticeably after we revised the ad copy.",
+    "col": [
+      "public sentiment",
+      "positive sentiment",
+      "sentiment analysis"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "candid",
+    "ipa": "/ˈkændɪd/",
+    "pos": "adjective",
+    "vi": "thẳng thắn, chân thành",
+    "ex": "I appreciated her candid feedback, even though it stung a little.",
+    "col": [
+      "candid opinion",
+      "candid conversation",
+      "be candid with someone"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "tactful",
+    "ipa": "/ˈtæktfl/",
+    "pos": "adjective",
+    "vi": "khéo léo, tế nhị",
+    "ex": "He was tactful enough to raise the issue privately first.",
+    "col": [
+      "tactful approach",
+      "tactful way",
+      "tactful enough to"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "sympathize with",
+    "ipa": "/ˈsɪmpəθaɪz wɪð/",
+    "pos": "phrasal verb",
+    "vi": "thông cảm, đồng cảm với ai đó",
+    "ex": "I sympathize with your frustration, but the deadline hasn’t changed.",
+    "col": [
+      "sympathize with someone",
+      "deeply sympathize with",
+      "hard to sympathize with"
+    ],
+    "added": "2026-12-04"
+  },
+  {
+    "w": "sulk",
+    "ipa": "/sʌlk/",
+    "pos": "verb",
+    "vi": "hờn dỗi, giận dỗi âm thầm",
+    "ex": "He sulked for an hour after his idea was rejected.",
+    "col": [
+      "sulk about something",
+      "sulk in silence",
+      "stop sulking"
+    ],
+    "added": "2026-12-04"
   }
 ]
