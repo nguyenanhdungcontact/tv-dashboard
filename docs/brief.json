@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "updated": "Cập nhật 04:59 thứ Sáu, 04/12/2026",
- "generated_at": "2026-12-04T04:59+07:00",
+ "updated": "Cập nhật 18:27 thứ Sáu, 04/12/2026",
+ "generated_at": "2026-12-04T18:27+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,34 +10,14 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Học sinh lớp 1 và lớp 2 bắt buộc học Tiếng Anh từ năm học tới",
-     "summary": "Tiếng Anh trở thành môn học bắt buộc với 70 tiết mỗi năm thay vì hình thức tự chọn như trước đây, trong khi học sinh lớp 6 được bổ sung thêm ngoại ngữ khác.",
+     "title": "CEO Nvidia Jensen Huang điều trần căng thẳng trước Thượng viện Mỹ",
+     "summary": "Jensen Huang xuất hiện tại Đồi Capitol và đối mặt với hàng loạt câu hỏi gay gắt từ các thượng nghị sĩ về hoạt động kinh doanh của Nvidia.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "03/12",
-     "time": "09:21",
-     "link": "https://vnexpress.net/bat-buoc-hoc-tieng-anh-tu-lop-1-5151716.html"
-    },
-    {
-     "title": "Tổng Bí thư yêu cầu kiểm soát toàn bộ chuỗi cung ứng thực phẩm",
-     "summary": "Thực phẩm an toàn phải trở thành chuẩn chung của thị trường để người dân ở mọi vùng miền và mức thu nhập đều có thể tiếp cận dễ dàng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "19:53",
-     "link": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-soat-toan-bo-chuoi-cung-ung-thuc-pham-5152081.html"
-    },
-    {
-     "title": "Hà Nội tặng 500.000 đồng cho mỗi người hưởng lương hưu dịp Tết",
-     "summary": "Hơn 608.600 người đang hưởng lương hưu và trợ cấp bảo hiểm xã hội hàng tháng tại Hà Nội sẽ nhận khoản hỗ trợ này trong dịp Tết Nguyên đán 2027.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "13:31",
-     "link": "https://vnexpress.net/ha-noi-tang-nguoi-huong-luong-huu-nua-trieu-dong-dip-tet-5151323.html"
+     "date": "04/12",
+     "time": "11:41",
+     "link": "https://vnexpress.net/3-tieng-jensen-huang-bi-xa-luan-chien-tai-thuong-vien-my-5152152.html"
     }
    ]
   },
@@ -47,114 +27,74 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Sản xuất công nghiệp 11 tháng đạt mức cao nhất trong 8 năm",
-     "summary": "Các nhà máy hoạt động tất bật nhờ đơn hàng tăng mạnh vào cuối năm, tạo triển vọng khởi sắc kéo dài đến dịp Tết Nguyên đán.",
+     "title": "Giá vàng miếng tăng lên 137,5 triệu đồng theo đà đi lên của thế giới",
+     "summary": "Giá bán vàng miếng vượt mốc cao mới trong nước, trong khi nhẫn trơn ghi nhận mức chênh lệch khác nhau giữa các thương hiệu.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "04/12",
-     "time": "04:00",
-     "link": "https://vnexpress.net/san-xuat-soi-dong-cuoi-nam-5152066.html"
+     "time": "12:15",
+     "link": "https://vnexpress.net/moi-luong-vang-tang-1-5-trieu-dong-5152256.html"
     },
     {
-     "title": "Các nền tảng số phải cho phép người dùng chọn đơn vị giao hàng",
-     "summary": "Cục Thương mại điện tử yêu cầu các nền tảng trực tuyến thực hiện nghiêm quy định này bắt đầu từ ngày 1/1/2027.",
+     "title": "Tỷ giá USD tại các ngân hàng thương mại đồng loạt đảo chiều giảm mạnh",
+     "summary": "Mỗi đô la Mỹ giao dịch trên kênh ngân hàng hạ khoảng 200 đồng sau chuỗi ngày tăng vọt và lập đỉnh trước đó.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "04/12",
-     "time": "01:55",
-     "link": "https://vnexpress.net/cac-nen-tang-so-bi-giuc-mo-quyen-chon-don-vi-giao-hang-cho-nguoi-dung-5152112.html"
+     "time": "14:41",
+     "link": "https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html"
     },
     {
-     "title": "Đề xuất áp dụng tiêu chuẩn xanh cho bao bì thương mại điện tử",
-     "summary": "Bộ Công Thương đề xuất thí điểm tiêu chí xanh trong đóng gói và giao vận từ năm sau để giảm thiểu lượng rác thải nhựa khổng lồ.",
+     "title": "Ông Phạm Nhật Vượng đầu tư 259 triệu USD mua cổ phần LPBank",
+     "summary": "Thương vụ dùng vốn cá nhân mua gần 5% cổ phần ngân hàng này lọt top những giao dịch mua bán sáp nhập lớn nhất năm.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "03/12",
-     "time": "22:53",
-     "link": "https://vnexpress.net/de-xuat-thi-diem-giam-bao-bi-goi-hang-online-tu-nam-toi-5152051.html"
+     "date": "04/12",
+     "time": "03:00",
+     "link": "https://vnexpress.net/khoan-dau-tu-cua-ong-pham-nhat-vuong-lot-nhom-nhung-thuong-vu-lon-nhat-nam-5152019.html"
     },
     {
-     "title": "Việt Nam nhận khoản vay 500 triệu USD từ ADB để phát triển kinh tế tư nhân",
-     "summary": "Nguồn vốn này nhằm thúc đẩy khu vực kinh tế tư nhân vươn lên trở thành động lực tăng trưởng chính trong dài hạn.",
+     "title": "Doanh nghiệp Việt hưởng lợi lớn khi quốc gia được nâng hạng tín nhiệm",
+     "summary": "Các công ty có thể tiếp cận nguồn vốn ngoại với lãi suất thấp hơn và dễ dàng thu hút dòng tiền từ các quỹ đầu tư toàn cầu.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "03/12",
-     "time": "19:23",
-     "link": "https://vnexpress.net/viet-nam-vay-adb-500-trieu-usd-de-phat-trien-kinh-te-tu-nhan-5152084.html"
+     "date": "04/12",
+     "time": "07:00",
+     "link": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html"
     },
     {
-     "title": "Giá xăng dầu đồng loạt giảm từ chiều nay",
-     "summary": "Các mặt hàng xăng dầu trong nước đồng loạt giảm giá từ 180 đến 540 đồng một lít theo diễn biến của thị trường năng lượng thế giới.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "14:44",
-     "link": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-3-12-5151895.html"
-    },
-    {
-     "title": "Giá bán USD tại các ngân hàng thương mại tăng lên mức kỷ lục",
-     "summary": "Nhiều ngân hàng đồng loạt điều chỉnh tăng mạnh giá bán USD, có nơi chạm mốc 26.555 đồng, cao nhất từ trước đến nay.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "11:06",
-     "link": "https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html"
-    },
-    {
-     "title": "Techcombank huy động thành công khoản vay quốc tế 1,45 tỷ USD",
-     "summary": "Đây là khoản vay hợp vốn lớn nhất thị trường tài chính Việt Nam trong năm 2026 với sự tham gia của 28 định chế tài chính.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "16:15",
-     "link": "https://vnexpress.net/techcombank-huy-dong-thanh-cong-khoan-vay-hop-von-1-45-ty-usd-5152011.html"
-    },
-    {
-     "title": "Hơn 50 doanh nghiệp công nghệ lớn thảo luận luồng xanh cho bán dẫn",
-     "summary": "Ngành bán dẫn Việt Nam đứng trước cơ hội lớn đón làn sóng dịch chuyển chuỗi cung ứng toàn cầu với doanh thu dự kiến vượt 23 tỷ USD.",
+     "title": "Doanh thu kinh doanh bất động sản tại TP HCM tăng trưởng mạnh trong 11 tháng",
+     "summary": "Thống kê của thành phố ghi nhận lĩnh vực bất động sản đạt hơn 420.900 tỷ đồng, tăng hơn 11% so với cùng kỳ năm trước.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "04:59",
-     "link": "https://tuoitre.vn/hon-50-ong-lon-cong-nghe-den-tphcm-ban-luong-xanh-cho-ban-dan-100261203185237964.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/doanh-thu-kinh-doanh-bat-dong-san-tphcm-tang-115-trien-vong-2027-ra-sao-100261204133818357.htm"
     },
     {
-     "title": "TP.HCM thành lập tổ công tác thúc đẩy logistics và kích cầu tiêu dùng",
-     "summary": "Thành phố lập hai tổ công tác riêng biệt nhằm đẩy mạnh dịch vụ logistics cảng biển và triển khai chương trình kích cầu dịp Tết 2027.",
+     "title": "Tổng giám đốc PNJ thừa nhận sai sót trong chính sách thu đổi sản phẩm",
+     "summary": "Lãnh đạo doanh nghiệp cho biết đã thiếu sót khi chưa tính toán đầy đủ nguồn lực và đang xây dựng phương án xử lý quyền lợi khách hàng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "04:59",
-     "link": "https://tuoitre.vn/tphcm-lap-to-cong-tac-thuc-day-logistics-cang-bien-va-kich-cau-cuoi-nam-100261203161721003.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/tong-giam-doc-pnj-phan-quoc-cong-chung-toi-da-sai-trong-cach-xu-ly-thu-doi-sau-khung-hoang-100261204120057822.htm"
     },
     {
-     "title": "Du lịch Việt Nam đón kỷ lục 21,6 triệu lượt khách quốc tế trong 11 tháng",
-     "summary": "Lượng khách quốc tế tăng 12,6% so với cùng kỳ năm trước, trong đó lượng khách từ Nga ghi nhận mức tăng gấp đôi.",
+     "title": "Kim ngạch xuất khẩu cà phê Robusta của Việt Nam tăng trưởng ấn tượng",
+     "summary": "Niên vụ vừa qua ghi nhận sản lượng xuất khẩu đạt khoảng 1,8 triệu tấn với giá trị thu về khoảng 8,5 tỷ USD.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "04:59",
-     "link": "https://tuoitre.vn/don-216-trieu-khach-quoc-te-trong-11-thang-du-lich-viet-lap-ky-luc-khach-nga-tang-gap-doi-100261203151059874.htm"
-    },
-    {
-     "title": "Khởi công dự án cửa khẩu thông minh tại Lào Cai",
-     "summary": "Viettel Post triển khai dự án cửa khẩu thông minh nhằm cắt giảm thời gian thông quan hàng hóa từ vài ngày xuống dưới 24 giờ.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "04:59",
-     "link": "https://tuoitre.vn/cua-khau-thong-minh-rut-thoi-gian-thong-quan-tu-2-3-ngay-con-duoi-24-gio-100261203143728981.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/nang-gia-tri-robusta-viet-nam-tu-suc-bat-noi-luc-100261203120915829.htm"
     }
    ]
   },
@@ -164,64 +104,81 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Việt Nam đặt mục tiêu trở thành mắt xích quan trọng trong chuỗi bán dẫn",
-     "summary": "Phó thủ tướng yêu cầu các doanh nghiệp trong nước tham gia sâu hơn và giữ vai trò cốt lõi trong chuỗi giá trị bán dẫn toàn cầu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "17:32",
-     "link": "https://vnexpress.net/viet-nam-can-tro-thanh-mat-xich-quan-trong-trong-chuoi-ban-dan-toan-cau-5151939.html"
-    },
-    {
-     "title": "TP.HCM khởi công trung tâm dữ liệu siêu lớn với vốn đầu tư 480 triệu USD",
-     "summary": "Tổ hợp trung tâm dữ liệu Starmason quy mô 90 MW IT Load được xây dựng tại Khu Công nghệ cao và dự kiến vận hành giai đoạn đầu vào năm 2029.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "18:14",
-     "link": "https://vnexpress.net/tp-hcm-sap-co-trung-tam-du-lieu-sieu-lon-5151864.html"
-    },
-    {
-     "title": "Phát triển mô hình AI hỗ trợ theo dõi camera tự động cho doanh nghiệp",
-     "summary": "Giải pháp thị giác máy tính do nhóm nghiên cứu trong nước phát triển có khả năng phân tích hình ảnh phục vụ công nghiệp, giao thông và y tế.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "16:59",
-     "link": "https://vnexpress.net/giai-phap-ai-thay-con-nguoi-theo-doi-camera-5151981.html"
-    },
-    {
-     "title": "Phần lớn doanh nghiệp Việt Nam vẫn đang thận trọng khi ứng dụng AI",
-     "summary": "Khảo sát mới đây cho thấy đa số doanh nghiệp trong nước vẫn đang cân nhắc hoặc chưa có kế hoạch đưa trí tuệ nhân tạo vào vận hành.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "12:20",
-     "link": "https://vnexpress.net/nhieu-doanh-nghiep-viet-than-trong-voi-ai-5151873.html"
-    },
-    {
-     "title": "Google phát triển tính năng hoạt động ngoại tuyến cho trợ lý Gemini",
-     "summary": "Người dùng sắp có thể xem lại lịch sử trò chuyện, hình ảnh hoặc tệp ghi âm trên ứng dụng Gemini ngay cả khi thiết bị mất kết nối internet.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "11:00",
-     "link": "https://vnexpress.net/google-phat-trien-tinh-nang-ngoai-tuyen-cho-gemini-5151638.html"
-    },
-    {
-     "title": "Nghị viện Anh cấm sử dụng kính thông minh trong khuôn viên",
-     "summary": "Lệnh cấm áp dụng đối với kính thông minh và các thiết bị đeo có gắn camera để phòng ngừa rủi ro ghi hình trái phép và bảo vệ sự riêng tư.",
+     "title": "Meta giảm hiển thị nội dung AI không gắn nhãn trên Facebook và Instagram",
+     "summary": "Các hình ảnh, video và âm thanh chân thực tạo bởi trí tuệ nhân tạo nhưng thiếu thông tin khai báo sẽ bị nền tảng hạn chế phân phối tự nhiên.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "04:59",
-     "link": "https://tuoitre.vn/kinh-thong-minh-bi-cam-cua-tai-khuon-vien-quoc-hoi-anh-100261203114444035.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/facebook-instagram-se-bop-de-xuat-noi-dung-ai-neu-khong-gan-nhan-100261204161926321.htm"
+    },
+    {
+     "title": "Chính phủ yêu cầu xây dựng hệ thống AI phát hiện hàng giả trên không gian mạng",
+     "summary": "Công nghệ trí tuệ nhân tạo sẽ được ứng dụng để tự động nhận diện các dấu hiệu bán hàng giả và các tài khoản có hành vi vi phạm.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "14:11",
+     "link": "https://vnexpress.net/se-dung-ai-canh-bao-hang-gia-tren-nen-tang-so-5152347.html"
+    },
+    {
+     "title": "Chuyên gia hội tụ tại TP HCM thảo luận giải pháp dùng AI tăng lợi nhuận bán lẻ",
+     "summary": "Sự kiện Retail AI Day 2026 quy tụ hàng trăm chuyên gia công nghệ để chia sẻ cách ứng dụng AI tối ưu chi phí và giữ chân khách hàng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "16:00",
+     "link": "https://vnexpress.net/chuyen-gia-ban-cach-ung-dung-ai-tang-loi-nhuan-ban-le-5152354.html"
+    },
+    {
+     "title": "Việt Nam cần thêm nữ kỹ sư để đón đầu cơ hội ngành bán dẫn tỷ USD",
+     "summary": "Năng lực chuyên môn của đội ngũ kỹ sư là lợi thế cạnh tranh cốt lõi, trong đó nguồn nhân lực nữ cần được khuyến khích tham gia nhiều hơn.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "04/12",
+     "time": "18:27",
+     "link": "https://tuoitre.vn/don-co-hoi-ban-dan-ti-usd-viet-nam-can-them-nhieu-nu-ky-su-100261204110456805.htm"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "name": "Quảng cáo & AI",
+   "color": "--c-work",
+   "items": [
+    {
+     "title": "Nhiều chủ doanh nghiệp Việt vận hành công ty bằng hệ thống trợ lý AI",
+     "summary": "Nhiều đơn vị lựa chọn tinh giản nhân sự, giao phó các khâu vận hành tự động cho các công cụ AI hoạt động liên tục.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "06:29",
+     "link": "https://vnexpress.net/nhung-ong-chu-van-hanh-cong-ty-bang-dan-tro-ly-ai-5151992.html"
+    },
+    {
+     "title": "Các nền tảng thương mại điện tử phải cho phép người dùng chọn đơn vị vận chuyển",
+     "summary": "Cục Thương mại điện tử yêu cầu các sàn trực tuyến thực hiện nghiêm quy định mở quyền chọn bên giao hàng từ đầu năm 2027.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "01:55",
+     "link": "https://vnexpress.net/cac-nen-tang-so-bi-giuc-mo-quyen-chon-don-vi-giao-hang-cho-nguoi-dung-5152112.html"
+    },
+    {
+     "title": "Bộ Công Thương đề xuất thí điểm tiêu chí đóng gói xanh cho thương mại điện tử",
+     "summary": "Chính sách mới nhằm giảm thiểu lượng lớn rác thải bao bì phát sinh từ hoạt động mua sắm trực tuyến mỗi năm.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "03/12",
+     "time": "22:53",
+     "link": "https://vnexpress.net/de-xuat-thi-diem-giam-bao-bi-goi-hang-online-tu-nam-toi-5152051.html"
     }
    ]
   },
@@ -231,44 +188,64 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "TP.HCM triển khai mô hình 5 tầng chăm sóc sức khỏe người cao tuổi",
-     "summary": "Thành phố đẩy mạnh các đề án và điểm chăm sóc ban ngày nhằm nâng cao chất lượng đời sống cho người cao tuổi trên địa bàn.",
+     "title": "Chủ nhà tại TP HCM cần lưu ý các bước chuẩn bị khi xây dựng nhà miễn giấy phép",
+     "summary": "Người dân cần kiểm tra kỹ quy hoạch, chuẩn bị bản vẽ chi tiết và thông báo khởi công dù được miễn giấy phép xây dựng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "06:12",
+     "link": "https://vnexpress.net/5-buoc-can-lam-truoc-khi-xay-nha-dien-mien-giay-phep-o-tp-hcm-5150556.html"
+    },
+    {
+     "title": "Đề xuất chừa dải đất giữa quốc lộ 22 để kéo dài tuyến metro tới Tây Ninh",
+     "summary": "Phương án mở rộng tuyến đường lên 60 mét dự kiến bố trí không gian ở giữa để phát triển tuyến metro kết nối cửa ngõ Tây Bắc.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "11:11",
+     "link": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-noi-dai-metro-toi-tay-ninh-5152293.html"
+    },
+    {
+     "title": "Người dân khu vực Mả Lạng bắt đầu tháo dỡ nhà bàn giao mặt bằng",
+     "summary": "Nhiều hộ dân trong các con hẻm trung tâm thành phố tiến hành chuyển đồ đạc để phục vụ dự án chỉnh trang đô thị lâu năm.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "05:00",
+     "link": "https://vnexpress.net/nguoi-dan-ma-lang-do-nha-ban-giao-mat-bang-5151821.html"
+    },
+    {
+     "title": "Đà Lạt chuẩn bị bắn pháo hoa tầm thấp trong đêm khai mạc Festival hoa",
+     "summary": "Chương trình nghệ thuật và màn trình diễn pháo hoa sẽ diễn ra tại quảng trường trung tâm thành phố vào giữa tháng 12.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "04:59",
-     "link": "https://tuoitre.vn/pho-bi-thu-thanh-uy-nguyen-phuoc-loc-trien-khai-hieu-qua-mo-hinh-5-tang-cham-soc-nguoi-cao-tuoi-100261203195108887.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/da-lat-ban-phao-hoa-tam-thap-15-phut-trong-dem-khai-mac-festival-hoa-100261204163436841.htm"
     },
     {
-     "title": "Năm thực phẩm giúp kiểm soát cân nặng hiệu quả sau tuổi 50",
-     "summary": "Việc bổ sung các nhóm thực phẩm giàu protein, chất xơ và chất béo lành mạnh giúp duy trì khối cơ và tạo cảm giác no lâu.",
+     "title": "Festival OCOP Việt Nam kéo dài thời gian phục vụ khách tham quan tại TP HCM",
+     "summary": "Ban tổ chức quyết định tăng thời gian hoạt động của các gian hàng đặc sản vùng miền tại phố đi bộ Nguyễn Huệ trong ngày cuối tuần.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "00:12",
-     "link": "https://thanhnien.vn/sau-tuoi-50-muon-giam-can-dung-bo-qua-5-thuc-pham-nay-185261203222935326.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/festival-ocop-viet-nam-2026-keo-dai-gio-mua-sam-den-23h30-ngay-6-12-10026120416071855.htm"
     },
     {
-     "title": "Những nguyên nhân khiến nhiều người uống đủ nước vẫn mắc sỏi thận",
-     "summary": "Bên cạnh lượng nước nạp vào cơ thể mỗi ngày, chế độ dinh dưỡng và tình trạng sức khỏe tổng thể cũng tác động lớn đến nguy cơ hình thành sỏi.",
+     "title": "TP HCM yêu cầu đẩy nhanh tiến độ để hoàn thiện cụm y tế Tân Kiên",
+     "summary": "Lãnh đạo thành phố nhấn mạnh việc kết nối đồng bộ hạ tầng để đưa các dự án y tế tại đây thành một thể thống nhất.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "00:10",
-     "link": "https://thanhnien.vn/vi-sao-uong-2-3-lit-nuoc-moi-ngay-van-co-the-bi-soi-than-185261203165404799.htm"
-    },
-    {
-     "title": "Đề xuất chuyển đổi khu đất nghệ sĩ thành điểm chăm sóc người cao tuổi",
-     "summary": "Lãnh đạo TP.HCM định hướng quy hoạch khu đất rộng gần 5.700 m² để làm trung tâm chăm sóc sức khỏe ban ngày cho người lớn tuổi.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "03/12",
-     "time": "20:43",
-     "link": "https://thanhnien.vn/tphcm-de-xuat-dung-khu-dat-5700-m-lam-diem-cham-soc-nguoi-cao-tuoi-ban-ngay-185261203200315213.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/pho-bi-thu-thanh-uy-tphcm-nguyen-phuoc-loc-som-dua-cum-y-te-tan-kien-thanh-mot-chinh-the-thong-nhat-100261204151413315.htm"
     }
    ]
   },
@@ -278,34 +255,44 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Người đàn ông dũng cảm lao vào đường ray cứu người trước mũi tàu hỏa",
-     "summary": "Hành động nhanh trí kéo nạn nhân thoát khỏi đường ray chỉ tích tắc trước khi đoàn tàu lao tới đã cứu sống một mạng người trong gang tấc.",
+     "title": "Tân thủ khoa ngành Y xúc động gửi lời tri ân đấng sinh thành trong lễ tốt nghiệp",
+     "summary": "Khoảnh khắc nhắc lại những đêm dài chờ cửa của cha mẹ khiến toàn bộ hội trường đại học rơi nước mắt.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "03/12",
-     "time": "18:35",
-     "link": "https://vnexpress.net/nguoi-lao-vao-duong-ray-cuu-nan-neu-dung-nhin-se-an-han-ca-doi-5152068.html"
+     "date": "04/12",
+     "time": "14:28",
+     "link": "https://vnexpress.net/thu-khoa-nganh-y-bat-khoc-trong-le-tot-nghiep-5152299.html"
     },
     {
-     "title": "Hai shipper cưu mang người phụ nữ liệt giường từ một lời nhắn",
-     "summary": "Cặp đôi giao hàng quyết định thay phiên nhau chăm sóc, mua xe lăn và hỗ trợ việc nhà cho người phụ nữ kém may mắn sau khi đọc được lời nhờ cậy.",
+     "title": "Nghệ nhân Hội An chế tác đèn lồng khổng lồ khắc họa hàng trăm gương mặt người dân",
+     "summary": "Công trình thủ công nặng hàng trăm kg được hoàn thiện từ những gốc tre già qua nhiều tuần chạm khắc tỉ mỉ.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "03/12",
-     "time": "10:21",
-     "link": "https://vnexpress.net/hai-shipper-cuu-mang-nguoi-phu-nu-liet-giuong-tu-loi-nhan-trong-don-hang-5151708.html"
+     "date": "04/12",
+     "time": "11:00",
+     "link": "https://vnexpress.net/chiec-den-long-mang-500-nu-cuoi-cua-nguoi-hoi-an-5152085.html"
     },
     {
-     "title": "Tổ chức ngày hội thể thao hòa nhập cho hàng trăm vận động viên nhí",
-     "summary": "Sự kiện mang đến sân chơi thể thao bình đẳng, tạo cơ hội gắn kết cho tất cả trẻ em có và không có khiếm khuyết trí tuệ tại TP.HCM.",
+     "title": "Nam sinh vừa học vừa làm bốc vác nhận học bổng hỗ trợ trang trải học phí",
+     "summary": "Sự nỗ lực vượt khó vươn lên trong học tập của sinh viên trường nghề đã được ghi nhận bằng những phần quà thiết thực.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "04/12",
-     "time": "04:59",
-     "link": "https://tuoitre.vn/gan-150-van-dong-vien-nhi-toa-sang-tai-ngay-hoi-the-thao-hoa-nhap-young-athletes-2026-100261203221344599.htm"
+     "time": "18:27",
+     "link": "https://tuoitre.vn/nam-sinh-vien-ky-thuat-cao-thang-vua-hoc-vua-lam-boc-vac-vui-vi-co-tien-cho-hoc-phi-ky-toi-roi-100261204162519977.htm"
+    },
+    {
+     "title": "Người dân nông thôn cùng ra đồng hỗ trợ gia đình hội viên bị bệnh nặng",
+     "summary": "Cộng đồng địa phương đã chung tay giúp đỡ hoàn thành công việc đồng áng khi chủ nhà gặp sự cố sức khỏe bất ngờ.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "04/12",
+     "time": "17:51",
+     "link": "https://thanhnien.vn/ca-thon-ra-dong-giup-nguoi-phu-nu-benh-nang-gieo-tria-11-sao-ngo-185261204160412214.htm"
     }
    ]
   }
