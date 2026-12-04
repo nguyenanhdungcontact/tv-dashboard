@@ -1,7 +1,7 @@
 {
- "date": "2026-12-04",
- "updated": "Cập nhật 18:27 thứ Sáu, 04/12/2026",
- "generated_at": "2026-12-04T18:27+07:00",
+ "date": "2026-12-05",
+ "updated": "Cập nhật 01:45 thứ Bảy, 05/12/2026",
+ "generated_at": "2026-12-05T01:45+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,14 +10,84 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "CEO Nvidia Jensen Huang điều trần căng thẳng trước Thượng viện Mỹ",
-     "summary": "Jensen Huang xuất hiện tại Đồi Capitol và đối mặt với hàng loạt câu hỏi gay gắt từ các thượng nghị sĩ về hoạt động kinh doanh của Nvidia.",
+     "title": "Hà Nội thí điểm dùng AI phòng cháy và UAV giám sát an ninh trật tự",
+     "summary": "Thủ đô bắt đầu ứng dụng trí tuệ nhân tạo cảnh báo sớm sự cố điện và sử dụng thiết bị bay không người lái để quản lý đô thị.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/ha-noi-dua-ai-vao-phong-chay-dung-uav-giam-sat-an-ninh-trat-tu-100261204222157737.htm"
+    },
+    {
+     "title": "SpaceX muốn biến Việt Nam thành trung tâm sản xuất thiết bị Starlink",
+     "summary": "Chính phủ đang xem xét chủ trương cho phép doanh nghiệp Mỹ thí điểm dịch vụ Internet vệ tinh có kiểm soát tại thị trường trong nước.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-toan-cau-100261204230859635.htm"
+    },
+    {
+     "title": "TP.HCM đề xuất chừa khoảng trống trên quốc lộ 22 để kéo dài tuyến metro",
+     "summary": "Dự án mở rộng quốc lộ lên 60 mét sẽ dành dải đất giữa rộng 6 mét để làm tuyến metro nối dài từ Tham Lương đến cửa ngõ Tây Bắc.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "04/12",
-     "time": "11:41",
-     "link": "https://vnexpress.net/3-tieng-jensen-huang-bi-xa-luan-chien-tai-thuong-vien-my-5152152.html"
+     "time": "11:11",
+     "link": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-noi-dai-metro-toi-tay-ninh-5152293.html"
+    },
+    {
+     "title": "TP.HCM khai mạc Tuần lễ Du lịch 2026 với chuỗi hoạt động đa trải nghiệm",
+     "summary": "Sự kiện kéo dài đến giữa tháng 12 kết hợp giữa văn hóa, thể thao và thương mại nhằm kích cầu chi tiêu du lịch dịp cuối năm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/tphcm-phat-dong-tuan-le-du-lich-2026-ky-vong-tang-chi-tieu-du-khach-dip-cao-diem-cuoi-nam-10026120420255389.htm"
+    },
+    {
+     "title": "Lễ hội ẩm thực Chợ Lớn Food Story thu hút hàng ngàn người dân TP.HCM",
+     "summary": "Sự kiện quy tụ hơn 60 gian hàng giới thiệu các món ăn đặc trưng phong cách Việt - Hoa phục vụ thực khách trong vài ngày tới.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/di-cho-lon-food-story-2026-hieu-hon-cau-truyen-mieng-an-quan-5-100261204160730208.htm"
+    },
+    {
+     "title": "Đà Nẵng ghi nhận mức thưởng Tết đạt gần 1,6 tỷ đồng cho nhân sự cấp cao",
+     "summary": "Khoản tiền thưởng cao nhất thành phố thuộc về vị trí tổng giám đốc điều hành một khu nghỉ dưỡng quốc tế lớn.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "16:19",
+     "link": "https://vnexpress.net/da-nang-thuong-tet-dinh-mui-2027-cao-nhat-gan-1-6-ty-dong-5152439.html"
+    },
+    {
+     "title": "Giải thưởng VinFuture 2026 vinh danh các nhà khoa học nghiên cứu đại dương",
+     "summary": "Đêm trao giải tại Hà Nội đã công bố những chủ nhân mới nhận giải thưởng khoa học công nghệ quốc tế trị giá hàng triệu USD.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/vinfuture-2026-trao-giai-3-trieu-usd-cho-6-nha-khoa-hoc-nghien-cuu-ve-dai-duong-100261204211527484.htm"
+    },
+    {
+     "title": "Giải thưởng Làn Sóng Xanh 2026 vinh danh các nghệ sĩ thuộc thế hệ độc bản",
+     "summary": "Ban tổ chức âm nhạc công bố chủ đề mới nhằm tôn vinh dấu ấn cá nhân và bản sắc riêng biệt của từng nghệ sĩ Việt trong năm qua.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/nhung-nghe-si-nao-lam-nen-the-he-doc-ban-cua-nhac-viet-nam-2026-100261204205438503.htm"
     }
    ]
   },
@@ -27,95 +97,18 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Giá vàng miếng tăng lên 137,5 triệu đồng theo đà đi lên của thế giới",
-     "summary": "Giá bán vàng miếng vượt mốc cao mới trong nước, trong khi nhẫn trơn ghi nhận mức chênh lệch khác nhau giữa các thương hiệu.",
+     "title": "Google, Facebook và TikTok áp đảo thị trường quảng cáo số Việt Nam",
+     "summary": "Thị trường quảng cáo số Việt Nam ước đạt 1,7 tỷ USD nhưng phần lớn doanh thu và công nghệ phân phối tập trung vào ba nền tảng xuyên biên giới.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "04/12",
-     "time": "12:15",
-     "link": "https://vnexpress.net/moi-luong-vang-tang-1-5-trieu-dong-5152256.html"
+     "time": "19:20",
+     "link": "https://vnexpress.net/google-facebook-tiktok-ap-dao-thi-truong-quang-cao-so-viet-nam-5152466.html"
     },
     {
-     "title": "Tỷ giá USD tại các ngân hàng thương mại đồng loạt đảo chiều giảm mạnh",
-     "summary": "Mỗi đô la Mỹ giao dịch trên kênh ngân hàng hạ khoảng 200 đồng sau chuỗi ngày tăng vọt và lập đỉnh trước đó.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "14:41",
-     "link": "https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html"
-    },
-    {
-     "title": "Ông Phạm Nhật Vượng đầu tư 259 triệu USD mua cổ phần LPBank",
-     "summary": "Thương vụ dùng vốn cá nhân mua gần 5% cổ phần ngân hàng này lọt top những giao dịch mua bán sáp nhập lớn nhất năm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "03:00",
-     "link": "https://vnexpress.net/khoan-dau-tu-cua-ong-pham-nhat-vuong-lot-nhom-nhung-thuong-vu-lon-nhat-nam-5152019.html"
-    },
-    {
-     "title": "Doanh nghiệp Việt hưởng lợi lớn khi quốc gia được nâng hạng tín nhiệm",
-     "summary": "Các công ty có thể tiếp cận nguồn vốn ngoại với lãi suất thấp hơn và dễ dàng thu hút dòng tiền từ các quỹ đầu tư toàn cầu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "07:00",
-     "link": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html"
-    },
-    {
-     "title": "Doanh thu kinh doanh bất động sản tại TP HCM tăng trưởng mạnh trong 11 tháng",
-     "summary": "Thống kê của thành phố ghi nhận lĩnh vực bất động sản đạt hơn 420.900 tỷ đồng, tăng hơn 11% so với cùng kỳ năm trước.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/doanh-thu-kinh-doanh-bat-dong-san-tphcm-tang-115-trien-vong-2027-ra-sao-100261204133818357.htm"
-    },
-    {
-     "title": "Tổng giám đốc PNJ thừa nhận sai sót trong chính sách thu đổi sản phẩm",
-     "summary": "Lãnh đạo doanh nghiệp cho biết đã thiếu sót khi chưa tính toán đầy đủ nguồn lực và đang xây dựng phương án xử lý quyền lợi khách hàng.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/tong-giam-doc-pnj-phan-quoc-cong-chung-toi-da-sai-trong-cach-xu-ly-thu-doi-sau-khung-hoang-100261204120057822.htm"
-    },
-    {
-     "title": "Kim ngạch xuất khẩu cà phê Robusta của Việt Nam tăng trưởng ấn tượng",
-     "summary": "Niên vụ vừa qua ghi nhận sản lượng xuất khẩu đạt khoảng 1,8 triệu tấn với giá trị thu về khoảng 8,5 tỷ USD.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/nang-gia-tri-robusta-viet-nam-tu-suc-bat-noi-luc-100261203120915829.htm"
-    }
-   ]
-  },
-  {
-   "id": "tech",
-   "name": "Công nghệ",
-   "color": "--c-work",
-   "items": [
-    {
-     "title": "Meta giảm hiển thị nội dung AI không gắn nhãn trên Facebook và Instagram",
-     "summary": "Các hình ảnh, video và âm thanh chân thực tạo bởi trí tuệ nhân tạo nhưng thiếu thông tin khai báo sẽ bị nền tảng hạn chế phân phối tự nhiên.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/facebook-instagram-se-bop-de-xuat-noi-dung-ai-neu-khong-gan-nhan-100261204161926321.htm"
-    },
-    {
-     "title": "Chính phủ yêu cầu xây dựng hệ thống AI phát hiện hàng giả trên không gian mạng",
-     "summary": "Công nghệ trí tuệ nhân tạo sẽ được ứng dụng để tự động nhận diện các dấu hiệu bán hàng giả và các tài khoản có hành vi vi phạm.",
+     "title": "Chính phủ yêu cầu ứng dụng AI để nhận diện hàng giả trên nền tảng số",
+     "summary": "Cơ quan chức năng sẽ xây dựng hệ thống trí tuệ nhân tạo nhằm tự động phát hiện các tài khoản và gian hàng trực tuyến có dấu hiệu vi phạm.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -124,8 +117,8 @@
      "link": "https://vnexpress.net/se-dung-ai-canh-bao-hang-gia-tren-nen-tang-so-5152347.html"
     },
     {
-     "title": "Chuyên gia hội tụ tại TP HCM thảo luận giải pháp dùng AI tăng lợi nhuận bán lẻ",
-     "summary": "Sự kiện Retail AI Day 2026 quy tụ hàng trăm chuyên gia công nghệ để chia sẻ cách ứng dụng AI tối ưu chi phí và giữ chân khách hàng.",
+     "title": "Sự kiện Retail AI Day 2026 chia sẻ cách ứng dụng AI tăng lợi nhuận bán lẻ",
+     "summary": "Hội thảo quy tụ hàng trăm chuyên gia công nghệ tại TP.HCM thảo luận về giải pháp tối ưu chi phí và giữ chân khách hàng bằng trí tuệ nhân tạo.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -134,118 +127,74 @@
      "link": "https://vnexpress.net/chuyen-gia-ban-cach-ung-dung-ai-tang-loi-nhuan-ban-le-5152354.html"
     },
     {
-     "title": "Việt Nam cần thêm nữ kỹ sư để đón đầu cơ hội ngành bán dẫn tỷ USD",
-     "summary": "Năng lực chuyên môn của đội ngũ kỹ sư là lợi thế cạnh tranh cốt lõi, trong đó nguồn nhân lực nữ cần được khuyến khích tham gia nhiều hơn.",
+     "title": "Khối ngoại mua ròng kéo thị trường chứng khoán tăng gần 10 điểm",
+     "summary": "Nhà đầu tư nước ngoài quay lại mua ròng với tâm điểm là mã FPT, giúp cải thiện dòng tiền và thúc đẩy thị trường đi lên.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "16:00",
+     "link": "https://vnexpress.net/chung-khoan-tang-theo-da-mua-rong-cua-khoi-ngoai-5152437.html"
+    },
+    {
+     "title": "Doanh nghiệp Việt Nam hưởng lợi lớn khi đạt nâng hạng tín nhiệm quốc gia",
+     "summary": "Việc đạt chuẩn đầu tư giúp doanh nghiệp tiếp cận nguồn vốn ngoại rẻ hơn từ 1 đến 2 điểm phần trăm và dễ dàng thu hút quỹ quốc tế.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "04/12",
+     "time": "07:00",
+     "link": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html"
+    },
+    {
+     "title": "HoSE chia cổ phiếu thành hai bảng giao dịch từ cuối tháng 12",
+     "summary": "Toàn bộ cổ phiếu niêm yết sẽ được tập trung tại HoSE và phân chia lại, trong đó bảng chính yêu cầu vốn điều lệ tối thiểu 1.000 tỷ đồng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/don-co-hoi-ban-dan-ti-usd-viet-nam-can-them-nhieu-nu-ky-su-100261204110456805.htm"
-    }
-   ]
-  },
-  {
-   "id": "work",
-   "name": "Quảng cáo & AI",
-   "color": "--c-work",
-   "items": [
-    {
-     "title": "Nhiều chủ doanh nghiệp Việt vận hành công ty bằng hệ thống trợ lý AI",
-     "summary": "Nhiều đơn vị lựa chọn tinh giản nhân sự, giao phó các khâu vận hành tự động cho các công cụ AI hoạt động liên tục.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "06:29",
-     "link": "https://vnexpress.net/nhung-ong-chu-van-hanh-cong-ty-bang-dan-tro-ly-ai-5151992.html"
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/phan-co-phieu-niem-yet-thanh-hai-bang-tu-ngay-28-12-tieu-chi-nao-de-vao-bang-chinh-100261204163648347.htm"
     },
     {
-     "title": "Các nền tảng thương mại điện tử phải cho phép người dùng chọn đơn vị vận chuyển",
-     "summary": "Cục Thương mại điện tử yêu cầu các sàn trực tuyến thực hiện nghiêm quy định mở quyền chọn bên giao hàng từ đầu năm 2027.",
+     "title": "Tỷ giá USD tại các ngân hàng thương mại đảo chiều giảm mạnh",
+     "summary": "Mỗi đô la Mỹ giao dịch trên kênh ngân hàng giảm tới 200 đồng sau khi vừa tăng vọt chạm đỉnh vào một ngày trước đó.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "04/12",
-     "time": "01:55",
-     "link": "https://vnexpress.net/cac-nen-tang-so-bi-giuc-mo-quyen-chon-don-vi-giao-hang-cho-nguoi-dung-5152112.html"
+     "time": "14:41",
+     "link": "https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html"
     },
     {
-     "title": "Bộ Công Thương đề xuất thí điểm tiêu chí đóng gói xanh cho thương mại điện tử",
-     "summary": "Chính sách mới nhằm giảm thiểu lượng lớn rác thải bao bì phát sinh từ hoạt động mua sắm trực tuyến mỗi năm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "03/12",
-     "time": "22:53",
-     "link": "https://vnexpress.net/de-xuat-thi-diem-giam-bao-bi-goi-hang-online-tu-nam-toi-5152051.html"
-    }
-   ]
-  },
-  {
-   "id": "life",
-   "name": "Cuộc sống",
-   "color": "--c-life",
-   "items": [
-    {
-     "title": "Chủ nhà tại TP HCM cần lưu ý các bước chuẩn bị khi xây dựng nhà miễn giấy phép",
-     "summary": "Người dân cần kiểm tra kỹ quy hoạch, chuẩn bị bản vẽ chi tiết và thông báo khởi công dù được miễn giấy phép xây dựng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "06:12",
-     "link": "https://vnexpress.net/5-buoc-can-lam-truoc-khi-xay-nha-dien-mien-giay-phep-o-tp-hcm-5150556.html"
-    },
-    {
-     "title": "Đề xuất chừa dải đất giữa quốc lộ 22 để kéo dài tuyến metro tới Tây Ninh",
-     "summary": "Phương án mở rộng tuyến đường lên 60 mét dự kiến bố trí không gian ở giữa để phát triển tuyến metro kết nối cửa ngõ Tây Bắc.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "11:11",
-     "link": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-noi-dai-metro-toi-tay-ninh-5152293.html"
-    },
-    {
-     "title": "Người dân khu vực Mả Lạng bắt đầu tháo dỡ nhà bàn giao mặt bằng",
-     "summary": "Nhiều hộ dân trong các con hẻm trung tâm thành phố tiến hành chuyển đồ đạc để phục vụ dự án chỉnh trang đô thị lâu năm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "05:00",
-     "link": "https://vnexpress.net/nguoi-dan-ma-lang-do-nha-ban-giao-mat-bang-5151821.html"
-    },
-    {
-     "title": "Đà Lạt chuẩn bị bắn pháo hoa tầm thấp trong đêm khai mạc Festival hoa",
-     "summary": "Chương trình nghệ thuật và màn trình diễn pháo hoa sẽ diễn ra tại quảng trường trung tâm thành phố vào giữa tháng 12.",
+     "title": "Giá vàng thế giới biến động mạnh khiến giá trong nước giảm 2 triệu đồng",
+     "summary": "Thị trường kim loại quý thế giới có lúc sụt giảm gần 96 USD mỗi ounce ngay sau khi tiệm cận mốc cao kỷ lục.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/da-lat-ban-phao-hoa-tam-thap-15-phut-trong-dem-khai-mac-festival-hoa-100261204163436841.htm"
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/gia-vang-the-gioi-len-xuong-hang-tram-usd-trong-nuoc-giam-2-trieu-dong-luong-100261204192308411.htm"
     },
     {
-     "title": "Festival OCOP Việt Nam kéo dài thời gian phục vụ khách tham quan tại TP HCM",
-     "summary": "Ban tổ chức quyết định tăng thời gian hoạt động của các gian hàng đặc sản vùng miền tại phố đi bộ Nguyễn Huệ trong ngày cuối tuần.",
+     "title": "Giá bán lẻ xăng dầu tiếp tục giảm về gần mức đầu năm",
+     "summary": "Kỳ điều hành mới ghi nhận mặt hàng xăng dầu tiếp tục nối đà đi xuống, giúp hạ nhiệt chi phí vận chuyển của doanh nghiệp.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/festival-ocop-viet-nam-2026-keo-dai-gio-mua-sam-den-23h30-ngay-6-12-10026120416071855.htm"
+     "date": "05/12",
+     "time": "01:45",
+     "link": "https://tuoitre.vn/xang-dau-noi-dai-da-giam-gia-hang-hoa-van-neo-cao-10026120417050064.htm"
     },
     {
-     "title": "TP HCM yêu cầu đẩy nhanh tiến độ để hoàn thiện cụm y tế Tân Kiên",
-     "summary": "Lãnh đạo thành phố nhấn mạnh việc kết nối đồng bộ hạ tầng để đưa các dự án y tế tại đây thành một thể thống nhất.",
+     "title": "Nhiều siêu thị đẩy mạnh khuyến mãi đến 100% trong dịp kích cầu cuối năm",
+     "summary": "Các nhà bán lẻ tung ra loạt chương trình giảm giá sâu và mua một tặng một nhằm kỳ vọng doanh thu tăng trưởng mạnh dịp Tết.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/pho-bi-thu-thanh-uy-tphcm-nguyen-phuoc-loc-som-dua-cum-y-te-tan-kien-thanh-mot-chinh-the-thong-nhat-100261204151413315.htm"
+     "time": "14:22",
+     "link": "https://vnexpress.net/kich-cau-cuoi-nam-doanh-nghiep-khuyen-mai-toi-100-5152027.html"
     }
    ]
   },
@@ -255,8 +204,18 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Tân thủ khoa ngành Y xúc động gửi lời tri ân đấng sinh thành trong lễ tốt nghiệp",
-     "summary": "Khoảnh khắc nhắc lại những đêm dài chờ cửa của cha mẹ khiến toàn bộ hội trường đại học rơi nước mắt.",
+     "title": "Nữ hiệu phó ba năm liền tận tụy đưa đón con của cặp vợ chồng khiếm thị",
+     "summary": "Hình ảnh cô giáo mầm non tại Hà Nội đều đặn hỗ trợ gia đình hoàn cảnh khó khăn đi học mỗi ngày lấy nhiều nước mắt cộng đồng.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "04/12",
+     "time": "20:13",
+     "link": "https://thanhnien.vn/co-hieu-pho-3-nam-dua-don-con-cua-vo-chong-khiem-thi-di-hoc-185261204194712476.htm"
+    },
+    {
+     "title": "Tân thủ khoa ngành Y bật khóc trong lễ tốt nghiệp vì nhớ thương cha mẹ",
+     "summary": "Khoảnh khắc sinh viên đại học y khoa nhắc đến sự hy sinh của đấng sinh thành trong buổi lễ khiến cả hội trường xúc động.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -265,34 +224,14 @@
      "link": "https://vnexpress.net/thu-khoa-nganh-y-bat-khoc-trong-le-tot-nghiep-5152299.html"
     },
     {
-     "title": "Nghệ nhân Hội An chế tác đèn lồng khổng lồ khắc họa hàng trăm gương mặt người dân",
-     "summary": "Công trình thủ công nặng hàng trăm kg được hoàn thiện từ những gốc tre già qua nhiều tuần chạm khắc tỉ mỉ.",
+     "title": "Đề xuất tặng huân chương Dũng cảm cho người cứu bạn ngay trước mũi tàu",
+     "summary": "Chính quyền địa phương hoàn thiện hồ sơ khen thưởng công dân kịp thời kéo người dân thoát khỏi đường sắt khi tàu hỏa lao tới.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "04/12",
-     "time": "11:00",
-     "link": "https://vnexpress.net/chiec-den-long-mang-500-nu-cuoi-cua-nguoi-hoi-an-5152085.html"
-    },
-    {
-     "title": "Nam sinh vừa học vừa làm bốc vác nhận học bổng hỗ trợ trang trải học phí",
-     "summary": "Sự nỗ lực vượt khó vươn lên trong học tập của sinh viên trường nghề đã được ghi nhận bằng những phần quà thiết thực.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "04/12",
-     "time": "18:27",
-     "link": "https://tuoitre.vn/nam-sinh-vien-ky-thuat-cao-thang-vua-hoc-vua-lam-boc-vac-vui-vi-co-tien-cho-hoc-phi-ky-toi-roi-100261204162519977.htm"
-    },
-    {
-     "title": "Người dân nông thôn cùng ra đồng hỗ trợ gia đình hội viên bị bệnh nặng",
-     "summary": "Cộng đồng địa phương đã chung tay giúp đỡ hoàn thành công việc đồng áng khi chủ nhà gặp sự cố sức khỏe bất ngờ.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "04/12",
-     "time": "17:51",
-     "link": "https://thanhnien.vn/ca-thon-ra-dong-giup-nguoi-phu-nu-benh-nang-gieo-tria-11-sao-ngo-185261204160412214.htm"
+     "time": "09:22",
+     "link": "https://vnexpress.net/de-nghi-tang-huan-chuong-dung-cam-cho-nguoi-cuu-ban-truoc-mui-tau-5152200.html"
     }
    ]
   }
