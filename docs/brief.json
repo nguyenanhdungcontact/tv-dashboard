@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05",
- "updated": "Cập nhật 11:05 thứ Bảy, 05/12/2026",
- "generated_at": "2026-12-05T11:05+07:00",
+ "date": "2026-12-06",
+ "updated": "Cập nhật 01:38 Chủ nhật, 06/12/2026",
+ "generated_at": "2026-12-06T01:38+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,64 +10,54 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Căn nhà nứt toác và đổ sập sau vụ nổ nghi rò rỉ khí gas tại TP.HCM",
-     "summary": "Vụ nổ lớn xảy ra trong hẻm gần vòng xoay HàngXanh làm sập căn nhà hai tầng, ảnh hưởng hai nhà lân cận và khiến 6 người bị thương.",
+     "title": "Đường mới ở Thủ Thiêm giúp xe tránh ùn tắc Mai Chí Thọ",
+     "summary": "Tuyến đường Trần Bạch Đằng đưa vào khai thác tạm giúp tài xế kết nối trực tiếp qua các trục trung tâm.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "05/12",
-     "time": "08:01",
-     "link": "https://vnexpress.net/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-5152600.html"
+     "time": "09:39",
+     "link": "https://vnexpress.net/duong-moi-o-thu-thiem-giup-xe-tranh-un-tac-mai-chi-tho-ra-sao-5152577.html"
     },
     {
-     "title": "Cao tốc Trung Lương - Mỹ Thuận tạm đóng một chiều ban đêm trong 10 ngày",
-     "summary": "Đoạn từ nút giao Cai Lậy đến Thân Cửu Nghĩa hướng về TP.HCM sẽ đóng từ 22h đến 1h hôm sau để phục vụ thi công lắp dầm cầu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "17:25",
-     "link": "https://vnexpress.net/cao-toc-trung-luong-my-thuan-dong-mot-chieu-ban-dem-trong-10-ngay-5152484.html"
-    },
-    {
-     "title": "Bộ Y tế hướng dẫn các dấu hiệu nhận biết sớm nguy cơ vô sinh",
-     "summary": "Các cặp vợ chồng nên đi khám nếu quan hệ đều đặn không dùng biện pháp tránh thai sau 12 tháng chưa có con, hoặc 6 tháng với phụ nữ từ 35 tuổi.",
+     "title": "TP.HCM đón danh hiệu Thành phố thủ công thế giới với nghề gốm sứ Bình Dương",
+     "summary": "Sự kiện được công bố tại Festival OCOP trên phố đi bộ Nguyễn Huệ, ghi nhận giá trị di sản thủ công truyền thống.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/bo-y-te-huong-dan-dau-hieu-nhan-biet-som-nguy-co-vo-sinh-100261203182446427.htm"
+     "date": "06/12",
+     "time": "01:38",
+     "link": "https://tuoitre.vn/tphcm-don-danh-hieu-thanh-pho-thu-cong-the-gioi-voi-nghe-gom-su-binh-duong-100261205205907105.htm"
     },
     {
-     "title": "Đại nhạc hội V Concert lần đầu tiên được tổ chức tại TP.HCM",
-     "summary": "Sau thành công tại Hà Nội, chương trình âm nhạc lớn này sẽ chính thức ra mắt khán giả TP.HCM vào dịp cuối năm.",
+     "title": "Phường Tân Mỹ tổ chức lễ hội mua sắm kéo dài hai tháng",
+     "summary": "Chuỗi hoạt động văn hóa và du lịch diễn ra xuyên suốt tại quảng trường TP.HCM nhằm kích cầu tiêu dùng dịp cuối năm.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/v-concert-2026-lan-dau-to-chuc-tai-tphcm-100261205081458441.htm"
+     "date": "06/12",
+     "time": "01:38",
+     "link": "https://tuoitre.vn/phuong-tan-my-to-chuc-le-hoi-suot-2-thang-doanh-thu-trai-nghiem-danh-cham-lo-nguoi-dan-kho-khan-dip-tet-100261205204812562.htm"
     },
     {
-     "title": "Vụ nổ nghi rò rỉ khí gas làm sập nhà dân gần vòng xoay Hàng Xanh",
-     "summary": "Sự việc xảy ra vào rạng sáng khiến nhiều người hoảng loạn, lực lượng chức năng đã nhanh chóng đưa các nạn nhân đi cấp cứu.",
+     "title": "Khai mạc Giải Marathon Quốc tế TP.HCM Techcombank lần thứ 9",
+     "summary": "Sự kiện thể thao quy mô lớn thu hút đông đảo vận động viên tranh tài tại khu vực trung tâm thành phố.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "05/12",
-     "time": "10:36",
-     "link": "https://thanhnien.vn/vu-no-lon-gan-hang-xanh-nhan-chung-ke-lai-khoanh-khac-kinh-hoang-giua-dem-185261205094203114.htm"
+     "time": "20:20",
+     "link": "https://thanhnien.vn/khai-mac-giai-marathon-quoc-te-tphcm-techcombank-lan-thu-9-nam-2026-185261205203008573.htm"
     },
     {
-     "title": "Khai mạc phiên họp giả định Quốc hội trẻ em lần thứ 3 tại Hà Nội",
-     "summary": "Sự kiện có sự tham gia của 320 thiếuếu nhi tiêu biểu đến từ 34 tỉnh, thành phố trên cả nước nhằm trải nghiệm hoạt động lập pháp.",
+     "title": "Nam bộ sắp đón đợt mưa trái mùa mới",
+     "summary": "Thời tiết khu vực phía nam chuyển biến với các hình thái mưa diện rộng đan xen không khí oi bức.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "05/12",
-     "time": "10:28",
-     "link": "https://thanhnien.vn/khai-mac-phien-hop-gia-dinh-quoc-hoi-tre-em-lan-thu-3-185261205095540618.htm"
+     "time": "20:00",
+     "link": "https://thanhnien.vn/xem-nhanh-20h-ngay-512-nam-bo-don-dot-mua-trai-mua-moi-sieu-el-nino-bien-trai-dat-thanh-noi-ap-suat-18526120520054548.htm"
     }
    ]
   },
@@ -77,28 +67,18 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Giá vàng miếng trong nước tăng mạnh 2,5 triệu đồng mỗi lượng",
-     "summary": "Các thương hiệu đồng loạt điều chỉnh tăng giá bán lên mức 138 triệu đồng một lượng theo đà đi lên của thị trường thế giới.",
+     "title": "Vietjet ra mắt giao diện website mới",
+     "summary": "Hãng hàng không nâng cấp nền tảng số giúp đơn giản hóa thao tác đặt vé và tích hợp quản lý dịch vụ du lịch.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "05/12",
-     "time": "10:01",
-     "link": "https://vnexpress.net/moi-luong-vang-mieng-tang-2-5-trieu-dong-5152645.html"
+     "time": "14:30",
+     "link": "https://vnexpress.net/vietjet-ra-mat-giao-dien-website-moi-5152719.html"
     },
     {
-     "title": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink",
-     "summary": "Đại diện tập đoàn bày tỏ định hướng phát triển Việt Nam thành cứ điểm sản xuất quan trọng trong khu vực và trên thế giới.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "05/12",
-     "time": "03:41",
-     "link": "https://vnexpress.net/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-5152572.html"
-    },
-    {
-     "title": "SHB triển khai dịch vụ thanh toán qua Apple Pay cho chủ thẻ Mastercard",
-     "summary": "Khách hàng sử dụng thẻ tín dụng và ghi nợ của nhà băng này có thể thanh toán nhanh chóng trên các thiết bị Apple.",
+     "title": "SHB triển khai thanh toán qua Apple Pay cho chủ thẻ Mastercard",
+     "summary": "Chủ thẻ Mastercard của SHB chính thức được hỗ trợ thanh toán không tiếp xúc trên các thiết bị của Apple.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -107,54 +87,34 @@
      "link": "https://vnexpress.net/shb-trien-khai-thanh-toan-qua-apple-pay-cho-chu-the-mastercard-5152487.html"
     },
     {
-     "title": "Google, Facebook và TikTok áp đảo thị trường quảng cáo số Việt Nam",
-     "summary": "Quy mô thị trường đạt khoảng 1,7 tỷ USD nhưng phần lớn doanh thu và dữ liệu tập trung vào các nền tảng xuyên biên giới này.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "19:20",
-     "link": "https://vnexpress.net/google-facebook-tiktok-ap-dao-thi-truong-quang-cao-so-viet-nam-5152466.html"
-    },
-    {
-     "title": "Thị trường chứng khoán tăng điểm nhờ dòng tiền mua ròng của khối ngoại",
-     "summary": "Nhà đầu tư nước ngoài quay lại mua ròng với tâm điểm là cổ phiếu FPT, giúp VN-Index bật tăng gần 10 điểm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "16:00",
-     "link": "https://vnexpress.net/chung-khoan-tang-theo-da-mua-rong-cua-khoi-ngoai-5152437.html"
-    },
-    {
-     "title": "TP.HCM kích hoạt chương trình quét mã QR mua sắm cuối năm",
-     "summary": "Hoạt động này nằm trong chuỗi kích cầu tiêu dùng dịp Tết Nguyên đán 2027 nhằm thu hút người dân và du khách săn hàng ưu đãi.",
+     "title": "Đặc sản OCOP 'lên sóng' TikTok hút triệu lượt tương tác",
+     "summary": "Sức mua đặc sản vùng miền tăng mạnh nhờ kết hợp trải nghiệm mua sắm trực tuyến và quét mã QR trên nền tảng số.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/quet-qr-mo-mua-mua-sam-nguoi-dan-tphcm-san-hang-khuyen-mai-tha-ga-dip-cuoi-nam-100261204220153955.htm"
+     "date": "06/12",
+     "time": "01:38",
+     "link": "https://tuoitre.vn/dac-san-ocop-len-song-tiktok-hut-30-trieu-luot-tuong-tac-khach-chuong-quet-ma-qr-mua-sam-100261205180311549.htm"
     },
     {
-     "title": "Visa đẩy mạnh kết nối mạng lưới thanh toán giữa Việt Nam và thế giới",
-     "summary": "Sáng kiến này đáp ứng nhu cầu chuyển nhận tiền nhanh chóng, minh bạch và an toàn trong bối cảnh kinh tế số phát triển.",
+     "title": "Nhiều doanh nghiệp đầu tư điện mặt trời mái nhà bán trực tiếp cho nhà máy",
+     "summary": "Hệ thống năng lượng tái tạo kết hợp pin lưu trữ giúp giảm sự phụ thuộc vào lưới điện quốc gia trong các khu công nghiệp.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/visa-thuc-day-ket-noi-dong-tien-viet-nam-voi-the-gioi-100261204174938679.htm"
+     "date": "06/12",
+     "time": "01:38",
+     "link": "https://tuoitre.vn/ro-dau-tu-dien-mat-troi-mai-nha-pin-luu-tru-ban-dien-truc-tiep-cho-nha-may-khu-cong-nghiep-100261205145235963.htm"
     },
     {
-     "title": "HoSE dự kiến phân cổ phiếu niêm yết thành hai bảng từ cuối tháng 12",
-     "summary": "Doanh nghiệp muốn vào bảng chính phải đáp ứng bốn tiêu chí khắt khe, trong đó có yêu cầu vốn điều lệ tối thiểu 1.000 tỷ đồng.",
+     "title": "Hàng nghìn người dân TP.HCM đổ về phố đi bộ mua sắm nông sản OCOP",
+     "summary": "Sự kiện hội tụ đặc sản từ nhiều tỉnh thành tạo điểm đến thu hút khách tham quan dịp cuối tuần.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/phan-co-phieu-niem-yet-thanh-hai-bang-tu-ngay-28-12-tieu-chi-nao-de-vao-bang-chinh-100261204163648347.htm"
+     "date": "06/12",
+     "time": "01:38",
+     "link": "https://tuoitre.vn/cuoi-tuan-nguoi-dan-tphcm-do-ve-pho-di-bo-nguyen-hue-san-dac-san-nong-san-ocop-100261205141645863.htm"
     }
    ]
   },
@@ -164,84 +124,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Nghiên cứu về hệ vi sinh vật giành giải đặc biệt tại VinFuture 2026",
-     "summary": "Công trình của giáo sư Jeffrey I. Gordon thay đổi hiểu biết nhân loại về tác động của hệ vi sinh vật đến cơ thể người.",
+     "title": "Starlink giảm một nửa giá thiết bị tại Việt Nam",
+     "summary": "Người dùng Việt Nam có thể tiếp cận Internet vệ tinh với mức chi phí khoảng 5 triệu đồng cho bộ thiết bị.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "05/12",
-     "time": "10:00",
-     "link": "https://vnexpress.net/hanh-trinh-den-giai-vinfuture-2026-cua-cha-de-nganh-nghien-cuu-he-vi-sinh-vat-5151552.html"
+     "time": "13:07",
+     "link": "https://vnexpress.net/starlink-giam-mot-nua-gia-thiet-bi-tai-viet-nam-5152698.html"
     },
     {
-     "title": "Sự tiến bộ của trí tuệ nhân tạo đe dọa trực tiếp đến bảo mật Internet",
-     "summary": "Các chuyên gia và tỷ phú công nghệ lo ngại hệ thống mã hóa hiện tại gặp rủi ro lớn, thúc giục ngành công nghệ sớm chuyển đổi.",
+     "title": "Mô hình AI thời tiết giúp trung tâm dữ liệu giảm chi phí điện",
+     "summary": "Công nghệ dự báo khí tượng tiên tiến giúp tối ưu hóa nguồn điện gió giá rẻ cho các hạ tầng tính toán lớn.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "06/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html"
+    },
+    {
+     "title": "Nữ giáo sư Cambridge nhận giải thưởng lớn nhờ nghiên cứu pin sạc siêu tốc",
+     "summary": "Công trình đột phá về vật liệu pin thế hệ mới giúp mở ra tiềm năng thương mại hóa cho các thiết bị di động.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "05/12",
-     "time": "09:00",
-     "link": "https://vnexpress.net/con-dia-chan-de-doa-danh-sap-la-chan-bao-mat-internet-5152545.html"
+     "time": "22:29",
+     "link": "https://vnexpress.net/nu-giao-su-cambridge-dat-nen-mong-cong-nghe-pin-sac-sieu-toc-5151154.html"
     },
     {
-     "title": "Startup Việt Nam dùng AI xác định giới tính phôi gà không cần phá vỏ",
-     "summary": "Giải pháp công nghệ này giúp nhận diện từ ngày ấp thứ tư và giành giải cao tại cuộc thi khởi nghiệp nông nghiệp công nghệ cao.",
+     "title": "Elon Musk lên tiếng bảo vệ CEO Nvidia sau phiên điều trần",
+     "summary": "Tỷ phú công nghệ chỉ trích các buổi chất vấn tại cơ quan lập pháp là màn phô trương không thực chất.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "04/12",
-     "time": "23:00",
-     "link": "https://vnexpress.net/startup-dung-ai-xac-dinh-gioi-tinh-phoi-ga-nhan-thuong-160-trieu-dong-5152520.html"
-    },
-    {
-     "title": "FPT chia sẻ ba hướng phát triển chiến lược cho ngành bán dẫn Việt Nam",
-     "summary": "Đại diện tập đoàn nhấn mạnh việc đưa sản phẩm ra thị trường, phát triển chip chuyên dụng và đẩy mạnh hợp tác quốc tế.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "19:03",
-     "link": "https://vnexpress.net/ba-huong-phat-trien-ban-dan-tu-thuc-tien-5152477.html"
-    },
-    {
-     "title": "Jensen Huang thừa nhận các hãng AI đều chưng cất mô hình đối thủ",
-     "summary": "CEO Nvidia cho rằng hành vi sử dụng dữ liệu từ sản phẩm cạnh tranh để tối ưu mô hình diễn ra ở một mức độ nhất định.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "04/12",
-     "time": "18:00",
-     "link": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html"
-    },
-    {
-     "title": "Quốc hội Anh ban hành lệnh cấm sử dụng kính thông minh trong khuôn viên",
-     "summary": "Quyết định được đưa ra nhằm ngăn chặn rủi ro ghi hình, ghi âm trái phép và bảo vệ quyền riêng tư tại các khu vực nhạy cảm.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
      "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/kinh-thong-minh-bi-cam-cua-tai-khuon-vien-quoc-hoi-anh-100261203114444035.htm"
-    },
-    {
-     "title": "Tin tặc dùng AI tấn công dồn dập khiến nhiều công ty bảo mật quá tải",
-     "summary": "Số vụ tấn công mạng tăng vọt trong thời gian gần đây khi mã độc và các kịch bản tấn công được tự động hóa bằng trí tuệ nhân tạo.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-don-dap-cong-ty-an-ninh-mang-qua-tai-phai-tu-choi-khach-100261201111900908.htm"
-    },
-    {
-     "title": "CEO Telegram cảnh báo người dùng iPhone chạy iOS cũ có nguy cơ bị xâm nhập",
-     "summary": "Pavel Durov cho biết các thiết bị chưa cập nhật hệ điều hành có thể dính mã độc ngay cả khi chỉ truy cập vào một trang web thông thường.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "05/12",
-     "time": "11:05",
-     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
+     "time": "17:26",
+     "link": "https://vnexpress.net/elon-musk-phien-dieu-tran-jensen-huang-la-tro-gia-doi-5152768.html"
     }
    ]
   }
