@@ -3218,5 +3218,135 @@
       "stop sulking"
     ],
     "added": "2026-12-04"
+  },
+  {
+    "w": "reallocate",
+    "ipa": "/riːˈæləkeɪt/",
+    "pos": "verb",
+    "vi": "phân bổ lại (ngân sách, nguồn lực)",
+    "ex": "We should reallocate some budget from display to search campaigns.",
+    "col": [
+      "reallocate budget",
+      "reallocate resources",
+      "reallocate spend across channels"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "metric",
+    "ipa": "/ˈmetrɪk/",
+    "pos": "noun",
+    "vi": "chỉ số đo lường",
+    "ex": "Which metric matters most for this quarter’s campaign goals?",
+    "col": [
+      "key metric",
+      "performance metrics",
+      "track the metrics"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "headcount",
+    "ipa": "/ˈhedkaʊnt/",
+    "pos": "noun",
+    "vi": "số lượng nhân sự",
+    "ex": "Our headcount is frozen, so we need to work smarter.",
+    "col": [
+      "reduce headcount",
+      "headcount budget",
+      "increase headcount"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "ambiguous",
+    "ipa": "/æmˈbɪɡjuəs/",
+    "pos": "adjective",
+    "vi": "mơ hồ, không rõ ràng",
+    "ex": "The client’s feedback was ambiguous, so I asked for clarification.",
+    "col": [
+      "ambiguous wording",
+      "ambiguous results",
+      "remain ambiguous"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "walk through",
+    "ipa": "/wɔːk θruː/",
+    "pos": "phrasal verb",
+    "vi": "giải thích từng bước, trình bày chi tiết",
+    "ex": "Could you walk us through the numbers before we present?",
+    "col": [
+      "walk someone through a report",
+      "walk through the process",
+      "walk through the slides"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "reframe",
+    "ipa": "/riːˈfreɪm/",
+    "pos": "verb",
+    "vi": "nhìn nhận hoặc trình bày lại theo góc độ khác",
+    "ex": "Let’s reframe the problem as an opportunity rather than a setback.",
+    "col": [
+      "reframe the message",
+      "reframe the issue",
+      "reframe the question"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "awkward",
+    "ipa": "/ˈɔːkwəd/",
+    "pos": "adjective",
+    "vi": "ngượng ngùng, khó xử",
+    "ex": "It felt awkward when we both reached for the same idea.",
+    "col": [
+      "awkward silence",
+      "awkward situation",
+      "feel awkward about"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "bittersweet",
+    "ipa": "/ˌbɪtəˈswiːt/",
+    "pos": "adjective",
+    "vi": "vừa buồn vừa vui, lẫn lộn cảm xúc",
+    "ex": "Saying goodbye to the team was bittersweet, but I’m excited for what’s next.",
+    "col": [
+      "bittersweet memories",
+      "bittersweet feeling",
+      "a bittersweet farewell"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "sentimental",
+    "ipa": "/ˌsentɪˈmentl/",
+    "pos": "adjective",
+    "vi": "đa cảm, hay gắn bó với kỷ niệm",
+    "ex": "I’m a bit sentimental about my first client, so I kept their file.",
+    "col": [
+      "sentimental value",
+      "sentimental attachment",
+      "get sentimental about"
+    ],
+    "added": "2026-12-05"
+  },
+  {
+    "w": "hold back",
+    "ipa": "/həʊld bæk/",
+    "pos": "phrasal verb",
+    "vi": "kìm nén, giữ lại (cảm xúc hoặc điều muốn nói)",
+    "ex": "I held back my criticism during the meeting to keep things calm.",
+    "col": [
+      "hold back tears",
+      "hold back your opinion",
+      "hold back from saying"
+    ],
+    "added": "2026-12-05"
   }
 ]
