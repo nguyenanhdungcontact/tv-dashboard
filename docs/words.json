@@ -3348,5 +3348,135 @@
       "hold back from saying"
     ],
     "added": "2026-12-05"
+  },
+  {
+    "w": "cadence",
+    "ipa": "/ˈkeɪdəns/",
+    "pos": "noun",
+    "vi": "nhịp độ, tần suất định kỳ",
+    "ex": "Let’s agree on a reporting cadence for the campaigns.",
+    "col": [
+      "reporting cadence",
+      "sprint cadence",
+      "weekly cadence"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "rollback",
+    "ipa": "/ˈrəʊlbæk/",
+    "pos": "noun",
+    "vi": "sự hoàn tác về phiên bản/cài đặt trước",
+    "ex": "We’ll roll back the bid change if CPA spikes.",
+    "col": [
+      "rollback plan",
+      "full rollback",
+      "roll back a change"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "recap",
+    "ipa": "/ˈriːkæp/",
+    "pos": "noun",
+    "vi": "tóm tắt lại những điểm chính",
+    "ex": "Let’s do a quick recap before we wrap up the call.",
+    "col": [
+      "quick recap",
+      "recap the key points",
+      "meeting recap"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "heads-up",
+    "ipa": "/ˈhedz ʌp/",
+    "pos": "noun",
+    "vi": "lời báo trước, thông báo sớm",
+    "ex": "Thanks for the heads-up about the budget cut.",
+    "col": [
+      "give someone a heads-up",
+      "early heads-up",
+      "a quick heads-up"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "oversee",
+    "ipa": "/ˌəʊvəˈsiː/",
+    "pos": "verb",
+    "vi": "giám sát, quản lý tổng thể",
+    "ex": "She oversees paid search across three client accounts.",
+    "col": [
+      "oversee the rollout",
+      "oversee campaign performance",
+      "oversee a team"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "pitfall",
+    "ipa": "/ˈpɪtfɔːl/",
+    "pos": "noun",
+    "vi": "cạm bẫy, rủi ro dễ mắc phải",
+    "ex": "Over-optimizing for clicks is a common pitfall in ads.",
+    "col": [
+      "common pitfall",
+      "avoid the pitfalls",
+      "a major pitfall"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "dismissive",
+    "ipa": "/dɪsˈmɪsɪv/",
+    "pos": "adjective",
+    "vi": "coi thường, gạt đi, thiếu tôn trọng",
+    "ex": "Don’t be dismissive when people raise honest concerns.",
+    "col": [
+      "dismissive attitude",
+      "dismissive of feedback",
+      "come across as dismissive"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "sincere",
+    "ipa": "/sɪnˈsɪə(r)/",
+    "pos": "adjective",
+    "vi": "chân thành, thành thật",
+    "ex": "I’m sincere about wanting to help you improve.",
+    "col": [
+      "sincere apology",
+      "sincere interest",
+      "deeply sincere"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "gratitude",
+    "ipa": "/ˈɡrætɪtjuːd/",
+    "pos": "noun",
+    "vi": "lòng biết ơn",
+    "ex": "I want to express my gratitude for your patience.",
+    "col": [
+      "express gratitude",
+      "deep gratitude",
+      "show gratitude"
+    ],
+    "added": "2026-12-06"
+  },
+  {
+    "w": "shy away from",
+    "ipa": "/ʃaɪ əˈweɪ frɒm/",
+    "pos": "phrasal verb",
+    "vi": "né tránh, ngại đối mặt với",
+    "ex": "Don’t shy away from asking for help when stuck.",
+    "col": [
+      "shy away from conflict",
+      "shy away from risk",
+      "shy away from responsibility"
+    ],
+    "added": "2026-12-06"
   }
 ]
