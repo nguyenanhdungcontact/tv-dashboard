@@ -38,7 +38,7 @@ ask YOUTUBE_API_KEY "Dán khóa YouTube Data API (để trống rồi Enter nế
 export GEMINI_API_KEY ANTHROPIC_API_KEY YOUTUBE_API_KEY AI_PROVIDER="$PROVIDER"
 
 echo "== $(date '+%d/%m %H:%M') Tìm video mới và soạn cụm từ =="
-git pull --quiet --rebase --autostash || git pull --quiet
+bash scripts/git_sync.sh --pull-only || true
 python -u scripts/video_daily.py || true
 
 git add docs/video-data video/state.json
@@ -46,9 +46,6 @@ if git diff --cached --quiet; then
   echo "Không có gì mới để lưu."
 else
   git commit -q -m "Video mới và cụm từ (chạy trên máy) $(date +%Y-%m-%d)"
-  for i in 1 2 3; do
-    git pull --quiet --rebase && git push --quiet && { echo "Đã đẩy kết quả lên GitHub."; exit 0; }
-    sleep 10
-  done
-  echo "Chưa đẩy được lên GitHub, lần chạy sau sẽ đẩy tiếp."
+  # tự gộp xung đột ở state.json / catalog.json với lần chạy trên GitHub (xem scripts/git_sync.sh)
+  if bash scripts/git_sync.sh; then echo "Đã đẩy kết quả lên GitHub."; else echo "Chưa đẩy được lên GitHub, lần chạy sau sẽ đẩy tiếp."; fi
 fi
