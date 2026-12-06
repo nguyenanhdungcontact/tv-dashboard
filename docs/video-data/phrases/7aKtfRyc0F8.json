@@ -1,0 +1,132 @@
+{
+ "id": "7aKtfRyc0F8",
+ "created": "2026-12-05",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn du lịch khám phá bốn thành phố lớn của Thổ Nhĩ Kỳ gồm Istanbul, İzmir, Antalya và Ankara với những nét đặc trưng riêng về lịch sử, văn hóa và nhịp sống. Bên cạnh đó, video cũng cung cấp nhiều lời khuyên thực tế hữu ích về di chuyển, ẩm thực, tiền tệ và quy tắc ứng xử địa phương.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 62.86,
+   "d": 4.95,
+   "phrase": "commit a day to",
+   "ipa": "/kəˈmɪt ə deɪ tuː/",
+   "quote": "Closing days vary from one museum to the next, so check before you commit a day to",
+   "meaning_vi": "dành trọn một ngày cho",
+   "usage_vi": "Dùng khi lên kế hoạch hoặc phân bổ thời gian trọn vẹn cho một hoạt động, chuyến đi hoặc địa điểm cụ thể.",
+   "example_en": "We decided to commit a day to exploring the ancient ruins outside the city.",
+   "example_vi": "Chúng tôi quyết định dành trọn một ngày để khám phá các khu tàn tích cổ bên ngoài thành phố."
+  },
+  {
+   "t": 191.24,
+   "d": 3.79,
+   "phrase": "a bird's-eye view",
+   "ipa": "/ə ˌbɜːrdz aɪ ˈvjuː/",
+   "quote": "Its restaurant at the top gives a bird's-eye view over the city and the",
+   "meaning_vi": "tầm nhìn bao quát từ trên cao",
+   "usage_vi": "Dùng để tả góc nhìn toàn cảnh từ trên cao xuống (từ đỉnh núi, tòa nhà cao tầng hoặc máy bay). Rất tốt cho IELTS Speaking.",
+   "example_en": "The rooftop lounge offers a breathtaking bird's-eye view of the entire harbor.",
+   "example_vi": "Quán lounge trên tầng thượng mang lại tầm nhìn toàn cảnh tuyệt đẹp ra toàn bộ cảng biển."
+  },
+  {
+   "t": 282.29,
+   "d": 4.76,
+   "phrase": "around the clock",
+   "ipa": "/əˈraʊnd ðə klɑːk/",
+   "quote": "Hıdırlık Tower is accessible around the clock and free, and its name marks the",
+   "meaning_vi": "suốt ngày đêm, 24/7",
+   "usage_vi": "Dùng khi mô tả dịch vụ, địa điểm hoạt động liên tục không nghỉ hoặc công việc làm cả ngày lẫn đêm.",
+   "example_en": "The convenience store near our hotel remains open around the clock.",
+   "example_vi": "Cửa hàng tiện lợi gần khách sạn của chúng tôi mở cửa suốt ngày đêm."
+  },
+  {
+   "t": 330.73,
+   "d": 4.45,
+   "phrase": "layers of history",
+   "ipa": "/ˈleɪərz əv ˈhɪstəri/",
+   "quote": "Ankara suits travellers who care about layers of history rather than a single",
+   "meaning_vi": "các tầng nấc lịch sử",
+   "usage_vi": "Collocation điểm cao trong IELTS Writing và Speaking khi miêu tả các địa danh cổ kính có nhiều thời kỳ lịch sử đan xen.",
+   "example_en": "Rome is a fascinating capital where walking through the streets reveals centuries of layered history.",
+   "example_vi": "La Mã là một thủ đô hấp dẫn nơi việc tản bộ qua các con phố hé lộ hàng thế kỷ lịch sử đan xen."
+  },
+  {
+   "t": 359.56,
+   "d": 1.49,
+   "phrase": "in the same outing",
+   "ipa": "/ɪn ðə seɪm ˈaʊtɪŋ/",
+   "quote": "museum in the same outing.",
+   "meaning_vi": "trong cùng một lần ra ngoài / một chuyến đi",
+   "usage_vi": "Dùng khi gộp nhiều hoạt động hoặc địa điểm ghé thăm vào cùng một khoảng thời gian đi ra ngoài.",
+   "example_en": "You can visit both the art gallery and the botanical garden in the same outing.",
+   "example_vi": "Bạn có thể ghé thăm cả phòng triển lãm nghệ thuật và vườn bách thảo trong cùng một lần ra ngoài."
+  },
+  {
+   "t": 410.33,
+   "d": 0.93,
+   "phrase": "a manageable day",
+   "ipa": "/ə ˈmænɪdʒəbl̩ deɪ/",
+   "quote": "manageable day.",
+   "meaning_vi": "lịch trình một ngày vừa sức",
+   "usage_vi": "Miêu tả kế hoạch di chuyển, làm việc hoặc du lịch hợp lý, không gây quá tải hay mệt mỏi.",
+   "example_en": "Limiting your itinerary to three main sights makes for a much more manageable day.",
+   "example_vi": "Giới hạn hành trình trong ba điểm tham quan chính sẽ tạo nên một ngày tham quan vừa sức hơn nhiều."
+  },
+  {
+   "t": 418.63,
+   "d": 5.99,
+   "phrase": "reward curiosity",
+   "ipa": "/rɪˈwɔːrd kjʊriˈɑːsəti/",
+   "quote": "Turkish food rewards curiosity: mid-range restaurants and guesthouses are reasonably",
+   "meaning_vi": "đền đáp sự tò mò / mang lại trải nghiệm bất ngờ thú vị",
+   "usage_vi": "Dùng khi nói về trải nghiệm du lịch, học hỏi hay khám phá: khi bạn chủ động tìm hiểu thì sẽ nhận lại kết quả xứng đáng.",
+   "example_en": "Wandering off the main tourist track often rewards curiosity with authentic local encounters.",
+   "example_vi": "Việc đi ra khỏi con đường du lịch chính thường đền đáp sự tò mò bằng những cuộc gặp gỡ địa phương rất chân thực."
+  },
+  {
+   "t": 470.24,
+   "d": 4.81,
+   "phrase": "stick to",
+   "ipa": "/stɪk tuː/",
+   "quote": "Tap water is treated in big cities, but many locals and visitors still stick to",
+   "meaning_vi": "trung thành với, chỉ dùng / tuân theo",
+   "usage_vi": "Phrasal verb rất tự nhiên trong giao tiếp và IELTS Speaking, diễn tả việc tiếp tục dùng hoặc duy trì một thói quen/lựa chọn an toàn.",
+   "example_en": "When travelling abroad, I usually stick to bottled water to avoid stomach issues.",
+   "example_vi": "Khi đi du lịch nước ngoài, tôi thường chỉ uống nước đóng chai để tránh các vấn đề về tiêu hóa."
+  },
+  {
+   "t": 496.2,
+   "d": 0.22,
+   "phrase": "prone to",
+   "ipa": "/proʊn tuː/",
+   "quote": "The country sits in a region prone to earthquakes, so check current travel",
+   "meaning_vi": "dễ bị, có thiên hướng chịu ảnh hưởng bởi",
+   "usage_vi": "Cấu trúc ăn điểm trong IELTS (be prone to + N/V-ing) dùng để nói về rủi ro tự nhiên, tính chất địa lý hoặc thói quen tiêu cực.",
+   "example_en": "Coastal areas are often prone to sudden weather changes during late autumn.",
+   "example_vi": "Các vùng duyên hải thường dễ bị ảnh hưởng bởi những thay đổi thời tiết đột ngột vào cuối thu."
+  },
+  {
+   "t": 497.08,
+   "d": 0.1,
+   "phrase": "smooth an encounter",
+   "ipa": "/smuːð ən ɪnˈkaʊntər/",
+   "quote": "for local custom smooths every encounter.",
+   "meaning_vi": "làm cho cuộc gặp gỡ/giao tiếp diễn ra thuận lợi",
+   "usage_vi": "Dùng khi nói về các phép lịch sự, ngôn ngữ cơ thể hoặc kỹ năng giao tiếp giúp sự tương tác với người lạ trở nên thoải mái hơn.",
+   "example_en": "Knowing a few words in the local language always helps smooth an encounter with residents.",
+   "example_vi": "Biết một vài từ bằng tiếng địa phương luôn giúp cuộc gặp gỡ với người dân bản địa diễn ra thuận lợi hơn."
+  },
+  {
+   "t": 510.8,
+   "d": 0.37,
+   "phrase": "set the pace",
+   "ipa": "/sɛt ðə peɪs/",
+   "quote": "Travel slowly here, carry some cash, and let the offer of tea set the pace.",
+   "meaning_vi": "quyết định / dẫn dắt nhịp độ",
+   "usage_vi": "Idiom dùng trong du lịch, công việc hoặc đời sống để nói về việc chủ động điều chỉnh tốc độ sao cho thoải mái nhất.",
+   "example_en": "Instead of following a tight tour schedule, we prefer to set our own pace.",
+   "example_vi": "Thay vì đi theo một lịch trình tour dày đặc, chúng tôi thích tự quyết định nhịp độ chuyến đi của mình."
+  }
+ ]
+}

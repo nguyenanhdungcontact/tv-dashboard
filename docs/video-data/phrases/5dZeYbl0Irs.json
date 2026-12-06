@@ -1,0 +1,132 @@
+{
+ "id": "5dZeYbl0Irs",
+ "created": "2026-12-05",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ những kinh nghiệm du lịch Pakistan thực tế và chi tiết, từ sự đa dạng địa lý, tình hình an ninh, trang phục phù hợp cho tới văn hóa đón tiếp nồng hậu của người dân địa phương. Tác giả nhấn mạnh tầm quan trọng của việc lên kế hoạch linh hoạt, đi cùng hướng dẫn viên địa phương và luôn tôn trọng văn hóa tôn giáo bản địa.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 17.8,
+   "d": 3.6,
+   "phrase": "with no further ado",
+   "ipa": "/wɪð noʊ ˈfɜːrðər əˈduː/",
+   "quote": "with no further ado, let's just dive into the good stuff.",
+   "meaning_vi": "không chần chừ thêm nữa",
+   "usage_vi": "Dùng khi muốn kết thúc phần mở đầu và bắt đầu ngay vào nội dung chính.",
+   "example_en": "With no further ado, let us begin today's presentation on sustainable tourism.",
+   "example_vi": "Không chần chừ thêm nữa, chúng ta hãy bắt đầu bài thuyết trình hôm nay về du lịch bền vững."
+  },
+  {
+   "t": 84.9,
+   "d": 5.1,
+   "phrase": "keep in mind",
+   "ipa": "/kiːp ɪn maɪnd/",
+   "quote": "which advice people can give to you. So this is something that you need to keep in mind.",
+   "meaning_vi": "ghi nhớ, lưu ý",
+   "usage_vi": "Dùng để nhắc ai đó cân nhắc một yếu tố quan trọng khi lên kế hoạch.",
+   "example_en": "You should keep in mind that weather conditions in the mountains can change rapidly.",
+   "example_vi": "Bạn nên ghi nhớ rằng điều kiện thời tiết ở vùng núi có thể thay đổi rất nhanh."
+  },
+  {
+   "t": 261.79,
+   "d": 6.2,
+   "phrase": "wiggle room",
+   "ipa": "/ˈwɪɡəl ruːm/",
+   "quote": "wiggle room for when things happen. For example, during our trip, we had to take up a certain road",
+   "meaning_vi": "khoảng trống linh hoạt",
+   "usage_vi": "Dùng để chỉ sự dự phòng thời gian hoặc nguồn lực để dễ điều chỉnh kế hoạch.",
+   "example_en": "When creating a travel itinerary, always leave some wiggle room for unexpected delays.",
+   "example_vi": "Khi lập lịch trình du lịch, hãy luôn để lại một khoảng linh hoạt cho những sự trễ nãi bất ngờ."
+  },
+  {
+   "t": 288.49,
+   "d": 5.4,
+   "phrase": "go according to plan",
+   "ipa": "/ɡoʊ əˈkɔːrdɪŋ tuː plæn/",
+   "quote": "and if things don't go according to plan, you take a different route. Number four, I'm going to keep",
+   "meaning_vi": "diễn ra đúng như kế hoạch",
+   "usage_vi": "Dùng để miêu tả công việc hoặc chuyến đi diễn ra suôn sẻ theo đúng dự định.",
+   "example_en": "If everything goes according to plan, we will arrive at the destination by noon.",
+   "example_vi": "Nếu mọi thứ diễn ra đúng kế hoạch, chúng tôi sẽ đến điểm dừng chân vào buổi trưa."
+  },
+  {
+   "t": 378.5,
+   "d": 6.6,
+   "phrase": "dress modestly",
+   "ipa": "/dres ˈmɑːdɪstli/",
+   "quote": "buy alcohol anywhere. For women, you have to dress yourself modestly, especially in the big cities.",
+   "meaning_vi": "ăn mặc lịch sự, kín đáo",
+   "usage_vi": "Dùng khi nói về việc mặc trang phục tôn trọng văn hóa địa phương hoặc chốn linh thiêng.",
+   "example_en": "Visitors are expected to dress modestly when visiting sacred temples.",
+   "example_vi": "Du khách được kỳ vọng sẽ ăn mặc kín đáo khi ghé thăm các ngôi đền linh thiêng."
+  },
+  {
+   "t": 468.7,
+   "d": 6.0,
+   "phrase": "go out of one's way",
+   "ipa": "/ɡoʊ aʊt əv wʌnz weɪ/",
+   "quote": "out of your way to even pay things for you. They invite you in your house. They will climb in their",
+   "meaning_vi": "cố gắng hết sức giúp đỡ ai",
+   "usage_vi": "Dùng để khen ngợi hành động nhiệt tình hỗ trợ người khác vượt trên mức bình thường.",
+   "example_en": "Our host went out of his way to make sure we felt comfortable during our stay.",
+   "example_vi": "Chủ nhà đã cố gắng hết sức để đảm bảo chúng tôi cảm thấy thoải mái trong suốt thời gian ở lại."
+  },
+  {
+   "t": 500.3,
+   "d": 6.6,
+   "phrase": "gut feeling",
+   "ipa": "/ɡʌt ˈfiːlɪŋ/",
+   "quote": "I also want to say that if you have a weird gut feeling or if you are tired and you are not in the",
+   "meaning_vi": "trực giác, linh cảm",
+   "usage_vi": "Dùng để diễn tả cảm xúc bản năng giúp đưa ra quyết định hoặc nhận biết rủi ro.",
+   "example_en": "If you have a bad gut feeling about a place, it is best to leave immediately.",
+   "example_vi": "Nếu bạn có linh cảm không tốt về một nơi nào đó, tốt nhất là nên rời đi ngay lập tức."
+  },
+  {
+   "t": 523.6,
+   "d": 7.4,
+   "phrase": "spark someone's interest",
+   "ipa": "/spɑːrk ˈsʌmwʌnz ˈɪntrɪst/",
+   "quote": "so much is also okay. Another thing that really sparked my interest is that people ask you really",
+   "meaning_vi": "gợi sự tò mò, hứng thú",
+   "usage_vi": "Dùng trong IELTS Speaking khi giải thích yếu tố nào làm bạn bắt đầu quan tâm điều gì.",
+   "example_en": "The documentary on ancient civilizations really sparked my interest in history.",
+   "example_vi": "Bộ phim tài liệu về các nền văn minh cổ đại đã thực sự gợi lên sự hứng thú của tôi với lịch sử."
+  },
+  {
+   "t": 770.7,
+   "d": 6.6,
+   "phrase": "let go of control",
+   "ipa": "/let ɡoʊ əv kənˈtroʊl/",
+   "quote": "when you are travelling over the roads. Just let go of the control and just trust the driver because",
+   "meaning_vi": "buông bỏ sự kiểm soát",
+   "usage_vi": "Dùng khi khuyên ai đó ngưng lo âu và chấp nhận mọi thứ diễn ra tự nhiên.",
+   "example_en": "Sometimes you just need to let go of control and enjoy the journey.",
+   "example_vi": "Đôi khi bạn chỉ cần buông bỏ sự kiểm soát và tận hưởng hành trình."
+  },
+  {
+   "t": 809.2,
+   "d": 6.5,
+   "phrase": "widely used",
+   "ipa": "/ˈwaɪdli juːzd/",
+   "quote": "the north cannot understand people from the south. So English is widely used in educated circles",
+   "meaning_vi": "được sử dụng rộng rãi",
+   "usage_vi": "Dùng để miêu tả ngôn ngữ, công nghệ hoặc phương tiện phổ biến.",
+   "example_en": "English is widely used in international business transactions.",
+   "example_vi": "Tiếng Anh được sử dụng rộng rãi trong các giao dịch kinh doanh quốc tế."
+  },
+  {
+   "t": 909.2,
+   "d": 5.1,
+   "phrase": "be firm",
+   "ipa": "/biː fɜːrm/",
+   "quote": "I don't want to take a picture. Thank you.\" Be nice, but also be firm and just walk away. But",
+   "meaning_vi": "kiên quyết, dứt khoát",
+   "usage_vi": "Dùng khi muốn thể hiện thái độ rõ ràng để từ chối hoặc bảo vệ ranh giới cá nhân.",
+   "example_en": "You can be polite yet firm when refusing unwanted offers.",
+   "example_vi": "Bạn có thể lịch sự nhưng vẫn kiên quyết khi từ chối những lời đề nghị không mong muốn."
+  }
+ ]
+}

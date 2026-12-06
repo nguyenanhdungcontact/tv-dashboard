@@ -1,0 +1,121 @@
+{
+ "id": "RgWC6vi721I",
+ "created": "2026-12-05",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đánh giá chi tiết chiếc smartphone Google Pixel 11, nhấn mạnh rằng dù thông số phần cứng trên giấy tờ không quá phô trương nhưng trải nghiệm thực tế và phần mềm thông minh lại mang đến sự cân bằng tuyệt vời. Đây được xem là lựa chọn phù hợp cho đại đa số người dùng phổ thông đang tìm kiếm một chiếc máy toàn diện với mức giá hợp lý.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 36.9,
+   "d": 4.3,
+   "phrase": "make light work of",
+   "ipa": "/meɪk laɪt wɜːrk əv/",
+   "quote": "make light work of moving subjects in",
+   "meaning_vi": "xử lý dễ dàng, giải quyết nhanh gọn",
+   "usage_vi": "Dùng khi mô tả một công cụ, thiết bị hoặc con người hoàn thành công việc khó khăn một cách nhanh chóng và nhẹ nhàng.",
+   "example_en": "With her fluent English, she made light work of the group interview.",
+   "example_vi": "Với vốn tiếng Anh lưu khoát, cô ấy đã xử lý buổi phỏng vấn nhóm một cách cực kỳ dễ dàng."
+  },
+  {
+   "t": 44.5,
+   "d": 4.2,
+   "phrase": "a far cry from",
+   "ipa": "/ə fɑːr kraɪ frʌm/",
+   "quote": "what do you expect?) —is a far cry from",
+   "meaning_vi": "khác xa so với, còn lâu mới bằng",
+   "usage_vi": "Dùng để nhấn mạnh sự chênh lệch lớn về chất lượng, giá cả hoặc quy mô giữa hai đối tượng.",
+   "example_en": "The current sales performance is a far cry from what the board expected.",
+   "example_vi": "Kết quả doanh số hiện tại khác xa so với kỳ vọng của hội đồng quản trị."
+  },
+  {
+   "t": 74.2,
+   "d": 4.4,
+   "phrase": "tell the whole story",
+   "ipa": "/tel ðə hoʊl ˈstɔːri/",
+   "quote": "benchmarks really don't tell the whole story. If you live your life deciding",
+   "meaning_vi": "phản ánh toàn bộ bản chất, thể hiện đầy đủ bức tranh toàn cảnh",
+   "usage_vi": "Thường dùng ở dạng phủ định (don't tell the whole story) để nhắc nhở rằng con số bề nổi chưa thể hiện hết thực tế.",
+   "example_en": "Test scores alone don't tell the whole story about a student's potential.",
+   "example_vi": "Chỉ riêng điểm số kiểm tra thì không thể phản ánh hết tiềm năng của một học sinh."
+  },
+  {
+   "t": 166.99,
+   "d": 4.1,
+   "phrase": "on the fly",
+   "ipa": "/ɑːn ðə flaɪ/",
+   "quote": "level on the fly, and it features",
+   "meaning_vi": "ngay lập tức, trong lúc đang vận hành mà không cần chuẩn bị trước",
+   "usage_vi": "Dùng khi mô tả hành động ứng biến, điều chỉnh linh hoạt ngay trong quá trình thực hiện công việc.",
+   "example_en": "Good leaders must be able to adapt their plans on the fly when unexpected problems arise.",
+   "example_vi": "Những nhà lãnh đạo giỏi phải có khả năng điều chỉnh kế hoạch ngay lập tức khi phát sinh sự cố bất ngờ."
+  },
+  {
+   "t": 200.09,
+   "d": 6.2,
+   "phrase": "set the world alight",
+   "ipa": "/set ðə wɜːrld əˈlaɪt/",
+   "quote": "set of cameras that do not set the world alight. A 48 megapixel 1 over 1.56 inch",
+   "meaning_vi": "gây ấn tượng mạnh mẽ, đạt thành tựu rực rỡ",
+   "usage_vi": "Thường dùng trong câu phủ định để chỉ thứ gì đó đủ tốt nhưng không quá đột phá hay gây sốt thị trường.",
+   "example_en": "His debut novel was readable, but it didn't exactly set the world alight.",
+   "example_vi": "Cuốn tiểu thuyết đầu tay của anh ấy đọc khá ổn, nhưng nó không thực sự gây được tiếng vang lớn."
+  },
+  {
+   "t": 300.69,
+   "d": 4.1,
+   "phrase": "do the heavy lifting",
+   "ipa": "/duː ðə ˈhevi ˈlɪftɪŋ/",
+   "quote": "heavy lifting because it had to, right?",
+   "meaning_vi": "gánh vác phần việc nặng nhọc hoặc quan trọng nhất",
+   "usage_vi": "Dùng trong công việc hoặc đời sống khi một cá nhân, bộ phận hoặc tính năng giữ vai trò chủ lực tạo ra kết quả.",
+   "example_en": "While the team presented the ideas, the senior analyst did the heavy lifting during data preparation.",
+   "example_vi": "Trong khi cả đội trình bày ý tưởng, chuyên viên phân tích cao cấp đã gánh vác phần việc nặng nhất là xử lý dữ liệu."
+  },
+  {
+   "t": 410.69,
+   "d": 3.7,
+   "phrase": "go down that route",
+   "ipa": "/ɡoʊ daʊn ðæt ruːt/",
+   "quote": "accessories if you want to go down that route. It's not the fastest at actually",
+   "meaning_vi": "lựa chọn hoặc đi theo hướng/phương án đó",
+   "usage_vi": "Dùng khi thảo luận về các quyết định, chiến lược hoặc lựa chọn trong công việc và cuộc sống.",
+   "example_en": "If you decide to go down that route, be prepared for a steep learning curve.",
+   "example_vi": "Nếu bạn quyết định chọn đi theo hướng đó, hãy chuẩn bị tinh thần đối mặt với nhiều thử thách ban đầu."
+  },
+  {
+   "t": 514.4,
+   "d": 5.2,
+   "phrase": "target demographic",
+   "ipa": "/ˈtɑːrɡɪt ˌdeməˈɡræfɪk/",
+   "quote": "target demographic. I'm not a Pixel",
+   "meaning_vi": "nhóm đối tượng mục tiêu",
+   "usage_vi": "Thuật ngữ chuyên ngành kinh doanh và tiếp thị, rất hữu ích để nâng điểm Lexical Resource trong IELTS.",
+   "example_en": "Young urban professionals are the primary target demographic for this new app.",
+   "example_vi": "Các chuyên gia trẻ sống ở thành thị là nhóm đối tượng mục tiêu chính của ứng dụng mới này."
+  },
+  {
+   "t": 583.2,
+   "d": 3.7,
+   "phrase": "it would be remiss of me",
+   "ipa": "/ɪt wʊd bi rɪˈmɪs əv miː/",
+   "quote": "on at [music] the moment, and it would be remiss of me to leave out that I",
+   "meaning_vi": "sẽ là thiếu sót lớn nếu tôi không...",
+   "usage_vi": "Cấu trúc trang trọng rất ghi điểm trong IELTS Speaking Part 3 hoặc bài thuyết trình trước khi nhấn mạnh một điểm quan trọng.",
+   "example_en": "Before we conclude, it would be remiss of me not to thank everyone who organized this event.",
+   "example_vi": "Trước khi kết thúc, sẽ là thiếu sót lớn nếu tôi không cảm ơn tất cả những người đã tổ chức sự kiện này."
+  },
+  {
+   "t": 620.6,
+   "d": 3.8,
+   "phrase": "not all sunshine and rainbows",
+   "ipa": "/nɑːt ɔːl ˈsʌnʃaɪn ænd ˈreɪnˌboʊz/",
+   "quote": "me, honestly. It's not all sunshine and rainbows, but when you take everything",
+   "meaning_vi": "không phải lúc nào cũng hoàn hảo hay toàn màu hồng",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi muốn thừa nhận rằng một thực tế hay trải nghiệm vẫn tồn tại nhược điểm, khó khăn.",
+   "example_en": "Starting your own business is exciting, but it is definitely not all sunshine and rainbows.",
+   "example_vi": "Khởi nghiệp rất thú vị, nhưng nó chắc chắn không phải lúc nào cũng toàn màu hồng."
+  }
+ ]
+}

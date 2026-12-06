@@ -1,0 +1,132 @@
+{
+ "id": "ASzJbBj2zCg",
+ "created": "2026-12-05",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video cung cấp hướng dẫn du lịch toàn diện về Hồng Kông bao gồm quy định nhập cảnh, phương tiện giao thông, tiền tệ và các điều luật quan trọng. Ngoài ra, người xem còn được gợi ý lịch trình chi tiết, danh sách điểm tham quan nổi tiếng cùng những mẹo tiết kiệm chi phí và an toàn khi du lịch.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 5.06,
+   "d": 1.7,
+   "phrase": "dense",
+   "ipa": "/dens/",
+   "quote": "It is a dense, glittering city of",
+   "meaning_vi": "đông đúc, mật độ cao",
+   "usage_vi": "Dùng để miêu tả các thành phố hoặc khu vực có diện tích nhỏ nhưng dân số và công trình rất đông.",
+   "example_en": "Living in a dense urban area means you have easy access to public transport.",
+   "example_vi": "Sống ở một khu vực đô thị đông đúc đồng nghĩa với việc bạn dễ dàng tiếp cận giao thông công cộng."
+  },
+  {
+   "t": 128.35,
+   "d": 1.44,
+   "phrase": "tap in",
+   "ipa": "/tæp ɪn/",
+   "quote": "coffee before you tap in.",
+   "meaning_vi": "quẹt thẻ/chạm thẻ để vào",
+   "usage_vi": "Dùng khi thanh toán tự động hoặc mở cổng kiểm soát bằng thẻ phương tiện/ngân hàng.",
+   "example_en": "Make sure you tap in at the barrier before boarding the subway train.",
+   "example_vi": "Hãy chắc chắn rằng bạn quẹt thẻ tại cổng kiểm soát trước khi lên tàu điện ngầm."
+  },
+  {
+   "t": 146.6,
+   "d": 2.23,
+   "phrase": "be tied to",
+   "ipa": "/bi taɪd tuː/",
+   "quote": "It is tied to the US dollar, at roughly",
+   "meaning_vi": "được neo giá vào, gắn liền với",
+   "usage_vi": "Dùng trong ngữ cảnh tài chính hoặc mối quan hệ giữa hai yếu tố phụ thuộc lẫn nhau.",
+   "example_en": "The national currency is tied to the US dollar to maintain financial stability.",
+   "example_vi": "Đồng nội tệ được neo giá vào đô la Mỹ để duy trì sự ổn định tài chính."
+  },
+  {
+   "t": 164.29,
+   "d": 3.25,
+   "phrase": "small purchases",
+   "ipa": "/smɔːl ˈpɜːrtʃəsɪz/",
+   "quote": "for transport and small purchases.",
+   "meaning_vi": "khoản mua sắm nhỏ lẻ",
+   "usage_vi": "Dùng khi nói về chi tiêu các vật dụng hàng ngày giá trị thấp như đồ ăn nhẹ, nước uống.",
+   "example_en": "It is very convenient to use contactless payment for small purchases like coffee.",
+   "example_vi": "Rất tiện lợi khi sử dụng thanh toán không tiếp xúc cho các khoản mua sắm nhỏ như cà phê."
+  },
+  {
+   "t": 272.87,
+   "d": 2.96,
+   "phrase": "best value",
+   "ipa": "/best ˈvæljuː/",
+   "quote": "one of the best value rides in the world.",
+   "meaning_vi": "đáng tiền nhất, giá trị tốt nhất",
+   "usage_vi": "Dùng khi đánh giá một sản phẩm hoặc dịch vụ đáng đồng tiền bát gạo so với chi phí bỏ ra.",
+   "example_en": "This monthly transit pass offers the best value for daily commuters.",
+   "example_vi": "Thẻ di chuyển hàng tháng này mang lại giá trị tốt nhất cho những người đi làm mỗi ngày."
+  },
+  {
+   "t": 377.83,
+   "d": 1.71,
+   "phrase": "a peaceful break from",
+   "ipa": "/ə ˈpiːsfəl breɪk frəm/",
+   "quote": "It is a peaceful break from the crowds.",
+   "meaning_vi": "khoảng lặng yên bình khỏi",
+   "usage_vi": "Dùng khi miêu tả việc tìm kiếm không gian thư giãn để tránh xa sự ồn ào hoặc ồn ào phố thị.",
+   "example_en": "Visiting the botanical garden provided a peaceful break from our busy sightseeing schedule.",
+   "example_vi": "Ghé thăm vườn bách thảo đã mang lại một khoảng lặng yên bình khỏi lịch trình tham quan bận rộn của chúng tôi."
+  },
+  {
+   "t": 385.08,
+   "d": 2.57,
+   "phrase": "bargaining",
+   "ipa": "/ˈbɑːrɡənɪŋ/",
+   "quote": "Bargaining is normal at the Ladies Market.",
+   "meaning_vi": "việc mặc cả, trả giá",
+   "usage_vi": "Dùng để chỉ hành động thương lượng giá cả khi mua sắm ở các khu chợ truyền thống.",
+   "example_en": "Bargaining is standard practice when buying souvenirs in night markets.",
+   "example_vi": "Mặc cả là thói quen thông thường khi mua quà lưu niệm ở các khu chợ đêm."
+  },
+  {
+   "t": 417.33,
+   "d": 1.85,
+   "phrase": "optional",
+   "ipa": "/ˈɑːpʃənl/",
+   "quote": "Tipping is optional, so check your bill",
+   "meaning_vi": "tùy chọn, không bắt buộc",
+   "usage_vi": "Dùng để miêu tả các dịch vụ, khoản phí hoặc hành động tự nguyện tùy theo sở thích cá nhân.",
+   "example_en": "Attending the evening networking session is completely optional for delegates.",
+   "example_vi": "Việc tham dự buổi giao lưu buổi tối là hoàn toàn tự nguyện đối với các đại biểu."
+  },
+  {
+   "t": 442.15,
+   "d": 1.91,
+   "phrase": "insist on",
+   "ipa": "/ɪnˈsɪst ɑːn/",
+   "quote": "In a taxi, insist on the meter.",
+   "meaning_vi": "kiên quyết đòi, khăng khăng",
+   "usage_vi": "Dùng khi bạn muốn đưa ra yêu cầu mạnh mẽ để bảo vệ quyền lợi của mình.",
+   "example_en": "You should always insist on an itemized bill before paying at the restaurant.",
+   "example_vi": "Bạn nên luôn kiên quyết đòi hóa đơn chi tiết trước khi thanh toán tại nhà hàng."
+  },
+  {
+   "t": 464.92,
+   "d": 1.72,
+   "phrase": "humid",
+   "ipa": "/ˈhjuːmɪd/",
+   "quote": "and the warm months are very humid.",
+   "meaning_vi": "ẩm ướt, oi bức",
+   "usage_vi": "Dùng để mô tả kiểu thời tiết có độ ẩm cao, gây cảm giác hầm hập khó chịu.",
+   "example_en": "The summer months in tropical destinations tend to be extremely hot and humid.",
+   "example_vi": "Những tháng mùa hè ở các điểm đến nhiệt đới thường rất nóng và oi bức."
+  },
+  {
+   "t": 535.56,
+   "d": 2.86,
+   "phrase": "follow along",
+   "ipa": "/ˈfɑːloʊ əˈlɔːŋ/",
+   "quote": "Hong Kong, so subscribe to follow along as",
+   "meaning_vi": "theo dõi cùng, đồng hành",
+   "usage_vi": "Dùng khi mời khán giả hoặc người đọc tiếp tục theo dõi các nội dung, hành trình sắp tới.",
+   "example_en": "Subscribe to our channel to follow along as we travel across Southeast Asia.",
+   "example_vi": "Hãy đăng ký kênh của chúng tôi để cùng đồng hành khi chúng tôi du lịch khắp Đông Nam Á."
+  }
+ ]
+}

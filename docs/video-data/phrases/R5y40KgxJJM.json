@@ -1,0 +1,143 @@
+{
+ "id": "R5y40KgxJJM",
+ "created": "2026-12-05",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn lịch trình khám phá Istanbul một cách khoa học thông qua bản đồ địa lý chia thành ba khu vực chính. Người xem sẽ nắm bắt 15 điểm tham quan đáng trải nghiệm nhất, cùng các lời khuyên thực tế về nơi ở, ẩm thực và mẹo di chuyển hiệu quả.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 18.15,
+   "d": 3.08,
+   "phrase": "be spread across",
+   "ipa": "/bi sprɛd əˈkrɔs/",
+   "quote": "That's the problem. The sights are spread across three",
+   "meaning_vi": "nằm rải rác trên nhiều khu vực",
+   "usage_vi": "Dùng khi miêu tả các địa điểm, tài nguyên hoặc chi nhánh phân bố ở nhiều vị trí địa lý khác nhau.",
+   "example_en": "The university campuses are spread across the entire city.",
+   "example_vi": "Các khuôn viên của trường đại học nằm rải rác khắp toàn thành phố."
+  },
+  {
+   "t": 41.73,
+   "d": 4.65,
+   "phrase": "make sense",
+   "ipa": "/meɪk sɛns/",
+   "quote": "Start with the map, because Istanbul only makes sense from above.",
+   "meaning_vi": "dễ hiểu, trở nên hợp lý",
+   "usage_vi": "Dùng khi giải thích một khái niệm hoặc tình huống trở nên rõ ràng hơn sau khi có góc nhìn đúng.",
+   "example_en": "The complicated grammar rule finally made sense after the teacher gave an example.",
+   "example_vi": "Quy tắc ngữ pháp phức tạp cuối cùng cũng trở nên dễ hiểu sau khi giáo viên đưa ra ví dụ."
+  },
+  {
+   "t": 156.53,
+   "d": 3.64,
+   "phrase": "unheard of",
+   "ipa": "/ʌnˈhɜrd ʌv/",
+   "quote": "It has six minarets, which was almost unheard of,",
+   "meaning_vi": "chưa từng nghe thấy, rất hiếm có",
+   "usage_vi": "Dùng trong IELTS Speaking hoặc Writing để nhấn mạnh sự khác thường hoặc hiếm gặp của một sự việc.",
+   "example_en": "Working remotely was almost unheard of in this company before the pandemic.",
+   "example_vi": "Làm việc từ xa hầu như chưa từng nghe thấy ở công ty này trước đại dịch."
+  },
+  {
+   "t": 246.39,
+   "d": 4.01,
+   "phrase": "leave out",
+   "ipa": "/liv aʊt/",
+   "quote": "painted tile, and it's the best part, so don't leave it out.",
+   "meaning_vi": "bỏ qua, bỏ sót",
+   "usage_vi": "Dùng khi khuyên ai đó không nên bỏ qua một chi tiết, hoạt động hoặc điểm đến quan trọng.",
+   "example_en": "Make sure you don't leave out any details when submitting your application.",
+   "example_vi": "Hãy đảm bảo bạn không bỏ sót bất kỳ chi tiết nào khi nộp đơn đăng ký."
+  },
+  {
+   "t": 256.71,
+   "d": 3.45,
+   "phrase": "book ahead",
+   "ipa": "/bʊk əˈhɛd/",
+   "quote": "Allow three hours, and book ahead in high season.",
+   "meaning_vi": "đặt trước (vé, dịch vụ)",
+   "usage_vi": "Thường dùng trong chủ đề Du lịch (Travel) để khuyên chuẩn bị đặt chỗ trước mùa cao điểm.",
+   "example_en": "You should book ahead if you plan to visit the museum during peak holiday season.",
+   "example_vi": "Bạn nên đặt trước nếu có kế hoạch tham quan bảo tàng vào mùa nghỉ lễ cao điểm."
+  },
+  {
+   "t": 284.35,
+   "d": 5.88,
+   "phrase": "meet in the middle",
+   "ipa": "/mit ɪn ðə ˈmɪdəl/",
+   "quote": "If you do, the first price is an opening offer: go lower and meet in the middle.",
+   "meaning_vi": "thỏa hiệp, nhượng bộ đôi bên",
+   "usage_vi": "Dùng khi đàm phán giá cả, mặc cả thương lượng hoặc giải quyết bất đồng ý kiến.",
+   "example_en": "After hours of bargaining, the buyer and seller agreed to meet in the middle.",
+   "example_vi": "Sau nhiều giờ thương lượng, người mua và người bán đã đồng ý thỏa hiệp ở mức giá trung gian."
+  },
+  {
+   "t": 449.53,
+   "d": 2.57,
+   "phrase": "open off",
+   "ipa": "/ˈoʊpən ɒf/",
+   "quote": "The reason to come is what opens off it.",
+   "meaning_vi": "rẽ ra từ, thông ra từ",
+   "usage_vi": "Dùng để miêu tả đường sá, hẻm nhỏ hoặc cửa ngách thông ra từ một con đường lớn chính.",
+   "example_en": "Charming little alleyways open off the main pedestrian street in the old town.",
+   "example_vi": "Những con hẻm nhỏ quyến rũ rẽ ra từ con phố đi bộ chính ở khu phố cổ."
+  },
+  {
+   "t": 580.06,
+   "d": 4.01,
+   "phrase": "eat one's way through",
+   "ipa": "/it wʌnz weɪ θru/",
+   "quote": "It's the best place in the city to eat your way through an afternoon.",
+   "meaning_vi": "thưởng thức lần lượt nhiều món ăn",
+   "usage_vi": "Cụm từ diễn đạt tự nhiên rất hay dùng trong IELTS Speaking Part 1 & 2 khi nói về trải nghiệm ẩm thực.",
+   "example_en": "We spent the entire afternoon eating our way through the street food market.",
+   "example_vi": "Chúng tôi dành cả buổi chiều thưởng thức lần lượt các món ăn tại khu chợ ẩm thực đường phố."
+  },
+  {
+   "t": 715.71,
+   "d": 2.36,
+   "phrase": "pay for the location",
+   "ipa": "/peɪ fɔr ðə loʊˈkeɪʃən/",
+   "quote": "You're paying for the location, and the touts",
+   "meaning_vi": "trả tiền đắt vì vị trí đắc địa",
+   "usage_vi": "Dùng khi nhận xét về các nhà hàng hay khách sạn có giá cao chủ yếu do góc nhìn hoặc vị trí đẹp.",
+   "example_en": "The coffee wasn't great, but you're mainly paying for the location by the beach.",
+   "example_vi": "Cà phê không ngon lắm, nhưng bạn chủ yếu trả tiền cho vị trí đắc địa cạnh bờ biển."
+  },
+  {
+   "t": 742.14,
+   "d": 3.2,
+   "phrase": "suit different trips",
+   "ipa": "/sut ˈdɪfərənt trɪps/",
+   "quote": "Three areas work, and they suit different trips.",
+   "meaning_vi": "phù hợp với các kiểu chuyến đi khác nhau",
+   "usage_vi": "Dùng để phân tích sự phù hợp của lựa chọn lưu trú/lịch trình theo nhu cầu đa dạng.",
+   "example_en": "This hotel chain offers flexible packages that suit different trips and budgets.",
+   "example_vi": "Chuỗi khách sạn này cung cấp các gói dịch vụ linh hoạt phù hợp với các kiểu chuyến đi và ngân sách khác nhau."
+  },
+  {
+   "t": 770.91,
+   "d": 3.85,
+   "phrase": "be no hardship",
+   "ipa": "/bi noʊ ˈhɑrdˌʃɪp/",
+   "quote": "Your commute to the sights is a ferry, which is no hardship.",
+   "meaning_vi": "không phải là điều gì vất vả",
+   "usage_vi": "Dùng với giọng điệu tích cực để nói một việc tuy tốn thời gian nhưng lại đem lại sự thoải mái.",
+   "example_en": "Walking to work every day is no hardship when you live near a peaceful park.",
+   "example_vi": "Đi bộ đi làm mỗi ngày chẳng có gì vất vả khi bạn sống gần một công viên yên bình."
+  },
+  {
+   "t": 812.67,
+   "d": 2.76,
+   "phrase": "get stuck",
+   "ipa": "/ɡɛt stʌk/",
+   "quote": "and the tram and the ferries don't get stuck.",
+   "meaning_vi": "bị kẹt, bị tắc nghẽn",
+   "usage_vi": "Rất phổ biến trong chủ đề Giao thông (Transportation) để miêu tả tình trạng tắc đường.",
+   "example_en": "It is better to take the underground train so you won't get stuck in heavy traffic.",
+   "example_vi": "Tốt hơn nên đi tàu điện ngầm để bạn không bị kẹt trong tình trạng giao thông đông đúc."
+  }
+ ]
+}

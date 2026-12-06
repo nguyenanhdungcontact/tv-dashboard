@@ -1,0 +1,143 @@
+{
+ "id": "TupMVyjxFEA",
+ "created": "2026-12-05",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đánh giá và so sánh thực tế giữa các dòng iPhone về thời lượng pin, camera và tính năng tiện ích trên hệ điều hành iOS. Tác giả kết luận rằng người dùng phổ thông không nhất thiết phải nâng cấp điện thoại hàng năm, dù Apple luôn biết cách đưa vào những tính năng độc quyền để thu hút người dùng.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 127.36,
+   "d": 4.72,
+   "phrase": "form factor",
+   "ipa": "/ˈfɔːrm ˌfæktər/",
+   "quote": "hours in the same form factor due to a",
+   "meaning_vi": "kiểu dáng và kích thước thiết bị",
+   "usage_vi": "Dùng khi thảo luận về thiết kế vật lý hoặc quy chuẩn kích thước của thiết bị công nghệ.",
+   "example_en": "Despite adding a larger battery, the manufacturer managed to keep the device in the same compact form factor.",
+   "example_vi": "Dù bổ sung viên pin lớn hơn, nhà sản xuất vẫn giữ được thiết bị trong cùng một kiểu dáng nhỏ gọn."
+  },
+  {
+   "t": 140.96,
+   "d": 4.32,
+   "phrase": "blow somebody's mind",
+   "ipa": "/bloʊ ˈsʌmbədiz maɪnd/",
+   "quote": "Let me blow your mind a little bit.",
+   "meaning_vi": "làm ai đó cực kỳ kinh ngạc",
+   "usage_vi": "Thành ngữ thân mật rất hay dùng trong IELTS Speaking để miêu tả trải nghiệm ấn tượng hoặc bất ngờ.",
+   "example_en": "The breath-taking view from the top of the mountain completely blew my mind.",
+   "example_vi": "Khung cảnh ngoạn mục từ đỉnh núi đã hoàn toàn làm tôi kinh ngạc."
+  },
+  {
+   "t": 177.04,
+   "d": 5.04,
+   "phrase": "perceivable difference",
+   "ipa": "/pərˈsiːvəbl ˈdɪfrəns/",
+   "quote": "there's even a perceivable difference",
+   "meaning_vi": "sự khác biệt có thể nhận biết rõ",
+   "usage_vi": "Cụm từ trang trọng, rất tốt cho bài thi IELTS Writing và Speaking khi so sánh hai đối tượng.",
+   "example_en": "There was no perceivable difference in performance between the two updated software versions.",
+   "example_vi": "Không có sự khác biệt rõ rệt nào về hiệu năng giữa hai phiên bản phần mềm vừa cập nhật."
+  },
+  {
+   "t": 229.04,
+   "d": 3.52,
+   "phrase": "on par with",
+   "ipa": "/ɑːn pɑːr wɪð/",
+   "quote": "two, I thought they were kind of on par.",
+   "meaning_vi": "ngang hàng, tương đương với",
+   "usage_vi": "Dùng để so sánh hai tiêu chuẩn, chất lượng hoặc mức độ bằng nhau.",
+   "example_en": "The graphics quality of this independent game is easily on par with major commercial releases.",
+   "example_vi": "Chất lượng đồ họa của tựa game độc lập này dễ dàng ngang tầm với các sản phẩm thương mại lớn."
+  },
+  {
+   "t": 290.64,
+   "d": 4.88,
+   "phrase": "revert back to",
+   "ipa": "/rɪˈvɜːrt bæk tuː/",
+   "quote": "later, you can just revert back to the",
+   "meaning_vi": "quay trở lại trạng thái ban đầu",
+   "usage_vi": "Thường dùng trong bối cảnh công việc, phần mềm khi muốn khôi phục cài đặt hoặc bản gốc.",
+   "example_en": "If you don't like the new design layout, you can simply revert back to the original settings.",
+   "example_vi": "Nếu bạn không thích bố cục thiết kế mới, bạn chỉ cần quay trở lại cài đặt ban đầu."
+  },
+  {
+   "t": 449.2,
+   "d": 4.72,
+   "phrase": "daily drive",
+   "ipa": "/ˈdeɪli draɪv/",
+   "quote": "that they can daily drive Pro Max phones",
+   "meaning_vi": "sử dụng làm thiết bị/phương tiện chính hàng ngày",
+   "usage_vi": "Từ lóng công nghệ và xe cộ chỉ chiếc máy hoặc phương tiện bạn dùng thường xuyên nhất.",
+   "example_en": "Even though I test many smartwatches, this minimal fitness band remains my daily drive.",
+   "example_vi": "Dù tôi trải nghiệm nhiều đồng hồ thông minh, chiếc vòng đeo tay tối giản này vẫn là thiết bị chính tôi dùng hàng ngày."
+  },
+  {
+   "t": 507.68,
+   "d": 6.24,
+   "phrase": "be booked out",
+   "ipa": "/bi bʊkt aʊt/",
+   "quote": "months, but every single seat was booked out at IMAX. Chris Nolan can probably",
+   "meaning_vi": "được đặt hết chỗ, kín lịch",
+   "usage_vi": "Dùng phổ biến trong đời sống hàng ngày, dịch vụ du lịch, nhà hàng, vé xem phim.",
+   "example_en": "We couldn't get a table at the new Italian restaurant because it was fully booked out for the weekend.",
+   "example_vi": "Chúng tôi không thể đặt bàn tại nhà hàng Ý mới vì nó đã được đặt hết chỗ cho cuối tuần."
+  },
+  {
+   "t": 708.88,
+   "d": 3.84,
+   "phrase": "induce anxiety",
+   "ipa": "/ɪnˈduːs æŋˈzaɪəti/",
+   "quote": "to induce extra anxiety. Do you know",
+   "meaning_vi": "gây ra hoặc kích động cảm giác lo âu",
+   "usage_vi": "Cụm từ cao cấp thích hợp cho các chủ đề IELTS về sức khỏe tâm lý, mạng xã hội hoặc áp lực công việc.",
+   "example_en": "Constantly checking news notifications can easily induce anxiety in young people.",
+   "example_vi": "Việc liên tục kiểm tra thông báo tin tức có thể dễ dàng gây ra cảm giác lo âu ở người trẻ."
+  },
+  {
+   "t": 775.04,
+   "d": 6.96,
+   "phrase": "entry point",
+   "ipa": "/ˈentri pɔɪnt/",
+   "quote": "a solid entry point into iOS. You still",
+   "meaning_vi": "điểm khởi đầu, sản phẩm tiếp cận ban đầu",
+   "usage_vi": "Dùng trong kinh doanh hoặc tiêu dùng để chỉ lựa chọn dễ dàng dành cho người mới bắt đầu.",
+   "example_en": "This budget model serves as an excellent entry point into professional photography.",
+   "example_vi": "Mẫu máy giá rẻ này đóng vai trò là điểm khởi đầu tuyệt vời bước vào thế giới nhiếp ảnh chuyên nghiệp."
+  },
+  {
+   "t": 802.48,
+   "d": 3.68,
+   "phrase": "keep up with",
+   "ipa": "/kiːp ʌp wɪð/",
+   "quote": "you doing? You can't even keep up with a",
+   "meaning_vi": "theo kịp, duy trì cùng tốc độ với",
+   "usage_vi": "Dùng để nói về việc bắt kịp xu hướng, tốc độ phát triển hoặc đối thủ cạnh tranh.",
+   "example_en": "Traditional businesses must innovate continuously to keep up with changing market demands.",
+   "example_vi": "Các doanh nghiệp truyền thống phải liên tục đổi mới để theo kịp nhu cầu thay đổi của thị trường."
+  },
+  {
+   "t": 858.0,
+   "d": 3.28,
+   "phrase": "one's point stands",
+   "ipa": "/wʌnz pɔɪnt stændz/",
+   "quote": "still kind of stands based on what you",
+   "meaning_vi": "quan điểm vẫn đúng, giữ nguyên giá trị",
+   "usage_vi": "Dùng trong thảo luận hoặc tranh luận để khẳng định lập luận ban đầu của mình không thay đổi.",
+   "example_en": "Despite the minor objections raised, my main point stands that remote work boosts productivity.",
+   "example_vi": "Bất chấp những phản đối nhỏ được đưa ra, quan điểm chính của tôi vẫn đúng rằng làm việc từ xa giúp tăng năng suất."
+  },
+  {
+   "t": 932.08,
+   "d": 5.04,
+   "phrase": "milk something",
+   "ipa": "/mɪlk ˈsʌmθɪŋ/",
+   "quote": "need to milk this for another 5",
+   "meaning_vi": "khai thác triệt để, vắt kiệt lợi nhuận từ cái gì",
+   "usage_vi": "Ẩn dụ thân mật dùng khi chỉ việc ai đó hoặc công ty cố tình khai thác tối đa nguồn lợi sẵn có.",
+   "example_en": "The film studio decided to milk the popular franchise by releasing three extra spin-off movies.",
+   "example_vi": "Hãng phim quyết định khai thác triệt để thương hiệu đình đám này bằng cách phát hành thêm ba phần phim ăn theo."
+  }
+ ]
+}

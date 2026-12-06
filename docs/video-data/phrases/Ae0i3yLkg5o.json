@@ -1,0 +1,143 @@
+{
+ "id": "Ae0i3yLkg5o",
+ "created": "2026-12-05",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích nguyên nhân khiến nhiều chủ doanh nghiệp gặp bế tắc là do tiềm thức tự kìm hãm và những niềm tin giới hạn của bản thân. Tác giả hướng dẫn cách nhận biết lời tự thoại tiêu cực và tạo ra các trải nghiệm thực tế để tái định hình tư duy, giúp doanh nghiệp bứt phá.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 1.48,
+   "d": 4.0,
+   "phrase": "be stuck in a loop",
+   "ipa": "/bi stʌk ɪn ə lup/",
+   "quote": "stuck in loops. They make progress, but",
+   "meaning_vi": "bị kẹt trong một vòng quẩn quanh",
+   "usage_vi": "Dùng khi mô tả tình trạng lặp đi lặp lại một vấn đề hoặc thói quen xấu mà không tìm ra lối thoát.",
+   "example_en": "Many young professionals feel stuck in a loop of working long hours without seeing any real career advancement.",
+   "example_vi": "Nhiều người đi làm trẻ cảm thấy bị kẹt trong một vòng quẩn quanh làm việc nhiều giờ mà không thấy sự tiến triển nào trong sự nghiệp."
+  },
+  {
+   "t": 25.0,
+   "d": 4.48,
+   "phrase": "get in one's own way",
+   "ipa": "/ɡɛt ɪn wʌnz oʊn weɪ/",
+   "quote": "can also get out of your own way and",
+   "meaning_vi": "tự cản trở bản thân",
+   "usage_vi": "Dùng khi thái độ, sự nghi ngờ hoặc thói quen của ai đó ngăn cản họ đạt được thành công.",
+   "example_en": "Her self-doubt always gets in her own way whenever she applies for leadership positions.",
+   "example_vi": "Sự tự nghi ngờ bản thân luôn cản trở cô ấy mỗi khi cô nộp đơn vào các vị trí lãnh đạo."
+  },
+  {
+   "t": 62.24,
+   "d": 3.56,
+   "phrase": "be a reflection of something",
+   "ipa": "/bi ə rɪˈflɛkʃən əv ˈsʌmθɪŋ/",
+   "quote": "your entire business is a reflection of",
+   "meaning_vi": "là phản ánh của cái gì",
+   "usage_vi": "Dùng trong bài IELTS Writing Task 2 hoặc Speaking để chỉ ra rằng kết quả bên ngoài thể hiện bản chất bên trong.",
+   "example_en": "A company's culture is often a direct reflection of its founder's core values.",
+   "example_vi": "Văn hóa của một công ty thường là sự phản ánh trực tiếp các giá trị cốt lõi của người sáng lập."
+  },
+  {
+   "t": 82.84,
+   "d": 4.52,
+   "phrase": "plateau",
+   "ipa": "/plæˈtoʊ/",
+   "quote": "if you're plateauing, if you have no",
+   "meaning_vi": "chững lại, ngừng phát triển",
+   "usage_vi": "Dùng như một động từ để miêu tả giai đoạn tăng trưởng chững lại sau một thời gian tiến bộ.",
+   "example_en": "After six months of rapid progress, my IELTS listening scores suddenly plateaued.",
+   "example_vi": "Sau sáu tháng tiến bộ nhanh chóng, điểm nghe IELTS của tôi đột ngột chững lại."
+  },
+  {
+   "t": 166.12,
+   "d": 3.68,
+   "phrase": "become a bottleneck",
+   "ipa": "/bɪˈkʌm ə ˈbɑtəlˌnɛk/",
+   "quote": "business. You'll become the bottleneck",
+   "meaning_vi": "trở thành điểm nghẽn",
+   "usage_vi": "Dùng trong bối cảnh công việc để chỉ một cá nhân hoặc khâu làm chậm toàn bộ quy trình.",
+   "example_en": "If the manager insists on approving every single email, he will quickly become a bottleneck for the team.",
+   "example_vi": "Nếu người quản lý cứ khăng khăng phê duyệt từng email một, anh ấy sẽ nhanh chóng trở thành điểm nghẽn của cả nhóm."
+  },
+  {
+   "t": 201.44,
+   "d": 5.0,
+   "phrase": "feedback loop",
+   "ipa": "/ˈfidˌbæk lup/",
+   "quote": "feedback loop that proves your belief is",
+   "meaning_vi": "vòng lặp phản hồi",
+   "usage_vi": "Dùng để mô tả chu trình mà kết quả của một hành động quay lại củng cố nguyên nhân ban đầu.",
+   "example_en": "Negative thoughts often create a harmful feedback loop that leads to reduced self-confidence.",
+   "example_vi": "Những suy nghĩ tiêu cực thường tạo ra một vòng lặp phản hồi có hại dẫn đến sự suy giảm tự tin."
+  },
+  {
+   "t": 253.12,
+   "d": 4.2,
+   "phrase": "have a high proclivity to do something",
+   "ipa": "/hæv ə haɪ prəˈklɪvəti tə du ˈsʌmθɪŋ/",
+   "quote": "that you are have the highest proclivity",
+   "meaning_vi": "có thiên hướng cao làm điều gì",
+   "usage_vi": "Cụm từ trang trọng (C1/C2) rất tốt cho IELTS Writing để thay thế cho 'tend to' hoặc 'be inclined to'.",
+   "example_en": "Individuals with high stress levels often have a higher proclivity to make impulsive financial decisions.",
+   "example_vi": "Những cá nhân có mức độ căng thẳng cao thường có thiên hướng cao đưa ra các quyết định tài chính bốc đồng."
+  },
+  {
+   "t": 498.2,
+   "d": 3.44,
+   "phrase": "forward-leaning",
+   "ipa": "/ˈfɔrwərd ˈlinɪŋ/",
+   "quote": "Forward-leaning beliefs that incentivize",
+   "meaning_vi": "hướng về tương lai, có tính tiến thủ",
+   "usage_vi": "Dùng để miêu tả tư duy, chính sách hoặc thái độ luôn tìm kiếm sự đổi mới và cải thiện.",
+   "example_en": "The tech firm adopted a forward-leaning strategy to stay ahead of market trends.",
+   "example_vi": "Công ty công nghệ đã áp dụng một chiến lược tiến thủ để dẫn đầu các xu hướng thị trường."
+  },
+  {
+   "t": 580.08,
+   "d": 5.36,
+   "phrase": "make leaps and bounds",
+   "ipa": "/meɪk lips ænd baʊndz/",
+   "quote": "you make huge leaps and bounds in your",
+   "meaning_vi": "tiến bộ vượt bậc",
+   "usage_vi": "Thường dùng dưới dạng 'by leaps and bounds' hoặc 'make leaps and bounds' để nói về sự phát triển nhanh chóng.",
+   "example_en": "Her English fluency has made leaps and bounds since she started practicing with a native speaker.",
+   "example_vi": "Khả năng lưu khoát tiếng Anh của cô ấy đã tiến bộ vượt bậc kể từ khi cô ấy bắt đầu luyện tập với người bản xứ."
+  },
+  {
+   "t": 714.92,
+   "d": 3.68,
+   "phrase": "get a bad rap",
+   "ipa": "/ɡɛt ə bæd ræp/",
+   "quote": "Like, affirmations get a bad rap, but",
+   "meaning_vi": "bị mang tiếng xấu không đáng có",
+   "usage_vi": "Cụm từ tự nhiên dùng khi thảo luận về một khái niệm/phương pháp bị mang tiếng tiêu cực dù vẫn có giá trị.",
+   "example_en": "Rote learning often gets a bad rap, but it can still be useful for memorizing basic vocabulary.",
+   "example_vi": "Học vẹt thường bị mang tiếng xấu, nhưng nó vẫn có thể hữu ích cho việc ghi nhớ từ vựng cơ bản."
+  },
+  {
+   "t": 716.8,
+   "d": 3.16,
+   "phrase": "work wonders",
+   "ipa": "/wɜrk ˈwʌndərz/",
+   "quote": "they work wonders. They're not going to",
+   "meaning_vi": "mang lại hiệu quả kỳ diệu",
+   "usage_vi": "Dùng để khen ngợi một giải pháp, thói quen hoặc hành động đem lại kết quả cực kỳ ấn tượng.",
+   "example_en": "Getting eight hours of sleep every night works wonders for your memory and overall productivity.",
+   "example_vi": "Ngủ đủ tám tiếng mỗi đêm mang lại hiệu quả kỳ diệu cho trí nhớ và hiệu suất làm việc tổng thể của bạn."
+  },
+  {
+   "t": 903.48,
+   "d": 3.56,
+   "phrase": "hold oneself back",
+   "ipa": "/hoʊld wʌnˈsɛlf bæk/",
+   "quote": "business is hard when you're holding yourself back, when you self-sabotage.",
+   "meaning_vi": "tự kìm hãm bản thân",
+   "usage_vi": "Dùng để nói về việc không dám hành động hoặc không phát huy hết tiềm năng vì sợ hãi hay thiếu tin tưởng.",
+   "example_en": "Don't hold yourself back from expressing innovative ideas during team meetings.",
+   "example_vi": "Đừng tự kìm hãm bản thân khỏi việc thể hiện những ý tưởng đổi mới trong các cuộc họp nhóm."
+  }
+ ]
+}

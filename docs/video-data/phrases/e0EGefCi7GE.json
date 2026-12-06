@@ -1,0 +1,132 @@
+{
+ "id": "e0EGefCi7GE",
+ "created": "2026-12-05",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ 8 plugin và kỹ năng AI thực tế giúp tự động hóa công việc, phân tích dữ liệu và tiết kiệm thời gian hằng tuần cho người dùng ChatGPT, Claude và Gemini. Tác giả hướng dẫn cách cài đặt và áp dụng các công cụ này vào xử lý cuộc họp, nghiên cứu chuyên sâu và quản lý thông tin hiệu quả.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 1.3,
+   "d": 4.4,
+   "phrase": "promise someone the world",
+   "ipa": "/ˈprɑːmɪs ˈsʌmwʌn ðə wɜːrld/",
+   "quote": "fancy AI plugins or skills that promise you the world only to be completely let",
+   "meaning_vi": "hứa hẹn đủ điều tuyệt vời (nhưng khó thực hiện)",
+   "usage_vi": "Dùng khi ai đó đưa ra những lời hứa quá đà hoặc quảng cáo vượt xa thực tế.",
+   "example_en": "Politicians often promise voters the world during election campaigns, but rarely deliver on everything.",
+   "example_vi": "Các chính trị gia thường hứa hẹn đủ điều với cử tri trong chiến dịch bầu cử, nhưng hiếm khi thực hiện được tất cả."
+  },
+  {
+   "t": 66.7,
+   "d": 2.3,
+   "phrase": "actionable insights",
+   "ipa": "/ˈækʃənəbl ˈɪnsaɪts/",
+   "quote": "data and give me actionable insights.",
+   "meaning_vi": "thông tin phân tích có thể áp dụng thực tế ngay",
+   "usage_vi": "Cụm từ rất tốt cho IELTS Speaking và Writing khi nói về phân tích dữ liệu, kinh doanh hoặc học tập.",
+   "example_en": "The market research provided actionable insights that helped the company improve its customer retention.",
+   "example_vi": "Nghiên cứu thị trường đã mang lại những thông tin hữu ích có thể áp dụng ngay giúp công ty cải thiện tỷ lệ giữ chân khách hàng."
+  },
+  {
+   "t": 204.69,
+   "d": 4.1,
+   "phrase": "out the door",
+   "ipa": "/aʊt ðə dɔːr/",
+   "quote": "equivalent of 6:00 p.m. So, I'm out the door before ChatGPT even finishes. On",
+   "meaning_vi": "rời khỏi văn phòng/nhà để ra về",
+   "usage_vi": "Khẩu ngữ tự nhiên dùng trong công việc và đời sống khi nhanh chóng kết thúc ca làm hoặc ra khỏi nhà.",
+   "example_en": "As soon as 5 p.m. hits on Friday, most employees are already out the door.",
+   "example_vi": "Ngay khi đồng hồ điểm 5 giờ chiều thứ Sáu, hầu hết nhân viên đã chuẩn bị đi về rồi."
+  },
+  {
+   "t": 246.29,
+   "d": 4.9,
+   "phrase": "reorient oneself",
+   "ipa": "/ˌriːˈɔːriɛnt wʌnˈsɛlf/",
+   "quote": "all the time to quickly reorient myself",
+   "meaning_vi": "định hình/nắm bắt lại hướng đi cho bản thân",
+   "usage_vi": "Từ vựng nâng cao dùng khi cần thời gian bắt nhịp lại công việc sau quãng nghỉ hoặc xao nhãng.",
+   "example_en": "After taking a short break from studying, I spent a few minutes reorienting myself before tackling the next section.",
+   "example_vi": "Sau khi nghỉ giải lao một chút, tôi dành vài phút định hình lại tư duy trước khi giải quyết phần tiếp theo."
+  },
+  {
+   "t": 310.49,
+   "d": 4.6,
+   "phrase": "game changer",
+   "ipa": "/ˈɡeɪm ˌtʃeɪndʒər/",
+   "quote": "been an absolute game changer, but I",
+   "meaning_vi": "yếu tố thay đổi hoàn toàn cục diện",
+   "usage_vi": "Dùng để miêu tả một công cụ, kỹ năng hay phương pháp mang lại bước ngoặt lớn.",
+   "example_en": "Learning how to manage time effectively was a total game changer for my IELTS preparation.",
+   "example_vi": "Học cách quản lý thời gian hiệu quả thực sự là bước ngoặt lớn cho quá trình ôn thi IELTS của tôi."
+  },
+  {
+   "t": 535.1,
+   "d": 3.4,
+   "phrase": "catch someone up on something",
+   "ipa": "/kætʃ ˈsʌmwʌn ʌp ɑːn ˈsʌmθɪŋ/",
+   "quote": "ask [music] Claude to catch me up on",
+   "meaning_vi": "cập nhật cho ai biết tin tức/tiến độ mới nhất",
+   "usage_vi": "Cụm động từ rất tự nhiên trong giao tiếp công sở lẫn đời sống hàng ngày.",
+   "example_en": "Could you please catch me up on the key decisions made during yesterday's meeting?",
+   "example_vi": "Bạn có thể cập nhật cho tôi về các quyết định quan trọng trong cuộc họp ngày hôm qua được không?"
+  },
+  {
+   "t": 599.9,
+   "d": 4.1,
+   "phrase": "straight from the source",
+   "ipa": "/streɪt frəm ðə sɔːrs/",
+   "quote": "straight from the source. Basically the",
+   "meaning_vi": "trực tiếp từ nguồn gốc ban đầu",
+   "usage_vi": "Dùng khi nhấn mạnh tính chính xác, nguyên bản của thông tin không qua trung gian.",
+   "example_en": "I prefer reading original research papers so I can get the data straight from the source.",
+   "example_vi": "Tôi thích đọc các bài báo nghiên cứu gốc hơn để có thể lấy dữ liệu trực tiếp từ nguồn chính thống."
+  },
+  {
+   "t": 607.5,
+   "d": 3.1,
+   "phrase": "burn through something",
+   "ipa": "/bɜːrn θruː ˈsʌmθɪŋ/",
+   "quote": "and I burned through all my usage in",
+   "meaning_vi": "tiêu sạch/dùng hết cái gì một cách nhanh chóng",
+   "usage_vi": "Thường dùng với ngân sách (budget), tiền bạc (money), dung lượng (data) hoặc thời gian.",
+   "example_en": "If you don't monitor your expenses, you will burn through your savings very quickly while traveling.",
+   "example_vi": "Nếu bạn không theo dõi chi tiêu, bạn sẽ tiêu sạch tiền tiết kiệm rất nhanh khi đi du lịch."
+  },
+  {
+   "t": 761.1,
+   "d": 4.4,
+   "phrase": "as a rule of thumb",
+   "ipa": "/æz ə ruːl əv θʌm/",
+   "quote": "rule of thumb, you want to use the brief",
+   "meaning_vi": "theo quy tắc kinh nghiệm chung",
+   "usage_vi": "Thành ngữ tuyệt vời cho IELTS Speaking Part 3 để trình bày nguyên tắc làm việc hoặc lời khuyên ước chừng.",
+   "example_en": "As a rule of thumb, you should aim to spend no more than 20 minutes on Academic Reading Passage 1.",
+   "example_vi": "Theo quy tắc kinh nghiệm chung, bạn không nên dành quá 20 phút cho bài đọc 1 của kỳ thi Reading Academic."
+  },
+  {
+   "t": 811.8,
+   "d": 3.5,
+   "phrase": "out of the blue",
+   "ipa": "/aʊt əv ðə bluː/",
+   "quote": "great fashion sense. And out of the blue, for no reason at all, one of your",
+   "meaning_vi": "bất ngờ, hoàn toàn không báo trước",
+   "usage_vi": "Dùng trong IELTS Speaking khi kể về một sự việc bất ngờ xảy ra trong quá khứ.",
+   "example_en": "Out of the blue, my former supervisor called me to discuss an exciting career opportunity.",
+   "example_vi": "Hoàn toàn bất ngờ, người giám sát cũ đã gọi điện cho tôi để thảo luận về một cơ hội nghề nghiệp thú vị."
+  },
+  {
+   "t": 893.2,
+   "d": 4.7,
+   "phrase": "up and running",
+   "ipa": "/ʌp ənd ˈrʌnɪŋ/",
+   "quote": "and running in under 5 hours. Link down",
+   "meaning_vi": "đi vào hoạt động trơn tru",
+   "usage_vi": "Dùng cho hệ thống máy móc, ứng dụng công nghệ hoặc dự án mới bắt đầu vận hành.",
+   "example_en": "It took the technical team only two hours to get the new website up and running.",
+   "example_vi": "Đội ngũ kỹ thuật chỉ mất hai giờ để đưa trang web mới đi vào hoạt động trơn tru."
+  }
+ ]
+}

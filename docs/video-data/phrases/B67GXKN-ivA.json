@@ -1,0 +1,132 @@
+{
+ "id": "B67GXKN-ivA",
+ "created": "2026-12-05",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ phương pháp duy trì thói quen tập luyện hiệu quả chỉ trong vài phút mỗi ngày dành cho những người bận rộn dựa trên lý thuyết thói quen nhỏ (tiny habits). Tác giả chứng minh rằng sự linh hoạt và nỗ lực tối đa trong thời gian ngắn vẫn có thể mang lại kết quả thể chất và tinh thần tích cực mà không cần tư duy hoàn hảo.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 4.0,
+   "d": 3.4,
+   "phrase": "all or nothing",
+   "ipa": "/ˌɔːl ər ˈnʌθɪŋ/",
+   "quote": "It was all or nothing,",
+   "meaning_vi": "được ăn cả ngã về không / làm tất cả hoặc bỏ mặc",
+   "usage_vi": "Diễn tả tư duy cực đoan, chỉ muốn đạt sự hoàn hảo tuyệt đối hoặc sẽ bỏ cuộc hoàn toàn.",
+   "example_en": "Adopting an all or nothing mindset often leads to burnout when your work schedule gets hectic.",
+   "example_vi": "Áp dụng tư duy được ăn cả ngã về không thường dẫn đến kiệt sức khi lịch làm việc của bạn trở nên bận rộn."
+  },
+  {
+   "t": 28.4,
+   "d": 3.3,
+   "phrase": "survival mode",
+   "ipa": "/sərˈvaɪvl moʊd/",
+   "quote": "self-development mode to survival mode.",
+   "meaning_vi": "chế độ sinh tồn / trạng thái ứng phó áp lực",
+   "usage_vi": "Dùng khi bạn bị quá tải công việc hay cuộc sống, chỉ còn đủ năng lượng xử lý các việc cấp thiết.",
+   "example_en": "After having our first baby, my husband and I were in survival mode for at least six months.",
+   "example_vi": "Sau khi sinh con đầu lòng, vợ chồng tôi đã sống ở chế độ sinh tồn trong ít nhất sáu tháng."
+  },
+  {
+   "t": 39.8,
+   "d": 3.5,
+   "phrase": "the bare minimum",
+   "ipa": "/ðə bɛr ˈmɪnəməm/",
+   "quote": "get results doing the bare minimum? For",
+   "meaning_vi": "mức tối thiểu nhất",
+   "usage_vi": "Chỉ khối lượng công việc hay nỗ lực nhỏ nhất vừa đủ để duy trì một thói quen hoặc mục tiêu.",
+   "example_en": "Even on days when I am exhausted, I try to do the bare minimum by reading one page of English.",
+   "example_vi": "Ngay cả những ngày kiệt sức, tôi vẫn cố làm mức tối thiểu bằng cách đọc một trang tiếng Anh."
+  },
+  {
+   "t": 55.0,
+   "d": 4.1,
+   "phrase": "add up",
+   "ipa": "/æd ʌp/",
+   "quote": "and whether small steps can actually add",
+   "meaning_vi": "tích tiểu thành đại / dồn lại thành kết quả đáng kể",
+   "usage_vi": "Dùng khi nói về các hành động hoặc khoản tiết kiệm nhỏ tích tụ theo thời gian tạo ra hiệu quả lớn.",
+   "example_en": "Studying vocabulary for just ten minutes every day will eventually add up to a high IELTS score.",
+   "example_vi": "Học từ vựng chỉ mười phút mỗi ngày cuối cùng sẽ tích tiểu thành đại giúp đạt điểm IELTS cao."
+  },
+  {
+   "t": 120.39,
+   "d": 4.4,
+   "phrase": "in the long run",
+   "ipa": "/ɪn ðə lɔːŋ rʌn/",
+   "quote": "long run. So all the work that I put",
+   "meaning_vi": "về lâu về dài",
+   "usage_vi": "Thành ngữ rất hữu ích trong IELTS Speaking và Writing khi thảo luận về lợi ích dài hạn.",
+   "example_en": "Investing in good health practices today will save you a lot of medical expenses in the long run.",
+   "example_vi": "Đầu tư vào việc chăm sóc sức khỏe hôm nay sẽ giúp bạn tiết kiệm nhiều chi phí y tế về lâu về dài."
+  },
+  {
+   "t": 416.0,
+   "d": 4.1,
+   "phrase": "be hard pressed",
+   "ipa": "/bɪ hɑːrd prest/",
+   "quote": ">> You would honestly be hard pressed if",
+   "meaning_vi": "gặp rất nhiều khó khăn để làm gì",
+   "usage_vi": "Dùng để nhấn mạnh một việc cực kỳ khó thực hiện hoặc gần như không thể.",
+   "example_en": "You would be hard pressed to find a better language school in this area.",
+   "example_vi": "Bạn sẽ gặp rất nhiều khó khăn để tìm được một trường ngoại ngữ tốt hơn ở khu vực này."
+  },
+  {
+   "t": 482.0,
+   "d": 3.8,
+   "phrase": "be short on time",
+   "ipa": "/bɪ ʃɔːrt ɑːn taɪm/",
+   "quote": "when you're short on time, you have to",
+   "meaning_vi": "thiếu thời gian / bận rộn",
+   "usage_vi": "Dùng trong giao tiếp hàng ngày hoặc công việc khi bạn không có đủ quỹ thời gian rảnh.",
+   "example_en": "When candidates are short on time during the writing exam, they should focus on planning their ideas quickly.",
+   "example_vi": "Khi thí sinh bị thiếu thời gian trong bài thi viết, họ nên tập trung lập dàn ý thật nhanh."
+  },
+  {
+   "t": 573.5,
+   "d": 3.1,
+   "phrase": "the proof is in the pudding",
+   "ipa": "/ðə pruːf ɪz ɪn ðə ˈpʊdɪŋ/",
+   "quote": "but nevertheless the proof is in the pudding. People have achieved good",
+   "meaning_vi": "thực tế mới là bằng chứng rõ nhất",
+   "usage_vi": "Thành ngữ khẳng định rằng hiệu quả thực sự chỉ có thể đánh giá qua kết quả thực tế chứ không phải lời nói.",
+   "example_en": "He claims his new study method works miracles, but the proof is in the pudding when exam results come out.",
+   "example_vi": "Anh ấy tuyên bố phương pháp học mới của mình tạo nên kỳ tích, nhưng kết quả thi thực tế mới là bằng chứng rõ nhất."
+  },
+  {
+   "t": 627.2,
+   "d": 3.9,
+   "phrase": "snowball into",
+   "ipa": "/ˈsnoʊbɔːl ˈɪntuː/",
+   "quote": "then that will snowball into a week off.",
+   "meaning_vi": "tích tụ / biến thành vấn đề lớn hơn",
+   "usage_vi": "Dùng để mô tả một sự việc ban đầu nhỏ nhưng nhanh chóng trầm trọng hơn do tính chất dồn dập.",
+   "example_en": "A small misunderstanding can easily snowball into a major conflict if not addressed promptly.",
+   "example_vi": "Một hiểu lầm nhỏ có thể dễ dàng biến thành mâu thuẫn lớn nếu không được giải quyết kịp thời."
+  },
+  {
+   "t": 920.3,
+   "d": 3.6,
+   "phrase": "take something with a grain of salt",
+   "ipa": "/teɪk ˈsʌmθɪŋ wɪð ə ɡreɪn əv sɔːlt/",
+   "quote": "measurements. Um, and then take it all with a grain of salt because as you say,",
+   "meaning_vi": "đón nhận thông tin có sự hoài nghi / không tin 100%",
+   "usage_vi": "Dùng trong IELTS Speaking để thể hiện tư duy phản biện trước các thông tin trên mạng hoặc lời đồn.",
+   "example_en": "You should take online health advice with a grain of salt and consult a certified doctor instead.",
+   "example_vi": "Bạn nên tiếp nhận lời khuyên sức khỏe trên mạng một cách thận trọng và hãy tham khảo bác sĩ chuyên khoa."
+  },
+  {
+   "t": 955.2,
+   "d": 4.4,
+   "phrase": "season of life",
+   "ipa": "/ˈsiːzn əv laɪf/",
+   "quote": "made for the season that we're in.",
+   "meaning_vi": "giai đoạn trong cuộc đời",
+   "usage_vi": "Cụm từ tự nhiên dùng để chỉ một thời kỳ cụ thể trong cuộc sống với những ưu tiên và hoàn cảnh riêng.",
+   "example_en": "Preparing for the IELTS exam is just a temporary season of life, so stay focused and do your best.",
+   "example_vi": "Ôn thi IELTS chỉ là một giai đoạn tạm thời trong cuộc đời, vì vậy hãy giữ tập trung và làm hết sức mình."
+  }
+ ]
+}

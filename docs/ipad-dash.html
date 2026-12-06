@@ -993,12 +993,14 @@
     { id: "off", name: "Không phát" },
     { id: "rain", name: "Mưa nhẹ", note: "tạo ngay trên máy, không quảng cáo" },
     { id: "brown", name: "Tiếng ồn nâu", note: "êm, che tiếng ồn xung quanh" },
-    { id: "lofi", name: "Lofi học tập", yt: "jfKfPfyJRdk", note: "Lofi Girl · live" },
-    { id: "jazzlofi", name: "Jazz lofi", yt: "HuFYqnbVbzY", note: "live" },
-    { id: "piano", name: "Jazz piano chậm", yt: "Dx5qFachd3A", note: "Cafe Music BGM · live" },
     { id: "cafe", name: "Quán cà phê ngày mưa", yt: "NJuSStkIZBg", note: "jazz + tiếng mưa" },
     { id: "synth", name: "Synthwave", yt: "4xDzrJKXOOY", note: "Lofi Girl · live" },
-    { id: "sleep", name: "Lofi êm buổi tối", yt: "rUxyKA_-grg", note: "live" }
+    { id: "rainlofi", name: "Sáng mưa, lofi jazz", yt: "dQi-ofZmrPw", note: "Napping Orange · 2 giờ" },
+    { id: "flow", name: "Vào trạng thái flow", yt: "aj23sChV0rc", note: "Stoic State" },
+    { id: "rose", name: "Jazz cover ROSÉ", yt: "ZqL7hDxAlis", note: "PLYINK" },
+    { id: "hardbop", name: "Hard bop vinyl · Blue Note", yt: "CHRWua94l8g", note: "Locabrary" },
+    { id: "feelgood", name: "Feeling Good · nhạc chữa lành", yt: "_6a62x8me1w", note: "Music Drawing" },
+    { id: "xmas", name: "Jazz Giáng sinh vui nhộn", yt: "-JkQHm2VZbY", note: "Jolly Bounce" }
   ];
   let music = "off", vol = +(store.get("dash.vol", 55)), ac = null, gen = null, yt = null, ytReady = null, peekT = null;
   $("mVol").value = vol;
@@ -1056,7 +1058,10 @@
       playerVars: { autoplay: 1, playsinline: 1, controls: 1, rel: 0, modestbranding: 1 },
       events: {
         onReady: e => { e.target.setVolume(vol); e.target.playVideo(); },
-        onStateChange: e => document.body.classList.toggle("playing", e.data === 1 || (e.data === 3 && music !== "off"))
+        onStateChange: e => {
+          document.body.classList.toggle("playing", e.data === 1 || (e.data === 3 && music !== "off"));
+          if (e.data === 0 && music !== "off") { e.target.seekTo(0); e.target.playVideo(); }   // video thường hết thì phát lại từ đầu
+        }
       }
     });
   }
