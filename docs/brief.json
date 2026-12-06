@@ -1,7 +1,7 @@
 {
- "date": "2026-12-06",
- "updated": "Cập nhật 10:42 Chủ nhật, 06/12/2026",
- "generated_at": "2026-12-06T10:42+07:00",
+ "date": "2026-12-07",
+ "updated": "Cập nhật 01:33 thứ Hai, 07/12/2026",
+ "generated_at": "2026-12-07T01:33+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,18 +10,48 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Xây mới công trình tưởng niệm quy mô lớn phải báo cáo Bộ Chính trị",
-     "summary": "Các công trình kỷ niệm và tưởng niệm xây mới có ý nghĩa quốc gia phải xin chủ trương cấp cao để bảo đảm hiệu quả, tránh lãng phí.",
+     "title": "Nhiều công trình giao thông trọng điểm tại TP.HCM dự kiến thông xe trong tháng 12",
+     "summary": "Đoạn Vành đai 3 dài 17 km, quốc lộ 50 mở rộng cùng nhiều cầu vượt cửa ngõ TP.HCM chuẩn bị thông xe.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "05/12",
-     "time": "15:52",
-     "link": "https://vnexpress.net/xay-moi-cong-trinh-tuong-niem-lon-phai-bao-cao-bo-chinh-tri-ban-bi-thu-5152714.html"
+     "date": "06/12",
+     "time": "12:02",
+     "link": "https://vnexpress.net/loat-cong-trinh-giao-thong-tp-hcm-sap-thong-xe-trong-thang-12-5152934.html"
     },
     {
-     "title": "Hơn 324.000 tài xế xe dịch vụ tại TP.HCM gặp khó khi đóng bảo hiểm",
-     "summary": "Việc triển khai bảo hiểm xã hội bắt buộc với tài xế ô tô công nghệ gặp vướng mắc về thu nhập, quan hệ lao động và dữ liệu quản lý.",
+     "title": "Miền Bắc sắp đón không khí lạnh mạnh khiến nhiệt độ giảm sâu từ 5 đến 10 độ C",
+     "summary": "Từ thứ năm, không khí lạnh tràn về gây mưa và làm giảm nhiệt độ đáng kể tại các tỉnh miền Bắc.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "06/12",
+     "time": "11:27",
+     "link": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-tu-giua-tuan-toi-5152928.html"
+    },
+    {
+     "title": "Công an TP.HCM triệt phá đường dây tuồn 18 tấn thịt heo nái giả thịt bò vào quán ăn",
+     "summary": "Hai nghi phạm dùng huyết và hóa chất biến thịt heo nái thành thịt bò tái để bán cho các quán bún, phở.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "06/12",
+     "time": "14:26",
+     "link": "https://vnexpress.net/18-tan-thit-bo-gia-tuon-vao-hang-quan-o-tp-hcm-nhu-the-nao-5152931.html"
+    },
+    {
+     "title": "Bộ Tài chính đề xuất giao địa phương xác định diện tích đất bỏ hoang để tính thuế",
+     "summary": "Đất bỏ hoang sẽ áp dụng mức thuế 0,2% tính trên thực tế từ thời điểm địa phương xác định bắt đầu từ 1/7/2027.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "06/12",
+     "time": "11:33",
+     "link": "https://vnexpress.net/du-kien-giao-dia-phuong-xac-dinh-thoi-diem-dat-bo-hoang-de-tinh-thue-0-2-5152925.html"
+    },
+    {
+     "title": "Hơn 324.000 tài xế xe công nghệ tại TP.HCM gặp khó khi đóng bảo hiểm xã hội bắt buộc",
+     "summary": "Việc triển khai bảo hiểm xã hội cho tài xế dịch vụ gặp nhiều vướng mắc về thu nhập và quan hệ lao động.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -30,14 +60,34 @@
      "link": "https://vnexpress.net/the-kho-khi-thu-bhxh-bat-buoc-voi-tai-xe-oto-chay-dich-vu-5152501.html"
     },
     {
-     "title": "Hà Nội đề xuất xây cầu Minh Châu 2 kết nối với tỉnh Phú Thọ",
-     "summary": "Dự án cầu rộng bốn làn xe với tổng vốn đầu tư hơn 300 tỷ đồng giúp người dân xã đảo duy nhất của Thủ đô đi lại thuận lợi quanh năm.",
+     "title": "Hơn 25.000 vận động viên tham gia giải marathon quốc tế tại TP.HCM",
+     "summary": "Giải chạy quy tụ số lượng lớn người tham gia đến từ nhiều quốc gia và vùng lãnh thổ trên thế giới.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "05/12",
-     "time": "16:06",
-     "link": "https://vnexpress.net/ha-noi-du-kien-xay-cau-noi-xa-dao-minh-chau-voi-phu-tho-5152724.html"
+     "source": "Tuổi Trẻ",
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/hon-25000-van-dong-vien-tham-gia-giai-marathon-quoc-te-tphcm-techcombank-2026-100261206222402421.htm"
+    },
+    {
+     "title": "Cổng parabol biểu tượng của Đại học Bách khoa Hà Nội được di dời nguyên khối",
+     "summary": "Công trình có tuổi đời hơn 60 năm được lực lượng chuyên môn dịch chuyển đến vị trí mới trong đêm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/bat-dau-dich-chuyen-cong-parabol-cua-dai-hoc-bach-khoa-ha-noi-du-kien-ve-dich-luc-2h-sang-100261206212013556.htm"
+    },
+    {
+     "title": "Đặc khu Côn Đảo chuẩn bị chính sách hỗ trợ nhà ở và xe máy để thu hút nhân lực trẻ",
+     "summary": "Địa phương tính toán các phương án thiết thực nhằm thu hút lao động ra đảo lập nghiệp và phát triển dịch vụ.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "06/12",
+     "time": "21:51",
+     "link": "https://thanhnien.vn/con-dao-muon-tang-xe-ho-tro-mua-nha-de-thu-hut-nhan-luc-185261206214738807.htm"
     }
    ]
   },
@@ -47,74 +97,74 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Trung Quốc tăng mạnh nhập khẩu nông sản từ Việt Nam",
-     "summary": "Gạo, cà phê và rau quả xuất khẩu sang Trung Quốc tăng cao giúp thị trường này duy trì vị thế đầu ra lớn nhất giữa lúc nhiều nơi giảm mua.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "05/12",
-     "time": "15:34",
-     "link": "https://vnexpress.net/vi-sao-trung-quoc-tang-manh-nhap-nong-san-viet-5152408.html"
-    },
-    {
-     "title": "Trái cây Trung Quốc thay đổi chiến lược để chinh phục người mua Việt",
-     "summary": "Nhiều loại hoa quả nhập từ Trung Quốc thu hút người tiêu dùng nhờ chất lượng được nâng cấp nhưng có mức giá cạnh tranh.",
+     "title": "Các sàn giao dịch chứng khoán lớn tại Mỹ kéo dài thời gian hoạt động lên 23 giờ mỗi ngày",
+     "summary": "Nasdaq và nhiều sở giao dịch bắt đầu mở rộng khung thời gian khớp lệnh để tăng tính thanh khoản.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "06/12",
-     "time": "00:03",
-     "link": "https://vnexpress.net/trai-cay-trung-quoc-doi-cach-chinh-phuc-nguoi-mua-viet-5150581.html"
+     "time": "15:58",
+     "link": "https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html"
     },
     {
-     "title": "Vietjet ra mắt website mới tích hợp hệ sinh thái dịch vụ hàng không",
-     "summary": "Hãng hàng không giới thiệu giao diện trực tuyến mới kết hợp nhiều dịch vụ du lịch và bay trên cùng một nền tảng.",
+     "title": "MBS dự báo lãi suất tiết kiệm khó giảm sâu trong bối cảnh tăng trưởng huy động sát tín dụng",
+     "summary": "Huy động vốn bám sát đà tăng trưởng tín dụng khiến mặt hàng lãi suất tiền gửi khó giảm sâu trong thời gian tới.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "06/12",
+     "time": "15:42",
+     "link": "https://vnexpress.net/mbs-lai-suat-tiet-kiem-kho-giam-sau-5152970.html"
+    },
+    {
+     "title": "Bộ Tài chính đề xuất giảm mức miễn thuế nhập khẩu cho hàng mua qua sàn thương mại điện tử",
+     "summary": "Hạn mức giá trị đơn hàng được miễn thuế nhập khẩu đề xuất hạ từ 1 triệu đồng xuống còn 100.000 đồng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/vietjet-ra-mat-website-moi-tich-hop-he-sinh-thai-dich-vu-hang-khong-va-du-lich-100261205184533764.htm"
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/de-xuat-chi-mien-thue-nhap-khau-cho-don-hang-tri-gia-toi-da-100000-dong-100261206174354028.htm"
     },
     {
-     "title": "PNJ chuyển sang thu mua kim cương theo biến động giá thị trường",
-     "summary": "Doanh nghiệp thay đổi chính sách định giá thu mua cũ, đòi hỏi khách hàng quan tâm kỹ hơn đến điều kiện và biểu phí giao dịch.",
+     "title": "Thị trường nhà xưởng công nghiệp phía Nam duy trì tỷ lệ lấp đầy cao và hút vốn ngoại",
+     "summary": "Tỷ lệ lấp đầy nhà kho, nhà xưởng xây sẵn tại khu vực phía Nam đạt mức cao nhờ các thương vụ M&A lớn.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/thu-mua-kim-cuong-theo-gia-thi-truong-khach-hang-xem-gia-o-dau-100261205155508407.htm"
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/nha-xuong-cong-nghiep-phia-nam-dat-khach-cuoc-dua-hut-von-cang-nong-100261206174620222.htm"
     },
     {
-     "title": "Nhiều doanh nghiệp đầu tư điện mặt trời mái nhà bán trực tiếp cho nhà máy",
-     "summary": "Hệ thống năng lượng tái tạo kết hợp pin lưu trữ phát triển mạnh nhằm giảm phụ thuộc vào nguồn điện lưới quốc gia.",
+     "title": "Sở Giao dịch chứng khoán TP.HCM công bố danh sách cổ phiếu dự kiến vào bảng chính",
+     "summary": "Hơn 130 mã cổ phiếu được rà soát để xếp vào bảng Prime Board theo các tiêu chí tài chính nghiêm ngặt.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/ro-dau-tu-dien-mat-troi-mai-nha-pin-luu-tru-ban-dien-truc-tiep-cho-nha-may-khu-cong-nghiep-100261205145235963.htm"
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/he-lo-danh-sach-hon-130-co-phieu-du-kien-vao-bang-chinh-tren-san-hose-100261206152240216.htm"
     },
     {
-     "title": "TP.HCM công bố hướng tuyến metro số 2 dài 34km đến Tây Ninh",
-     "summary": "Dự án tuyến metro kết nối đô thị có tổng mức đầu tư sơ bộ khoảng 101.151 tỷ đồng, mở rộng hạ tầng giao thông vùng.",
+     "title": "Giá thép thanh vằn tại TP.HCM liên tục tăng cao trong khi giá vật liệu khác ổn định",
+     "summary": "Thép phi 10 ghi nhận mức tăng đáng kể so với vài tháng trước, ngược lại giá cát san lấp có xu hướng giảm.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/ngam-toan-canh-huong-tuyen-metro-dai-34km-noi-tham-luong-den-giap-ranh-tay-ninh-100261205114612312.htm"
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/vat-lieu-xay-dung-cat-xi-mang-on-on-thep-phi-10-lien-tuc-tang-gia-100261206095255897.htm"
     },
     {
-     "title": "Người dân TP.HCM đổ về phố đi bộ Nguyễn Huệ mua sắm nông sản OCOP",
-     "summary": "Festival OCOP Việt Nam quy tụ hàng nghìn sản phẩm đặc trưng từ 34 tỉnh thành, thu hút đông đảo khách tham quan dịp cuối tuần.",
+     "title": "Bình Thuận chuẩn bị đầu tư hai dự án khu đô thị du lịch mới với quy mô lớn",
+     "summary": "Khu vực Mũi Né sắp triển khai hai dự án đô thị thương mại dịch vụ quy mô hàng trăm hécta.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/cuoi-tuan-nguoi-dan-tphcm-do-ve-pho-di-bo-nguyen-hue-san-dac-san-nong-san-ocop-100261205141645863.htm"
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/mui-ne-sap-co-hai-du-an-do-thi-moi-voi-von-dau-tu-36000-ti-dong-100261206114718739.htm"
     }
    ]
   },
@@ -124,275 +174,84 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Trung Quốc hoàn thành thử nghiệm tàu cao tốc đạt kỷ lục 400 km/h",
-     "summary": "Mẫu tàu viên đạn CR450 đã chạy thử thành công ở tốc độ rất cao, tiến gần hơn đến giai đoạn đưa vào vận hành thương mại.",
+     "title": "Cựu CEO GitHub tuyển dụng học sinh 14 tuổi do thay đổi tiêu chuẩn nhân sự thời đại AI",
+     "summary": "Sự bùng nổ của trí tuệ nhân tạo khiến các nhà tuyển dụng công nghệ phải thay đổi cách nhìn nhận nhân tài.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "06/12",
-     "time": "09:00",
-     "link": "https://vnexpress.net/trung-quoc-hoan-thanh-thu-nghiem-tau-vien-dan-nhanh-nhat-the-gioi-5152852.html"
+     "time": "16:00",
+     "link": "https://vnexpress.net/cuu-ceo-github-tuyen-mot-hoc-sinh-14-tuoi-5152906.html"
     },
     {
-     "title": "Anh lần đầu cấm cơ quan nhà nước trả tiền chuộc cho tội phạm mạng",
-     "summary": "Lệnh cấm áp dụng với toàn bộ khu vực công và hạ tầng trọng yếu nhằm triệt tiêu nguồn thu của các nhóm tin tặc.",
+     "title": "Chính phủ Anh chính thức cấm khu vực công chi tiền chuộc cho tội phạm mạng",
+     "summary": "Lệnh cấm áp dụng cho mọi cơ quan nhà nước và hạ tầng trọng yếu nhằm cắt đứt nguồn thu của tin tặc.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
+     "date": "07/12",
+     "time": "01:33",
      "link": "https://tuoitre.vn/anh-lan-dau-cam-khu-vuc-cong-tra-tien-chuoc-cho-tin-tac-100261204232114787.htm"
     },
     {
-     "title": "Google ra mắt công cụ AI hỗ trợ tạo video quảng cáo sản phẩm",
-     "summary": "Người làm marketing có thể dùng công cụ Google Flow để tạo cảnh ngắn, thử nghiệm nhiều mở đầu và dựng thành video.",
+     "title": "Google phát hành công cụ AI giúp nhà quảng cáo tự dựng video sản phẩm từ ảnh tĩnh",
+     "summary": "Google Flow cho phép người làm marketing chuyển hình ảnh sản phẩm thành video quảng cáo ngắn bằng trí tuệ nhân tạo.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
+     "date": "07/12",
+     "time": "01:33",
      "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
     },
     {
-     "title": "Viettel đầu tư dài hạn vào mảng thiết kế và chế tạo chip bán dẫn",
-     "summary": "Trung tâm Bán dẫn Viettel giới thiệu các dự án lắp ráp, đóng gói và sản xuất chip tại triển lãm công nghệ lớn.",
+     "title": "Nghị viện Anh cấm sử dụng kính thông minh và thiết bị đeo có camera trong tòa nhà",
+     "summary": "Quyết định nhằm ngăn ngừa rủi ro ghi hình trái phép và bảo vệ quyền riêng tư trong khuôn viên cơ quan lập pháp.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/tu-thiet-ke-den-che-taoviettel-dau-tu-dai-han-vao-nganh-ban-dan-viet-nam-100261204104632962.htm"
-    },
-    {
-     "title": "Quốc hội Anh cấm sử dụng kính thông minh trong khuôn viên",
-     "summary": "Các thiết bị đeo gắn camera bị hạn chế hoàn toàn do lo ngại rủi ro ghi hình trái phép và vi phạm quyền riêng tư.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
+     "date": "07/12",
+     "time": "01:33",
      "link": "https://tuoitre.vn/kinh-thong-minh-bi-cam-cua-tai-khuon-vien-quoc-hoi-anh-100261203114444035.htm"
     },
     {
-     "title": "Doanh nghiệp an ninh mạng quá tải vì tin tặc gia tăng tấn công bằng AI",
-     "summary": "Số vụ tấn công mạng tăng vọt khi kẻ xấu tận dụng trí tuệ nhân tạo để tự động hóa các chiến dịch xâm nhập.",
+     "title": "Các công ty an ninh mạng quá tải khi tin tặc gia tăng tấn công bằng trí tuệ nhân tạo",
+     "summary": "Số vụ tấn công mạng tăng vọt do tội phạm tận dụng AI, khiến nhiều đơn vị bảo mật phải từ chối khách hàng mới.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
+     "date": "07/12",
+     "time": "01:33",
      "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-don-dap-cong-ty-an-ninh-mang-qua-tai-phai-tu-choi-khach-100261201111900908.htm"
     },
     {
-     "title": "CEO Telegram cảnh báo người dùng iPhone chạy iOS cũ có nguy cơ bị tấn công",
-     "summary": "Lỗ hổng bảo mật trên các phiên bản hệ điều hành cũ có thể bị khai thác chỉ thông qua thao tác truy cập website.",
+     "title": "CEO Telegram cảnh báo người dùng iPhone chạy hệ điều hành cũ có nguy cơ bị tấn công",
+     "summary": "Pavel Durov khuyến cáo người dùng cập nhật iOS để tránh các lỗ hổng bảo mật nghiêm trọng trên thiết bị.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
+     "date": "07/12",
+     "time": "01:33",
      "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
     },
     {
-     "title": "Malaysia khởi kiện Google yêu cầu bồi thường gần 146 triệu USD",
-     "summary": "Ủy ban Truyền thông và Đa phương tiện Malaysia đệ đơn kiện công nghệ lớn trong hai vụ việc liên quan đến cạnh tranh.",
+     "title": "Mã độc ngụy trang dưới vỏ bọc công cụ AI để vô hiệu hóa phần mềm diệt virus trên Windows",
+     "summary": "Tin tặc sử dụng công cụ AI giả mạo để xâm nhập hệ thống và âm thầm tắt các tính năng bảo mật của máy tính.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/malaysia-kien-google-yeu-cau-boi-thuong-gan-146-trieu-usd-vi-sao-100261126082020519.htm"
+     "date": "07/12",
+     "time": "01:33",
+     "link": "https://tuoitre.vn/phat-hien-ma-doc-nup-bong-ai-vo-hieu-hoa-hang-loat-phan-mem-bao-mat-100261124180050267.htm"
     },
     {
-     "title": "Nhật Bản thử nghiệm ứng dụng AI soạn thảo câu trả lời chất vấn",
-     "summary": "Chính phủ nước này dùng công cụ trí tuệ nhân tạo để hỗ trợ công chức chuẩn bị tài liệu giải trình trước Quốc hội.",
+     "title": "Nhật Bản thử nghiệm ứng dụng AI để soạn thảo nội dung trả lời chất vấn tại Quốc hội",
+     "summary": "Công chức chính phủ dùng AI hỗ trợ chuẩn bị tài liệu họp để tiết kiệm thời gian và giảm tải công việc.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
+     "date": "07/12",
+     "time": "01:33",
      "link": "https://tuoitre.vn/nhat-ban-dung-ai-soan-du-thao-tra-loi-chat-van-tai-quoc-hoi-100261124112646695.htm"
-    },
-    {
-     "title": "TP.HCM ra mắt cộng đồng văn hóa số tích điểm qua hộ chiếu điện tử",
-     "summary": "Nền tảng công nghệ mới kết nối trực tuyến các thiết bị văn hóa, nghệ sĩ và công chúng tham gia trải nghiệm.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/di-xem-su-kien-van-hoa-duoc-tich-diem-ho-chieu-so-tai-tphcm-100261123165131972.htm"
-    }
-   ]
-  },
-  {
-   "id": "work",
-   "name": "Quảng cáo & AI",
-   "color": "--c-work",
-   "items": [
-    {
-     "title": "Chuyên gia y tế khuyến cáo không nên giảm cân thần tốc",
-     "summary": "Béo phì là bệnh lý mạn tính làm tăng nguy cơ đái tháo đường và tim mạch, không đơn thuần là vấn đề ngoại hình.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/con-sot-giam-beo-ky-cuoi-beo-phi-la-benh-man-tinh-dung-chay-theo-giam-can-than-toc-100261130114906351.htm"
-    },
-    {
-     "title": "Đại học Cần Thơ tổ chức tám đợt thi tuyển sinh máy tính V-SAT năm 2027",
-     "summary": "Thí sinh có nhiều cơ hội dự thi đánh giá năng lực trên máy tính trong năm để cải thiện kết quả xét tuyển.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/dai-hoc-can-tho-to-chuc-8-dot-thi-v-sat-nam-2027-bat-dau-tu-thang-12-2026-100261206073440059.htm"
-    },
-    {
-     "title": "Đề xuất quy định mới về hợp tác và đầu tư nước ngoài trong giáo dục",
-     "summary": "Dự thảo nghị định cải cách thủ tục hành chính nhưng đặt ra quy định mới về việc tuyển sinh chương trình nước ngoài.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "06/12",
-     "time": "10:09",
-     "link": "https://thanhnien.vn/mot-so-ban-khoan-du-thao-ve-hop-tac-dau-tu-voi-nuoc-ngoai-trong-giao-duc-185261205154837639.htm"
-    },
-    {
-     "title": "Phường Tân Mỹ tổ chức chuỗi lễ hội du lịch kéo dài hai tháng",
-     "summary": "Sự kiện văn hóa và mua sắm tại TP.HCM mở ra không gian trải nghiệm phục vụ cộng đồng dịp cuối năm.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/phuong-tan-my-to-chuc-le-hoi-suot-2-thang-doanh-thu-trai-nghiem-danh-cham-lo-nguoi-dan-kho-khan-dip-tet-100261205204812562.htm"
-    },
-    {
-     "title": "Đặc sản OCOP hút hàng nhờ kết hợp quét mã QR và nền tảng số",
-     "summary": "Sức mua tăng mạnh khi các sản phẩm vùng miền đẩy mạnh tương tác trực tuyến và minh bạch nguồn gốc.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/dac-san-ocop-len-song-tiktok-hut-30-trieu-luot-tuong-tac-khach-chuong-quet-ma-qr-mua-sam-100261205180311549.htm"
-    },
-    {
-     "title": "Ra mắt sổ tay AI hỗ trợ giáo viên soạn bài và quản lý lớp học",
-     "summary": "Tài liệu điện tử cung cấp các câu lệnh mẫu giúp giáo viên ứng dụng trí tuệ nhân tạo vào công việc giảng dạy.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/ra-mat-so-tay-ai-huong-dan-giao-vien-soan-bai-quan-ly-lop-hoc-100261117150120428.htm"
-    }
-   ]
-  },
-  {
-   "id": "life",
-   "name": "Cuộc sống",
-   "color": "--c-life",
-   "items": [
-    {
-     "title": "Quán Phở Tài Lộc mang hương vị phở Bắc truyền thống vào Sài Gòn",
-     "summary": "Địa điểm ẩm thực tại quận 1 phục vụ thực khách phía Nam những tô phở giữ nguyên nét đặc trưng ngoài Bắc.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/pho-tai-loc-chon-giu-phong-vi-bac-giua-khau-vi-da-dang-o-tphcm-100261205165340479.htm"
-    },
-    {
-     "title": "Bổ sung trái cây giàu kali và magie giúp bảo vệ chức năng thận",
-     "summary": "Thực phẩm phù hợp hỗ trợ quá trình lọc máu và duy trì cân bằng chất lỏng tự nhiên trong cơ thể con người.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "06/12",
-     "time": "10:42",
-     "link": "https://tuoitre.vn/cham-soc-suc-khoe-than-bang-trai-cay-giau-kali-magie-100261206080824795.htm"
-    },
-    {
-     "title": "Uống đủ nước giúp giảm đáng kể nguy cơ tái phát bệnh sỏi thận",
-     "summary": "Nghiên cứu y khoa mới nhấn mạnh tầm quan trọng của việc duy trì lượng nước tiểu đầy đủ theo khuyến nghị.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "06/12",
-     "time": "10:09",
-     "link": "https://thanhnien.vn/nghien-cuu-moi-he-lo-thoi-quen-don-gian-co-the-ngua-soi-than-tai-phat-185261205144311841.htm"
-    },
-    {
-     "title": "Cây lá đỏ xuất hiện tại khu đô thị ở TP.HCM thu hút giới trẻ",
-     "summary": "Khung cảnh mang màu sắc mùa thu châu Âu bất ngờ xuất hiện giữa lòng thành phố trở thành điểm chụp ảnh hot.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "06/12",
-     "time": "09:00",
-     "link": "https://thanhnien.vn/cay-la-do-giua-pho-nha-giau-tphcm-bat-ngo-gay-sot-185261205145951377.htm"
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "name": "Ý nghĩa",
-   "color": "--c-heart",
-   "items": [
-    {
-     "title": "Tổ tàu Thống Nhất hỗ trợ đỡ đẻ thành công cho sản phụ qua cơn chuyển dạ",
-     "summary": "Hành khách bất ngờ sinh con trên chuyến tàu chạy qua Khánh Hòa và được nhân viên đường sắt ứng cứu kịp thời.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "06/12",
-     "time": "08:50",
-     "link": "https://vnexpress.net/do-de-cho-san-phu-tren-tau-thong-nhat-5152875.html"
-    },
-    {
-     "title": "Cựu chiến binh bất ngờ trở về nhà sau 34 năm được gia đình báo tử",
-     "summary": "Thân nhân vui mừng đón người lính trở về quê hương sau nhiều thập kỷ tưởng như đã hy sinh ở chiến trường.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "06/12",
-     "time": "00:00",
-     "link": "https://vnexpress.net/liet-si-tro-ve-sau-34-nam-bao-tu-5152307.html"
-    },
-    {
-     "title": "Chính quyền Đà Nẵng khen thưởng tài xế cứu người nhảy cầu",
-     "summary": "Hành động kịp thời ngăn cản thanh niên có ý định tự tử tại cầu Thuận Phước được biểu dương và trao thưởng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "05/12",
-     "time": "21:57",
-     "link": "https://vnexpress.net/tai-xe-cuu-nguoi-dinh-nhay-cau-thuan-phuoc-duoc-khen-thuong-5152794.html"
-    },
-    {
-     "title": "Chủ tịch nước tặng Huân chương Dũng cảm cho người cứu nạn trên đường ray",
-     "summary": "Ông Thân Nhơn được tôn vinh vì hành động quên mình lao vào đường sắt cứu người trong gang tấc trước mũi tàu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "05/12",
-     "time": "21:41",
-     "link": "https://vnexpress.net/chu-tich-nuoc-tang-huan-chuong-dung-cam-cho-nguoi-cuu-nan-truoc-mui-tau-hoa-5152816.html"
-    },
-    {
-     "title": "Hai thanh niên dũng cảm lao xuống biển cứu người bị sóng cuốn trôi",
-     "summary": "Nhóm bạn trẻ nghe tiếng kêu cứu đã bơi ra xa bờ, phối hợp đưa nạn nhân vào đất liền an toàn.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "05/12",
-     "time": "17:37",
-     "link": "https://vnexpress.net/hai-thanh-nien-cuu-nguoi-dan-ong-bi-song-cuon-5152716.html"
     }
    ]
   }
