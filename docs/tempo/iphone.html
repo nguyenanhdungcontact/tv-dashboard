@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="e732b35943b8">
+<meta name="tempo-build" content="9f0d9ce8f13c">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -153,7 +153,7 @@ h4{margin:0;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:u
 .dl{width:44px;flex:none;display:flex;flex-direction:column;align-items:center;line-height:1}
 .dl b{font:600 10.5px var(--num);letter-spacing:.14em;color:var(--ink3);text-transform:uppercase}
 .dl i{font:300 24px var(--num);font-style:normal;margin-top:3px}
-.dm{font-size:12.5px;color:var(--ink3);white-space:nowrap;width:62px;flex:none}
+.dm{font-size:12.5px;color:var(--ink3);white-space:nowrap;min-width:62px;flex:none}
 .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line2),var(--line));transition:background .2s,height .2s}
 .cnt{flex:none;min-width:30px;height:30px;border-radius:15px;padding:0 9px;display:grid;place-items:center;font:500 14px var(--num);border:1px solid var(--line2);color:var(--ink);transition:transform .2s}
 .cnt.zero{color:var(--ink3);border-color:var(--line)}
@@ -214,7 +214,7 @@ h4{margin:0;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:u
 @keyframes rglow{to{box-shadow:0 0 20px rgba(255,107,44,1)}}
 .day.ready .cnt{background:var(--accent);color:#120700;transform:scale(1.25)}
 .day.holding .cnt{transform:scale(1.2);border-color:var(--accent);color:var(--accent);transition:transform .65s cubic-bezier(.3,1.6,.5,1)}
-.dm .dlu{margin-left:7px;font:500 11px var(--num);color:rgba(231,183,95,.55);letter-spacing:0}.dm .dlu.l1{color:var(--gold)}
+.dl .dlu{margin-top:3px;font:400 9.5px var(--num);color:rgba(231,183,95,.32);letter-spacing:0}.dl .dlu.l1{color:rgba(231,183,95,.6)}
 .dh{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .tk{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:7px 12px;border-radius:12px;background:var(--panel3);border:1px solid var(--line);font-size:14px;line-height:1.3;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:grab;touch-action:manipulation}
 .tk .dot{width:6px;height:6px}
@@ -238,6 +238,7 @@ body.dragging .tabs{opacity:0;transform:translate(-50%,20px);transition:opacity 
 .trash.gulp{animation:gulp .45s cubic-bezier(.3,1.6,.5,1)}
 @keyframes gulp{40%{transform:translate(-50%,0) scale(1.12)}}
 .fab{position:fixed;left:calc(var(--sal) + 14px);bottom:calc(max(var(--sab),14px) + var(--bar) + 16px);z-index:21;height:52px;padding:0 16px 0 14px;border-radius:18px;display:flex;align-items:center;gap:9px;background:linear-gradient(180deg,rgba(26,23,20,.94),rgba(11,10,9,.96));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid var(--line2);box-shadow:0 10px 30px rgba(0,0,0,.6);color:var(--ink2);animation:fabin .45s cubic-bezier(.3,1.5,.5,1)}
+.fab{transition:translate .3s cubic-bezier(.2,.8,.2,1),opacity .25s}.fab.away{translate:calc(-100% - 20px) 0;opacity:0;pointer-events:none}html.wide .fab.away{translate:calc(100% + 20px) 0}
 .fab .fi{width:26px;height:26px;overflow:visible}
 .fi rect{stroke-width:1.5}
 .fi .c3{fill:rgba(255,244,230,.04);stroke:var(--line2)}
@@ -1438,7 +1439,7 @@ function rMs(){if(UI.cdF&&UI.cdF!=='all'&&UI.cdF!=='none'&&!P(UI.cdF))UI.cdF='al
  el.addEventListener('touchcancel',()=>{sx=null;mv=null});
  el.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy,m=mv;sx=null;mv=null;if(m==='h'&&Math.abs(sc()-st)<4&&Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){calM+=dx<0?1:-1;rMs();const g=document.querySelector('.mgd');g.classList.add(dx<0?'sl':'sr');suppress=true;setTimeout(()=>suppress=false,60)}})}
 function pfSync(){const pl=$('pfPill'),bar=$('pfBar'),sp=document.documentElement.classList.contains('split'),vr=$('v-plan').getBoundingClientRect();if(sp){bar.style.top=vr.top+'px';bar.style.left=vr.left-16+'px';bar.style.width=vr.width+32+'px'}else bar.style.top=bar.style.left=bar.style.width='';const on=isPlan()&&!$('v-plan').classList.contains('hide')&&$('planF').getBoundingClientRect().bottom<(sp?vr.top:0)+bar.offsetHeight;bar.classList.toggle('on',on);$('planF').classList.toggle('away',on)}
-addEventListener('scroll',pfSync,{passive:true});$('v-plan').addEventListener('scroll',pfSync,{passive:true});for(const id of ['v-capture','v-plan'])$(id).addEventListener('scroll',e=>{const el=e.currentTarget;if(el.scrollLeft)el.scrollLeft=0},{passive:true});
+addEventListener('scroll',pfSync,{passive:true});{let ft=0;const fa=()=>{const f=$('fab');if(f.classList.contains('hide'))return;f.classList.add('away');clearTimeout(ft);ft=setTimeout(()=>f.classList.remove('away'),900)};addEventListener('scroll',fa,{passive:true});$('v-plan').addEventListener('scroll',fa,{passive:true})}$('v-plan').addEventListener('scroll',pfSync,{passive:true});for(const id of ['v-capture','v-plan'])$(id).addEventListener('scroll',e=>{const el=e.currentTarget;if(el.scrollLeft)el.scrollLeft=0},{passive:true});
 $('pfPill').onclick=()=>{scrollTo({top:0,behavior:'smooth'});$('v-plan').scrollTo({top:0,behavior:'smooth'})};
 /* capture gestures: left/right = project, up/down = day */
 {const cap=document.querySelector('.cap');let sx=null,sy=0;
@@ -1477,7 +1478,7 @@ function rPlan(){
     if(i>0&&d.getDay()===1)h+=`<div class="wk">Week of ${d.getDate()} ${MON[d.getMonth()]}</div>`;
     const open=isOpen(k);
     const big=ms.find(e=>!e.hol&&e.tag==='o');
-    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i></span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span>${ms.length?`<span class="dmk">${ms.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:''}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${open&&(ts.length||ms.length)?`<div class="dchips">${ms.map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
+    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i>${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}</span>${ms.length?`<span class="dmk">${ms.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:''}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${open&&(ts.length||ms.length)?`<div class="dchips">${ms.map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
   }
   h+=`<button class="more" data-act="moreDays">Show ${UI.days<60?'more days':'fewer days'}</button>`;
   $('days').innerHTML=h;
