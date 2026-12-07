@@ -14,7 +14,7 @@
 <title>Tempo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: quiet night desk, a focused personal tool, warm black with one hot orange.
    IDEA: a pocket day-book; days are ruled lines you drop things onto.
@@ -505,41 +505,87 @@ html.wide .fab{left:auto;right:calc(var(--sar) + 22px)}
 html.wide .pfbar{left:calc(45.5% + 6px)}
 html.wide .mc{height:64px}
 html.wide .sheet{border-radius:0 0 26px 26px}
-.fwrap{display:grid;gap:14px}
-.clk{display:flex;align-items:center;gap:18px;padding:18px}
-.face{width:150px;height:150px;flex:none}
-.face .rim{fill:#0d0b0a;stroke:var(--line2);stroke-width:1.5}
-.face .tb{stroke:var(--ink2);stroke-width:2.6;stroke-linecap:round}.face .ts{stroke:var(--ink3);stroke-width:1;opacity:.6}
-.face .hh{stroke:var(--ink);stroke-width:6;stroke-linecap:round}.face .hm{stroke:var(--ink);stroke-width:3.6;stroke-linecap:round}
-.face .hs{stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;transition:transform .25s cubic-bezier(.4,2.3,.6,1)}
-.face .hub{fill:var(--accent)}
-.clkt{flex:1;min-width:0}
-.dgt{font:300 54px/1 var(--num);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.clkd{margin-top:6px;font-size:15px;color:var(--ink2)}.clkd b{color:var(--accent);font-weight:500}
-.clkl{margin-top:4px;font-size:13px;color:var(--ink3)}.clkl b{color:var(--gold);font-weight:600}
-.fcard{--fc:var(--accent);padding:18px 16px 14px;display:flex;flex-direction:column;align-items:center;transition:box-shadow .6s,border-color .6s}
-.fcard.run{border-color:color-mix(in srgb,var(--fc) 45%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--fc) 15%,transparent),0 0 50px color-mix(in srgb,var(--fc) 14%,transparent)}
-.fcard.fdone{animation:fdn 1.1s ease 3}@keyframes fdn{50%{box-shadow:0 0 0 2px var(--fc),0 0 70px color-mix(in srgb,var(--fc) 45%,transparent)}}
-.fring{position:relative;width:min(72vw,270px);aspect-ratio:1}
-.fring svg{width:100%;height:100%;transform:rotate(-90deg)}
-.fring .tr{fill:none;stroke:var(--panel3);stroke-width:7}
-.fring .pr{fill:none;stroke:var(--fc);stroke-width:7;stroke-linecap:round;filter:drop-shadow(0 0 8px var(--fc));transition:stroke-dashoffset .3s linear}
-.fin{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 30px}
-.fbig{font:200 58px/1 var(--num);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.fcard.run .fbig{color:#fff}
-.fst{margin-top:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--fc)}
-.ftask{margin-top:10px;font-size:14px;color:var(--ink2);display:flex;align-items:center;gap:7px;max-width:100%}
-.ftask i{color:var(--ink3);font-style:normal}.ftask .dot{flex:none}
+/* focus tab: same clock, fuse ring and music as Andy's dashboard (iphone-focus.html) */
+#fGlow,#fVig,#fGrain{display:none}
+html.ftab body{background:transparent}
+html.ftab #fGlow,html.ftab #fVig,html.ftab #fGrain{display:block}
+#fGlow{position:fixed;z-index:-1;pointer-events:none;left:50%;top:var(--gy,38%);width:125vmin;height:125vmin;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(255,107,44,.32),rgba(255,80,20,.10) 45%,rgba(255,60,10,0) 100%);opacity:.22;transition:opacity 2.5s ease}
+html.focusing #fGlow{opacity:.85;animation:fbreathe 7s ease-in-out infinite}
+@keyframes fbreathe{0%,100%{transform:translate(-50%,-50%) scale(.94)}50%{transform:translate(-50%,-50%) scale(1.06)}}
+#fVig{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(120% 90% at 50% 42%,transparent 55%,rgba(0,0,0,.75) 100%)}
+#fGrain{position:fixed;inset:-50%;z-index:29;pointer-events:none;opacity:.07;mix-blend-mode:screen;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .9  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:fgrain 1s steps(6) infinite}
+@keyframes fgrain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-4%)}60%{transform:translate(-4%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+@media (prefers-reduced-motion:reduce){#fGrain{animation:none}html.focusing #fGlow{animation:none}}
+.fwrap{display:flex;flex-direction:column}
+#faceWrap{height:min(calc(100vw - 60px),39vh);display:grid;place-items:center;padding:4px 0}
+#face{display:block}
+.fside{display:flex;flex-direction:column;align-items:stretch;min-width:0}
+.ftimer{text-align:center}
+.ftime{font:200 clamp(54px,17vw,74px)/.95 var(--num);letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink);transition:color 1s,text-shadow 1s}
+html.focusing .ftime{color:#fff;text-shadow:0 0 40px rgba(255,107,44,.45)}
+.ftime.fdone{animation:ftd 1.1s ease 3}@keyframes ftd{50%{color:var(--accent);text-shadow:0 0 50px rgba(255,107,44,.8)}}
+.fsub{margin-top:8px;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink3)}
+html.focusing .fsub{color:var(--accent)}
+.ftask{margin:10px auto 0;display:flex;align-items:center;gap:8px;max-width:100%;width:max-content;height:36px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:rgba(19,17,15,.6);font-size:14px;color:var(--ink2)}
+.ftask .fpt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ftask i{font-style:normal;color:var(--ink3)}.ftask .dot{flex:none}
 .ftask.pop{animation:dpop .45s cubic-bezier(.3,1.6,.5,1)}
-.fmins{display:flex;gap:6px;margin:14px 0 4px}.fmins .chip{height:32px}.fmins .chip:disabled{opacity:.4}
-.fctl{display:flex;align-items:center;gap:22px;margin-top:10px}
-.fgo{width:68px;height:68px;border-radius:50%;background:var(--fc);color:#120700;font-size:22px;box-shadow:0 0 30px color-mix(in srgb,var(--fc) 45%,transparent);transition:transform .2s}
-.fgo:active{transform:scale(.9)}
-.fbtn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);color:var(--ink2);font-size:18px}
-.fafter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px;font-size:14px;color:var(--ink2)}.fafter:empty{display:none}
-.flog{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:12.5px;color:var(--ink3)}
-.fsq{display:flex;gap:4px}.fsq i{width:10px;height:10px;border-radius:3px;background:var(--accent)}.fsq i.w{width:18px}
-.fpick{padding:14px 12px 8px}.fpick h4{display:flex;justify-content:space-between;padding:0 4px;margin-bottom:6px}
+.fses{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;min-height:16px;flex-wrap:wrap}
+.fsq{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:220px}
+.fsq i{width:12px;height:12px;border-radius:3px;background:var(--accent);box-shadow:0 0 10px rgba(255,107,44,.4)}
+.fsq i.w{width:28px}
+.fsq i.cur{background:linear-gradient(0deg,var(--accent) var(--p,0%),transparent var(--p,0%));box-shadow:inset 0 0 0 1.5px var(--accent)}
+.fsq i.empty{background:none;box-shadow:inset 0 0 0 1px var(--line2)}
+.fcount{font-size:12px;color:var(--ink3);font-family:var(--num);white-space:nowrap}.fcount b{color:var(--ink);font-weight:500}
+.fctl{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px 0 14px;transition:opacity 1.2s}
+.fseg{display:flex;padding:3px;border-radius:999px;border:1px solid var(--line2);background:rgba(19,17,15,.6);transition:opacity 1.2s}
+.fseg button{min-width:50px;height:40px;border-radius:999px;font-family:var(--num);font-size:15px;color:var(--ink2);transition:background .3s,color .3s}
+.fseg button.on{background:rgba(255,107,44,.16);color:var(--accent)}
+.fseg button:disabled{opacity:.45}
+.fgo{width:68px;height:68px;border-radius:50%;background:var(--accent);color:#120700;font-size:22px;display:grid;place-items:center;flex:none;box-shadow:0 0 0 6px rgba(255,107,44,.12),0 10px 40px rgba(255,107,44,.45);transition:transform .2s,box-shadow .6s}
+.fgo:active{transform:scale(.94)}
+html.focusing .fgo{background:#120a05;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent),0 0 40px rgba(255,107,44,.25)}
+.freset{width:50px;height:50px;border-radius:50%;border:1px solid var(--line2);color:var(--ink2);font-size:18px;flex:none;transition:opacity 1.2s}
+.fafter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:-6px 0 14px;font-size:14px;color:var(--ink2)}.fafter:empty{display:none}
+.fmus{display:flex;align-items:center;gap:12px;padding:8px 10px 8px 8px;border-radius:999px;border:1px solid var(--line);background:rgba(13,12,11,.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:opacity 1.2s}
+.mbtn{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:40px;padding:0 14px;border-radius:999px;color:var(--ink2);font-size:14.5px;text-align:left}
+.mbtn span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html.mplay .mbtn{color:var(--ink)}
+.meq{display:inline-flex;align-items:flex-end;gap:2px;height:14px;flex:none}
+.meq i{width:3px;height:4px;background:var(--ink3);border-radius:1px}
+html.mplay .meq i{background:var(--accent);animation:meq 1s ease-in-out infinite}
+html.mplay .meq i:nth-child(2){animation-delay:-.35s}html.mplay .meq i:nth-child(3){animation-delay:-.7s}
+@keyframes meq{0%,100%{height:3px}50%{height:14px}}
+#mVol{width:34%;max-width:140px;accent-color:var(--accent)}
+.vbtn{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);color:var(--ink2);display:none;place-items:center}
+.vbtn svg{width:18px;height:18px}
+html.yt .vbtn{display:grid}
+html.yt:not(.tucked) .vbtn{border-color:rgba(255,107,44,.55);color:var(--accent)}
+.mtab{position:absolute;top:6px;left:50%;margin-left:-22px;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);display:none}
+html.mplay:not(.ftab) .mtab{display:block}
+html.focusing:not(.fawake) #v-focus .fseg,html.focusing:not(.fawake) #v-focus .freset,html.focusing:not(.fawake) #v-focus .fmus,html.focusing:not(.fawake) #v-focus .fpick,html.focusing:not(.fawake) .top{opacity:.22;transition:opacity 1.2s}
+.mscrim{position:fixed;inset:0;z-index:59;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+.mscrim.open{opacity:1;pointer-events:auto}
+.mmenu{position:fixed;left:10px;right:10px;bottom:calc(var(--sab) + 10px);z-index:60;max-height:72vh;overflow-y:auto;padding:10px;border-radius:26px;background:#0f0d0c;border:1px solid var(--line2);box-shadow:0 -20px 60px rgba(0,0,0,.7);transform:translateY(120%);transition:transform .38s cubic-bezier(.2,.8,.2,1)}
+.mmenu.open{transform:none}
+.mmenu::before{content:"";display:block;width:40px;height:4px;border-radius:4px;background:var(--line2);margin:2px auto 8px}
+.mmenu button{display:flex;width:100%;align-items:center;gap:12px;padding:12px;border-radius:14px;text-align:left;font-size:15.5px;color:var(--ink)}
+.mmenu button span{flex:1}.mmenu button small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
+.mmenu button::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink3);flex:none}
+.mmenu button.on::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 10px var(--accent)}
+.mmenu button:active{background:var(--panel2)}
+.mmenu p{margin:8px 12px 6px;font-size:12px;color:var(--ink3);line-height:1.5}
+#ytMini{position:fixed;right:calc(env(safe-area-inset-right,0px) + 16px);bottom:calc(var(--sab) + 96px);z-index:31;width:200px;height:113px;border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:#000;opacity:.2;transition:opacity .8s,transform .45s cubic-bezier(.2,.8,.2,1);display:none;touch-action:pan-y}
+#ytMini.show{display:block}
+#ytMini.peek,html:not(.mplay) #ytMini{opacity:1}
+#ytMini.tuck,html:not(.ftab) #ytMini{transform:translateX(calc(100% + 40px));pointer-events:none}
+#ytMini .cover{position:absolute;inset:0;display:none}
+html.mplay #ytMini:not(.peek) .cover{display:block}
+#miniHide{position:absolute;top:6px;left:6px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.7);color:#fff;font-size:17px;line-height:1;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2)}
+#miniTab{position:fixed;right:0;bottom:calc(var(--sab) + 124px);z-index:31;width:30px;height:58px;border-radius:14px 0 0 14px;background:rgba(19,17,15,.6);border:1px solid var(--line);border-right:0;display:none;place-items:center;color:var(--ink2);font-size:18px;touch-action:pan-y;opacity:.18;transition:opacity 1s}
+html.ftab.yt.tucked #miniTab{display:grid}
+html.fawake #miniTab{opacity:.6}
+.fpick{padding:14px 12px 8px;margin-top:18px;transition:opacity 1.2s}.fpick h4{display:flex;justify-content:space-between;padding:0 4px;margin-bottom:6px}
 #fPk{max-height:46vh;overflow:auto}
 .fpr{width:100%;display:flex;align-items:center;gap:10px;padding:11px 8px;border-radius:12px;text-align:left;border-bottom:1px solid var(--line)}
 .fpr .dot{--c:inherit;background:var(--c);flex:none}
@@ -548,18 +594,19 @@ html.wide .sheet{border-radius:0 0 26px 26px}
 .fpr.on{background:color-mix(in srgb,var(--c) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 50%,transparent);border-bottom-color:transparent}
 .fdotb{position:absolute;top:6px;left:50%;margin-left:8px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);animation:twk 1.6s ease-in-out infinite}
 html.wide #v-focus{grid-column:1/-1;grid-row:3}
-html.wide .fwrap{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;max-width:1180px;margin:0 auto}
-html.wide .clk{grid-column:1;flex-direction:column;text-align:center}
-html.wide .clk .face{width:min(100%,34vh,280px);height:auto;aspect-ratio:1}
-html.wide .fcard{grid-column:2;grid-row:1/3}
-html.wide .fpick{grid-column:1}
-html.wide .fring{width:min(100%,46vh,380px)}
-html.wide .fcard{justify-content:center;padding:26px 20px}
-html.wide .fpick #fPk{max-height:32vh}
-.fring{max-width:100%}
+html.wide .fwrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:40px;align-items:center;max-width:1180px;width:100%;margin:0 auto}
+html.wide #faceWrap{height:min(46vw,64vh)}
+html.wide .ftime{font-size:clamp(64px,8vw,96px)}
+html.wide .fctl{margin:22px 0 20px}
+html.wide .fgo{width:76px;height:76px}
+html.wide .fside{padding:0 6px}
+html.wide .fpick #fPk{max-height:30vh}
+html.wide .mmenu{left:auto;width:400px;right:20px}
+@media (orientation:portrait){html.wide .fwrap{display:flex;align-items:stretch;max-width:620px}html.wide #faceWrap{height:min(76vw,46vh)}html.wide .fside{margin-top:10px}}
 </style>
 </head>
 <body>
+<div id="fGlow"></div><div id="fVig"></div><div id="fGrain"></div>
 <div id="ghost" aria-hidden="true"></div>
 <div class="wrap">
   <header class="top">
@@ -596,17 +643,27 @@ html.wide .fpick #fPk{max-height:32vh}
 
   <section class="view hide" id="v-focus">
     <div class="fwrap">
-      <div class="card clk"><svg class="face" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" class="rim"/><g id="ticks"></g><line id="hH" x1="100" y1="100" x2="100" y2="52" class="hh"/><line id="hM" x1="100" y1="100" x2="100" y2="30" class="hm"/><line id="hS" x1="100" y1="116" x2="100" y2="22" class="hs"/><circle cx="100" cy="100" r="4.5" class="hub"/></svg>
-        <div class="clkt"><div class="dgt" id="fDgt"></div><div class="clkd" id="fDate"></div><div class="clkl" id="fLun"></div></div></div>
-      <div class="card fcard" id="fCard">
-        <div class="fring"><svg viewBox="0 0 220 220"><circle cx="110" cy="110" r="98" class="tr"/><circle cx="110" cy="110" r="98" class="pr" id="fPr"/></svg>
-          <div class="fin"><div class="fbig" id="fBig">25:00</div><div class="fst" id="fSt">Ready</div><div class="ftask" id="fTask"></div></div></div>
-        <div class="fmins" id="fMins"></div>
-        <div class="fctl"><button class="fbtn" id="fReset" aria-label="Reset">↺</button><button class="fgo" id="fGo" aria-label="Start">▶</button><button class="fbtn" id="fSkip" aria-label="Finish now">✓</button></div>
+      <div id="faceWrap"><canvas id="face" aria-label="Clock"></canvas></div>
+      <div class="fside">
+        <div class="ftimer">
+          <div class="ftime" id="fTime">25:00</div>
+          <div class="fsub" id="fSub">Ready</div>
+          <button type="button" class="ftask" id="fTask" data-act="fToPick"></button>
+          <div class="fses"><div class="fsq" id="fSq"></div><div class="fcount" id="fCount"></div></div>
+        </div>
+        <div class="fctl">
+          <div class="fseg" id="fSeg"></div>
+          <button type="button" class="fgo" id="fGo" aria-label="Start">▶</button>
+          <button type="button" class="freset" id="fReset" aria-label="Reset">↺</button>
+        </div>
         <div class="fafter" id="fAfter"></div>
-        <div class="flog" id="fLog"></div>
+        <div class="fmus">
+          <button type="button" class="mbtn" id="mBtn"><span class="meq"><i></i><i></i><i></i></span><span id="mName">Nhạc nền</span></button>
+          <input type="range" id="mVol" min="0" max="100" value="55" aria-label="Volume">
+          <button type="button" class="vbtn" id="vBtn" aria-label="Show or hide video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M10.5 9.5v5l4-2.5z" fill="currentColor" stroke="none"/></svg></button>
+        </div>
+        <div class="card fpick" id="fPick"><h4><span>Focus on</span><span id="fPkN"></span></h4><div id="fPk"></div></div>
       </div>
-      <div class="card fpick"><h4><span>Focus on</span><span id="fPkN"></span></h4><div id="fPk"></div></div>
     </div>
   </section>
 
@@ -627,12 +684,15 @@ html.wide .fpick #fPk{max-height:32vh}
 <nav class="tabs" id="tabs">
   <button data-act="tab" data-v="capture" aria-label="Capture"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Capture<span class="bd hide" id="bdIn"></span></button>
   <button data-act="tab" data-v="plan" aria-label="Plan"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18.5" cy="18" r="1.6"/></svg>Plan</button>
-  <button data-act="tab" data-v="focus" aria-label="Focus"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13V9M10 3h4M12 13l2.5 1.5"/></svg>Focus<span class="fdotb hide" id="fTabDot"></span></button>
+  <button data-act="tab" data-v="focus" aria-label="Focus"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13V9M10 3h4M12 13l2.5 1.5"/></svg>Focus<span class="fdotb hide" id="fTabDot"></span><span class="mtab"></span></button>
   <button data-act="tab" data-v="proj" aria-label="Projects"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8M11 6h9M11 10h6M11 18h9"/></svg>Projects</button>
 </nav>
 <button class="fab hide" id="fab" data-act="tray" aria-label="Open tasks to place"><svg class="fi" viewBox="0 0 28 28"><rect class="c3" x="7" y="3.5" width="16" height="6" rx="2.2"/><rect class="c2" x="5" y="10" width="18" height="6.5" rx="2.4"/><rect class="c1" x="3" y="17" width="20" height="7.5" rx="2.6"/><circle class="sp" cx="24.5" cy="5" r="1.6"/></svg><b id="fabN">0</b></button>
 <div class="trash" id="trash" data-drop="trash"><svg viewBox="0 0 24 24"><path class="lid" d="M4 7h16M9 7V4.5h6V7"/><path d="M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg><span>Drop here to delete</span></div>
 <div class="pfbar" id="pfBar"><button class="pfpill" id="pfPill" aria-label="Current project, tap to change"></button></div>
+<div class="mscrim" id="mScrim"></div><div class="mmenu" id="mMenu"></div>
+<div id="ytMini"><div id="ytm"></div><div class="cover"></div><button type="button" id="miniHide" aria-label="Hide video">›</button></div>
+<button type="button" id="miniTab" aria-label="Show video">‹</button>
 <div class="toast" id="toast"><span id="toastT"></span><button id="toastU">Undo</button></div>
 <div id="sheetHost"></div>
 
@@ -745,49 +805,193 @@ document.addEventListener('focusout',()=>setTimeout(()=>{if(pendingRemote&&!drag
   },e=>{clearTimeout(lt);syncS='err';setSync();ref=null});
 }catch(e){}})();
 
-/* ---------- focus ---------- */
+/* ---------- focus: concentric clock + fuse ring + music, ported from Andy's dashboard (iphone-focus.html) ---------- */
 let fTick=0;
 const FZ=()=>S.focus||(S.focus={id:null,min:25,end:0,left:0,run:false});
 const fLeft=()=>{const f=FZ();return f.run?Math.max(0,f.end-Date.now()):(f.left||f.min*60000)};
 const mmss=ms=>{const t=Math.ceil(ms/1000),m=Math.floor(t/60),x=t%60;return (m>=60?Math.floor(m/60)+':'+String(m%60).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
-function fClock(){const n=new Date(),h=n.getHours()%12,m=n.getMinutes(),sec=n.getSeconds()+n.getMilliseconds()/1000;
-  const rot=(id,a)=>{const e=$(id);if(e)e.setAttribute('transform',`rotate(${a} 100 100)`)};
-  rot('hH',(h+m/60)*30);rot('hM',(m+sec/60)*6);rot('hS',Math.floor(sec)*6);
-  $('fDgt').textContent=String(n.getHours()).padStart(2,'0')+':'+String(m).padStart(2,'0');
-  const k=TK();if($('fDate').dataset.k!==k){$('fDate').dataset.k=k;$('fDate').innerHTML=`<b>${DOWL[n.getDay()]}</b>, ${n.getDate()} ${MONL[n.getMonth()]}`;const l=LUN.of(k);$('fLun').innerHTML=`Âm lịch <b>${l[0]}/${l[1]}${l[3]?' nhuận':''}</b> · ${LUN.yName(l[2])}`}}
+const fpad=n=>String(n).padStart(2,'0');
+const FPREF=(()=>{try{return Object.assign({h24:true},JSON.parse(localStorage.getItem('dash.prefs')||'{}'))}catch(e){return{h24:true}}})();
+const FDOWS=['CN','T2','T3','T4','T5','T6','T7'];
+const freduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+let fS=0,fDPR=1,fP=0,fT0=performance.now(),fRAF=0,ringP=0,fLastNow=0,sparkAcc=0,fLunK='',fLun=[1,1,0,0];
+const sparks=[];
+function fSize(){const w=$('faceWrap'),cv=$('face');if(!w||!cv)return;const s=Math.floor(Math.min(w.clientWidth,w.clientHeight));if(!s)return;
+  fDPR=Math.min(window.devicePixelRatio||1,2);fS=s;fP=Math.round(s*.09);
+  cv.style.width=cv.style.height=(s+2*fP)+'px';cv.style.margin=-fP+'px';cv.width=cv.height=Math.round((s+2*fP)*fDPR);
+  const r=cv.getBoundingClientRect();if(r.height)document.documentElement.style.setProperty('--gy',((r.top+r.height/2)/innerHeight*100).toFixed(1)+'%')}
+const easeOut=x=>1-Math.pow(1-x,4);
+function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+function moon(ctx,x,y,r,p){ctx.save();ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fillStyle='#16130f';ctx.fill();ctx.lineWidth=1;ctx.strokeStyle='rgba(255,244,230,.12)';ctx.stroke();
+  const k=Math.cos(2*Math.PI*p),H=Math.PI/2;ctx.beginPath();
+  if(p<.5){ctx.arc(x,y,r,-H,H);ctx.ellipse(x,y,r*Math.abs(k),r,0,H,-H,k>0)}else{ctx.arc(x,y,r,H,3*H);ctx.ellipse(x,y,r*Math.abs(k),r,0,-H,H,k>0)}
+  ctx.fillStyle='rgba(240,228,206,.92)';ctx.shadowColor='rgba(255,220,170,.5)';ctx.shadowBlur=r*.8;ctx.fill();ctx.restore()}
+function drawFace(now){if(!fS)return;const cv=$('face'),ctx=cv.getContext('2d'),R=fS/2,c=R,d=new Date(),P=fP,S2=fS;
+  ctx.setTransform(fDPR,0,0,fDPR,P*fDPR,P*fDPR);ctx.clearRect(-P,-P,S2+2*P,S2+2*P);
+  const sec=d.getSeconds()+d.getMilliseconds()/1000,min=d.getMinutes()+sec/60;
+  const intro=freduce?1:easeOut(Math.min(1,(now-fT0)/2200)),spin=(1-intro)*Math.PI*1.6;
+  const g=ctx.createRadialGradient(c,c*.92,R*.05,c,c,R);g.addColorStop(0,'#0d0b0a');g.addColorStop(.75,'#050404');g.addColorStop(1,'#000');
+  ctx.beginPath();ctx.arc(c,c,R-1,0,Math.PI*2);ctx.fillStyle=g;ctx.fill();ctx.lineWidth=1;ctx.strokeStyle='rgba(255,244,230,.07)';ctx.stroke();
+  const rS=R*.9,rM=R*.72,rH=R*.47,fH=R*.1,fM=R*.068,ph=R*.205;
+  const leftFade=th=>{const x=Math.min(1,Math.max(0,(Math.cos(th)+1)/(1-Math.SQRT1_2)));return x*x*(3-2*x)};
+  const vis=th=>(.12+.88*Math.pow((1+Math.cos(th))/2,1.7))*leftFade(th);
+  const clear=(th,r,half)=>{if(Math.cos(th)<=0)return 1;const gap=Math.abs(Math.sin(th)*r)-(ph/2+half);return Math.min(1,Math.max(0,gap/(half*1.4)))};
+  for(let i=0;i<60;i++){const th=((i-sec)/60)*Math.PI*2+spin*1.3,big=i%5===0,len=big?R*.05:R*.022;const k=clear(th,rS,R*.012);if(!k)continue;
+    ctx.strokeStyle=`rgba(243,237,230,${vis(th)*(big?.85:.5)*k})`;ctx.lineWidth=big?2:1.2;ctx.beginPath();
+    ctx.moveTo(c+Math.cos(th)*(rS-len/2),c+Math.sin(th)*(rS-len/2));ctx.lineTo(c+Math.cos(th)*(rS+len/2),c+Math.sin(th)*(rS+len/2));ctx.stroke()}
+  ctx.textAlign='center';ctx.textBaseline='middle';ctx.font=`400 ${fM}px Outfit, sans-serif`;
+  for(let i=0;i<60;i++){const th=((i-min)/60)*Math.PI*2+spin;const k=clear(th,rM,i%5===0?fM*.55:R*.01);if(!k)continue;
+    const x=c+Math.cos(th)*rM,y=c+Math.sin(th)*rM,a=vis(th)*k;
+    if(i%5===0){ctx.fillStyle=`rgba(243,237,230,${a})`;ctx.fillText(fpad(i),x,y)}else{ctx.fillStyle=`rgba(165,157,148,${a*.75})`;ctx.beginPath();ctx.arc(x,y,R*.0085,0,Math.PI*2);ctx.fill()}}
+  ctx.font=`500 ${fH}px Outfit, sans-serif`;
+  const step=Math.min(1,Math.max(0,(min-(60-1/3))*3)),hv=(d.getHours()%12)+step*step*(3-2*step);
+  for(let i=0;i<12;i++){const th=((i-hv)/12)*Math.PI*2-spin*.7;const k=clear(th,rH,fH*.55);if(!k)continue;
+    let o=((i-(d.getHours()%12))%12+12)%12;if(o>6)o-=12;const hr=(d.getHours()+o+24)%24;
+    ctx.fillStyle=`rgba(243,237,230,${vis(th)*.95*k})`;ctx.fillText(FPREF.h24?fpad(hr):String(hr%12||12),c+Math.cos(th)*rH,c+Math.sin(th)*rH)}
+  const x0=c+rH-fH*1.25,x1=c+R*.985;ctx.save();rr(ctx,x0,c-ph/2,x1-x0,ph,ph/2);ctx.fillStyle='#000';ctx.fill();
+  ctx.shadowColor='rgba(255,107,44,.55)';ctx.shadowBlur=R*.05;ctx.lineWidth=Math.max(1.5,R*.009);ctx.strokeStyle='#ff6b2c';ctx.stroke();ctx.restore();
+  const H=d.getHours(),M=d.getMinutes(),Sx=d.getSeconds();
+  ctx.font=`600 ${fH*1.42}px Outfit, sans-serif`;ctx.fillStyle='#fff';ctx.fillText(FPREF.h24?fpad(H):String(H%12||12),c+rH,c+fH*.05);
+  const bw=fM*2.35,bh=ph*.66;rr(ctx,c+rM-bw/2,c-bh/2,bw,bh,bh*.32);ctx.lineWidth=Math.max(1.2,R*.006);ctx.strokeStyle='rgba(255,107,44,.85)';ctx.stroke();
+  ctx.font=`600 ${fM*1.45}px Outfit, sans-serif`;ctx.fillStyle='#fff';ctx.fillText(fpad(M),c+rM,c+fM*.04);
+  ctx.font=`500 ${fM*.92}px Outfit, sans-serif`;ctx.fillStyle='#ff6b2c';ctx.fillText(fpad(Sx),c+rS+R*.005,c+1);
+  if(!FPREF.h24){ctx.font=`600 ${fM*.62}px Outfit, sans-serif`;ctx.fillStyle='rgb(165,157,148)';ctx.fillText(H>=12?'PM':'AM',c+rH,c-ph/2-fM*.55)}
+  const k2=TK();if(k2!==fLunK){fLunK=k2;fLun=LUN.of(k2)}
+  const wx=c-(rH+rM)/2-R*.02,ww=R*.235,wh=R*.3;ctx.save();rr(ctx,wx-ww/2,c-wh/2,ww,wh,R*.06);ctx.fillStyle='#000';ctx.fill();
+  ctx.lineWidth=Math.max(1.2,R*.006);ctx.strokeStyle='rgba(255,107,44,.75)';ctx.stroke();ctx.restore();
+  ctx.font=`600 ${fM*.72}px Outfit, sans-serif`;ctx.fillStyle='#ff6b2c';ctx.fillText(FDOWS[d.getDay()],wx,c-wh*.29);
+  ctx.font=`500 ${fM*1.35}px Outfit, sans-serif`;ctx.fillStyle='#fff';ctx.fillText(fpad(d.getDate()),wx,c+wh*.01);
+  ctx.font=`400 ${fM*.66}px Outfit, sans-serif`;ctx.fillStyle='#e7b75f';ctx.fillText(`${fLun[0]}/${fLun[1]}`,wx,c+wh*.3);
+  moon(ctx,c,c,R*.085,((fLun[0]-1)+(d.getHours()/24))/29.53);
+  // focus ring as a slow-burning fuse: unburnt cord ahead, ember trail behind, sparks at the tip
+  const f=FZ(),busy=f.run||f.left,pr=busy?Math.min(1,1-fLeft()/(f.min*60000)):0;
+  ringP+=((busy?pr:0)-ringP)*.08;const dt=Math.min(.05,(now-(fLastNow||now))/1000);fLastNow=now;
+  if(ringP>.0005||sparks.length){const r2=R-Math.max(2,R*.014),lw=Math.max(2,R*.011),a0=-Math.PI/2,a1=a0+ringP*Math.PI*2,hx=c+Math.cos(a1)*r2,hy=c+Math.sin(a1)*r2;
+    ctx.save();ctx.lineCap='butt';
+    if(ringP>.0005){ctx.setLineDash([lw*1.1,lw*.7]);ctx.lineWidth=lw;ctx.strokeStyle='rgba(214,196,168,.38)';ctx.beginPath();ctx.arc(c,c,r2,a1+.03,a0+Math.PI*2);ctx.stroke();ctx.setLineDash([]);
+      ctx.lineWidth=lw*.8;ctx.strokeStyle='rgba(255,107,44,.22)';ctx.beginPath();ctx.arc(c,c,r2,a0,a1);ctx.stroke();
+      const trail=Math.min(a1-a0,.45),N=18;ctx.globalCompositeOperation='lighter';
+      for(let i=0;i<N;i++){const t=i/N,sa=a1-trail*(t+1/N),ea=a1-trail*t;ctx.lineWidth=lw*(1.25-t*.5);
+        ctx.strokeStyle=`rgba(255,${Math.round(150-t*90)},${Math.round(60-t*40)},${(1-t)*(1-t)*.9})`;ctx.beginPath();ctx.arc(c,c,r2,sa,ea);ctx.stroke()}}
+    if(f.run&&ringP>.0005&&!freduce){sparkAcc+=dt*190;const tx=-Math.sin(a1),ty=Math.cos(a1);
+      while(sparkAcc>=1){sparkAcc-=1;const ang=Math.atan2(-ty,-tx)+(Math.random()-.5)*2.6,sp=R*(.35+Math.random()*1.1);
+        sparks.push({x:hx,y:hy,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp-R*.25,life:0,max:.18+Math.random()*.5})}}
+    ctx.globalCompositeOperation='lighter';
+    for(let i=sparks.length-1;i>=0;i--){const p=sparks[i];p.life+=dt;if(p.life>=p.max){sparks.splice(i,1);continue}
+      p.vy+=R*1.6*dt;p.vx*=1-1.5*dt;p.vy*=1-1.5*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;const k=1-p.life/p.max;
+      ctx.strokeStyle=`rgba(255,${Math.round(140+115*k)},${Math.round(60+160*k*k)},${k})`;ctx.lineWidth=Math.max(.8,R*.006*(.4+k));
+      ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-p.vx*.035,p.y-p.vy*.035);ctx.stroke()}
+    if(ringP>.0005){const fl=f.run?.75+Math.random()*.5:.5,gr=ctx.createRadialGradient(hx,hy,0,hx,hy,R*.09*fl);
+      gr.addColorStop(0,`rgba(255,250,235,${.95*fl})`);gr.addColorStop(.18,`rgba(255,200,110,${.7*fl})`);gr.addColorStop(.5,`rgba(255,107,44,${.28*fl})`);gr.addColorStop(1,'rgba(255,80,20,0)');
+      ctx.fillStyle=gr;ctx.beginPath();ctx.arc(hx,hy,R*.09*fl,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(hx,hy,Math.max(1.8,R*.011),0,Math.PI*2);ctx.fill()}
+    ctx.restore()}}
+function fLoop(now){fRAF=0;if(UI.tab!=='focus'||document.hidden)return;drawFace(now);fRAF=requestAnimationFrame(fLoop)}
+function fStart(){if(!fRAF){fT0=performance.now();fSize();fRAF=requestAnimationFrame(fLoop)}}
+addEventListener('resize',()=>{if(UI.tab==='focus'){fSize();setTimeout(fSize,400)}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&UI.tab==='focus'){fStart();fPaint();fWake()}});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(UI.tab==='focus')fSize()});
 function fPaint(){const f=FZ(),ms=fLeft(),busy=f.run||f.left,t=f.id&&T(f.id),p=t&&P(t.projectId),c=t?(p?col(p):'var(--accent)'):'var(--accent)';
   if(f.run&&ms<=0){fFinish();return}
-  $('fBig').textContent=mmss(ms);$('fSt').textContent=f.run?'Focusing':busy?'Paused':'Ready';
-  $('fTask').innerHTML=t?`<span class="dot" style="--c:${c}"></span>${esc(t.title)}`:'<i>Pick a task below</i>';
-  const C=2*Math.PI*98,pr=busy?1-ms/(f.min*60000):0;$('fPr').style.strokeDasharray=C;$('fPr').style.strokeDashoffset=C*(1-pr);
-  $('fCard').style.setProperty('--fc',c);$('fCard').classList.toggle('run',!!f.run);
-  $('fGo').textContent=f.run?'❚❚':'▶';$('fGo').setAttribute('aria-label',f.run?'Pause':'Start');
-  $('fTabDot').classList.toggle('hide',!f.run);document.title=f.run?mmss(ms)+' · Tempo':'Tempo'}
+  document.documentElement.classList.toggle('focusing',!!f.run&&UI.tab==='focus');
+  $('fTabDot').classList.toggle('hide',!f.run);document.title=f.run?mmss(ms)+' · Tempo':'Tempo';
+  if(UI.tab!=='focus')return;
+  $('fTime').textContent=mmss(ms);$('fSub').textContent=f.run?`Focusing · ${f.min} min`:busy?'Paused':'Ready';
+  const th=t?`<span class="dot" style="--c:${c}"></span><span class="fpt">${esc(t.title)}</span>`:'<i>Pick a task to focus on</i>';if($('fTask').dataset.h!==th){$('fTask').dataset.h=th;$('fTask').innerHTML=th}
+  const lg=(S.flog||{})[TK()]||[],mins=lg.reduce((a,x)=>a+x.m,0),pc=busy?(1-ms/(f.min*60000))*100:0;
+  $('fSq').innerHTML=lg.map(x=>`<i class="${x.m>=50?'w':''}"></i>`).join('')+(busy?`<i class="cur ${f.min>=50?'w':''}" style="--p:${pc.toFixed(1)}%"></i>`:(lg.length?'':'<i class="empty"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i>'));
+  $('fCount').innerHTML=lg.length?`<b>${lg.length}</b> session${lg.length>1?'s':''} · ${mins>=60?Math.floor(mins/60)+'h'+fpad(mins%60):mins+'′'}`:'No sessions yet today';
+  $('fGo').textContent=f.run?'❚❚':'▶';$('fGo').setAttribute('aria-label',f.run?'Pause':'Start')}
 function rFocus(){const f=FZ();if(f.id&&!T(f.id))f.id=null;
-  $('fMins').innerHTML=[15,25,50,90].map(m=>`<button class="chip ${f.min===m?'on':''}" data-act="fMin" data-v="${m}" ${f.run||f.left?'disabled':''}>${m}′</button>`).join('');
+  $('fSeg').innerHTML=[25,50].map(m=>`<button type="button" class="${f.min===m?'on':''}" data-act="fMin" data-v="${m}" ${f.run||f.left?'disabled':''}>${m}′</button>`).join('');
   const tk=TK(),open=S.tasks.filter(t=>!t.done&&!isM(t)),rank=t=>t.id===f.id?0:t.date===tk?1:t.date&&t.date<tk?2:!t.date?3:4;
-  const list=open.slice().sort((a,b)=>rank(a)-rank(b)||(a.date||'9')<(b.date||'9')?-1:1).slice(0,40);
+  const list=open.slice().sort((a,b)=>rank(a)-rank(b)||((a.date||'9')<(b.date||'9')?-1:1)).slice(0,40);
   $('fPkN').textContent=open.length;
   $('fPk').innerHTML=list.length?list.map(t=>{const p=P(t.projectId);return `<button class="fpr ${t.id===f.id?'on':''}" data-act="fPick" data-id="${t.id}" style="--c:${p?col(p):'var(--ink3)'}"><span class="dot"></span><span class="fpt">${esc(t.title)}</span><span class="fpm">${t.fm?t.fm+'′ · ':''}${t.date?esc(fmtShort(t.date)):'Someday'}</span></button>`}).join(''):'<div class="empty"><b>No open tasks.</b></div>';
-  const lg=(S.flog||{})[tk]||[],mins=lg.reduce((a,x)=>a+x.m,0);
-  $('fLog').innerHTML=`<div class="fsq">${lg.map(x=>`<i class="${x.m>=50?'w':''}" title="${x.m}′"></i>`).join('')}</div><span>${lg.length?`${lg.length} session${lg.length>1?'s':''} · ${mins}′ today`:'No sessions yet today'}</span>`;
-  fPaint();fClock()}
+  fPaint();fStart()}
+/* ---- sound ---- */
+let mAC=null;
+function audioCtx(){if(!mAC)mAC=new(window.AudioContext||window.webkitAudioContext)();if(mAC.state==='suspended')mAC.resume();return mAC}
+function chime(){try{const a=audioCtx(),t=a.currentTime;[0,.28,.56].forEach((d,i)=>{const o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=[880,1174.7,1568][i];
+  g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.25,t+d+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d+1.6);o.connect(g).connect(a.destination);o.start(t+d);o.stop(t+d+1.7)})}catch(e){}}
 function fFinish(){const f=FZ(),t=f.id&&T(f.id),tk=TK();S.flog=S.flog||{};(S.flog[tk]=S.flog[tk]||[]).push({m:f.min,id:f.id,at:Date.now()});if(t)t.fm=(t.fm||0)+f.min;
   S.focus={id:f.id,min:f.min,end:0,left:0,run:false};save();
-  try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(_){}try{const A=window.AudioContext||window.webkitAudioContext,a=new A();[0,.22,.44].forEach((d,i)=>{const o=a.createOscillator(),g=a.createGain();o.frequency.value=[660,880,990][i];g.gain.setValueAtTime(.0001,a.currentTime+d);g.gain.exponentialRampToValueAtTime(.2,a.currentTime+d+.02);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+d+.5);o.connect(g).connect(a.destination);o.start(a.currentTime+d);o.stop(a.currentTime+d+.55)})}catch(_){}
-  if(UI.tab==='focus'){rFocus();const c=$('fCard');c.classList.remove('fdone');void c.offsetWidth;c.classList.add('fdone');burst($('fBig').getBoundingClientRect(),18);
+  try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(_){}chime();
+  if(UI.tab==='focus'){rFocus();const c=$('fTime');c.classList.remove('fdone');void c.offsetWidth;c.classList.add('fdone');burst(c.getBoundingClientRect(),18);
     $('fAfter').innerHTML=t?`<span>Nice, ${f.min}′ on this.</span><button class="mini" data-act="fDone" data-id="${t.id}">Mark done</button><button class="mini" data-act="fAgain">Again</button>`:`<span>Session done.</span><button class="mini" data-act="fAgain">Again</button>`}
   else toast('Focus session done · '+f.min+'′');fPaint()}
-setInterval(()=>{const f=FZ();if(UI.tab==='focus'){fClock();fPaint()}else if(f.run){if(fLeft()<=0)fFinish();else if(++fTick%4===0)$('fTabDot').classList.remove('hide')}},250);
+setInterval(()=>{const f=FZ();if(UI.tab==='focus')fPaint();else if(f.run){if(fLeft()<=0)fFinish();else if(++fTick%4===0)fPaint()}},250);
 function fAct(act,a){const f=FZ();
   if(act==='fMin'){if(f.run||f.left)return;f.min=+a.dataset.v;save();return rFocus()}
-  if(act==='fPick'){f.id=f.id===a.dataset.id?null:a.dataset.id;save();rFocus();const b=$('fTask');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');return}
+  if(act==='fToPick'){$('fPick').scrollIntoView({behavior:'smooth',block:'center'});return}
+  if(act==='fPick'){f.id=f.id===a.dataset.id?null:a.dataset.id;save();rFocus();const b=$('fTask');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');scrollTo({top:0,behavior:'smooth'});return}
   if(act==='fDone'){const t=T(a.dataset.id);if(t){snap();t.done=true;save();burst(a.getBoundingClientRect(),10);toast('Done',true)}f.id=null;$('fAfter').innerHTML='';return rFocus()}
   if(act==='fAgain'){$('fAfter').innerHTML='';S.focus={...f,end:Date.now()+f.min*60000,left:0,run:true};save();return rFocus()}}
-$('fGo').onclick=()=>{const f=FZ();$('fAfter').innerHTML='';if(f.run){f.left=Math.max(0,f.end-Date.now());f.run=false}else{f.end=Date.now()+(f.left||f.min*60000);f.left=0;f.run=true;try{navigator.vibrate&&navigator.vibrate(10)}catch(_){}}save();rFocus()};
+$('fGo').onclick=()=>{const f=FZ();audioCtx();$('fAfter').innerHTML='';if(f.run){f.left=Math.max(0,f.end-Date.now());f.run=false}else{f.end=Date.now()+(f.left||f.min*60000);f.left=0;f.run=true;fWake();keepAwake();try{navigator.vibrate&&navigator.vibrate(10)}catch(_){}}save();rFocus()};
 $('fReset').onclick=()=>{const f=FZ();S.focus={id:f.id,min:f.min,end:0,left:0,run:false};save();rFocus()};
-$('fSkip').onclick=()=>{const f=FZ();if(!(f.run||f.left))return;const used=Math.max(1,Math.round((f.min*60000-fLeft())/60000));f.min=used;fFinish();S.focus.min=[15,25,50,90].includes(used)?used:25;save()};
-{const g=$('ticks');let h='';for(let i=0;i<60;i++){const big=i%5===0;h+=`<line x1="100" y1="${big?10:8}" x2="100" y2="${big?22:14}" class="${big?'tb':'ts'}" transform="rotate(${i*6} 100 100)"/>`}g.innerHTML=h}
+// while focusing the controls fade back; any touch wakes them for a few seconds
+let fWakeT=null;function fWake(){document.documentElement.classList.add('fawake');clearTimeout(fWakeT);fWakeT=setTimeout(()=>document.documentElement.classList.remove('fawake'),5000)}
+document.addEventListener('pointerdown',()=>{if(UI.tab==='focus')fWake()});
+let wLock=null;async function keepAwake(){try{if('wakeLock' in navigator&&!wLock){wLock=await navigator.wakeLock.request('screen');wLock.addEventListener('release',()=>wLock=null)}}catch(e){}}
+/* ---- background music (same list as the dashboard) ---- */
+const TRACKS=[
+  {id:'off',name:'Không phát'},
+  {id:'rain',name:'Mưa nhẹ',note:'tạo ngay trên máy, không quảng cáo'},
+  {id:'brown',name:'Tiếng ồn nâu',note:'êm, che tiếng ồn xung quanh'},
+  {id:'cafe',name:'Quán cà phê ngày mưa',yt:'NJuSStkIZBg',note:'jazz + tiếng mưa'},
+  {id:'synth',name:'Synthwave',yt:'4xDzrJKXOOY',note:'Lofi Girl · live'},
+  {id:'rainlofi',name:'Sáng mưa, lofi jazz',yt:'dQi-ofZmrPw',note:'Napping Orange · 2 giờ'},
+  {id:'flow',name:'Vào trạng thái flow',yt:'aj23sChV0rc',note:'Stoic State'},
+  {id:'rose',name:'Jazz cover ROSÉ',yt:'ZqL7hDxAlis',note:'PLYINK'},
+  {id:'hardbop',name:'Hard bop vinyl · Blue Note',yt:'CHRWua94l8g',note:'Locabrary'},
+  {id:'feelgood',name:'Feeling Good · nhạc chữa lành',yt:'_6a62x8me1w',note:'Music Drawing'},
+  {id:'xmas',name:'Jazz Giáng sinh vui nhộn',yt:'-JkQHm2VZbY',note:'Jolly Bounce'}];
+const mget=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},mset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let music='off',vol=+mget('dash.vol',55),gen=null,yt=null,ytReady=null,autoTuck=false;
+const HC=document.documentElement.classList;
+$('mVol').value=vol;
+function noiseBuffer(kind){const a=audioCtx(),len=a.sampleRate*4,buf=a.createBuffer(2,len,a.sampleRate);
+  for(let ch=0;ch<2;ch++){const d=buf.getChannelData(ch);let last=0;for(let i=0;i<len;i++){const w=Math.random()*2-1;if(kind==='brown'){last=(last+.02*w)/1.02;d[i]=last*3.2}else d[i]=w}}return buf}
+function startGen(kind){const a=audioCtx(),src=a.createBufferSource(),g=a.createGain();src.buffer=noiseBuffer(kind);src.loop=true;g.gain.value=0;let node=src;
+  if(kind==='rain'){const hp=a.createBiquadFilter();hp.type='highpass';hp.frequency.value=500;const lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.value=5200;
+    const lfo=a.createOscillator(),lg=a.createGain();lfo.frequency.value=.13;lg.gain.value=.12;lfo.connect(lg).connect(g.gain);lfo.start();node.connect(hp);hp.connect(lp);node=lp}
+  else{const lp=a.createBiquadFilter();lp.type='lowpass';lp.frequency.value=900;node.connect(lp);node=lp}
+  node.connect(g).connect(a.destination);src.start();g.gain.linearRampToValueAtTime((vol/100)*(kind==='rain'?.5:.8),a.currentTime+2);gen={src,g,kind}}
+function stopGen(){if(!gen)return;const{src,g}=gen,a=audioCtx();gen=null;g.gain.cancelScheduledValues(a.currentTime);g.gain.setValueAtTime(g.gain.value,a.currentTime);
+  g.gain.linearRampToValueAtTime(0,a.currentTime+.8);setTimeout(()=>{try{src.stop()}catch(e){}},900)}
+function loadYT(){if(ytReady)return ytReady;ytReady=new Promise((res,rej)=>{window.onYouTubeIframeAPIReady=()=>res();const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>rej();document.head.appendChild(sc);setTimeout(()=>{if(!window.YT||!YT.Player)rej()},12000)});
+  ytReady.catch(()=>{ytReady=null});return ytReady}
+async function playYT(id){$('ytMini').classList.add('show');HC.add('yt');tuck(false);autoTuck=true;
+  try{await loadYT()}catch(e){toast('YouTube không mở được ở đây. Mưa nhẹ và tiếng ồn nâu vẫn chạy.');$('ytMini').classList.remove('show');HC.remove('yt');return}
+  if(yt&&yt.loadVideoById){yt.loadVideoById(id);yt.setVolume(vol);yt.playVideo();return}
+  yt=new YT.Player('ytm',{width:200,height:113,videoId:id,playerVars:{autoplay:1,playsinline:1,controls:1,rel:0,modestbranding:1},
+    events:{onReady:e=>{e.target.setVolume(vol);e.target.playVideo()},
+      onStateChange:e=>{HC.toggle('mplay',e.data===1||(e.data===3&&music!=='off'));if(e.data===0&&music!=='off'){e.target.seekTo(0);e.target.playVideo()}
+        if(e.data===1&&autoTuck){autoTuck=false;setTimeout(()=>tuck(true),3500)}}}})}
+function setMusic(id){music=id;const t=TRACKS.find(x=>x.id===id)||TRACKS[0];stopGen();
+  if(yt&&yt.stopVideo&&!t.yt){yt.stopVideo();$('ytMini').classList.remove('show')}
+  if(!t.yt)HC.remove('yt');
+  if(t.yt)playYT(t.yt);else if(id==='rain'||id==='brown')startGen(id);
+  HC.toggle('mplay',id!=='off'&&!t.yt);$('mName').textContent=id==='off'?'Nhạc nền':t.name;mset('dash.music',id);paintMenu()}
+function paintMenu(){$('mMenu').innerHTML=TRACKS.map(t=>`<button type="button" data-m="${t.id}" class="${t.id===music?'on':''}"><span>${t.name}${t.note?`<small>${t.note}</small>`:''}</span></button>`).join('')+
+  '<p>Nhạc YouTube có thể có quảng cáo; nếu không tự chạy, chạm vào khung video nhỏ. Mưa và tiếng ồn nâu tạo ngay trên máy. Muốn dùng Apple Music, Spotify hay Âm thanh nền của iPhone (Cài đặt › Trợ năng › Âm thanh) thì cứ bật ở đó.</p>'}
+paintMenu();
+const mClose=()=>{$('mMenu').classList.remove('open');$('mScrim').classList.remove('open')};
+$('mBtn').onclick=e=>{e.stopPropagation();const o=!$('mMenu').classList.contains('open');$('mMenu').classList.toggle('open',o);$('mScrim').classList.toggle('open',o)};
+$('mMenu').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;audioCtx();setMusic(b.dataset.m);mClose()});
+$('mScrim').onclick=mClose;
+$('mVol').addEventListener('input',e=>{vol=+e.target.value;mset('dash.vol',vol);if(yt&&yt.setVolume)yt.setVolume(vol);if(gen)gen.g.gain.setTargetAtTime((vol/100)*(gen.kind==='rain'?.5:.8),audioCtx().currentTime,.2)});
+function tuck(on){$('ytMini').classList.toggle('tuck',on);HC.toggle('tucked',on)}
+function mswipe(el,onRight,onLeft,onTap){let x0=null,y0=0,moved=false;
+  el.addEventListener('pointerdown',e=>{x0=e.clientX;y0=e.clientY;moved=false;try{el.setPointerCapture(e.pointerId)}catch(_){}});
+  el.addEventListener('pointermove',e=>{if(x0==null)return;const dx=e.clientX-x0;if(Math.abs(dx)>8&&Math.abs(dx)>Math.abs(e.clientY-y0))moved=true;if(el.closest('#ytMini'))$('ytMini').style.transform=dx>0?`translateX(${dx}px)`:''});
+  el.addEventListener('pointerup',e=>{if(x0==null)return;const dx=e.clientX-x0;x0=null;$('ytMini').style.transform='';if(moved&&dx>40&&onRight)onRight();else if(moved&&dx<-30&&onLeft)onLeft();else if(!moved&&onTap)onTap(e)});
+  el.addEventListener('pointercancel',()=>{x0=null;$('ytMini').style.transform=''})}
+function mpeek(el){el.classList.add('peek');clearTimeout(el._pt);el._pt=setTimeout(()=>el.classList.remove('peek'),7000)}
+mswipe(document.querySelector('#ytMini .cover'),()=>tuck(true),null,()=>mpeek($('ytMini')));
+mswipe($('miniHide'),()=>tuck(true),null,()=>tuck(true));
+mswipe($('miniTab'),null,()=>tuck(false),()=>tuck(false));
+$('vBtn').onclick=()=>{const on=!$('ytMini').classList.contains('tuck');tuck(on);if(!on)mpeek($('ytMini'))};
 /* ---------- web app sync: same Firebase store as the home dashboard ---------- */
 function syncCode(){const FBDEF='nhaminh-mrs7zgnr-4uh33v3t';try{const c=localStorage.getItem('learn.sync.code');if(localStorage.getItem('learn.sync.custom')==='1'&&/^[a-z0-9-]{6,64}$/i.test(c||''))return c}catch(e){}return FBDEF}
 async function webSync(){if(!window.fetch)return;const FB='https://tv-video-daily-default-rtdb.asia-southeast1.firebasedatabase.app',url=FB+'/sync/'+syncCode()+'/tempo.json';
@@ -836,7 +1040,7 @@ function render(){
   $('banner').innerHTML=S.sample?'<div class="banner"><span>These are sample tasks so you can see how it works.</span><button class="mini" data-act="clearSample">Clear samples</button></div>':'';
   document.documentElement.classList.toggle('wide',wide());
   for(const b of $('tabs').children)b.classList.toggle('on',b.dataset.v===UI.tab||(wide()&&b.dataset.v==='capture'&&isPlan()));
-  for(const v of['capture','plan','cal','proj','focus'])$('v-'+v).classList.toggle('hide',!(v==='capture'?isCap():v==='plan'?isPlan():UI.tab===v));
+  document.documentElement.classList.toggle('ftab',UI.tab==='focus');for(const v of['capture','plan','cal','proj','focus'])$('v-'+v).classList.toggle('hide',!(v==='capture'?isCap():v==='plan'?isPlan():UI.tab===v));
   $('tray').classList.toggle('hide',!isPlan()||!!UI.trayMin);$('fab').classList.toggle('hide',!isPlan()||!UI.trayMin);
   if(!isPlan())document.querySelector('.wrap').style.paddingBottom='';
   if(isCap())rCapture();if(isPlan())rPlan();if(UI.tab==='proj')rProj();if(UI.tab==='focus')rFocus();
@@ -1052,7 +1256,7 @@ document.addEventListener('click',e=>{
   if(act==='capP'){capP=id||null;return rCapture()}
   if(act==='cdF'){UI.cdF=a.dataset.v;saveUI();rMs();const c=document.querySelector('.cdh');if(c){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}return centerChip(document.querySelector('.cdf'))}
   if(act==='data')return openData();
-  if(/^f(Min|Pick|Done|Again)$/.test(act))return fAct(act,a);
+  if(/^f(Min|Pick|Done|Again|ToPick)$/.test(act))return fAct(act,a);
   if(act==='focusT'){const f=FZ();if(!f.run)f.id=id;save();closeSheet();return go('focus')}
   if(act==='calM'){const v=+a.dataset.v;calM=v?calM+v:0;return rMs()}
   if(act==='calD'){calSel=a.dataset.k;return rMs()}
