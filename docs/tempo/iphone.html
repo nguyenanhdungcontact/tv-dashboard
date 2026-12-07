@@ -505,6 +505,54 @@ html.wide .fab{left:auto;right:calc(var(--sar) + 22px)}
 html.wide .pfbar{left:calc(45.5% + 6px)}
 html.wide .mc{height:64px}
 html.wide .sheet{border-radius:0 0 26px 26px}
+.fwrap{display:grid;gap:14px}
+.clk{display:flex;align-items:center;gap:18px;padding:18px}
+.face{width:150px;height:150px;flex:none}
+.face .rim{fill:#0d0b0a;stroke:var(--line2);stroke-width:1.5}
+.face .tb{stroke:var(--ink2);stroke-width:2.6;stroke-linecap:round}.face .ts{stroke:var(--ink3);stroke-width:1;opacity:.6}
+.face .hh{stroke:var(--ink);stroke-width:6;stroke-linecap:round}.face .hm{stroke:var(--ink);stroke-width:3.6;stroke-linecap:round}
+.face .hs{stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;transition:transform .25s cubic-bezier(.4,2.3,.6,1)}
+.face .hub{fill:var(--accent)}
+.clkt{flex:1;min-width:0}
+.dgt{font:300 54px/1 var(--num);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.clkd{margin-top:6px;font-size:15px;color:var(--ink2)}.clkd b{color:var(--accent);font-weight:500}
+.clkl{margin-top:4px;font-size:13px;color:var(--ink3)}.clkl b{color:var(--gold);font-weight:600}
+.fcard{--fc:var(--accent);padding:18px 16px 14px;display:flex;flex-direction:column;align-items:center;transition:box-shadow .6s,border-color .6s}
+.fcard.run{border-color:color-mix(in srgb,var(--fc) 45%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--fc) 15%,transparent),0 0 50px color-mix(in srgb,var(--fc) 14%,transparent)}
+.fcard.fdone{animation:fdn 1.1s ease 3}@keyframes fdn{50%{box-shadow:0 0 0 2px var(--fc),0 0 70px color-mix(in srgb,var(--fc) 45%,transparent)}}
+.fring{position:relative;width:min(72vw,270px);aspect-ratio:1}
+.fring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.fring .tr{fill:none;stroke:var(--panel3);stroke-width:7}
+.fring .pr{fill:none;stroke:var(--fc);stroke-width:7;stroke-linecap:round;filter:drop-shadow(0 0 8px var(--fc));transition:stroke-dashoffset .3s linear}
+.fin{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 30px}
+.fbig{font:200 58px/1 var(--num);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.fcard.run .fbig{color:#fff}
+.fst{margin-top:6px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--fc)}
+.ftask{margin-top:10px;font-size:14px;color:var(--ink2);display:flex;align-items:center;gap:7px;max-width:100%}
+.ftask i{color:var(--ink3);font-style:normal}.ftask .dot{flex:none}
+.ftask.pop{animation:dpop .45s cubic-bezier(.3,1.6,.5,1)}
+.fmins{display:flex;gap:6px;margin:14px 0 4px}.fmins .chip{height:32px}.fmins .chip:disabled{opacity:.4}
+.fctl{display:flex;align-items:center;gap:22px;margin-top:10px}
+.fgo{width:68px;height:68px;border-radius:50%;background:var(--fc);color:#120700;font-size:22px;box-shadow:0 0 30px color-mix(in srgb,var(--fc) 45%,transparent);transition:transform .2s}
+.fgo:active{transform:scale(.9)}
+.fbtn{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);color:var(--ink2);font-size:18px}
+.fafter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:12px;font-size:14px;color:var(--ink2)}.fafter:empty{display:none}
+.flog{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:12.5px;color:var(--ink3)}
+.fsq{display:flex;gap:4px}.fsq i{width:10px;height:10px;border-radius:3px;background:var(--accent)}.fsq i.w{width:18px}
+.fpick{padding:14px 12px 8px}.fpick h4{display:flex;justify-content:space-between;padding:0 4px;margin-bottom:6px}
+#fPk{max-height:46vh;overflow:auto}
+.fpr{width:100%;display:flex;align-items:center;gap:10px;padding:11px 8px;border-radius:12px;text-align:left;border-bottom:1px solid var(--line)}
+.fpr .dot{--c:inherit;background:var(--c);flex:none}
+.fpt{flex:1;min-width:0;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fpm{flex:none;font-size:12px;color:var(--ink3)}
+.fpr.on{background:color-mix(in srgb,var(--c) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 50%,transparent);border-bottom-color:transparent}
+.fdotb{position:absolute;top:6px;left:50%;margin-left:8px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);animation:twk 1.6s ease-in-out infinite}
+html.wide .fwrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+html.wide .clk{grid-column:1;flex-direction:column;text-align:center}
+html.wide .clk .face{width:min(30vw,300px);height:auto;aspect-ratio:1}
+html.wide .fcard{grid-column:2;grid-row:1/3}
+html.wide .fpick{grid-column:1}
+html.wide .fring{width:min(36vw,340px)}
 </style>
 </head>
 <body>
@@ -542,6 +590,22 @@ html.wide .sheet{border-radius:0 0 26px 26px}
     <div id="calL"></div>
   </section>
 
+  <section class="view hide" id="v-focus">
+    <div class="fwrap">
+      <div class="card clk"><svg class="face" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" class="rim"/><g id="ticks"></g><line id="hH" x1="100" y1="100" x2="100" y2="52" class="hh"/><line id="hM" x1="100" y1="100" x2="100" y2="30" class="hm"/><line id="hS" x1="100" y1="116" x2="100" y2="22" class="hs"/><circle cx="100" cy="100" r="4.5" class="hub"/></svg>
+        <div class="clkt"><div class="dgt" id="fDgt"></div><div class="clkd" id="fDate"></div><div class="clkl" id="fLun"></div></div></div>
+      <div class="card fcard" id="fCard">
+        <div class="fring"><svg viewBox="0 0 220 220"><circle cx="110" cy="110" r="98" class="tr"/><circle cx="110" cy="110" r="98" class="pr" id="fPr"/></svg>
+          <div class="fin"><div class="fbig" id="fBig">25:00</div><div class="fst" id="fSt">Ready</div><div class="ftask" id="fTask"></div></div></div>
+        <div class="fmins" id="fMins"></div>
+        <div class="fctl"><button class="fbtn" id="fReset" aria-label="Reset">↺</button><button class="fgo" id="fGo" aria-label="Start">▶</button><button class="fbtn" id="fSkip" aria-label="Finish now">✓</button></div>
+        <div class="fafter" id="fAfter"></div>
+        <div class="flog" id="fLog"></div>
+      </div>
+      <div class="card fpick"><h4><span>Focus on</span><span id="fPkN"></span></h4><div id="fPk"></div></div>
+    </div>
+  </section>
+
   <section class="view hide" id="v-proj">
     <div class="vt">Projects</div>
     <div class="chips pjnav" id="pjNav"></div>
@@ -559,6 +623,7 @@ html.wide .sheet{border-radius:0 0 26px 26px}
 <nav class="tabs" id="tabs">
   <button data-act="tab" data-v="capture" aria-label="Capture"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Capture<span class="bd hide" id="bdIn"></span></button>
   <button data-act="tab" data-v="plan" aria-label="Plan"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/><circle cx="18.5" cy="18" r="1.6"/></svg>Plan</button>
+  <button data-act="tab" data-v="focus" aria-label="Focus"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 13V9M10 3h4M12 13l2.5 1.5"/></svg>Focus<span class="fdotb hide" id="fTabDot"></span></button>
   <button data-act="tab" data-v="proj" aria-label="Projects"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8M11 6h9M11 10h6M11 18h9"/></svg>Projects</button>
 </nav>
 <button class="fab hide" id="fab" data-act="tray" aria-label="Open tasks to place"><svg class="fi" viewBox="0 0 28 28"><rect class="c3" x="7" y="3.5" width="16" height="6" rx="2.2"/><rect class="c2" x="5" y="10" width="18" height="6.5" rx="2.4"/><rect class="c1" x="3" y="17" width="20" height="7.5" rx="2.6"/><circle class="sp" cx="24.5" cy="5" r="1.6"/></svg><b id="fabN">0</b></button>
@@ -635,7 +700,9 @@ let S=null;
 function normalize(x){
   const o={v:1,updatedAt:+x?.updatedAt||0,sample:!!x?.sample,seeds:Array.isArray(x?.seeds)?x.seeds.filter(v=>typeof v==='string'):[],projects:[],tasks:[]};
   for(const p of Array.isArray(x?.projects)?x.projects:[]){if(!p||typeof p.id!=='string')continue;o.projects.push({id:p.id,name:String(p.name||'Untitled'),color:(p.color|0)%COLORS.length,sample:!!p.sample,stages:(Array.isArray(p.stages)?p.stages:[]).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,name:String(s.name||'')}))})}
-  for(const t of Array.isArray(x?.tasks)?x.tasks:[]){if(!t||typeof t.id!=='string')continue;o.tasks.push({id:t.id,title:String(t.title||''),projectId:typeof t.projectId==='string'?t.projectId:null,stageId:typeof t.stageId==='string'?t.stageId:null,date:okKey(t.date)?t.date:null,kind:t.kind==='m'?'m':'',tag:['o','r','g'].includes(t.tag)?t.tag:'',rep:['y','l'].includes(t.rep)?t.rep:'',done:!!t.done,created:+t.created||0,sample:!!t.sample})}
+  for(const t of Array.isArray(x?.tasks)?x.tasks:[]){if(!t||typeof t.id!=='string')continue;o.tasks.push({id:t.id,title:String(t.title||''),projectId:typeof t.projectId==='string'?t.projectId:null,stageId:typeof t.stageId==='string'?t.stageId:null,date:okKey(t.date)?t.date:null,kind:t.kind==='m'?'m':'',tag:['o','r','g'].includes(t.tag)?t.tag:'',rep:['y','l'].includes(t.rep)?t.rep:'',done:!!t.done,created:+t.created||0,sample:!!t.sample,fm:+t.fm||0})}
+  {const fz=x?.focus||{};o.focus={id:typeof fz.id==='string'?fz.id:null,min:[15,25,50,90].includes(+fz.min)?+fz.min:25,end:+fz.end||0,left:+fz.left||0,run:!!fz.run}}
+  o.flog={};if(x?.flog&&typeof x.flog==='object')for(const k in x.flog)if(okKey(k)&&Array.isArray(x.flog[k]))o.flog[k]=x.flog[k].filter(e=>e&&+e.m>0).map(e=>({m:+e.m,id:typeof e.id==='string'?e.id:null,at:+e.at||0}));
   return o;
 }
 try{const r=localStorage.getItem(LS);if(r)S=normalize(JSON.parse(r))}catch(e){}
@@ -674,6 +741,49 @@ document.addEventListener('focusout',()=>setTimeout(()=>{if(pendingRemote&&!drag
   },e=>{clearTimeout(lt);syncS='err';setSync();ref=null});
 }catch(e){}})();
 
+/* ---------- focus ---------- */
+let fTick=0;
+const FZ=()=>S.focus||(S.focus={id:null,min:25,end:0,left:0,run:false});
+const fLeft=()=>{const f=FZ();return f.run?Math.max(0,f.end-Date.now()):(f.left||f.min*60000)};
+const mmss=ms=>{const t=Math.ceil(ms/1000),m=Math.floor(t/60),x=t%60;return (m>=60?Math.floor(m/60)+':'+String(m%60).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')};
+function fClock(){const n=new Date(),h=n.getHours()%12,m=n.getMinutes(),sec=n.getSeconds()+n.getMilliseconds()/1000;
+  const rot=(id,a)=>{const e=$(id);if(e)e.setAttribute('transform',`rotate(${a} 100 100)`)};
+  rot('hH',(h+m/60)*30);rot('hM',(m+sec/60)*6);rot('hS',Math.floor(sec)*6);
+  $('fDgt').textContent=String(n.getHours()).padStart(2,'0')+':'+String(m).padStart(2,'0');
+  const k=TK();if($('fDate').dataset.k!==k){$('fDate').dataset.k=k;$('fDate').innerHTML=`<b>${DOWL[n.getDay()]}</b>, ${n.getDate()} ${MONL[n.getMonth()]}`;const l=LUN.of(k);$('fLun').innerHTML=`Âm lịch <b>${l[0]}/${l[1]}${l[3]?' nhuận':''}</b> · ${LUN.yName(l[2])}`}}
+function fPaint(){const f=FZ(),ms=fLeft(),busy=f.run||f.left,t=f.id&&T(f.id),p=t&&P(t.projectId),c=t?(p?col(p):'var(--accent)'):'var(--accent)';
+  if(f.run&&ms<=0){fFinish();return}
+  $('fBig').textContent=mmss(ms);$('fSt').textContent=f.run?'Focusing':busy?'Paused':'Ready';
+  $('fTask').innerHTML=t?`<span class="dot" style="--c:${c}"></span>${esc(t.title)}`:'<i>Pick a task below</i>';
+  const C=2*Math.PI*98,pr=busy?1-ms/(f.min*60000):0;$('fPr').style.strokeDasharray=C;$('fPr').style.strokeDashoffset=C*(1-pr);
+  $('fCard').style.setProperty('--fc',c);$('fCard').classList.toggle('run',!!f.run);
+  $('fGo').textContent=f.run?'❚❚':'▶';$('fGo').setAttribute('aria-label',f.run?'Pause':'Start');
+  $('fTabDot').classList.toggle('hide',!f.run);document.title=f.run?mmss(ms)+' · Tempo':'Tempo'}
+function rFocus(){const f=FZ();if(f.id&&!T(f.id))f.id=null;
+  $('fMins').innerHTML=[15,25,50,90].map(m=>`<button class="chip ${f.min===m?'on':''}" data-act="fMin" data-v="${m}" ${f.run||f.left?'disabled':''}>${m}′</button>`).join('');
+  const tk=TK(),open=S.tasks.filter(t=>!t.done&&!isM(t)),rank=t=>t.id===f.id?0:t.date===tk?1:t.date&&t.date<tk?2:!t.date?3:4;
+  const list=open.slice().sort((a,b)=>rank(a)-rank(b)||(a.date||'9')<(b.date||'9')?-1:1).slice(0,40);
+  $('fPkN').textContent=open.length;
+  $('fPk').innerHTML=list.length?list.map(t=>{const p=P(t.projectId);return `<button class="fpr ${t.id===f.id?'on':''}" data-act="fPick" data-id="${t.id}" style="--c:${p?col(p):'var(--ink3)'}"><span class="dot"></span><span class="fpt">${esc(t.title)}</span><span class="fpm">${t.fm?t.fm+'′ · ':''}${t.date?esc(fmtShort(t.date)):'Someday'}</span></button>`}).join(''):'<div class="empty"><b>No open tasks.</b></div>';
+  const lg=(S.flog||{})[tk]||[],mins=lg.reduce((a,x)=>a+x.m,0);
+  $('fLog').innerHTML=`<div class="fsq">${lg.map(x=>`<i class="${x.m>=50?'w':''}" title="${x.m}′"></i>`).join('')}</div><span>${lg.length?`${lg.length} session${lg.length>1?'s':''} · ${mins}′ today`:'No sessions yet today'}</span>`;
+  fPaint();fClock()}
+function fFinish(){const f=FZ(),t=f.id&&T(f.id),tk=TK();S.flog=S.flog||{};(S.flog[tk]=S.flog[tk]||[]).push({m:f.min,id:f.id,at:Date.now()});if(t)t.fm=(t.fm||0)+f.min;
+  S.focus={id:f.id,min:f.min,end:0,left:0,run:false};save();
+  try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(_){}try{const A=window.AudioContext||window.webkitAudioContext,a=new A();[0,.22,.44].forEach((d,i)=>{const o=a.createOscillator(),g=a.createGain();o.frequency.value=[660,880,990][i];g.gain.setValueAtTime(.0001,a.currentTime+d);g.gain.exponentialRampToValueAtTime(.2,a.currentTime+d+.02);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+d+.5);o.connect(g).connect(a.destination);o.start(a.currentTime+d);o.stop(a.currentTime+d+.55)})}catch(_){}
+  if(UI.tab==='focus'){rFocus();const c=$('fCard');c.classList.remove('fdone');void c.offsetWidth;c.classList.add('fdone');burst($('fBig').getBoundingClientRect(),18);
+    $('fAfter').innerHTML=t?`<span>Nice, ${f.min}′ on this.</span><button class="mini" data-act="fDone" data-id="${t.id}">Mark done</button><button class="mini" data-act="fAgain">Again</button>`:`<span>Session done.</span><button class="mini" data-act="fAgain">Again</button>`}
+  else toast('Focus session done · '+f.min+'′');fPaint()}
+setInterval(()=>{const f=FZ();if(UI.tab==='focus'){fClock();fPaint()}else if(f.run){if(fLeft()<=0)fFinish();else if(++fTick%4===0)$('fTabDot').classList.remove('hide')}},250);
+function fAct(act,a){const f=FZ();
+  if(act==='fMin'){if(f.run||f.left)return;f.min=+a.dataset.v;save();return rFocus()}
+  if(act==='fPick'){f.id=f.id===a.dataset.id?null:a.dataset.id;save();rFocus();const b=$('fTask');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');return}
+  if(act==='fDone'){const t=T(a.dataset.id);if(t){snap();t.done=true;save();burst(a.getBoundingClientRect(),10);toast('Done',true)}f.id=null;$('fAfter').innerHTML='';return rFocus()}
+  if(act==='fAgain'){$('fAfter').innerHTML='';S.focus={...f,end:Date.now()+f.min*60000,left:0,run:true};save();return rFocus()}}
+$('fGo').onclick=()=>{const f=FZ();$('fAfter').innerHTML='';if(f.run){f.left=Math.max(0,f.end-Date.now());f.run=false}else{f.end=Date.now()+(f.left||f.min*60000);f.left=0;f.run=true;try{navigator.vibrate&&navigator.vibrate(10)}catch(_){}}save();rFocus()};
+$('fReset').onclick=()=>{const f=FZ();S.focus={id:f.id,min:f.min,end:0,left:0,run:false};save();rFocus()};
+$('fSkip').onclick=()=>{const f=FZ();if(!(f.run||f.left))return;const used=Math.max(1,Math.round((f.min*60000-fLeft())/60000));f.min=used;fFinish();S.focus.min=[15,25,50,90].includes(used)?used:25;save()};
+{const g=$('ticks');let h='';for(let i=0;i<60;i++){const big=i%5===0;h+=`<line x1="100" y1="${big?10:8}" x2="100" y2="${big?22:14}" class="${big?'tb':'ts'}" transform="rotate(${i*6} 100 100)"/>`}g.innerHTML=h}
 /* ---------- web app sync: same Firebase store as the home dashboard ---------- */
 function syncCode(){const FBDEF='nhaminh-mrs7zgnr-4uh33v3t';try{const c=localStorage.getItem('learn.sync.code');if(localStorage.getItem('learn.sync.custom')==='1'&&/^[a-z0-9-]{6,64}$/i.test(c||''))return c}catch(e){}return FBDEF}
 async function webSync(){if(!window.fetch)return;const FB='https://tv-video-daily-default-rtdb.asia-southeast1.firebasedatabase.app',url=FB+'/sync/'+syncCode()+'/tempo.json';
@@ -722,10 +832,10 @@ function render(){
   $('banner').innerHTML=S.sample?'<div class="banner"><span>These are sample tasks so you can see how it works.</span><button class="mini" data-act="clearSample">Clear samples</button></div>':'';
   document.documentElement.classList.toggle('wide',wide());
   for(const b of $('tabs').children)b.classList.toggle('on',b.dataset.v===UI.tab||(wide()&&b.dataset.v==='capture'&&isPlan()));
-  for(const v of['capture','plan','cal','proj'])$('v-'+v).classList.toggle('hide',!(v==='capture'?isCap():v==='plan'?isPlan():UI.tab===v));
+  for(const v of['capture','plan','cal','proj','focus'])$('v-'+v).classList.toggle('hide',!(v==='capture'?isCap():v==='plan'?isPlan():UI.tab===v));
   $('tray').classList.toggle('hide',!isPlan()||!!UI.trayMin);$('fab').classList.toggle('hide',!isPlan()||!UI.trayMin);
   if(!isPlan())document.querySelector('.wrap').style.paddingBottom='';
-  if(isCap())rCapture();if(isPlan())rPlan();if(UI.tab==='proj')rProj();
+  if(isCap())rCapture();if(isPlan())rPlan();if(UI.tab==='proj')rProj();if(UI.tab==='focus')rFocus();
   setSync();requestAnimationFrame(pfSync);
 }
 
@@ -924,11 +1034,11 @@ document.addEventListener('keydown',e=>{
   if(el.dataset&&el.dataset.field&&e.key==='Enter'){el.blur()}
   if(e.key==='Escape'&&$('sheetHost').firstChild)closeSheet();
   if(/INPUT|TEXTAREA|SELECT/.test(el.tagName)||e.metaKey||e.ctrlKey||e.altKey)return;
-  const m={'1':'capture','2':'plan','3':'proj'}[e.key];if(m)go(m);
+  const m={'1':'capture','2':'plan','3':'focus','4':'proj'}[e.key];if(m)go(m);
   if(e.key==='n'){e.preventDefault();go('capture');$('capIn').focus()}
 });
 function go(v){if(UI.tab===v)return;UI.tab=v;saveUI();try{if(location.hash!=='#'+v)history.replaceState(null,'','#'+v)}catch(e){}render();const el=$('v-'+v);el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter');scrollTo(0,0)}
-addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['capture','plan','proj'].includes(v))go(v)});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(['capture','plan','proj','focus'].includes(v))go(v)});
 
 let suppress=false;
 document.addEventListener('click',e=>{
@@ -938,6 +1048,8 @@ document.addEventListener('click',e=>{
   if(act==='capP'){capP=id||null;return rCapture()}
   if(act==='cdF'){UI.cdF=a.dataset.v;saveUI();rMs();const c=document.querySelector('.cdh');if(c){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}return centerChip(document.querySelector('.cdf'))}
   if(act==='data')return openData();
+  if(/^f(Min|Pick|Done|Again)$/.test(act))return fAct(act,a);
+  if(act==='focusT'){const f=FZ();if(!f.run)f.id=id;save();closeSheet();return go('focus')}
   if(act==='calM'){const v=+a.dataset.v;calM=v?calM+v:0;return rMs()}
   if(act==='calD'){calSel=a.dataset.k;return rMs()}
   if(act==='calAdd')return openDayAdd(a.dataset.k,true,true);
@@ -986,7 +1098,7 @@ function drawSheet(){
   <div class="fld"><span class="lbl">Project</span><select id="shP"><option value="">No project</option>${S.projects.map(x=>`<option value="${x.id}" ${x.id===sh.projectId?'selected':''}>${esc(x.name)}</option>`).join('')}</select></div>
   ${p&&p.stages.length?`<div class="fld"><span class="lbl">Step</span><select id="shS"><option value="">No step</option>${p.stages.map((s,i)=>`<option value="${s.id}" ${s.id===sh.stageId?'selected':''}>${i+1}. ${esc(s.name||'Untitled')}</option>`).join('')}</select></div>`:''}
   <div class="fld"><span class="lbl">Day</span><div class="chips">${[['','None'],[t0,'Today'],[t1,'Tomorrow']].map(([v,n])=>`<button class="chip ${(sh.date||'')===v?'on':''}" data-sd="${v}">${n}</button>`).join('')}<label class="chip pick ${custom?'on':''}">${custom?esc(fmtShort(sh.date)):'Pick a day'}<input type="date" id="shD" value="${sh.date||''}" aria-label="Pick a day"></label></div></div>
-  <div class="sbtns"><button class="del" id="shDel">Delete</button><button class="dn ${sh.done?'on':''} ${isM(sh)?'hide':''}" id="shDone">${sh.done?'Done ✓':'Mark done'}</button><button class="go" id="shSave">Save</button></div></div></div>`;
+  <div class="sbtns"><button class="del" id="shDel">Delete</button>${isM(sh)?'':`<button class="dn" data-act="focusT" data-id="${sh.id}">◷ Focus</button>`}<button class="dn ${sh.done?'on':''} ${isM(sh)?'hide':''}" id="shDone">${sh.done?'Done ✓':'Mark done'}</button><button class="go" id="shSave">Save</button></div></div></div>`;
   $('scrim').onclick=e=>{if(e.target.id==='scrim')closeSheet()};
   $('shT').oninput=e=>sh.title=e.target.value;
   $('shP').onchange=e=>{sh.projectId=e.target.value||null;sh.stageId=null;drawSheet()};
@@ -1183,7 +1295,7 @@ document.addEventListener('pointerup',()=>swEnd(false));
 document.addEventListener('pointercancel',()=>swEnd(true));
 
 /* ---------- boot ---------- */
-{const v=location.hash.slice(1);if(['capture','plan','proj'].includes(v))UI.tab=v}
+{const v=location.hash.slice(1);if(['capture','plan','proj','focus'].includes(v))UI.tab=v}
 if(UI.tab==='cal')UI.tab='plan';
 if(strip())save();
 function seedGio(){let ch=false;if(!Array.isArray(S.seeds))S.seeds=[];const add=(key,rows)=>{if(S.seeds.includes(key))return;for(const[id,n,k,rep]of rows)if(!T(id))S.tasks.push({id,title:n,projectId:null,stageId:null,date:k,kind:'m',tag:'r',rep,done:false,created:Date.now(),sample:false});S.seeds.push(key);ch=true};
