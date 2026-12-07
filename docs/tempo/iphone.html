@@ -601,6 +601,12 @@ html.wide .fctl{margin:22px 0 20px}
 html.wide .fgo{width:76px;height:76px}
 html.wide .fside{padding:0 6px}
 html.wide .fpick #fPk{max-height:30vh}
+@media (orientation:landscape){html.wide #v-focus{--fh:min(46vw,calc(100dvh - 250px - var(--sat) - var(--sab)))}
+html.wide .fwrap{align-items:center}
+html.wide #faceWrap{height:var(--fh)}
+html.wide .fside{height:var(--fh);justify-content:center}
+html.wide .fside .fpick{flex:0 1 auto;min-height:0;display:flex;flex-direction:column;margin-top:16px}
+html.wide .fside #fPk{max-height:none;flex:1 1 auto;min-height:0}}
 html.wide .mmenu{left:auto;width:400px;right:20px}
 @media (orientation:portrait){html.wide .fwrap{display:flex;align-items:stretch;max-width:620px}html.wide #faceWrap{height:min(76vw,46vh)}html.wide .fside{margin-top:10px}}
 </style>
