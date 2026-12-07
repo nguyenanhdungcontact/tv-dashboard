@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="9f0d9ce8f13c">
+<meta name="tempo-build" content="51b85fb45e7b">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -393,6 +393,8 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .daf.msm{border-color:color-mix(in srgb,var(--pc) 45%,transparent)}
 .tk.ms{background:color-mix(in srgb,var(--mc) 12%,var(--panel3));border-color:color-mix(in srgb,var(--mc) 35%,transparent);color:var(--ink)}
 .tk.ms.hol{background:transparent;border-style:dashed;color:var(--ink2)}
+.dev{display:inline-flex;align-items:center;gap:6px;min-width:0;flex:0 1 auto;font-size:12.5px;color:var(--mc);opacity:.85}.dev i{font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dev em{font-style:normal;font-size:11px;color:var(--ink3);flex:none}.dev .dia{flex:none}
+.dh .rule{min-width:14px}
 .dmk{display:inline-flex;gap:5px;margin-left:8px;align-items:center}
 .dli.ms{gap:12px;color:var(--ink)}
 .dli.ms .dia{margin:0 2px}
@@ -1478,7 +1480,7 @@ function rPlan(){
     if(i>0&&d.getDay()===1)h+=`<div class="wk">Week of ${d.getDate()} ${MON[d.getMonth()]}</div>`;
     const open=isOpen(k);
     const big=ms.find(e=>!e.hol&&e.tag==='o');
-    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i>${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}</span>${ms.length?`<span class="dmk">${ms.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:''}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${open&&(ts.length||ms.length)?`<div class="dchips">${ms.map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
+    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i>${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}</span>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o')),bg=ms.filter(e=>!e.hol&&e.tag==='o');return (bg.length?`<span class="dmk">${bg.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:'')+(il.length?`<span class="dev" style="--mc:${il[0].c}">${dia(il[0].c)}<i>${esc(il[0].title)}</i>${il.length>1?`<em>+${il.length-1}</em>`:''}</span>`:'')})()}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${open&&(ts.length||ms.some(e=>!e.hol&&e.tag==='o'))?`<div class="dchips">${ms.filter(e=>!e.hol&&e.tag==='o').map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
   }
   h+=`<button class="more" data-act="moreDays">Show ${UI.days<60?'more days':'fewer days'}</button>`;
   $('days').innerHTML=h;
