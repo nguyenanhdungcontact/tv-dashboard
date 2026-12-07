@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="96b721b52eee">
+<meta name="tempo-build" content="fd6cbf54753e">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -1291,9 +1291,11 @@ function rMs(){if(UI.cdF&&UI.cdF!=='all'&&UI.cdF!=='none'&&!P(UI.cdF))UI.cdF='al
    g+=`<div class="mcd"><div class="mcdh"><div><b>${DOWL[d.getDay()]}, ${d.getDate()} ${MONL[d.getMonth()]}</b><small>Ngày ${l[0]} tháng ${l[1]}${l[3]?' nhuận':''} năm ${LUN.yName(l[2])}</small></div><button class="mini add" data-act="calAdd" data-k="${k}">${dia(MC.o)}Add</button></div>${es.map(e=>`<div class="cdr" ${e.id?`data-act="edit" data-id="${e.id}"`:''}>${dia(e.c)}<div class="cdrt"><b>${esc(e.title)}</b><small>${e.hol?'Ngày lễ':e.tag==='r'?'Giỗ · Sinh nhật':'Milestone'}${e.t&&e.t.rep?' · '+(e.t.rep==='l'?'every lunar year':'every year'):''}</small></div></div>`).join('')}</div>`}
   $('mcal').innerHTML=g;if(UI.tab==='focus'&&wide())$('fCal').innerHTML=g;
 }
-{let sx=null,sy=0;const el=$('mcal');
- el.addEventListener('touchstart',e=>{if(!e.target.closest('.mgr'))return;const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});
- el.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){calM+=dx<0?1:-1;rMs();const g=document.querySelector('.mgd');g.classList.add(dx<0?'sl':'sr');suppress=true;setTimeout(()=>suppress=false,60)}})}
+{let sx=null,sy=0,mv=null,st=0;const el=$('mcal'),sc=()=>document.documentElement.classList.contains('split')?$('v-capture').scrollTop:scrollY;
+ el.addEventListener('touchstart',e=>{sx=null;mv=null;if(!e.target.closest('.mgr')||e.touches.length>1)return;const t=e.touches[0];sx=t.clientX;sy=t.clientY;st=sc()},{passive:true});
+ el.addEventListener('touchmove',e=>{if(sx==null||mv)return;const t=e.touches[0],x=t.clientX-sx,y=t.clientY-sy;if(Math.abs(x)>10||Math.abs(y)>10)mv=Math.abs(x)>Math.abs(y)*1.5?'h':'v'},{passive:true});
+ el.addEventListener('touchcancel',()=>{sx=null;mv=null});
+ el.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy,m=mv;sx=null;mv=null;if(m==='h'&&Math.abs(sc()-st)<4&&Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){calM+=dx<0?1:-1;rMs();const g=document.querySelector('.mgd');g.classList.add(dx<0?'sl':'sr');suppress=true;setTimeout(()=>suppress=false,60)}})}
 function pfSync(){const pl=$('pfPill'),bar=$('pfBar'),sp=document.documentElement.classList.contains('split'),vr=$('v-plan').getBoundingClientRect();if(sp){bar.style.top=vr.top+'px';bar.style.left=vr.left-16+'px';bar.style.width=vr.width+32+'px'}else bar.style.top=bar.style.left=bar.style.width='';const on=isPlan()&&!$('v-plan').classList.contains('hide')&&$('planF').getBoundingClientRect().bottom<(sp?vr.top:0)+bar.offsetHeight;bar.classList.toggle('on',on);$('planF').classList.toggle('away',on)}
 addEventListener('scroll',pfSync,{passive:true});$('v-plan').addEventListener('scroll',pfSync,{passive:true});
 $('pfPill').onclick=()=>{scrollTo({top:0,behavior:'smooth'});$('v-plan').scrollTo({top:0,behavior:'smooth'})};
