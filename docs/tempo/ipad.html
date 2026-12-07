@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="075e897e4158">
+<meta name="tempo-build" content="78d4c31ae80d">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -698,7 +698,7 @@ html.wide .ftick{grid-area:tick;display:flex;align-items:center;gap:14px;min-wid
 .ftick .run span{font-size:15px;color:var(--ink2);padding-right:46px;cursor:pointer}.ftick .run span b{color:var(--ink);font-weight:500}
 .ftick .run span i{font-style:normal;color:var(--c,var(--accent));margin-right:8px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 html.wide .fmus{grid-area:mus;align-self:end;height:52px;margin-top:0}
-html.wide .ftl{grid-area:tl;display:block;position:relative;height:74px;margin:0 6px}
+html.wide .ftl{grid-area:tl;display:block;position:relative;height:86px;margin:0 6px}
 .ftll{position:absolute;left:0;right:0;top:44px;height:1px;background:linear-gradient(90deg,rgba(255,244,230,.35),rgba(255,107,44,.5) 60%,rgba(255,244,230,.12))}
 .ftn{position:absolute;left:0;top:44px}.ftn i{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;box-shadow:0 0 10px rgba(255,255,255,.5)}
 .ftn em{position:absolute;left:-4px;top:12px;font:500 11px var(--num);letter-spacing:.14em;color:var(--ink3);text-transform:uppercase;font-style:normal;white-space:nowrap}
@@ -707,7 +707,10 @@ html.wide .ftl{grid-area:tl;display:block;position:relative;height:74px;margin:0
 .ftm.lo b{bottom:auto;top:10px}.ftm.r b{left:auto;right:-6px}
 .ftm b em{font:400 13px var(--num);color:var(--mc);margin-right:8px;font-style:normal}.ftm b em strong{font-size:18px;font-weight:700}
 .ftm b small{font:400 12px var(--num);color:var(--ink3);margin-left:7px}
-.ftle{position:absolute;left:24px;top:34px;font-size:13px;color:var(--ink3)}
+.ftle{position:absolute;left:24px;top:16px;font-size:13px;color:var(--ink3)}
+.ftls{position:absolute;right:0;top:54px;display:flex;align-items:center;gap:7px;height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--line2);background:rgba(19,17,15,.8);font-size:13px;color:var(--ink2);z-index:2}
+.ftls .dot{background:var(--c);flex:none}.ftls i{font-style:normal;color:var(--ink3);font-size:10px}
+.ftls select{appearance:none;-webkit-appearance:none;background:none;border:0;color:inherit;font:inherit;padding:0;outline:none}
 html.wide .fpick{position:fixed;z-index:58;left:50%;top:50%;transform:translate(-50%,-50%);width:min(460px,90vw);max-height:70vh;display:none;flex-direction:column;margin:0;box-shadow:0 30px 80px rgba(0,0,0,.8)}
 html.wide.fpk .fpick{display:flex;opacity:1!important}
 html.wide .fpick #fPk{max-height:none;flex:1;min-height:0}
@@ -1057,12 +1060,16 @@ function fFillTick(){if(!fNews||!fNews.length)return;const one=fShuffle(fNews.sl
   const r=$('fRun');r.innerHTML=one+one;r.style.animation='none';void r.offsetWidth;r.style.animation='';requestAnimationFrame(()=>r.style.setProperty('--dur',Math.max(60,r.scrollWidth/2/60)+'s'))}
 $('fRun').addEventListener('animationiteration',fFillTick);
 $('fRun').addEventListener('click',e=>{const sp=e.target.closest('[data-l]');if(sp&&sp.dataset.l)window.open(sp.dataset.l,'_blank','noopener')});
-function fTimeline(){const tk=TK(),ev=evMap(tk,dk(add(new Date(),400))),all=[];for(const k of Object.keys(ev).sort())for(const e of ev[k])if(!e.hol&&e.tag==='o')all.push(e);
-  const dd=k=>Math.round((pk(k)-pk(tk))/864e5),list=all.slice(0,6);
-  if(!list.length){$('fTl').innerHTML='<div class="ftll"></div><span class="ftn"><i></i><em>Hôm nay</em></span><div class="ftle">Chưa có milestone nào sắp tới.</div>';return}
-  const RG=Math.max(30,Math.ceil((dd(list[list.length-1].k)+2)/15)*15);
-  $('fTl').innerHTML='<div class="ftll"></div><span class="ftn"><i></i><em>Hôm nay</em></span>'+list.map((e,i)=>{const n=dd(e.k),x=Math.max(2,Math.min(100,n/RG*100)),d=pk(e.k);
-    return `<span class="ftm ${x>62?'r':''} ${i%2?'lo':''}" style="left:${x}%;--mc:${e.c}" ${e.id?`data-act="edit" data-id="${e.id}"`:''}><i></i><b><em>${n===0?'Hôm nay':`<strong>${n}</strong> ngày`}</em>${esc(e.title)}<small>${FDOWS[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}</small></b></span>`}).join('')}
+function fTimeline(){const tk=TK(),ps=S.projects;let pid=UI.tlP&&P(UI.tlP)?UI.tlP:null;
+  if(!pid){const w=ps.find(p=>/wedding|cưới/i.test(p.name));pid=w?w.id:(ps[0]&&ps[0].id)||null}
+  const ev=evMap(tk,dk(add(new Date(),400))),all=[];for(const k of Object.keys(ev).sort())for(const e of ev[k])if(!e.hol&&e.tag==='o'&&e.t&&e.t.projectId===pid)all.push(e);
+  const pr=pid&&P(pid),sel=ps.length?`<label class="ftls" style="--c:${pr?col(pr):'var(--ink3)'}"><span class="dot"></span><select id="tlSel" aria-label="Timeline project">${ps.map(p=>`<option value="${esc(p.id)}" ${p.id===pid?'selected':''}>${esc(p.name)}</option>`).join('')}</select><i>▾</i></label>`:'';
+  const dd=k=>Math.round((pk(k)-pk(tk))/864e5),list=all.slice(0,8),base='<div class="ftll"></div><span class="ftn"><i></i><em>Hôm nay</em></span>'+sel;
+  if(!list.length){$('fTl').innerHTML=base+`<div class="ftle">${pr?esc(pr.name)+' chưa có milestone nào sắp tới.':'Chưa có milestone nào sắp tới.'}</div>`;return}
+  const RG=Math.max(30,Math.ceil((dd(list[list.length-1].k)+2)/15)*15);let lastX=-99,lastB=-99;
+  $('fTl').innerHTML=base+list.map(e=>{const n=dd(e.k),x=Math.max(2,Math.min(100,n/RG*100)),d=pk(e.k),up=x-lastX>=18,lo=!up&&x-lastB>=22&&x>9&&x<78,lab=up||lo;if(up)lastX=x;else if(lo)lastB=x;
+    return `<span class="ftm ${x>62?'r':''} ${lo?'lo':''}" style="left:${x}%;--mc:${e.c}" title="${esc(e.title)}" ${e.id?`data-act="edit" data-id="${e.id}"`:''}><i></i>${lab?`<b><em>${n===0?'Hôm nay':`<strong>${n}</strong> ngày`}</em>${esc(e.title)}<small>${FDOWS[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}</small></b>`:''}</span>`}).join('')}
+$('fTl').addEventListener('change',e=>{if(e.target.id==='tlSel'){UI.tlP=e.target.value;saveUI();fTimeline()}});
 /* ---- sound ---- */
 let mAC=null;
 function audioCtx(){if(!mAC)mAC=new(window.AudioContext||window.webkitAudioContext)();if(mAC.state==='suspended')mAC.resume();return mAC}
