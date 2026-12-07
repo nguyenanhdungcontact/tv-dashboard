@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="f2646bedbafa">
+<meta name="tempo-build" content="7483014981d3">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -388,7 +388,7 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .cap.msm{border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
 .msr{display:grid;gap:6px;margin:0 0 10px;animation:pgin .35s cubic-bezier(.2,.9,.3,1.1)}
 .cap .msr{margin:-2px 0 4px}
-.msr .chip{height:30px;font-size:12.5px;padding:0 11px}
+.msr .chip{height:30px;font-size:12.5px;padding:0 11px} .msr .chips:first-child{flex-wrap:wrap;row-gap:6px;overflow:visible} .msr .chip.mt{padding:0 10px;gap:6px}
 .chip.mt.on{border-color:var(--mc);color:var(--mc);background:color-mix(in srgb,var(--mc) 14%,transparent)}
 .daf.msm{border-color:color-mix(in srgb,var(--pc) 45%,transparent)}
 .tk.ms{background:color-mix(in srgb,var(--mc) 12%,var(--panel3));border-color:color-mix(in srgb,var(--mc) 35%,transparent);color:var(--ink)}
@@ -1036,7 +1036,7 @@ const CAN=['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','
 const yName=y=>CAN[(y+6)%10]+' '+CHI[(y+8)%12];
 return{of,toKey,yName}})();
 
-const MC={o:'#ff6b2c',r:'#f2645f',g:'#56c98a'};
+const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
 const isM=t=>t&&t.kind==='m';
 const HOLS=[['01-01','Tết Dương lịch'],['02-14','♥ Valentine'],['03-08','♥ Quốc tế Phụ nữ'],['03-14','♥ Valentine Trắng'],['04-30','Giải phóng miền Nam'],['05-01','Quốc tế Lao động'],['09-02','Quốc khánh'],['10-20','♥ Phụ nữ Việt Nam'],['12-24','♥ Giáng sinh']];
 const HOLL=[[1,1,'Tết Nguyên Đán'],[2,1,'Mùng 2 Tết'],[3,1,'Mùng 3 Tết'],[15,1,'Rằm tháng Giêng'],[10,3,'Giỗ Tổ Hùng Vương'],[15,7,'Vu Lan'],[15,4,'Lễ Phật đản'],[5,5,'Tết Đoan ngọ'],[15,8,'Trung thu'],[23,12,'Ông Công Ông Táo']];
@@ -1051,9 +1051,9 @@ function evMap(from,to){const m={},push=(k,e)=>(m[k]=m[k]||[]).push(e);
   for(let y=y0-1;y<=y1;y++)for(const[d,mo,n]of HOLL){const k=LUN.toKey(d,mo,y);if(k&&k>=from&&k<=to)push(k,{title:n,tag:'g',hol:1,k,c:MC.g})}
   for(const k in m)m[k].sort((a,b)=>(a.hol?1:0)-(b.hol?1:0));return m}
 const dia=c=>`<span class="dia" style="--mc:${c}"></span>`;
-function msRow(tag,rep,id){return `<div class="msr" id="${id}"><div class="chips">${[['o','Milestone'],['r','Giỗ · Sinh nhật'],['g','Ngày lễ']].map(([v,n])=>`<button type="button" class="chip mt ${tag===v?'on':''}" data-mt="${v}" style="--mc:${MC[v]}">${dia(MC[v])}${n}</button>`).join('')}</div><div class="chips">${[['','Once'],['y','Every year'],['l','Every lunar year']].map(([v,n])=>`<button type="button" class="chip mr ${rep===v?'on':''}" data-mr="${v}">${n}</button>`).join('')}</div></div>`}
+function msRow(tag,rep,id){return `<div class="msr" id="${id}"><div class="chips">${[['o','Milestone'],['r','Giỗ'],['b','Sinh nhật'],['g','Ngày lễ']].map(([v,n])=>`<button type="button" class="chip mt ${tag===v?'on':''}" data-mt="${v}" style="--mc:${MC[v]}">${dia(MC[v])}${n}</button>`).join('')}</div><div class="chips">${[['','Once'],['y','Every year'],['l','Every lunar year']].map(([v,n])=>`<button type="button" class="chip mr ${rep===v?'on':''}" data-mr="${v}">${n}</button>`).join('')}</div></div>`}
 function bindMs(root,st,cb){for(const b of root.querySelectorAll('[data-mt],[data-mr]')){b.addEventListener('pointerdown',e=>e.preventDefault());b.onclick=e=>{e.stopPropagation();if(b.dataset.mt){st.tag=b.dataset.mt;if(st.tag!=='o'&&(!st.rep||st.auto)){st.rep=st.tag==='r'?'l':'y';st.auto=1}}else{st.rep=b.dataset.mr;st.auto=0}cb()}}}
-const isBday=t=>/^\s*(♥\s*)?(sinh nhật|sn\b|birthday|bday)/i.test(t||''); const autoRep=(st,title)=>st.auto&&st.tag==='r'?(isBday(title)?'y':'l'):st.rep;
+const isBday=t=>/^\s*(♥\s*)?(sinh nhật|sn\b|birthday|bday)/i.test(t||''); const autoRep=st=>st.rep;
 const shortT=t=>t.replace(/^♥\s*/,'').replace(/^giỗ\s+/i,'').replace(/^sinh nhật\s+/i,'SN ').replace(/^./,c=>c.toUpperCase());
 const lunS=k=>{const l=LUN.of(k);return l[0]+'/'+l[1]+(l[3]?'N':'')};
 
@@ -1075,7 +1075,7 @@ let S=null;
 function normalize(x){
   const o={v:1,updatedAt:+x?.updatedAt||0,sample:!!x?.sample,seeds:Array.isArray(x?.seeds)?x.seeds.filter(v=>typeof v==='string'):[],projects:[],tasks:[]};
   for(const p of Array.isArray(x?.projects)?x.projects:[]){if(!p||typeof p.id!=='string')continue;o.projects.push({id:p.id,name:String(p.name||'Untitled'),color:(p.color|0)%COLORS.length,sample:!!p.sample,stages:(Array.isArray(p.stages)?p.stages:[]).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,name:String(s.name||'')}))})}
-  for(const t of Array.isArray(x?.tasks)?x.tasks:[]){if(!t||typeof t.id!=='string')continue;o.tasks.push({id:t.id,title:String(t.title||''),projectId:typeof t.projectId==='string'?t.projectId:null,stageId:typeof t.stageId==='string'?t.stageId:null,date:okKey(t.date)?t.date:null,kind:t.kind==='m'?'m':'',tag:['o','r','g'].includes(t.tag)?t.tag:'',rep:['y','l'].includes(t.rep)?t.rep:'',done:!!t.done,created:+t.created||0,sample:!!t.sample,fm:+t.fm||0,da:t.done?(+t.da||-1):0})}
+  for(const t of Array.isArray(x?.tasks)?x.tasks:[]){if(!t||typeof t.id!=='string')continue;o.tasks.push({id:t.id,title:String(t.title||''),projectId:typeof t.projectId==='string'?t.projectId:null,stageId:typeof t.stageId==='string'?t.stageId:null,date:okKey(t.date)?t.date:null,kind:t.kind==='m'?'m':'',tag:['o','r','b','g'].includes(t.tag)?(t.tag==='r'&&isBday(t.title)?'b':t.tag):'',rep:['y','l'].includes(t.rep)?t.rep:'',done:!!t.done,created:+t.created||0,sample:!!t.sample,fm:+t.fm||0,da:t.done?(+t.da||-1):0})}
   {const fz=x?.focus||{};o.focus={id:typeof fz.id==='string'?fz.id:null,min:[15,25,50,90].includes(+fz.min)?+fz.min:25,end:+fz.end||0,left:+fz.left||0,run:!!fz.run}}
   o.flog={};if(x?.flog&&typeof x.flog==='object')for(const k in x.flog)if(okKey(k)&&Array.isArray(x.flog[k]))o.flog[k]=x.flog[k].filter(e=>e&&+e.m>0).map(e=>({m:+e.m,id:typeof e.id==='string'?e.id:null,at:+e.at||0}));
   o.wins={};if(x?.wins&&typeof x.wins==='object')for(const k in x.wins){const w=x.wins[k];if(okKey(k)&&w)o.wins[k]={at:+w.at||0,s:typeof w.s==='string'?w.s.slice(0,8):'🎉'}}
@@ -1428,7 +1428,7 @@ function rMs(){if(UI.cdF&&UI.cdF!=='all'&&UI.cdF!=='none'&&!P(UI.cdF))UI.cdF='al
   const hero=all[0],rest=all.filter(e=>e!==hero).slice(0,5),fd=k=>{const d=pk(k);return DOW[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]};
   let h='';
   if(hero){const n=dd(hero.k),p=hero.t&&P(hero.t.projectId);
-    h+=`<div class="cdh" ${hero.id?`data-act="edit" data-id="${hero.id}"`:''} style="--mc:${hero.c}"><div class="cdn"><b>${n===0?'🎉':n}</b><span>${n===0?'today':n===1?'day left':'days left'}</span></div><div class="cdt"><div class="cdk">${dia(hero.c)}${hero.hol?'Ngày lễ':hero.tag==='r'?'Giỗ · Sinh nhật':'Milestone'}${hero.t&&hero.t.rep?' · '+(hero.t.rep==='l'?'lunar yearly':'yearly'):''}</div><div class="cdtt">${esc(hero.title)}</div><div class="cdd">${fd(hero.k)} · ${lunS(hero.k)} âm${p?` · <span class="dot" style="--c:${col(p)}"></span>${esc(p.name)}`:''}</div></div></div>`;
+    h+=`<div class="cdh" ${hero.id?`data-act="edit" data-id="${hero.id}"`:''} style="--mc:${hero.c}"><div class="cdn"><b>${n===0?'🎉':n}</b><span>${n===0?'today':n===1?'day left':'days left'}</span></div><div class="cdt"><div class="cdk">${dia(hero.c)}${hero.hol?'Ngày lễ':hero.tag==='r'?'Giỗ':hero.tag==='b'?'Sinh nhật':'Milestone'}${hero.t&&hero.t.rep?' · '+(hero.t.rep==='l'?'lunar yearly':'yearly'):''}</div><div class="cdtt">${esc(hero.title)}</div><div class="cdd">${fd(hero.k)} · ${lunS(hero.k)} âm${p?` · <span class="dot" style="--c:${col(p)}"></span>${esc(p.name)}`:''}</div></div></div>`;
     {const RG=Math.max(60,Math.ceil((n+5)/30)*30);h+=`<div class="tl"><i class="now"></i>${all.filter(e=>dd(e.k)<=RG).slice(0,24).map(e=>`<span style="left:${dd(e.k)/RG*100}%;--mc:${e.c}" class="${e===hero?'h':''}"></span>`).join('')}<em style="left:0">Now</em><em style="left:50%">${RG/2}d</em><em style="right:0">${RG}d</em></div>`}
     h+=rest.map(e=>`<div class="cdr" ${e.id?`data-act="edit" data-id="${e.id}"`:''}>${dia(e.c)}<div class="cdrt"><b>${esc(e.title)}</b><small>${fd(e.k)} · ${lunS(e.k)} âm</small></div><span class="cdrn">${when(dd(e.k))}</span></div>`).join('');
   }else h='<div class="empty"><b>No milestones yet.</b> Tap the dot ◆ to log one for a project.</div>';
@@ -1443,7 +1443,7 @@ function rMs(){if(UI.cdF&&UI.cdF!=='all'&&UI.cdF!=='none'&&!P(UI.cdF))UI.cdF='al
     g+=`<button class="mc ${out?'out':''} ${k===tk?'td':''} ${k===calSel?'sel':''} ${d.getDay()===0?'sun':''}" data-act="calD" data-k="${k}"><b>${d.getDate()}</b><i class="${l[0]===1||l[0]===15?'l1':''}">${l[0]===1?'1/'+l[1]:l[0]}</i>${es.length?`<span class="stk" style="--mc:${es[0].c}">${esc(shortT(es[0].title))}</span>${es.length>1?`<em>+${es.length-1}</em>`:''}`:''}</button>`}
   g+='</div></div>';
   {const k=calSel,d=pk(k),l=LUN.of(k),es=evMap(k,k)[k]||[];
-   g+=`<div class="mcd"><div class="mcdh"><div><b>${DOWL[d.getDay()]}, ${d.getDate()} ${MONL[d.getMonth()]}</b><small>Ngày ${l[0]} tháng ${l[1]}${l[3]?' nhuận':''} năm ${LUN.yName(l[2])}</small></div><button class="mini add" data-act="calAdd" data-k="${k}">${dia(MC.o)}Add</button></div>${es.map(e=>`<div class="cdr" ${e.id?`data-act="edit" data-id="${e.id}"`:''}>${dia(e.c)}<div class="cdrt"><b>${esc(e.title)}</b><small>${e.hol?'Ngày lễ':e.tag==='r'?'Giỗ · Sinh nhật':'Milestone'}${e.t&&e.t.rep?' · '+(e.t.rep==='l'?'every lunar year':'every year'):''}</small></div></div>`).join('')}</div>`}
+   g+=`<div class="mcd"><div class="mcdh"><div><b>${DOWL[d.getDay()]}, ${d.getDate()} ${MONL[d.getMonth()]}</b><small>Ngày ${l[0]} tháng ${l[1]}${l[3]?' nhuận':''} năm ${LUN.yName(l[2])}</small></div><button class="mini add" data-act="calAdd" data-k="${k}">${dia(MC.o)}Add</button></div>${es.map(e=>`<div class="cdr" ${e.id?`data-act="edit" data-id="${e.id}"`:''}>${dia(e.c)}<div class="cdrt"><b>${esc(e.title)}</b><small>${e.hol?'Ngày lễ':e.tag==='r'?'Giỗ':e.tag==='b'?'Sinh nhật':'Milestone'}${e.t&&e.t.rep?' · '+(e.t.rep==='l'?'every lunar year':'every year'):''}</small></div></div>`).join('')}</div>`}
   $('mcal').innerHTML=g;if(UI.tab==='focus'&&wide())$('fCal').innerHTML=g;
 }
 {let sx=null,sy=0,mv=null,st=0;const el=$('mcal'),sc=()=>document.documentElement.classList.contains('split')?$('v-capture').scrollTop:scrollY;
@@ -1484,7 +1484,7 @@ function rPlan(){
   {const id=UI.pf||'all',p=P(id),pl=$('pfPill'),n=S.tasks.filter(t=>t.date&&t.date>=TK()&&!t.done&&!isM(t)&&mf(t)).length,h=`<span class="dot" style="--c:${id==='all'?'var(--accent)':id==='none'?'var(--ink3)':col(p)}"></span>${id==='all'?'All projects':id==='none'?'No project':esc(p.name)}<em>${n}</em>`;if(pl.innerHTML!==h){const ch=!!pl.innerHTML;pl.innerHTML=h;if(ch&&$('pfBar').classList.contains('on')){pl.classList.remove('bump');void pl.offsetWidth;pl.classList.add('bump')}}requestAnimationFrame(pfSync)}
   $('allT').textContent=UI.dflt!==false?'Collapse all':'Expand all';
   const tk=TK(),base=new Date();let h='';const ev=evMap(tk,dk(add(base,UI.days)));
-  {const rv=evMap(tk,dk(add(base,7))),rr=[];for(const k of Object.keys(rv).sort())for(const e of rv[k])if(!e.hol&&e.tag==='r')rr.push([k,e]);
+  {const rv=evMap(tk,dk(add(base,7))),rr=[];for(const k of Object.keys(rv).sort())for(const e of rv[k])if(!e.hol&&isRB(e.tag))rr.push([k,e]);
     if(rr.length)h+=`<div class="prem">${rr.map(([k,e])=>{const dd=Math.round((pk(k)-pk(tk))/864e5),d=pk(k);return`<button class="premi${dd===0?' now':''}" ${e.id?`data-act="edit" data-id="${e.id}"`:''}><span class="dia"></span><b>${esc(e.title)}</b><small>${DOW[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}</small><em>${dd===0?'Today':dd===1?'Tomorrow':'in '+dd+' days'}</em></button>`}).join('')}</div>`}
   const od=S.tasks.filter(t=>t.date&&t.date<tk&&!t.done&&!isM(t)&&mf(t));
   if(od.length){h+=`<div class="day overdue ${isOpen('od')?'open':''}"><button class="dh" data-act="dayT" data-k="od"><span class="dl"><b>Late</b><i>!</i></span><span class="dm">Overdue</span><span class="rule"></span><span class="cnt">${od.length}</span></button>${isOpen('od')?`<div class="dchips">${od.map(chip).join('')}</div>`:''}</div>`}
@@ -1493,7 +1493,7 @@ function rPlan(){
     if(i>0&&d.getDay()===1)h+=`<div class="wk">Week of ${d.getDate()} ${MON[d.getMonth()]}</div>`;
     const open=isOpen(k);
     const big=ms.find(e=>!e.hol&&e.tag==='o');
-    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''} ${ms.some(e=>!e.hol&&e.tag==='r')?'hasr':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i>${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}</span>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o')),bg=ms.filter(e=>!e.hol&&e.tag==='o');return (bg.length?`<span class="dmk">${bg.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:'')+(il.length?`<span class="dev${il[0].tag==='r'&&!il[0].hol?' r':''}" style="--mc:${il[0].c}">${dia(il[0].c)}<i>${esc(il[0].title)}</i></span>`:'')})()}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o'));return il.length>1?`<div class="devx">${il.slice(1).map(e=>`<span class="dev${e.tag==='r'&&!e.hol?' r':''}" style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></span>`).join('')}</div>`:''})()}${open&&(ts.length||ms.some(e=>!e.hol&&e.tag==='o'))?`<div class="dchips">${ms.filter(e=>!e.hol&&e.tag==='o').map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
+    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''} ${ms.some(e=>!e.hol&&isRB(e.tag))?'hasr':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i>${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}</span>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o')),bg=ms.filter(e=>!e.hol&&e.tag==='o');return (bg.length?`<span class="dmk">${bg.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:'')+(il.length?`<span class="dev${isRB(il[0].tag)&&!il[0].hol?' r':''}" style="--mc:${il[0].c}">${dia(il[0].c)}<i>${esc(il[0].title)}</i></span>`:'')})()}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o'));return il.length>1?`<div class="devx">${il.slice(1).map(e=>`<span class="dev${isRB(e.tag)&&!e.hol?' r':''}" style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></span>`).join('')}</div>`:''})()}${open&&(ts.length||ms.some(e=>!e.hol&&e.tag==='o'))?`<div class="dchips">${ms.filter(e=>!e.hol&&e.tag==='o').map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
   }
   h+=`<button class="more" data-act="moreDays">Show ${UI.days<60?'more days':'fewer days'}</button>`;
   $('days').innerHTML=h;
@@ -2016,7 +2016,7 @@ document.addEventListener('pointercancel',()=>swEnd(true));
 {const v=location.hash.slice(1);if(['capture','plan','proj','focus','year','garden','hist'].includes(v))UI.tab=v}
 if(UI.tab==='cal')UI.tab='plan';
 if(strip())save();
-function seedGio(){let ch=false;if(!Array.isArray(S.seeds))S.seeds=[];const add=(key,rows)=>{if(S.seeds.includes(key))return;for(const[id,n,k,rep]of rows)if(!T(id))S.tasks.push({id,title:n,projectId:null,stageId:null,date:k,kind:'m',tag:'r',rep,done:false,created:Date.now(),sample:false});S.seeds.push(key);ch=true};
+function seedGio(){let ch=false;if(!Array.isArray(S.seeds))S.seeds=[];const add=(key,rows)=>{if(S.seeds.includes(key))return;for(const[id,n,k,rep]of rows)if(!T(id))S.tasks.push({id,title:n,projectId:null,stageId:null,date:k,kind:'m',tag:rep==='y'?'b':'r',rep,done:false,created:Date.now(),sample:false});S.seeds.push(key);ch=true};
   add('gio1',[['g-ongco','Giỗ ông cố',16,3],['g-baco','Giỗ bà cố',11,6],['g-ongngoai','Giỗ ông ngoại',2,2],['g-ongnoi','Giỗ ông nội',2,6],['g-baquai','Giỗ bà quại',1,12],['g-banoi','Giỗ bà nội',22,12]].map(([id,n,d,m])=>[id,n,LUN.toKey(d,m,2025),'l']));
   add('bday1',[['b-vo','Sinh nhật vợ','2025-07-28','y'],['b-minh','Sinh nhật mình','2025-10-04','y']]);
   return ch}
