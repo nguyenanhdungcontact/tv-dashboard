@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="2fe1de5cef21">
+<meta name="tempo-build" content="e836c0442559">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -536,7 +536,7 @@ html.focusing .fsub{color:var(--accent)}
 .ftask i{font-style:normal;color:var(--ink3)}.ftask .dot{flex:none}
 .ftask.pop{animation:dpop .45s cubic-bezier(.3,1.6,.5,1)}
 .fses{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:10px;min-height:16px;flex-wrap:wrap}
-.fsq{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:220px}
+.fsq{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;max-width:220px}.fsq i{flex:none;display:block;padding:0;margin:0}
 .fsq i{width:12px;height:12px;border-radius:3px;background:var(--accent);box-shadow:0 0 10px rgba(255,107,44,.4)}
 .fsq i.w{width:28px}
 .fsq i.cur{background:linear-gradient(0deg,var(--accent) var(--p,0%),transparent var(--p,0%));box-shadow:inset 0 0 0 1.5px var(--accent)}
@@ -606,6 +606,14 @@ html.wide .fctl{margin:22px 0 20px}
 html.wide .fgo{width:76px;height:76px}
 html.wide .fside{padding:0 6px}
 html.wide .fpick #fPk{max-height:30vh}
+.fhead,.tabpeek{display:none}
+.fhead{align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px;transition:opacity 1.2s}
+.fdow{font:600 12px var(--num);letter-spacing:.26em;color:var(--accent);text-transform:uppercase}
+.fdate{font:300 22px var(--num);margin-top:2px;letter-spacing:-.01em}
+.flun{font:12.5px/1.5 var(--num);color:var(--ink3);text-align:right}.flun b{color:var(--gold);font-weight:500}
+.tabpeek{position:fixed;z-index:31;left:calc(var(--sal) + 12px);bottom:calc(var(--sab) + 12px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:rgba(19,17,15,.7);color:var(--ink2);place-items:center;opacity:.35;transition:opacity .8s}
+.tabpeek svg{width:18px;height:18px}
+html.fawake .tabpeek{opacity:.8}
 /* phone: focus fills the screen between the top inset and the tab bar, with the clock taking the space left */
 html.ftab:not(.wide) .top{display:none}
 html:not(.wide) #faceWrap{height:clamp(200px,calc(100dvh - var(--sat) - var(--sab) - var(--bar) - 390px),calc(100vw - 40px));padding:0;margin-top:26px}
@@ -613,24 +621,32 @@ html:not(.wide) .fctl{margin:16px 0 18px}
 @media (orientation:landscape) and (max-height:520px){
   .tabs button{height:38px;flex-direction:row;gap:6px;font-size:12px}
   .tabs{padding-top:4px;padding-bottom:calc(max(var(--sab),6px) + 2px)}
-  html.ftab:not(.wide) .wrap{max-width:none;padding-top:calc(var(--sat) + 10px)}
-  html:not(.wide) .fwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:center}
-  html:not(.wide) #faceWrap{height:calc(100dvh - var(--sat) - var(--sab) - 112px);margin:6px 0 0}
-  html:not(.wide) .ftime{font-size:56px}
-  html:not(.wide) .fsub{margin-top:4px}
-  html:not(.wide) .ftask{margin-top:8px;height:32px}
+  /* Focus in landscape looks like the old dashboard: big clock, tab bar tucked behind a small button */
+  html.ftab:not(.wide) .tabs{transform:translate(-50%,115%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  html.ftab.tabsup:not(.wide) .tabs{transform:translate(-50%,0)}
+  html.ftab:not(.wide):not(.tabsup) .tabpeek{display:grid}
+  html.ftab:not(.wide) .wrap{max-width:none;padding:calc(var(--sat) + 8px) calc(var(--sar) + 24px) 0 calc(var(--sal) + 24px)}
+  html.ftab:not(.wide) .fhead{display:flex}
+  html:not(.wide) .fwrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:32px;align-items:center;height:calc(100dvh - var(--sat) - var(--sab) - 16px)}
+  html:not(.wide) #faceWrap{height:calc(100dvh - var(--sat) - var(--sab) - 40px);margin:0}
+  html:not(.wide) .ftime{font-size:min(82px,19vh)}
+  html:not(.wide) .fsub{margin-top:6px}
+  html:not(.wide) .ftask{margin-top:8px;height:32px;font-size:13px}
   html:not(.wide) .fses{margin-top:8px}
-  html:not(.wide) .fctl{margin:10px 0 10px;gap:12px}
-  html:not(.wide) .fgo{width:56px;height:56px;font-size:19px}
-  html:not(.wide) .freset{width:42px;height:42px}
-  html:not(.wide) .fseg button{height:34px;min-width:44px}
+  html:not(.wide) .fctl{margin:12px 0;gap:14px}
+  html:not(.wide) .fgo{width:60px;height:60px;font-size:20px}
+  html:not(.wide) .freset{width:44px;height:44px}
+  html:not(.wide) .fseg button{height:36px;min-width:46px}
   html:not(.wide) .fmus{padding:4px 8px 4px 4px}
   html:not(.wide) .mbtn{height:36px}
-  html:not(.wide) .fside{max-height:calc(100dvh - var(--sat) - var(--sab) - 84px);overflow-y:auto;scrollbar-width:none}
+  html:not(.wide) .fside{max-height:calc(100dvh - var(--sat) - var(--sab) - 16px);overflow-y:auto;scrollbar-width:none;padding:6px 0}
   html:not(.wide) .fside::-webkit-scrollbar{display:none}
-  html:not(.wide) #fGlow{left:27%;top:50%}
+  html:not(.wide) .fpick{margin-top:12px}
+  html:not(.wide) #fGlow{left:28%;top:50%}
+  html.focusing:not(.fawake) #v-focus .fhead{opacity:.22}
   .mmenu{left:auto;width:380px}
-  #ytMini{bottom:calc(var(--sab) + 62px)}
+  #ytMini{bottom:calc(var(--sab) + 16px)}
+  #miniTab{bottom:calc(var(--sab) + 60px)}
 }
 @media (orientation:landscape){html.wide #v-focus{--fh:min(46vw,calc(100dvh - 250px - var(--sat) - var(--sab)))}
 html.wide .fwrap{align-items:center}
@@ -682,6 +698,7 @@ html.wide .mmenu{left:auto;width:400px;right:20px}
     <div class="fwrap">
       <div id="faceWrap"><canvas id="face" aria-label="Clock"></canvas></div>
       <div class="fside">
+        <div class="fhead"><div><div class="fdow" id="fDow"></div><div class="fdate" id="fDateT"></div></div><div class="flun" id="fLunT"></div></div>
         <div class="ftimer">
           <div class="ftime" id="fTime">25:00</div>
           <div class="fsub" id="fSub">Ready</div>
@@ -727,6 +744,7 @@ html.wide .mmenu{left:auto;width:400px;right:20px}
 <button class="fab hide" id="fab" data-act="tray" aria-label="Open tasks to place"><svg class="fi" viewBox="0 0 28 28"><rect class="c3" x="7" y="3.5" width="16" height="6" rx="2.2"/><rect class="c2" x="5" y="10" width="18" height="6.5" rx="2.4"/><rect class="c1" x="3" y="17" width="20" height="7.5" rx="2.6"/><circle class="sp" cx="24.5" cy="5" r="1.6"/></svg><b id="fabN">0</b></button>
 <div class="trash" id="trash" data-drop="trash"><svg viewBox="0 0 24 24"><path class="lid" d="M4 7h16M9 7V4.5h6V7"/><path d="M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg><span>Drop here to delete</span></div>
 <div class="pfbar" id="pfBar"><button class="pfpill" id="pfPill" aria-label="Current project, tap to change"></button></div>
+<button type="button" class="tabpeek" id="tabPeek" aria-label="Show tabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <div class="mscrim" id="mScrim"></div><div class="mmenu" id="mMenu"></div>
 <div id="ytMini"><div id="ytm"></div><div class="cover"></div><button type="button" id="miniHide" aria-label="Hide video">›</button></div>
 <button type="button" id="miniTab" aria-label="Show video">‹</button>
@@ -933,6 +951,7 @@ function fPaint(){const f=FZ(),ms=fLeft(),busy=f.run||f.left,t=f.id&&T(f.id),p=t
   document.documentElement.classList.toggle('focusing',!!f.run&&UI.tab==='focus');
   $('fTabDot').classList.toggle('hide',!f.run);document.title=f.run?mmss(ms)+' · Tempo':'Tempo';
   if(UI.tab!=='focus')return;
+  {const k=TK();if($('fDow').dataset.k!==k){const n=new Date(),l=LUN.of(k);$('fDow').dataset.k=k;$('fDow').textContent=['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'][n.getDay()];$('fDateT').textContent=`${n.getDate()} tháng ${n.getMonth()+1}`;$('fLunT').innerHTML=`Âm lịch <b>${l[0]}/${l[1]}${l[3]?' nhuận':''}</b><br>năm ${LUN.yName(l[2])}`}}
   $('fTime').textContent=mmss(ms);$('fSub').textContent=f.run?`Focusing · ${f.min} min`:busy?'Paused':'Ready';
   const th=t?`<span class="dot" style="--c:${c}"></span><span class="fpt">${esc(t.title)}</span>`:'<i>Pick a task to focus on</i>';if($('fTask').dataset.h!==th){$('fTask').dataset.h=th;$('fTask').innerHTML=th}
   const lg=(S.flog||{})[TK()]||[],mins=lg.reduce((a,x)=>a+x.m,0),pc=busy?(1-ms/(f.min*60000))*100:0;
@@ -1028,6 +1047,7 @@ function mpeek(el){el.classList.add('peek');clearTimeout(el._pt);el._pt=setTimeo
 mswipe(document.querySelector('#ytMini .cover'),()=>tuck(true),null,()=>mpeek($('ytMini')));
 mswipe($('miniHide'),()=>tuck(true),null,()=>tuck(true));
 mswipe($('miniTab'),null,()=>tuck(false),()=>tuck(false));
+let tabUpT=null;$('tabPeek').onclick=e=>{e.stopPropagation();HC.add('tabsup');clearTimeout(tabUpT);tabUpT=setTimeout(()=>HC.remove('tabsup'),5000)};
 $('vBtn').onclick=()=>{const on=!$('ytMini').classList.contains('tuck');tuck(on);if(!on)mpeek($('ytMini'))};
 /* ---------- web app: hard refresh + new-version check (home screen apps keep the old page cached) ---------- */
 function hardRefresh(){const b=$('hrf');if(b){b.classList.add('spin');b.textContent='↻'}try{if(window.caches)caches.keys().then(k=>k.forEach(c=>caches.delete(c)))}catch(e){}
