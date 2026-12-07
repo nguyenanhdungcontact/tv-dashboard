@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="f6267c735043">
+<meta name="tempo-build" content="2fe1de5cef21">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -606,6 +606,32 @@ html.wide .fctl{margin:22px 0 20px}
 html.wide .fgo{width:76px;height:76px}
 html.wide .fside{padding:0 6px}
 html.wide .fpick #fPk{max-height:30vh}
+/* phone: focus fills the screen between the top inset and the tab bar, with the clock taking the space left */
+html.ftab:not(.wide) .top{display:none}
+html:not(.wide) #faceWrap{height:clamp(200px,calc(100dvh - var(--sat) - var(--sab) - var(--bar) - 390px),calc(100vw - 40px));padding:0;margin-top:26px}
+html:not(.wide) .fctl{margin:16px 0 18px}
+@media (orientation:landscape) and (max-height:520px){
+  .tabs button{height:38px;flex-direction:row;gap:6px;font-size:12px}
+  .tabs{padding-top:4px;padding-bottom:calc(max(var(--sab),6px) + 2px)}
+  html.ftab:not(.wide) .wrap{max-width:none;padding-top:calc(var(--sat) + 10px)}
+  html:not(.wide) .fwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:center}
+  html:not(.wide) #faceWrap{height:calc(100dvh - var(--sat) - var(--sab) - 112px);margin:6px 0 0}
+  html:not(.wide) .ftime{font-size:56px}
+  html:not(.wide) .fsub{margin-top:4px}
+  html:not(.wide) .ftask{margin-top:8px;height:32px}
+  html:not(.wide) .fses{margin-top:8px}
+  html:not(.wide) .fctl{margin:10px 0 10px;gap:12px}
+  html:not(.wide) .fgo{width:56px;height:56px;font-size:19px}
+  html:not(.wide) .freset{width:42px;height:42px}
+  html:not(.wide) .fseg button{height:34px;min-width:44px}
+  html:not(.wide) .fmus{padding:4px 8px 4px 4px}
+  html:not(.wide) .mbtn{height:36px}
+  html:not(.wide) .fside{max-height:calc(100dvh - var(--sat) - var(--sab) - 84px);overflow-y:auto;scrollbar-width:none}
+  html:not(.wide) .fside::-webkit-scrollbar{display:none}
+  html:not(.wide) #fGlow{left:27%;top:50%}
+  .mmenu{left:auto;width:380px}
+  #ytMini{bottom:calc(var(--sab) + 62px)}
+}
 @media (orientation:landscape){html.wide #v-focus{--fh:min(46vw,calc(100dvh - 250px - var(--sat) - var(--sab)))}
 html.wide .fwrap{align-items:center}
 html.wide #faceWrap{height:var(--fh)}
