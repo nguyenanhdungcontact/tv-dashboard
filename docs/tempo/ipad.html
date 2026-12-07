@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="ecdc584ea78b">
+<meta name="tempo-build" content="f2646bedbafa">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -1052,7 +1052,8 @@ function evMap(from,to){const m={},push=(k,e)=>(m[k]=m[k]||[]).push(e);
   for(const k in m)m[k].sort((a,b)=>(a.hol?1:0)-(b.hol?1:0));return m}
 const dia=c=>`<span class="dia" style="--mc:${c}"></span>`;
 function msRow(tag,rep,id){return `<div class="msr" id="${id}"><div class="chips">${[['o','Milestone'],['r','Giỗ · Sinh nhật'],['g','Ngày lễ']].map(([v,n])=>`<button type="button" class="chip mt ${tag===v?'on':''}" data-mt="${v}" style="--mc:${MC[v]}">${dia(MC[v])}${n}</button>`).join('')}</div><div class="chips">${[['','Once'],['y','Every year'],['l','Every lunar year']].map(([v,n])=>`<button type="button" class="chip mr ${rep===v?'on':''}" data-mr="${v}">${n}</button>`).join('')}</div></div>`}
-function bindMs(root,st,cb){for(const b of root.querySelectorAll('[data-mt],[data-mr]')){b.addEventListener('pointerdown',e=>e.preventDefault());b.onclick=e=>{e.stopPropagation();if(b.dataset.mt){st.tag=b.dataset.mt;if(st.tag!=='o'&&!st.rep)st.rep=st.tag==='r'?'l':'y'}else st.rep=b.dataset.mr;cb()}}}
+function bindMs(root,st,cb){for(const b of root.querySelectorAll('[data-mt],[data-mr]')){b.addEventListener('pointerdown',e=>e.preventDefault());b.onclick=e=>{e.stopPropagation();if(b.dataset.mt){st.tag=b.dataset.mt;if(st.tag!=='o'&&(!st.rep||st.auto)){st.rep=st.tag==='r'?'l':'y';st.auto=1}}else{st.rep=b.dataset.mr;st.auto=0}cb()}}}
+const isBday=t=>/^\s*(♥\s*)?(sinh nhật|sn\b|birthday|bday)/i.test(t||''); const autoRep=(st,title)=>st.auto&&st.tag==='r'?(isBday(title)?'y':'l'):st.rep;
 const shortT=t=>t.replace(/^♥\s*/,'').replace(/^giỗ\s+/i,'').replace(/^sinh nhật\s+/i,'SN ').replace(/^./,c=>c.toUpperCase());
 const lunS=k=>{const l=LUN.of(k);return l[0]+'/'+l[1]+(l[3]?'N':'')};
 
@@ -1561,7 +1562,7 @@ $('capDot').onclick=()=>{capK=!capK;rCapture();const d=$('capDot');d.classList.r
 function addCapture(){
   const raw=$('capIn').value.trim();if(!raw)return;
   const lines=raw.split(/\n+/).map(s=>s.trim()).filter(Boolean);let last;
-  for(const l of lines){last={id:nid(),title:l.slice(0,300),projectId:capP,stageId:null,date:capK?(capD||TK()):capD,kind:capK?'m':'',tag:capK?capM.tag:'',rep:capK?capM.rep:'',done:false,created:Date.now()+S.tasks.length,sample:false};S.tasks.push(last)}
+  for(const l of lines){last={id:nid(),title:l.slice(0,300),projectId:capP,stageId:null,date:capK?(capD||TK()):capD,kind:capK?'m':'',tag:capK?capM.tag:'',rep:capK?autoRep(capM,l):'',done:false,created:Date.now()+S.tasks.length,sample:false};S.tasks.push(last)}
   $('capIn').value='';$('capGo').disabled=true;grow();save();render();rCapture(last.id);
   {const g=$('ghost'),sp=document.createElement('span');sp.textContent=lines[0].slice(0,40);g.appendChild(sp);setTimeout(()=>sp.remove(),3300)}
   {const c=document.querySelector('.cap');c.classList.remove('sent');void c.offsetWidth;c.classList.add('sent');const o=document.querySelector('.orb');o.classList.add('flash');setTimeout(()=>o.classList.remove('flash'),350);
@@ -1686,10 +1687,10 @@ function drawSheet(){
   $('shD').onchange=e=>{sh.date=okKey(e.target.value)?e.target.value:null;drawSheet()};
   for(const b of $('sheetHost').querySelectorAll('[data-sd]'))b.onclick=()=>{sh.date=b.dataset.sd||null;drawSheet()};
   for(const b of $('sheetHost').querySelectorAll('[data-sk]'))b.onclick=()=>{sh.kind=b.dataset.sk;if(isM(sh)){sh.tag=sh.tag||'o';if(!sh.date)sh.date=TK()}drawSheet()};
-  if($('shMs')){const st={tag:sh.tag||'o',rep:sh.rep||''};bindMs($('shMs'),st,()=>{sh.tag=st.tag;sh.rep=st.rep;drawSheet()})}
+  if($('shMs')){const st={tag:sh.tag||'o',rep:sh.rep||'',auto:sh.repAuto};bindMs($('shMs'),st,()=>{sh.tag=st.tag;sh.rep=st.rep;sh.repAuto=st.auto;drawSheet()})}
   $('shDone').onclick=()=>{sh.done=!sh.done;drawSheet()};
   $('shDel').onclick=()=>{snap();S.tasks=S.tasks.filter(t=>t.id!==sh.id);closeSheet();save();render();toast('Task deleted',true)};
-  $('shSave').onclick=()=>{const t=T(sh.id);if(t){const v=(sh.title||'').trim();if(v)t.title=v.slice(0,300);t.projectId=sh.projectId;t.stageId=sh.stageId;t.date=sh.date;t.done=sh.done;t.kind=sh.kind||'';t.tag=isM(sh)?(sh.tag||'o'):'';t.rep=isM(sh)?(sh.rep||''):'';if(isM(t)&&!t.date)t.date=TK();save()}closeSheet();render()};
+  $('shSave').onclick=()=>{const t=T(sh.id);if(t){const v=(sh.title||'').trim();if(v)t.title=v.slice(0,300);t.projectId=sh.projectId;t.stageId=sh.stageId;t.date=sh.date;t.done=sh.done;t.kind=sh.kind||'';t.tag=isM(sh)?(sh.tag||'o'):'';t.rep=isM(sh)?(autoRep({tag:sh.tag,rep:sh.rep||'',auto:sh.repAuto},t.title)||''):'';if(isM(t)&&!t.date)t.date=TK();save()}closeSheet();render()};
 }
 function closeSheet(){sh=null;$('sheetHost').innerHTML='';if(pendingRemote){pendingRemote=false;render()}}
 
