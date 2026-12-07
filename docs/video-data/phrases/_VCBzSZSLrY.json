@@ -1,0 +1,154 @@
+{
+ "id": "_VCBzSZSLrY",
+ "created": "2026-12-07",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video trình bày góc nhìn sâu sắc của tác giả và nghệ sĩ Boris Acket về trí tuệ nhân tạo (AI), khẳng định rằng AI không nên thay thế trải nghiệm và cảm xúc cốt lõi của con người trong sáng tạo nghệ thuật. Qua việc thử nghiệm thực tế, tác giả nhận ra AI chỉ là công cụ hỗ trợ giúp giải phóng con người khỏi công việc lặp lại để tập trung sâu hơn vào những giá trị tinh thần chân thực.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 44.5,
+   "d": 3.0,
+   "phrase": "count someone out",
+   "ipa": "/kaʊnt ˈsʌmwʌn aʊt/",
+   "quote": "count me out. I'm not interested. But",
+   "meaning_vi": "không tính ai vào, loại ai ra khỏi một kế hoạch",
+   "usage_vi": "Dùng trong giao tiếp thân mật khi bạn không muốn tham gia hoặc không tán thành một hoạt động nào đó.",
+   "example_en": "If you are planning to spend the whole weekend playing video games, you can count me out.",
+   "example_vi": "Nếu bạn định dành cả cuối tuần chỉ để chơi điện tử thì đừng tính tôi vào nhé."
+  },
+  {
+   "t": 62.1,
+   "d": 5.5,
+   "phrase": "park something",
+   "ipa": "/pɑːrk ˈsʌmθɪŋ/",
+   "quote": "and park it right here for a second,",
+   "meaning_vi": "tạm gác lại một ý tưởng hay chủ đề để bàn sau",
+   "usage_vi": "Thường dùng trong công việc hoặc thảo luận khi muốn tạm dừng một vấn đề để tập trung vào điều quan trọng hơn.",
+   "example_en": "Let's park that discussion for now and move on to the main agenda.",
+   "example_vi": "Chúng ta hãy tạm gác thảo luận đó lại và chuyển sang chương trình nghị sự chính."
+  },
+  {
+   "t": 74.1,
+   "d": 4.9,
+   "phrase": "zoom out",
+   "ipa": "/zuːm aʊt/",
+   "quote": "just want to zoom out for a second here",
+   "meaning_vi": "nhìn nhận vấn đề một cách tổng thể, rộng lớn hơn",
+   "usage_vi": "Thường dùng trong thảo luận hoặc IELTS Speaking khi muốn chuyển từ chi tiết nhỏ sang góc nhìn bao quát.",
+   "example_en": "When evaluating the success of a business, it helps to zoom out and look at long-term trends.",
+   "example_vi": "Khi đánh giá sự thành công của một doanh nghiệp, việc nhìn rộng ra và quan sát các xu hướng dài hạn sẽ rất có ích."
+  },
+  {
+   "t": 162.19,
+   "d": 3.9,
+   "phrase": "blow someone's mind",
+   "ipa": "/bloʊ ˈsʌmwʌnz maɪnd/",
+   "quote": "that have blown my mind.",
+   "meaning_vi": "làm ai đó vô cùng kinh ngạc hoặc ấn tượng",
+   "usage_vi": "Thành ngữ thân mật, rất thích hợp khi nói về trải nghiệm kỳ diệu, công nghệ đột phá hoặc thông tin ngạc nhiên.",
+   "example_en": "The stunning visual effects in the movie completely blew my mind.",
+   "example_vi": "Kỹ xảo hình ảnh tuyệt vời trong bộ phim đã hoàn toàn làm tôi kinh ngạc."
+  },
+  {
+   "t": 166.09,
+   "d": 4.3,
+   "phrase": "be synonymous with something",
+   "ipa": "/bi sɪˈnɑːnɪməs wɪð ˈsʌmθɪŋ/",
+   "quote": "became synonymous with slop, with",
+   "meaning_vi": "gắn liền với, đồng nghĩa với điều gì",
+   "usage_vi": "Cụm từ C1 nâng cao, rất ghi điểm trong IELTS Writing Task 2 & Speaking Part 3 khi thảo luận về bản chất thương hiệu hoặc khái niệm.",
+   "example_en": "For decades, Apple has been synonymous with innovation and elegant design.",
+   "example_vi": "Trong nhiều thập kỷ, Apple đã gắn liền với sự đổi mới sáng tạo và thiết kế thanh lịch."
+  },
+  {
+   "t": 187.99,
+   "d": 4.2,
+   "phrase": "doom and gloom",
+   "ipa": "/duːm ænd ɡluːm/",
+   "quote": "if what you want is more doom and gloom,",
+   "meaning_vi": "sự bi quan, cảm giác u tối thất vọng về tương lai",
+   "usage_vi": "Thành ngữ cố định (binomial) dùng khi diễn tả bầu không khí hoặc góc nhìn tiêu cực tiêu cực về một tình huống.",
+   "example_en": "Despite all the doom and gloom in the news, economic recovery is actually underway.",
+   "example_vi": "Mặc cho tất cả sự bi quan u uất trên tin tức, sự phục hồi kinh tế thực chất đang diễn ra."
+  },
+  {
+   "t": 248.59,
+   "d": 4.7,
+   "phrase": "juxtaposition",
+   "ipa": "/ˌdʒʌkstəpəˈzɪʃn/",
+   "quote": "very apparent juxtaposition between",
+   "meaning_vi": "sự đặt hai hình ảnh/khái niệm tương phản cạnh nhau",
+   "usage_vi": "Danh từ C1-C2 ấn tượng trong bài thi IELTS khi phân tích nghệ thuật, kiến trúc, văn hóa hoặc các quan điểm trái ngược.",
+   "example_en": "The artist created an interesting juxtaposition between ancient tradition and modern technology.",
+   "example_vi": "Nghệ sĩ đã tạo ra một sự đặt để tương phản thú vị giữa truyền thống cổ xưa và công nghệ hiện đại."
+  },
+  {
+   "t": 385.89,
+   "d": 3.7,
+   "phrase": "at the core of something",
+   "ipa": "/æt ðə kɔːr əv ˈsʌmθɪŋ/",
+   "quote": "at the core of the human problem almost,",
+   "meaning_vi": "ở trung tâm, là cốt lõi của vấn đề",
+   "usage_vi": "Dùng trong bài nói hoặc bài viết trang trọng để nhấn mạnh yếu tố mấu chốt của một chủ đề.",
+   "example_en": "Effective communication is at the core of any healthy relationship.",
+   "example_vi": "Giao tiếp hiệu quả là yếu tố cốt lõi của bất kỳ mối quan hệ lành mạnh nào."
+  },
+  {
+   "t": 658.7,
+   "d": 3.5,
+   "phrase": "hit a wall",
+   "ipa": "/hɪt ə wɔːl/",
+   "quote": "like if you find yourself hitting a wall,",
+   "meaning_vi": "gặp bế tắc, không thể tiến triển thêm",
+   "usage_vi": "Thành ngữ tự nhiên miêu tả cảm giác hết năng lượng, hết ý tưởng hoặc bị chững lại trong công việc và học tập.",
+   "example_en": "I was writing my essay smoothly until I hit a wall on the third argument.",
+   "example_vi": "Tôi đã viết bài luận rất trơn tru cho đến khi gặp bế tắc ở luận điểm thứ ba."
+  },
+  {
+   "t": 689.7,
+   "d": 4.4,
+   "phrase": "steep learning curve",
+   "ipa": "/stiːp ˈlɜːrnɪŋ kɜːrv/",
+   "quote": "and kind of a steep learning curve too",
+   "meaning_vi": "quá trình tiếp thu kiến thức mới khó khăn và đòi hỏi nhiều nỗ lực",
+   "usage_vi": "Collocation C1 phổ biến khi miêu tả việc phải học một phần mềm, công việc hay kỹ năng hoàn toàn mới.",
+   "example_en": "Switching to a new programming language involves a steep learning curve at first.",
+   "example_vi": "Chuyển sang một ngôn ngữ lập trình mới đòi hỏi một quá trình học hỏi khá vất vả lúc ban đầu."
+  },
+  {
+   "t": 848.7,
+   "d": 4.2,
+   "phrase": "be bogged down in something",
+   "ipa": "/bi bɑːɡd daʊn ɪn ˈsʌmθɪŋ/",
+   "quote": "because I'm not bogged down in the ways",
+   "meaning_vi": "bị sa lầy, vướng bận vào những chi tiết rườm rà",
+   "usage_vi": "Phrasal verb C1 thích hợp nói về việc sa đà vào việc nhỏ nhặt khiến tiến độ chung bị chậm trễ.",
+   "example_en": "Don't get bogged down in technical details during your introductory presentation.",
+   "example_vi": "Đừng để bị sa lầy vào các chi tiết kỹ thuật trong buổi thuyết trình giới thiệu của bạn."
+  },
+  {
+   "t": 865.2,
+   "d": 3.7,
+   "phrase": "cross the Rubicon",
+   "ipa": "/krɔːs ðə ˈruːbɪkɑːn/",
+   "quote": "Rubicon, and once you've crossed it, you",
+   "meaning_vi": "đưa ra quyết định quan trọng không thể đảo ngược",
+   "usage_vi": "Thành ngữ C2 tượng hình dùng khi bước qua một mốc lịch sử/cá nhân quan trọng và không thể quay trở lại.",
+   "example_en": "Once the company submitted the final bid, they knew they had crossed the Rubicon.",
+   "example_vi": "Một khi công ty nộp hồ sơ đấu thầu cuối cùng, họ biết rằng mình đã đưa ra quyết định không thể đảo ngược."
+  },
+  {
+   "t": 1045.39,
+   "d": 4.71,
+   "phrase": "be invested in something",
+   "ipa": "/bi ɪnˈvestɪd ɪn ˈsʌmθɪŋ/",
+   "quote": "[music] way too invested in what I'm",
+   "meaning_vi": "dành nhiều tâm huyết, công sức hoặc cảm xúc vào điều gì",
+   "usage_vi": "Cụm từ tự nhiên mô tả sự gắn kết, quan tâm sâu sắc tới dự án, công việc hoặc mục tiêu cá nhân.",
+   "example_en": "She is deeply invested in the outcome of this environmental project.",
+   "example_vi": "Cô ấy dành rất nhiều tâm huyết cho kết quả của dự án môi trường này."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "419UxGwNW5E",
+ "created": "2026-12-07",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ những kinh nghiệm thực tế giúp người xem tự tin ghi lại hành trình cá nhân và sáng tạo nội dung độc lập, từ cách chọn thiết bị đơn giản đến tư duy dựng phim nghệ thuật. Tác giả nhấn mạnh rằng việc vượt qua sự e ngại ban đầu và đưa câu chuyện cá nhân vào tác phẩm chính là yếu tố làm nên sự khác biệt.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 16.0,
+   "d": 4.4,
+   "phrase": "daunting",
+   "ipa": "/ˈdɔːntɪŋ/",
+   "quote": "filmmaking is really daunting to get",
+   "meaning_vi": "nản lòng, gây e e sợ",
+   "usage_vi": "Dùng để mô tả một công việc, thử thách hoặc mục tiêu trông rất lớn lao, khó khăn khiến ai đó e ngại trước khi bắt đầu.",
+   "example_en": "Starting a business from scratch can feel daunting, but breaking it down into smaller steps makes it manageable.",
+   "example_vi": "Khởi nghiệp từ hai bàn tay trắng có thể cảm thấy rất e ngại, nhưng chia nhỏ nó ra thành từng bước sẽ giúp dễ quản lý hơn."
+  },
+  {
+   "t": 91.5,
+   "d": 4.2,
+   "phrase": "low barrier to entry",
+   "ipa": "/loʊ ˈbæriər tu ˈɛntri/",
+   "quote": "such a low barrier to entry because, you",
+   "meaning_vi": "rào cản gia nhập thấp, dễ bắt đầu",
+   "usage_vi": "Cụm từ cố định trong kinh doanh và đời sống, dùng khi nói về một ngành nghề, sở thích hoặc kỹ năng không đòi hỏi nhiều chi phí hay chuyên môn ban đầu.",
+   "example_en": "Podcasting has a low barrier to entry, as you only need a decent microphone and a smartphone to begin.",
+   "example_vi": "Làm podcast có rào cản gia nhập rất thấp, vì bạn chỉ cần một chiếc micro tốt và một chiếc điện thoại thông minh để bắt đầu."
+  },
+  {
+   "t": 145.89,
+   "d": 3.1,
+   "phrase": "get through the hump",
+   "ipa": "/ɡɛt θruː ðə hʌmp/",
+   "quote": "get through this little hump of them,",
+   "meaning_vi": "vượt qua giai đoạn khó khăn ban đầu",
+   "usage_vi": "Dùng trong giao tiếp thân mật để nói về việc cố gắng vượt qua giai đoạn chật vật nhất của một quá trình học tập hay công việc.",
+   "example_en": "Once you get through the initial learning hump, speaking IELTS responses naturally becomes much easier.",
+   "example_vi": "Một khi bạn vượt qua được giai đoạn khó khăn ban đầu khi học, việc trả lời bài thi nói IELTS một cách tự nhiên sẽ trở nên dễ dàng hơn nhiều."
+  },
+  {
+   "t": 174.23,
+   "d": 3.96,
+   "phrase": "bite-sized",
+   "ipa": "/ˈbaɪtsaɪzd/",
+   "quote": "[music] bite-sized adventures where I",
+   "meaning_vi": "nhỏ gọn, vừa sức, dễ tiếp thu",
+   "usage_vi": "Dùng làm tính từ để mô tả các công việc, bài học hoặc nội dung được chia nhỏ để tiện thực hiện hay tiêu thụ.",
+   "example_en": "We broke our travel itinerary into bite-sized trips so we wouldn't feel overwhelmed.",
+   "example_vi": "Chúng tôi đã chia lịch trình du lịch thành những chuyến đi nhỏ gọn để không bị ngợp."
+  },
+  {
+   "t": 243.79,
+   "d": 3.6,
+   "phrase": "the payoff",
+   "ipa": "/ðə ˈpeɪˌɔf/",
+   "quote": "these shots. I think the payoff is worth",
+   "meaning_vi": "thành quả, kết quả xứng đáng",
+   "usage_vi": "Danh từ dùng để chỉ phần thưởng hoặc kết quả tốt đẹp thu lại được sau khi đã bỏ ra nhiều nỗ lực hay chi phí.",
+   "example_en": "The long study sessions were exhausting, but the high score was a fantastic payoff.",
+   "example_vi": "Những buổi học dài dằng dặc thật kiệt sức, nhưng điểm số cao là một thành quả tuyệt vời."
+  },
+  {
+   "t": 350.09,
+   "d": 3.8,
+   "phrase": "have seen better days",
+   "ipa": "/hæv siːn ˈbɛtər deɪz/",
+   "quote": "has actually seen better days, lots of",
+   "meaning_vi": "đã qua thời hoàng kim, cũ kỹ, xuống cấp",
+   "usage_vi": "Thành ngữ tự nhiên dùng để nói về một đồ vật hay công trình đã cũ, mòn hoặc hỏng hóc sau thời gian dài sử dụng.",
+   "example_en": "My favorite leather jacket has seen better days, but I still love wearing it on cold evenings.",
+   "example_vi": "Chiếc áo chiếc áo da yêu thích của tôi đã cũ lắm rồi, nhưng tôi vẫn thích mặc nó vào những buổi tối lạnh."
+  },
+  {
+   "t": 440.0,
+   "d": 3.9,
+   "phrase": "by a mile",
+   "ipa": "/baɪ ə maɪl/",
+   "quote": "a mile. But over the course of the last",
+   "meaning_vi": "bỏ xa, vượt trội hoàn toàn",
+   "usage_vi": "Cụm từ nhấn mạnh sự chênh lệch lớn khi so sánh nhất (e.g. the hardest by a mile, the best by a mile).",
+   "example_en": "This is by a mile the most rewarding project I have ever worked on.",
+   "example_vi": "Đây hoàn toàn là dự án đáng giá nhất mà tôi từng tham gia."
+  },
+  {
+   "t": 511.5,
+   "d": 4.7,
+   "phrase": "bring something to life",
+   "ipa": "/brɪŋ ˈsʌmθɪŋ tu laɪf/",
+   "quote": "to life in exactly the way you want to",
+   "meaning_vi": "thổi hồn vào cái gì, làm cho sinh động",
+   "usage_vi": "Thường dùng trong các chủ đề về nghệ thuật, thiết kế, kể chuyện hoặc giảng dạy khi biến một ý tưởng thành thực tế sống động.",
+   "example_en": "Adding authentic sound effects really brought the travel video to life.",
+   "example_vi": "Thêm hiệu ứng âm thanh chân thực thực sự đã thổi hồn vào đoạn video du lịch."
+  },
+  {
+   "t": 535.5,
+   "d": 3.4,
+   "phrase": "for hours on end",
+   "ipa": "/fɔr ˈaʊərz ɑn ɛnd/",
+   "quote": "sitting there for hours and hours on end. I'll even put it on my phone and",
+   "meaning_vi": "hàng giờ liền không nghỉ",
+   "usage_vi": "Cụm từ nhấn mạnh khoảng thời gian kéo dài liên tục của một hành động.",
+   "example_en": "She sat in the library reading articles for hours on end to prepare for her writing test.",
+   "example_vi": "Cô ấy ngồi trong thư viện đọc các bài báo hàng giờ liền để chuẩn bị cho bài thi viết."
+  },
+  {
+   "t": 612.8,
+   "d": 3.8,
+   "phrase": "forethought",
+   "ipa": "/ˈfɔrˌθɔt/",
+   "quote": "forethought, a little bit of planning,",
+   "meaning_vi": "sự tính toán trước, suy tính chu đáo",
+   "usage_vi": "Danh từ C1 rất hay dùng trong IELTS Writing/Speaking để thể hiện sự chuẩn bị và lên kế hoạch cẩn thận từ trước.",
+   "example_en": "A successful solo trip requires a bit of forethought regarding safety and accommodation.",
+   "example_vi": "Một chuyến đi du lịch một mình thành công đòi hỏi sự tính toán trước về an toàn và chỗ ở."
+  },
+  {
+   "t": 621.8,
+   "d": 3.9,
+   "phrase": "take something on board",
+   "ipa": "/teɪk ˈsʌmθɪŋ ɑn bɔrd/",
+   "quote": "take everything, you know, that I've said in this video on board, and you",
+   "meaning_vi": "tiếp thu, ghi nhận lời khuyên/ý kiến",
+   "usage_vi": "Thành ngữ C1 dùng trong công việc hoặc cuộc sống khi bạn lắng nghe, hiểu và chấp nhận áp dụng một ý kiến đóng góp.",
+   "example_en": "We should take the examiner's feedback on board to improve our band score.",
+   "example_vi": "Chúng ta nên tiếp thu phản hồi của giám khảo để cải thiện điểm band của mình."
+  },
+  {
+   "t": 646.0,
+   "d": 5.4,
+   "phrase": "bleed into",
+   "ipa": "/bliːd ˈɪntu/",
+   "quote": "bleeds into the video through creativity",
+   "meaning_vi": "thấm vào, ảnh hưởng lan sang",
+   "usage_vi": "Động từ dùng theo nghĩa bóng để mô tả một đặc tính, cảm xúc hoặc thói quen lan truyền và tác động sang khía cạnh khác.",
+   "example_en": "Her passion for photography naturally bled into her daily journal entries.",
+   "example_vi": "Niềm đam mê nhiếp ảnh của cô ấy đã tự nhiên thấm vào từng trang nhật ký hàng ngày."
+  }
+ ]
+}

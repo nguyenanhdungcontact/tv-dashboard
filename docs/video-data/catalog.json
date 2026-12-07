@@ -1002,6 +1002,138 @@
    "published": "2026-11-21",
    "level": "B2",
    "n": 11
+  },
+  {
+   "id": "S7UTU-INa-U",
+   "row": "travel",
+   "title": "I Attempted the Taco Bell Ultra Marathon Challenge",
+   "channel": "Kara and Nate",
+   "dur": "30:19",
+   "added": "2026-12-07",
+   "published": "2026-12-05",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "gBirt77qrmM",
+   "row": "travel",
+   "title": "Why Is Everyone Suddenly Going to China?",
+   "channel": "Lost LeBlanc",
+   "dur": "30:24",
+   "added": "2026-12-07",
+   "published": "2026-12-05",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "1_qcGHcEgQo",
+   "row": "learn",
+   "title": "i'm begging you to start a YouTube channel",
+   "channel": "Ali Abdaal",
+   "dur": "12:04",
+   "added": "2026-12-07",
+   "published": "2026-11-30",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "_VCBzSZSLrY",
+   "row": "life",
+   "title": "My honest feelings about the future.",
+   "channel": "Nathaniel Drew",
+   "dur": "22:39",
+   "added": "2026-12-07",
+   "published": "2026-12-03",
+   "level": "C1",
+   "n": 13
+  },
+  {
+   "id": "gsHOvTvSJ_0",
+   "row": "ted",
+   "title": "How to Repair Harm — in Relationships and Nations | Aria Florant | TED",
+   "channel": "TED",
+   "dur": "14:19",
+   "added": "2026-12-07",
+   "published": "2026-12-06",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "3mHEnidEC-c",
+   "row": "talk",
+   "title": "How To Be A Top 1% Conversationalist",
+   "channel": "Vinh Giang",
+   "dur": "16:00",
+   "added": "2026-12-07",
+   "published": "2026-11-30",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "_Jm620Z6wyo",
+   "row": "world",
+   "title": "This AI Company Is Ripping Us Off",
+   "channel": "Kurzgesagt – In a Nutshell",
+   "dur": "6:35",
+   "added": "2026-12-07",
+   "published": "2026-12-03",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "419UxGwNW5E",
+   "row": "travel",
+   "title": "How to Film Cinematic Videos by Yourself",
+   "channel": "Joshua Paine",
+   "dur": "11:31",
+   "added": "2026-12-07",
+   "published": "2026-11-29",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "mLEwzyiP404",
+   "row": "travel",
+   "title": "So...BOUGAINVILLE is NOT gaining INDEPENDENCE?!",
+   "channel": "Geography Now",
+   "dur": "14:06",
+   "added": "2026-12-07",
+   "published": "2026-12-06",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "RcgCffL8UCg",
+   "row": "travel",
+   "title": "America Wasted $700M on This",
+   "channel": "The B1M",
+   "dur": "16:27",
+   "added": "2026-12-07",
+   "published": "2026-12-02",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "JSnSGizC2tI",
+   "row": "tech",
+   "title": "You HAVE to MASTER Claude right now!!!",
+   "channel": "Oliur Online",
+   "dur": "12:10",
+   "added": "2026-12-07",
+   "published": "2026-12-03",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "8iX0AcScOFM",
+   "row": "tech",
+   "title": "You HAVE to try OpenBot (goodbye Grokbot)",
+   "channel": "Oliur Online",
+   "dur": "19:03",
+   "added": "2026-12-07",
+   "published": "2026-11-26",
+   "level": "C1",
+   "n": 12
   }
  ]
 }

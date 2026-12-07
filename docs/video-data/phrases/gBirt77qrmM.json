@@ -1,0 +1,143 @@
+{
+ "id": "gBirt77qrmM",
+ "created": "2026-12-07",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Đoạn video ghi lại hành trình khám phá Trung Quốc đầy thú vị của nhóm bạn qua các thành phố Thành Đô, Trùng Khánh, Quảng Châu và Thâm Quyến. Qua đó, họ chia sẻ những góc nhìn chân thực về văn hóa, ẩm thực độc đáo, cảnh quan hùng vĩ cùng sự phát triển hạ tầng công nghệ hiện đại của quốc gia này.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 45.8,
+   "d": 6.0,
+   "phrase": "be worth the hype",
+   "ipa": "/bi wɜːrθ ðə haɪp/",
+   "quote": "so popular and is it worth the hype?",
+   "meaning_vi": "đáng với sự kỳ vọng/quảng cáo",
+   "usage_vi": "Dùng khi đánh giá một địa điểm, sản phẩm hoặc hiện tượng xem nó có thực sự tốt như lời đồn hay không.",
+   "example_en": "Many tourists wonder if visiting Venice during peak season is really worth the hype.",
+   "example_vi": "Nhiều du khách tự hỏi liệu việc ghé thăm Venice vào mùa cao điểm có thực sự đáng với lời đồn hay không."
+  },
+  {
+   "t": 153.69,
+   "d": 5.1,
+   "phrase": "free-for-all",
+   "ipa": "/ˈfriː.fɚ.ɑːl/",
+   "quote": "free-for-alling everywhere, through",
+   "meaning_vi": "tình trạng hỗn loạn, không ai tuân theo luật lệ",
+   "usage_vi": "Dùng để mô tả khung cảnh giao thông, sự kiện hoặc cuộc cạnh tranh mà ai thích làm gì thì làm, thiếu kiểm soát.",
+   "example_en": "Traffic at the roundabout turned into a complete free-for-all during the power outage.",
+   "example_vi": "Giao thông tại vòng xoay đã biến thành sự hỗn loạn hoàn toàn trong suốt thời gian mất điện."
+  },
+  {
+   "t": 310.69,
+   "d": 5.3,
+   "phrase": "peace and quiet",
+   "ipa": "/piːs ænd ˈkwaɪ.ət/",
+   "quote": "felt peace and quiet in a long while.",
+   "meaning_vi": "sự bình yên và yên tĩnh",
+   "usage_vi": "Thành ngữ cố định rất phổ biến khi mô tả không gian thư giãn, nghỉ dưỡng trong IELTS Speaking.",
+   "example_en": "After a exhausting workweek in the city, she retreated to the countryside for some peace and quiet.",
+   "example_vi": "Sau một tuần làm việc kiệt sức ở thành phố, cô ấy tìm về vùng quê để tận hưởng chút bình yên và yên tĩnh."
+  },
+  {
+   "t": 364.29,
+   "d": 4.2,
+   "phrase": "take a wild guess",
+   "ipa": "/teɪk ə waɪld ɡes/",
+   "quote": "You take a wild guess and hope you're in",
+   "meaning_vi": "đoán đại, đoán mò",
+   "usage_vi": "Dùng khi bạn đưa ra phán đoán mà không có căn cứ hay dữ liệu rõ ràng.",
+   "example_en": "Without looking at the map, I had to take a wild guess at which turn to take.",
+   "example_vi": "Không nhìn bản đồ, tôi đành phải đoán đại xem nên rẽ ở ngã rẽ nào."
+  },
+  {
+   "t": 479.3,
+   "d": 3.3,
+   "phrase": "on the outskirts of",
+   "ipa": "/ɑːn ðə ˈaʊt.skɝːts əv/",
+   "quote": "of the city. We're in the outskirts.",
+   "meaning_vi": "ở vùng ngoại ô của",
+   "usage_vi": "Từ vựng chỉ vị trí địa lý rất hữu ích cho chủ đề Towns and Cities trong IELTS Speaking.",
+   "example_en": "They decided to build a new eco-friendly resort on the outskirts of the ancient town.",
+   "example_vi": "Họ quyết định xây dựng một khu nghỉ dưỡng thân thiện với môi trường mới ở vùng ngoại ô của thị trấn cổ."
+  },
+  {
+   "t": 486.69,
+   "d": 4.6,
+   "phrase": "in the middle of nowhere",
+   "ipa": "/ɪn ðə ˈmɪd.əl əv ˈnoʊ.wer/",
+   "quote": "China, you could be in middle of nowhere",
+   "meaning_vi": "ở nơi hẻo lánh, cách xa văn minh",
+   "usage_vi": "Thành ngữ miêu tả địa điểm xa xôi, ít người qua lại hoặc khó tiếp cận.",
+   "example_en": "Their car broke down in the middle of nowhere, and there was no mobile signal.",
+   "example_vi": "Xe của họ bị hỏng ở một nơi hẻo lánh và hoàn toàn không có sóng điện thoại."
+  },
+  {
+   "t": 622.5,
+   "d": 4.9,
+   "phrase": "chalk something up as",
+   "ipa": "/tʃɑːk ˈsʌm.θɪŋ ʌp æz/",
+   "quote": "it is stunning, but I'd chalk it up as a",
+   "meaning_vi": "coi điều gì là (kinh nghiệm, thành công, bài học)",
+   "usage_vi": "Dùng khi chấp nhận hoặc nhìn nhận một trải nghiệm dưới góc độ nhất định để rút ra kinh nghiệm.",
+   "example_en": "Although the event was poorly attended, we decided to chalk it up as a valuable learning experience.",
+   "example_vi": "Dù sự kiện ít người tham dự, chúng tôi quyết định coi đó là một bài học kinh nghiệm quý giá."
+  },
+  {
+   "t": 704.2,
+   "d": 3.4,
+   "phrase": "dumb luck",
+   "ipa": "/dʌm lʌk/",
+   "quote": "felt like pretty dumb luck.",
+   "meaning_vi": "may mắn thuần túy, sự may mắn ngẫu nhiên",
+   "usage_vi": "Dùng khi đạt được kết quả tốt hoàn toàn nhờ may mắn chứ không phải do tính toán hay tài năng.",
+   "example_en": "It was sheer dumb luck that we bumped into our guide right after getting lost.",
+   "example_vi": "Đó hoàn toàn là sự may mắn ngẫu nhiên khi chúng tôi tình cờ gặp lại người hướng dẫn viên ngay sau khi bị lạc."
+  },
+  {
+   "t": 973.0,
+   "d": 3.0,
+   "phrase": "in one's wildest dreams",
+   "ipa": "/ɪn wʌnz ˈwaɪl.dɪst driːmz/",
+   "quote": "imagined in your wildest dreams.",
+   "meaning_vi": "trong giấc mơ táo bạo nhất",
+   "usage_vi": "Thường dùng trong câu phủ định để nhấn mạnh điều gì đó nằm ngoài sức tưởng tượng của bạn.",
+   "example_en": "Never in my wildest dreams did I imagine standing on the roof of the world.",
+   "example_vi": "Chưa bao giờ trong giấc mơ điên rồ nhất tôi lại tưởng tượng mình đứng trên mái nhà thế giới."
+  },
+  {
+   "t": 1634.71,
+   "d": 4.7,
+   "phrase": "hidden gem",
+   "ipa": "/ˈhɪd.ən dʒem/",
+   "quote": "I found a local secret. This is a hidden gem, guys. You know, do me a favor.",
+   "meaning_vi": "điểm đến/trải nghiệm tuyệt vời ít người biết",
+   "usage_vi": "Cụm từ ghi điểm cao trong IELTS Speaking khi miêu tả các địa điểm du lịch độc đáo, chưa bị thương mại hóa.",
+   "example_en": "The small family-run cafe tucked away in the alley turned out to be a real hidden gem.",
+   "example_vi": "Quán cà phê nhỏ do gia đình tự quản nằm khuất trong hẻm hóa ra lại là một điểm đến tuyệt vời ít người biết."
+  },
+  {
+   "t": 1680.31,
+   "d": 4.4,
+   "phrase": "disorienting",
+   "ipa": "/dɪsˈɔːr.i.en.t̬ɪŋ/",
+   "quote": "it's just so disorienting. I mean,",
+   "meaning_vi": "gây mất phương hướng, làm choáng ngợp",
+   "usage_vi": "Tính từ nâng cao miêu tả không gian phức tạp, môi trường lạ lẫm làm người ta dễ bị lẫn lộn.",
+   "example_en": "Navigating the multi-level underground mall was surprisingly disorienting for tourists.",
+   "example_vi": "Việc đi lại trong trung tâm thương mại ngầm nhiều tầng gây cảm giác mất phương hướng đáng kinh ngạc cho du khách."
+  },
+  {
+   "t": 1794.51,
+   "d": 4.7,
+   "phrase": "be no coincidence",
+   "ipa": "/bi noʊ koʊˈɪn.sə.dəns/",
+   "quote": "coincidence. The affordability to the",
+   "meaning_vi": "không phải là sự trùng hợp ngẫu nhiên",
+   "usage_vi": "Dùng để nhấn mạnh một thành công hay kết quả là do sự nỗ lực, chuẩn bị hoặc xu hướng rõ ràng.",
+   "example_en": "It is no coincidence that the city became a top destination after investing heavily in tourism.",
+   "example_vi": "Không phải ngẫu nhiên mà thành phố trở thành điểm đến hàng đầu sau khi đầu tư mạnh vào du lịch."
+  }
+ ]
+}

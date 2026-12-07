@@ -1,0 +1,132 @@
+{
+ "id": "3mHEnidEC-c",
+ "created": "2026-12-07",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ khung giao tiếp Conversation Star gồm 5 quy tắc đơn giản giúp các cuộc trò chuyện hằng ngày tại nơi làm việc trở nên tự nhiên, thú vị và bớt áp lực hơn. Bằng cách rèn luyện khả năng chủ động mở lời, lắng nghe tinh tế, giữ sự tò mò và linh hoạt chuyển chủ đề, bạn có thể dễ dàng xây dựng kết nối sâu sắc với đồng nghiệp.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 10.7,
+   "d": 3.6,
+   "phrase": "time and time again",
+   "ipa": "/ˈtaɪm ənd taɪm əˈɡɛn/",
+   "quote": "a problem I hear [snorts] time and time again. When you [music] talk to your",
+   "meaning_vi": "lặp đi lặp lại nhiều lần",
+   "usage_vi": "Dùng để nhấn mạnh một sự việc hoặc vấn đề xảy ra liên tục trong thực tế (rất thích hợp cho IELTS Speaking).",
+   "example_en": "I have reminded my brother time and time again to check his passport before traveling.",
+   "example_vi": "Tôi đã nhắc em trai mình hết lần này đến lần khác kiểm tra hộ chiếu trước khi đi du lịch."
+  },
+  {
+   "t": 90.4,
+   "d": 5.1,
+   "phrase": "come across",
+   "ipa": "/kʌm əˈkrɔːs/",
+   "quote": "saw, heard, or came across online. For",
+   "meaning_vi": "tình cờ bắt gặp",
+   "usage_vi": "Dùng khi bạn vô tình đọc được, nghe được hoặc tìm thấy điều gì đó thú vị mà không lên kế hoạch trước.",
+   "example_en": "While researching online, she came across an inspiring article about sustainable tourism.",
+   "example_vi": "Trong lúc tìm kiếm thông tin trên mạng, cô ấy vô tình bắt gặp một bài viết truyền cảm hứng về du lịch bền vững."
+  },
+  {
+   "t": 147.99,
+   "d": 3.8,
+   "phrase": "check in with",
+   "ipa": "/tʃɛk ɪn wɪð/",
+   "quote": "with blank? This is where you check in",
+   "meaning_vi": "hỏi thăm tình hình của ai",
+   "usage_vi": "Thường dùng trong công sở hoặc đời sống hằng ngày để hỏi thăm tiến độ công việc hoặc sức khỏe của đồng nghiệp, bạn bè.",
+   "example_en": "My manager likes to check in with the team every Monday morning to review our goals.",
+   "example_vi": "Quản lý của tôi thích hỏi thăm cả đội vào mỗi sáng thứ Hai để rà soát mục tiêu của chúng tôi."
+  },
+  {
+   "t": 188.89,
+   "d": 3.8,
+   "phrase": "take a mental note of",
+   "ipa": "/teɪk ə ˈmɛntl noʊt ʌv/",
+   "quote": "take a mental note of the things people",
+   "meaning_vi": "ghi nhớ trong đầu",
+   "usage_vi": "Dùng khi bạn chủ động nhắc bản thân ghi nhớ một chi tiết quan trọng mà không cần viết ra giấy.",
+   "example_en": "I took a mental note of her favorite coffee shop so I could buy her a drink later.",
+   "example_vi": "Tôi đã ghi nhớ trong đầu quán cà phê yêu thích của cô ấy để sau này mua tặng cô ấy một ly."
+  },
+  {
+   "t": 329.39,
+   "d": 3.9,
+   "phrase": "conversational thread",
+   "ipa": "/ˌkɑːnvərˈseɪʃənl θrɛd/",
+   "quote": "conversational thread. These are clues",
+   "meaning_vi": "mạch chuyện / gợi ý hội thoại",
+   "usage_vi": "Dùng để chỉ những chi tiết, từ ngữ hoặc cảm xúc trong lời nói của đối phương giúp bạn tiếp tục phát triển cuộc trò chuyện.",
+   "example_en": "Listening attentively allows you to catch a conversational thread and keep the interview flowing naturally.",
+   "example_vi": "Lắng nghe chăm chú giúp bạn nắm bắt được mạch chuyện và giữ cho buổi phỏng vấn diễn ra tự nhiên."
+  },
+  {
+   "t": 368.39,
+   "d": 4.3,
+   "phrase": "read the room",
+   "ipa": "/riːd ðə ruːm/",
+   "quote": "is to read the room to check the",
+   "meaning_vi": "quan sát không khí xung quanh",
+   "usage_vi": "Thành ngữ chỉ kỹ năng cảm nhận tâm lý, thái độ của những người có mặt để điều chỉnh lời nói hoặc hành vi cho phù hợp.",
+   "example_en": "A good speaker knows how to read the room and adjust their tone according to the audience's mood.",
+   "example_vi": "Một diễn giả giỏi biết cách quan sát không khí xung quanh và điều chỉnh giọng điệu tùy theo tâm trạng khán giả."
+  },
+  {
+   "t": 549.9,
+   "d": 4.0,
+   "phrase": "build rapport with",
+   "ipa": "/bɪld ræˈpɔːr wɪð/",
+   "quote": "fastest ways to build rapport with",
+   "meaning_vi": "xây dựng mối quan hệ hòa hợp với ai",
+   "usage_vi": "Cụm từ C1 rất ghi điểm trong IELTS Speaking/Writing khi nói về việc tạo sự tin tưởng và thiện cảm với đồng nghiệp, đối tác.",
+   "example_en": "Establishing common interests is an effective way to build rapport with new clients.",
+   "example_vi": "Xác định các sở thích chung là một cách hiệu quả để xây dựng mối quan hệ thân thiết với khách hàng mới."
+  },
+  {
+   "t": 594.8,
+   "d": 4.9,
+   "phrase": "perspective",
+   "ipa": "/pərˈspɛktɪv/",
+   "quote": "still be curious about their perspective",
+   "meaning_vi": "มุม nhìn, quan điểm",
+   "usage_vi": "Từ vựng nâng cao dùng để thảo luận về cách nhìn nhận một vấn đề trong tranh luận hoặc phỏng vấn.",
+   "example_en": "Living abroad for two years gave him a completely new perspective on work-life balance.",
+   "example_vi": "Sống ở nước ngoài hai năm đã cho anh ấy một góc nhìn hoàn toàn mới về sự cân bằng giữa công việc và cuộc sống."
+  },
+  {
+   "t": 720.0,
+   "d": 3.6,
+   "phrase": "build on top of",
+   "ipa": "/bɪld ɑːn tɑːp ʌv/",
+   "quote": "building on top of what Peter is saying",
+   "meaning_vi": "bổ sung / phát triển dựa trên ý kiến cũ",
+   "usage_vi": "Dùng trong làm việc nhóm hoặc giao tiếp để thể hiện sự tôn trọng và mở rộng ý tưởng mà người trước vừa nêu.",
+   "example_en": "Instead of dismissing his proposal, we can build on top of it to create a better marketing strategy.",
+   "example_vi": "Thay vì bác bỏ đề xuất của anh ấy, chúng ta có thể phát triển dựa trên đó để tạo ra chiến lược tiếp thị tốt hơn."
+  },
+  {
+   "t": 793.6,
+   "d": 4.5,
+   "phrase": "fill your own cup",
+   "ipa": "/fɪl jʊər oʊn kʌp/",
+   "quote": "GTA? How much time do you spend filling your own cup? Because the more you have,",
+   "meaning_vi": "nạp lại năng lượng cho bản thân",
+   "usage_vi": "Cách nói ẩn dụ khuyên ai đó hãy chăm sóc sức khỏe thể chất và tinh thần của mình trước khi cống hiến cho công việc hay giúp đỡ người khác.",
+   "example_en": "You cannot help your team effectively if you forget to fill your own cup first.",
+   "example_vi": "Bạn không thể giúp đỡ nhóm của mình một cách hiệu quả nếu bạn quên tự nạp lại năng lượng cho bản thân trước."
+  },
+  {
+   "t": 932.0,
+   "d": 4.3,
+   "phrase": "misread the moment",
+   "ipa": "/ˌmɪsˈriːd ðə ˈmoʊmənt/",
+   "quote": "yes, sometimes you'll misread the moment",
+   "meaning_vi": "đánh giá sai hoàn cảnh",
+   "usage_vi": "Dùng khi bạn nhận định sai bầu không khí hoặc tâm lý đám đông tại một thời điểm cụ thể.",
+   "example_en": "He made a joke during the serious meeting because he completely misread the moment.",
+   "example_vi": "Anh ấy đã đùa giỡn trong cuộc họp nghiêm túc vì hoàn toàn đánh giá sai hoàn cảnh lúc đó."
+  }
+ ]
+}

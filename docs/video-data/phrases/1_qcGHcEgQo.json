@@ -1,0 +1,143 @@
+{
+ "id": "1_qcGHcEgQo",
+ "created": "2026-12-07",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ hành trình từ một bác sĩ trở thành YouTuber và chủ doanh nghiệp trực tuyến, qua đó giải thích cách sáng tạo nội dung có thể làm đòn bẩy thay đổi quỹ đạo cuộc sống. Tác giả khuyến khích người xem coi việc bắt đầu làm nội dung như một thử nghiệm phát triển bản thân thay vì một cam kết quá nặng nề.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 0.0,
+   "d": 2.4,
+   "phrase": "be on the fence about",
+   "ipa": "/bi ɑːn ðə fɛns əˈbaʊt/",
+   "quote": "If you're on the fence about starting",
+   "meaning_vi": "phân vân, chưa quyết định",
+   "usage_vi": "Dùng trong giao tiếp và IELTS Speaking Part 1 & 2 khi diễn tả sự do dự giữa các lựa chọn.",
+   "example_en": "I am still on the fence about whether to take a gap year or apply for a master's degree immediately.",
+   "example_vi": "Tôi vẫn đang phân vân không biết nên dành một năm nghỉ hay nộp hồ sơ học cao học ngay lập tức."
+  },
+  {
+   "t": 15.0,
+   "d": 3.1,
+   "phrase": "down the line",
+   "ipa": "/daʊn ðə laɪn/",
+   "quote": "you ever think down the line you'd be",
+   "meaning_vi": "trong tương lai, về sau này",
+   "usage_vi": "Dùng để nói về những sự kiện hoặc kết quả sẽ xảy ra trong tương lai dài hạn.",
+   "example_en": "Investing in online courses now will bring significant career advantages down the line.",
+   "example_vi": "Đầu tư vào các khóa học trực tuyến bây giờ sẽ mang lại nhiều lợi thế nghề nghiệp đáng kể về sau này."
+  },
+  {
+   "t": 18.1,
+   "d": 3.6,
+   "phrase": "not in the slightest",
+   "ipa": "/nɑːt ɪn ðə ˈslaɪtɪst/",
+   "quote": ">> Man, not in the slightest. When I first",
+   "meaning_vi": "không một chút nào, hoàn toàn không",
+   "usage_vi": "Dùng để nhấn mạnh câu trả lời phủ định trong giao tiếp tự nhiên hoặc IELTS Speaking.",
+   "example_en": "I was not in the slightest surprised when she passed the IELTS exam with a high score.",
+   "example_vi": "Tôi hoàn toàn không ngạc nhiên một chút nào khi cô ấy đạt điểm cao trong kỳ thi IELTS."
+  },
+  {
+   "t": 66.4,
+   "d": 4.0,
+   "phrase": "stem from",
+   "ipa": "/stɛm frʌm/",
+   "quote": "stemmed from literally just making",
+   "meaning_vi": "bắt nguồn từ, xuất phát từ",
+   "usage_vi": "Rất hữu ích trong IELTS Writing Task 2 và Speaking Part 3 để giải thích nguyên nhân của vấn đề.",
+   "example_en": "Many urban environmental issues stem from unplanned population growth.",
+   "example_vi": "Nhiều vấn đề môi trường đô thị bắt nguồn từ sự gia tăng dân số không theo quy hoạch."
+  },
+  {
+   "t": 100.8,
+   "d": 5.3,
+   "phrase": "be a catalyst for",
+   "ipa": "/bi ə ˈkætəlɪst fɔːr/",
+   "quote": "more like it is the catalyst and it's",
+   "meaning_vi": "là chất xúc tác cho, động lực thúc đẩy",
+   "usage_vi": "Từ vựng C1 ấn tượng cho IELTS Writing Task 2 khi nói về yếu tố tạo nên sự thay đổi tích cực.",
+   "example_en": "The new technology acted as a catalyst for rapid economic transformation in the region.",
+   "example_vi": "Công nghệ mới đã đóng vai trò là chất xúc tác cho sự chuyển dịch kinh tế nhanh chóng trong khu vực."
+  },
+  {
+   "t": 280.39,
+   "d": 4.3,
+   "phrase": "a fork in the road",
+   "ipa": "/ə fɔːrk ɪn ðə roʊd/",
+   "quote": "like a fork in the road where now it",
+   "meaning_vi": "ngã rẽ sự nghiệp, bước ngoặt",
+   "usage_vi": "Dùng khi mô tả một thời điểm quan trọng phải đưa ra quyết định thay đổi hướng đi trong đời.",
+   "example_en": "Graduating from university was a major fork in the road for my professional journey.",
+   "example_vi": "Tốt nghiệp đại học là một ngã rẽ lớn trong hành trình phát triển sự nghiệp của tôi."
+  },
+  {
+   "t": 306.09,
+   "d": 3.9,
+   "phrase": "a varied skill set",
+   "ipa": "/ə ˈvɛriːd skɪl sɛt/",
+   "quote": "I've got a much more varied skill set. I",
+   "meaning_vi": "bộ kỹ năng đa dạng",
+   "usage_vi": "Thích hợp dùng trong các chủ đề IELTS Speaking và Writing về công việc và phát triển bản thân.",
+   "example_en": "Modern employers favor candidates who possess a varied skill set combining technology and communication.",
+   "example_vi": "Các nhà tuyển dụng hiện đại ưu tiên những ứng viên sở hữu bộ kỹ năng đa dạng kết hợp giữa công nghệ và giao tiếp."
+  },
+  {
+   "t": 384.19,
+   "d": 4.0,
+   "phrase": "a source of leverage",
+   "ipa": "/ə sɔːrs əv ˈlɛvərɪdʒ/",
+   "quote": "just this amazing source of leverage.",
+   "meaning_vi": "nguồn đòn bẩy tạo lợi thế",
+   "usage_vi": "Dùng trong ngữ cảnh kinh doanh và sự nghiệp để chỉ yếu tố giúp nhân bội hiệu quả công việc.",
+   "example_en": "Building a strong personal brand on social media provides a valuable source of leverage for entrepreneurs.",
+   "example_vi": "Xây dựng thương hiệu cá nhân mạnh mẽ trên mạng xã hội tạo ra nguồn đòn bẩy giá trị cho các doanh nhân."
+  },
+  {
+   "t": 496.1,
+   "d": 2.5,
+   "phrase": "a core thread",
+   "ipa": "/ə kɔːr θrɛd/",
+   "quote": "this has been a core thread in my life.",
+   "meaning_vi": "sợi chỉ đỏ xuyên suốt, yếu tố cốt lõi",
+   "usage_vi": "Dùng khi miêu tả yếu tố chủ đạo nối liền các giai đoạn khác nhau trong cuộc sống hoặc sự nghiệp.",
+   "example_en": "Passion for education has been a core thread throughout her entire career.",
+   "example_vi": "Niềm đam mê giáo dục luôn là sợi chỉ đỏ xuyên suốt trong toàn bộ sự nghiệp của cô ấy."
+  },
+  {
+   "t": 620.3,
+   "d": 2.6,
+   "phrase": "step outside one's comfort zone",
+   "ipa": "/stɛp aʊtˈsaɪd wʌnz ˈkʌmfərt zoʊn/",
+   "quote": "about how you respond to stepping outside of your comfort zone, about what",
+   "meaning_vi": "bước ra khỏi vùng an toàn",
+   "usage_vi": "Cụm từ rất tự nhiên trong IELTS Speaking khi trả lời về thử thách hay trải nghiệm mới.",
+   "example_en": "Traveling alone to a foreign country forces you to step outside your comfort zone.",
+   "example_vi": "Đi du lịch một mình đến một quốc gia xa lạ buộc bạn phải bước ra khỏi vùng an toàn của mình."
+  },
+  {
+   "t": 649.5,
+   "d": 3.3,
+   "phrase": "back in the day",
+   "ipa": "/bæk ɪn ðə deɪ/",
+   "quote": "because you're saying it regularly. Back in the day, it used to be that you have",
+   "meaning_vi": "ngày xưa, thời trước",
+   "usage_vi": "Dùng trong hội thoại tự nhiên hoặc IELTS Speaking Part 1 & 2 khi so sánh quá khứ với hiện tại.",
+   "example_en": "Back in the day, people relied mostly on printed maps to navigate around new cities.",
+   "example_vi": "Ngày xưa, mọi người chủ yếu dựa vào bản đồ giấy để di chuyển ở các thành phố mới."
+  },
+  {
+   "t": 676.7,
+   "d": 3.0,
+   "phrase": "resonate with",
+   "ipa": "/ˈrɛzəˌneɪt wɪð/",
+   "quote": "because people resonated with that, even",
+   "meaning_vi": "tạo sự đồng cảm, kết nối với",
+   "usage_vi": "Dùng khi nói về ý tưởng hay nội dung khiến người xem cảm thấy gần gũi và thấu hiểu.",
+   "example_en": "The speaker's personal story about overcoming failure deeply resonated with the audience.",
+   "example_vi": "Câu chuyện cá nhân của diễn giả về việc vượt qua thất bại đã tạo sự đồng cảm sâu sắc với khán giả."
+  }
+ ]
+}

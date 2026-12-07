@@ -1,0 +1,132 @@
+{
+ "id": "gsHOvTvSJ_0",
+ "created": "2026-12-07",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Diễn giả chia sẻ góc nhìn sâu sắc về việc vượt qua sự xấu hổ cá nhân và tập thể để hướng tới sự hàn gắn thực sự trong mối quan hệ lẫn xã hội. Bằng cách áp dụng quy trình bốn bước gồm nhận thức, thừa nhận, trách nhiệm và khắc phục, chúng ta có thể chuyển hóa vết thương quá khứ thành sự thấu hiểu và đoàn kết.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 9.67,
+   "d": 4.92,
+   "phrase": "go no contact",
+   "ipa": "/ɡoʊ noʊ ˈkɑːntækt/",
+   "quote": "More than a third of Americans say that they've gone \"no contact\"",
+   "meaning_vi": "cắt đứt mọi liên lạc",
+   "usage_vi": "Dùng khi ai đó chủ động ngừng giao tiếp hoàn toàn với bạn bè, người thân hoặc người yêu cũ để bảo vệ bản thân hoặc kết thúc mối quan hệ.",
+   "example_en": "After the painful breakup, she decided to go no contact with her ex to heal.",
+   "example_vi": "Sau cuộc chia tay đau đớn, cô ấy quyết định cắt đứt mọi liên lạc với người yêu cũ để chữa lành."
+  },
+  {
+   "t": 45.37,
+   "d": 2.67,
+   "phrase": "come to light",
+   "ipa": "/kʌm tə laɪt/",
+   "quote": "For me, this came to light seven years ago",
+   "meaning_vi": "được hé lộ, bước ra ánh sáng",
+   "usage_vi": "Dùng khi một sự thật, bí mật hoặc thông tin quan trọng bị che giấu trước đó mới được phát hiện hoặc công khai.",
+   "example_en": "New evidence came to light during the investigation, changing the course of the trial.",
+   "example_vi": "Bằng chứng mới đã bước ra ánh sáng trong cuộc điều tra, làm thay đổi diễn biến của phiên tòa."
+  },
+  {
+   "t": 100.01,
+   "d": 2.21,
+   "phrase": "be consumed with",
+   "ipa": "/bi kənˈsuːmd wɪð/",
+   "quote": "and I was consumed with shame",
+   "meaning_vi": "bị tràn ngập/bủa vây bởi (cảm xúc)",
+   "usage_vi": "Dùng để diễn tả một cảm xúc mạnh mẽ (như sự xấu hổ, tội lỗi, giận dữ) chiếm trọn suy nghĩ và tâm trí của một người.",
+   "example_en": "He was consumed with guilt after realizing how much his harsh words hurt his colleague.",
+   "example_vi": "Anh ấy bị tràn ngập bởi sự áy nấy sau khi nhận ra những lời nói gay gắt của mình đã làm tổn thương đồng nghiệp đến mức nào."
+  },
+  {
+   "t": 114.9,
+   "d": 3.42,
+   "phrase": "deep down",
+   "ipa": "/diːp daʊn/",
+   "quote": "because deep down I thought there was something wrong with me.",
+   "meaning_vi": "sâu thẳm bên trong",
+   "usage_vi": "Dùng để nói về cảm xúc, niềm tin hoặc suy nghĩ thực sự của một người dù bề ngoài họ có thể tỏ ra khác.",
+   "example_en": "Deep down, she knew that changing careers was the right decision for her mental health.",
+   "example_vi": "Sâu thẳm bên trong, cô ấy biết rằng chuyển đổi nghề nghiệp là quyết định đúng đắn cho sức khỏe tinh thần của mình."
+  },
+  {
+   "t": 129.88,
+   "d": 3.67,
+   "phrase": "at one's lowest low",
+   "ipa": "/æt wʌnz ˈloʊəst loʊ/",
+   "quote": "At my lowest low, I questioned my entire worth on this Earth.",
+   "meaning_vi": "ở thời điểm tồi tệ/bế tắc nhất",
+   "usage_vi": "Dùng để diễn tả giai đoạn khó khăn, khủng hoảng hoặc suy sụp tinh thần nhất trong cuộc đời của một người.",
+   "example_en": "Her close friends supported her when she was at her lowest low after losing her job.",
+   "example_vi": "Những người bạn thân đã hỗ trợ cô ấy khi cô ở giai đoạn bế tắc nhất sau khi mất việc."
+  },
+  {
+   "t": 199.36,
+   "d": 3.29,
+   "phrase": "in large part",
+   "ipa": "/ɪn lɑːrdʒ pɑːrt/",
+   "quote": "This collective shame that we're holding is in large part",
+   "meaning_vi": "phần lớn là do, chủ yếu nhờ",
+   "usage_vi": "Cụm trạng từ nối đứng ở đầu hoặc giữa câu để giải thích nguyên nhân chính gây ra một hiện tượng hay kết quả nào đó.",
+   "example_en": "The project's success was in large part due to the seamless teamwork of all members.",
+   "example_vi": "Thành công của dự án phần lớn là nhờ vào sự phối hợp ăn ý của tất cả các thành viên."
+  },
+  {
+   "t": 279.86,
+   "d": 3.54,
+   "phrase": "make amends",
+   "ipa": "/meɪk əˈmɛndz/",
+   "quote": "making amends in structural, symbolic",
+   "meaning_vi": "chuộc lỗi, đền bù tổn thương",
+   "usage_vi": "Dùng khi ai đó cố gắng sửa chữa sai lầm hoặc bù đắp cho những thiệt hại/tổn thương mà mình đã gây ra cho người khác.",
+   "example_en": "He apologized sincerely and tried to make amends by helping rebuild the damaged property.",
+   "example_vi": "Anh ấy đã thành thật xin lỗi và cố gắng chuộc lỗi bằng cách giúp dựng lại tài sản bị hư hỏng."
+  },
+  {
+   "t": 350.64,
+   "d": 4.59,
+   "phrase": "break down",
+   "ipa": "/breɪk daʊn/",
+   "quote": "and there, they teach you to break down big challenges",
+   "meaning_vi": "phân tích/chia nhỏ thành các phần",
+   "usage_vi": "Dùng khi bạn phân chia một khái niệm, dự án hoặc vấn đề phức tạp thành các chi tiết nhỏ hơn để dễ hiểu và giải quyết.",
+   "example_en": "The manager broke down the complex task into manageable daily objectives.",
+   "example_vi": "Người quản lý đã chia nhỏ nhiệm vụ phức tạp thành các mục tiêu hàng ngày dễ quản lý."
+  },
+  {
+   "t": 522.85,
+   "d": 3.46,
+   "phrase": "put practices in place",
+   "ipa": "/pʊt ˈpræktɪsɪz ɪn pleɪs/",
+   "quote": "and put practices in place at Liberation Ventures",
+   "meaning_vi": "áp dụng/thực thi các biện pháp hoặc quy trình",
+   "usage_vi": "Thường dùng trong bối cảnh công việc, tổ chức hoặc quản lý để nói về việc ban hành các chính sách, quy định mới.",
+   "example_en": "The company put new practices in place to prevent workplace burnout and enhance employee wellbeing.",
+   "example_vi": "Công ty đã áp dụng các biện pháp mới để ngăn ngừa tình trạng kiệt sức tại nơi làm việc và nâng cao sức khỏe cho nhân viên."
+  },
+  {
+   "t": 603.22,
+   "d": 6.34,
+   "phrase": "due process",
+   "ipa": "/duː ˈprɑːsɛs/",
+   "quote": "had forcibly incarcerated 120,000 Japanese Americans without due process.",
+   "meaning_vi": "quy trình pháp lý công bằng/đúng thủ tục",
+   "usage_vi": "Thuật ngữ pháp lý và xã hội chỉ việc đảm bảo quyền lợi cá nhân theo đúng luật pháp và trình tự công minh. Rất tốt cho IELTS Writing Task 2.",
+   "example_en": "Every citizen has the fundamental right to due process before any penalty is imposed.",
+   "example_vi": "Mọi công dân đều có quyền cơ bản được xét xử theo đúng quy trình pháp lý trước khi bất kỳ hình phạt nào được áp dụng."
+  },
+  {
+   "t": 763.09,
+   "d": 4.38,
+   "phrase": "work through",
+   "ipa": "/wɜːrk θruː/",
+   "quote": "I started working through this shame, through acknowledgment.",
+   "meaning_vi": "từng bước giải quyết/vượt qua",
+   "usage_vi": "Dùng khi kiên nhẫn đối mặt và vượt qua khó khăn, mâu thuẫn hoặc những nỗi đau tâm lý phức tạp.",
+   "example_en": "It took them several months of counseling to work through their communication issues.",
+   "example_vi": "Họ phải mất vài tháng tư vấn tâm lý để từng bước giải quyết các mâu thuẫn trong giao tiếp."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "JSnSGizC2tI",
+ "created": "2026-12-07",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ những kinh nghiệm thực tế trong việc ứng dụng Claude AI để tự động hóa quy trình công việc, xử lý tài liệu và lập trình ứng dụng bằng ngôn ngữ tự nhiên. Tác giả nhấn mạnh việc kết nối các công cụ phần mềm với AI và bắt tay vào thực hành trực tiếp thay vì sa vào việc học lý thuyết quá mức.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 39.21,
+   "d": 3.12,
+   "phrase": "get the most out of",
+   "ipa": "/ɡɛt ðə moʊst aʊt ʌv/",
+   "quote": "is the most powerful way to get the most out of it.",
+   "meaning_vi": "tận dụng tối đa",
+   "usage_vi": "Dùng khi nói về việc khai thác hết giá trị, lợi ích của một công cụ, cơ hội hay trải nghiệm.",
+   "example_en": "To get the most out of this language course, you should practice speaking with native speakers every day.",
+   "example_vi": "Để tận dụng tối đa khóa học ngôn ngữ này, bạn nên luyện nói với người bản xứ mỗi ngày."
+  },
+  {
+   "t": 113.29,
+   "d": 2.55,
+   "phrase": "broadly speaking",
+   "ipa": "/ˈbrɔːdli ˈspiːkɪŋ/",
+   "quote": "And broadly speaking, there's two kinds of tasks.",
+   "meaning_vi": "nói một cách tổng quát",
+   "usage_vi": "Dùng như một cụm từ nối để đưa ra nhận định chung trước khi đi vào chi tiết, rất hữu ích trong IELTS Speaking Part 3.",
+   "example_en": "Broadly speaking, advances in technology have significantly improved our standard of living.",
+   "example_vi": "Nói một cách tổng quát, những tiến bộ công nghệ đã cải thiện đáng kể mức sống của chúng ta."
+  },
+  {
+   "t": 136.96,
+   "d": 2.5,
+   "phrase": "trial and error",
+   "ipa": "/ˈtraɪəl ənd ˈɛrər/",
+   "quote": "because it's one of those things where it's sort of trial and error.",
+   "meaning_vi": "phương pháp thử và sai",
+   "usage_vi": "Dùng để diễn tả quá trình học hỏi hoặc giải quyết vấn đề bằng cách thử nghiệm liên tục và rút kinh nghiệm từ thất bại.",
+   "example_en": "Finding the right prompt for the AI model required a lot of trial and error.",
+   "example_vi": "Tìm ra câu lệnh phù hợp cho mô hình AI đòi hỏi rất nhiều lần thử và sai."
+  },
+  {
+   "t": 161.38,
+   "d": 3.09,
+   "phrase": "time-consuming",
+   "ipa": "/ˈtaɪm kənˌsuːmɪŋ/",
+   "quote": "So that can be very powerful because it's very time consuming to do,",
+   "meaning_vi": "tốn nhiều thời gian",
+   "usage_vi": "Tính từ trang trọng giúp nâng điểm Lexical Resource khi thay thế cho các cụm từ đơn giản như 'takes a lot of time'.",
+   "example_en": "Sorting through hundreds of physical receipts is a time-consuming task that can be automated.",
+   "example_vi": "Phân loại hàng trăm hóa đơn giấy là một công việc tốn thời gian có thể được tự động hóa."
+  },
+  {
+   "t": 178.17,
+   "d": 3.0,
+   "phrase": "come across",
+   "ipa": "/kʌm əˈkrɔːs/",
+   "quote": "I'm yet to find or come across a file",
+   "meaning_vi": "tình cờ bắt gặp / thấy",
+   "usage_vi": "Cụm động từ tự nhiên dùng khi vô tình tìm thấy thông tin, tài liệu hoặc sự việc trong quá trình làm việc.",
+   "example_en": "While researching for my IELTS essay, I came across an interesting article about renewable energy.",
+   "example_vi": "Trong lúc nghiên cứu cho bài luận IELTS, tôi vô tình bắt gặp một bài báo rất hay về năng lượng tái tạo."
+  },
+  {
+   "t": 208.17,
+   "d": 1.58,
+   "phrase": "a game changer",
+   "ipa": "/ə ˈɡeɪm ˌtʃeɪndʒər/",
+   "quote": "For me, it's an absolute game changer.",
+   "meaning_vi": "yếu tố làm thay đổi hoàn toàn cục diện",
+   "usage_vi": "Thành ngữ rất phổ biến khi thảo luận về công nghệ mới, sản phẩm sáng tạo hoặc quyết định mang tính bứt phá.",
+   "example_en": "The introduction of generative AI has been a game changer for content creators.",
+   "example_vi": "Sự ra đời của AI tạo sinh đã làm thay đổi hoàn toàn cục diện đối với các nhà sáng tạo nội dung."
+  },
+  {
+   "t": 259.25,
+   "d": 2.29,
+   "phrase": "in the background",
+   "ipa": "/ɪn ðə ˈbækɡraʊnd/",
+   "quote": "They can all work in the background and it's in a project.",
+   "meaning_vi": "ở chế độ ẩn / chạy ngầm",
+   "usage_vi": "Dùng trong bối cảnh công nghệ hoặc công việc để nói về các ứng dụng hay tiến trình diễn ra song song mà không cần can thiệp liên tục.",
+   "example_en": "You can leave the data analysis running in the background while you focus on writing the report.",
+   "example_vi": "Bạn có thể để quá trình phân tích dữ liệu chạy ngầm trong khi tập trung viết báo cáo."
+  },
+  {
+   "t": 292.99,
+   "d": 2.3,
+   "phrase": "where the magic happens",
+   "ipa": "/wɛr ðə ˈmædʒɪk ˈhæpənz/",
+   "quote": "this is really where the magic happens.",
+   "meaning_vi": "nơi những điều tuyệt vời thực sự diễn ra",
+   "usage_vi": "Thành ngữ thân mật dùng để nhấn mạnh bước quan trọng nhất hoặc tính năng cốt lõi tạo ra giá trị đột phá.",
+   "example_en": "Integrating all your communication channels into one app is where the magic happens.",
+   "example_vi": "Tích hợp tất cả các kênh giao tiếp của bạn vào một ứng dụng chính là nơi những điều tuyệt vời thực sự diễn ra."
+  },
+  {
+   "t": 536.09,
+   "d": 1.41,
+   "phrase": "natural language",
+   "ipa": "/ˈnætʃərəl ˈlæŋɡwɪdʒ/",
+   "quote": "is just done with natural language.",
+   "meaning_vi": "ngôn ngữ tự nhiên",
+   "usage_vi": "Thuật ngữ chuyên ngành CNTT dùng để chỉ ngôn ngữ giao tiếp bình thường của con người (khác với ngôn ngữ lập trình).",
+   "example_en": "Modern AI systems allow users to build applications using simple natural language instructions.",
+   "example_vi": "Các hệ thống AI hiện đại cho phép người dùng xây dựng ứng dụng chỉ bằng các chỉ dẫn bằng ngôn ngữ tự nhiên đơn giản."
+  },
+  {
+   "t": 555.25,
+   "d": 1.62,
+   "phrase": "break through",
+   "ipa": "/breɪk θruː/",
+   "quote": "that a lot of people need to break through",
+   "meaning_vi": "vượt qua, bứt phá",
+   "usage_vi": "Dùng khi nói về việc vượt qua rào cản tâm lý, khó khăn hoặc giới hạn để đạt tới tầm cao mới.",
+   "example_en": "Once you break through the initial fear of speaking English, your fluency will improve rapidly.",
+   "example_vi": "Một khi bạn vượt qua được nỗi sợ nói tiếng Anh ban đầu, độ trôi chảy của bạn sẽ cải thiện nhanh chóng."
+  },
+  {
+   "t": 689.54,
+   "d": 1.83,
+   "phrase": "the limit is your imagination",
+   "ipa": "/ðə ˈlɪmɪt ɪz jʊər ɪˌmædʒɪˈneɪʃn/",
+   "quote": "The limit really is your imagination.",
+   "meaning_vi": "giới hạn duy nhất là trí tưởng tượng",
+   "usage_vi": "Thành ngữ ấn tượng dùng để khẳng định tiềm năng vô hạn của một công cụ, giải pháp hoặc năng lực cá nhân.",
+   "example_en": "With powerful digital tools available today, the limit really is your imagination when starting a online business.",
+   "example_vi": "Với các công cụ kỹ thuật số mạnh mẽ ngày nay, giới hạn duy nhất thực sự là trí tưởng tượng của bạn khi bắt đầu một doanh nghiệp trực tuyến."
+  }
+ ]
+}

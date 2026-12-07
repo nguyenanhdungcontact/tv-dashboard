@@ -1,0 +1,143 @@
+{
+ "id": "RcgCffL8UCg",
+ "created": "2026-12-07",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích lý do NASA quyết định hủy bỏ dự án tháp phóng di động Mobile Launcher 2 (ML2) trị giá hàng tỷ USD do tình trạng đội vốn và chậm tiến độ nghiêm trọng. Dù vậy, chương trình Artemis đưa con người trở lại Mặt Trăng vẫn tiếp tục nhờ việc tái sử dụng bệ phóng ML1 và điều chỉnh thiết kế tên lửa.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 3.12,
+   "d": 14.4,
+   "phrase": "out of this world",
+   "ipa": "/ˌaʊt əv ðɪs ˈwɜːrld/",
+   "quote": "NASA is pretty good. In fact you could say it’s out of this world…",
+   "meaning_vi": "tuyệt vời, phi thường",
+   "usage_vi": "Dùng để khen ngợi chất lượng dịch vụ, trải nghiệm hoặc công trình vô cùng ấn tượng.",
+   "example_en": "The customer service at the resort was simply out of this world.",
+   "example_vi": "Dịch vụ khách hàng tại khu nghỉ dưỡng đó đơn giản là tuyệt vời ngoài mong đợi."
+  },
+  {
+   "t": 102.16,
+   "d": 4.88,
+   "phrase": "do the groundwork",
+   "ipa": "/duː ðə ˈɡraʊndwɜːrk/",
+   "quote": "there’s a lot of groundwork that needs to be done. Both on and off the ground.",
+   "meaning_vi": "làm công tác nền tảng, chuẩn bị ban đầu",
+   "usage_vi": "Dùng khi nói về việc chuẩn bị kỹ lưỡng các bước cơ bản trước khi triển khai dự án hay kế hoạch lớn.",
+   "example_en": "Before applying to top universities abroad, you need to do the groundwork by building a strong academic profile.",
+   "example_vi": "Trước khi nộp hồ sơ vào các trường đại học hàng đầu ở nước ngoài, bạn cần làm tốt công tác chuẩn bị bằng cách xây dựng một hồ sơ học tập ấn tượng."
+  },
+  {
+   "t": 133.44,
+   "d": 5.2,
+   "phrase": "get ahead of oneself",
+   "ipa": "/ɡet əˈhed əv wʌnˈsɛlf/",
+   "quote": "But! Again, we’re getting ahead of ourselves. The journey of a thousand miles starts with a single",
+   "meaning_vi": "vội vàng, cầm đèn chạy trước ô tô",
+   "usage_vi": "Dùng để tự nhắc nhở hoặc khuyên ai đó đừng vội kết luận hay lập kế hoạch quá xa khi chưa xong bước hiện tại.",
+   "example_en": "Let us not get ahead of ourselves; we still have to pass the initial screening round.",
+   "example_vi": "Chúng ta đừng vội mừng quá sớm; chúng ta vẫn còn phải vượt qua vòng sơ tuyển đã."
+  },
+  {
+   "t": 312.8,
+   "d": 4.24,
+   "phrase": "tailor-made",
+   "ipa": "/ˌteɪlər ˈmeɪd/",
+   "quote": "so the tower they blast off from needs to be tailor made for each one.",
+   "meaning_vi": "được thiết kế riêng, may đo theo yêu cầu",
+   "usage_vi": "Rất hữu ích trong IELTS khi nói về lộ trình học tập, giải pháp kinh doanh hoặc dịch vụ cá nhân hóa.",
+   "example_en": "The company offers tailor-made training programs to suit each client's specific needs.",
+   "example_vi": "Công ty cung cấp các chương trình đào tạo được thiết kế riêng để phù hợp với nhu cầu cụ thể của từng khách hàng."
+  },
+  {
+   "t": 465.68,
+   "d": 2.72,
+   "phrase": "massive implications",
+   "ipa": "/ˈmæsɪv ˌɪmplɪˈkeɪʃənz/",
+   "quote": "but it had massive implications for the launcher.",
+   "meaning_vi": "những hệ quả/tác động cực kỳ to lớn",
+   "usage_vi": "Thường dùng trong IELTS Speaking và Writing Task 2 khi phân tích ảnh hưởng của một quyết định hay chính sách.",
+   "example_en": "The sudden shift in government policy had massive implications for small business owners.",
+   "example_vi": "Sự thay đổi đột ngột trong chính sách của chính phủ đã mang lại những hệ quả to lớn đối với các chủ doanh nghiệp nhỏ."
+  },
+  {
+   "t": 472.96,
+   "d": 5.52,
+   "phrase": "at a whim",
+   "ipa": "/æt ə wɪm/",
+   "quote": "lowered at a whim. Given that, it means 13-metres might as well be 300-metres,",
+   "meaning_vi": "tùy hứng, bộc phát",
+   "usage_vi": "Dùng để chỉ một hành động diễn ra bộc phát mà không có sự suy tính hay kế hoạch từ trước.",
+   "example_en": "You cannot just change the project scope at a whim without consulting the engineering team.",
+   "example_vi": "Bạn không thể cứ tùy hứng thay đổi quy mô dự án mà không tham khảo ý kiến của đội ngũ kỹ thuật."
+  },
+  {
+   "t": 551.52,
+   "d": 6.24,
+   "phrase": "no easy feat",
+   "ipa": "/noʊ ˈiːzi fiːt/",
+   "quote": "With each module around 250-tonnes this was no easy feat. It called for one of",
+   "meaning_vi": "không phải là nhiệm vụ/kỳ tích dễ dàng",
+   "usage_vi": "Dùng để nhấn mạnh sự nỗ lực vượt bậc cần thiết để hoàn thành một mục tiêu khó khăn.",
+   "example_en": "Balancing a full-time job while preparing for the IELTS exam is no easy feat.",
+   "example_vi": "Vừa làm việc toàn thời gian vừa chuẩn bị cho kỳ thi IELTS không phải là một thử thách dễ dàng."
+  },
+  {
+   "t": 601.28,
+   "d": 6.4,
+   "phrase": "fire on all engines",
+   "ipa": "/ˈfaɪər ɒn ɔːl ˈɛndʒɪnz/",
+   "quote": "Well, beneath the steel exterior, the Artemis program hasn’t exactly been firing on all engines.",
+   "meaning_vi": "hoạt động hết công suất, trơn tru",
+   "usage_vi": "Dùng để miêu tả một bộ máy, tổ chức hay đội ngũ đang vận hành vô cùng hiệu quả ở mức tối đa.",
+   "example_en": "After resolving the supply chain issues, the factory is once again firing on all engines.",
+   "example_vi": "Sau khi giải quyết các vấn đề về chuỗi cung ứng, nhà máy đã hoạt động hết công suất trở lại."
+  },
+  {
+   "t": 683.04,
+   "d": 4.4,
+   "phrase": "go hand in hand with",
+   "ipa": "/ɡoʊ hænd ɪn hænd wɪð/",
+   "quote": "And of course delays came hand in hand with cost over-runs.",
+   "meaning_vi": "đi liền với, đồng hành cùng",
+   "usage_vi": "Rất hay dùng trong IELTS Writing để nói về hai hiện tượng luôn đi kèm với nhau (ví dụ: quyền lợi và trách nhiệm).",
+   "example_en": "Great professional achievements usually go hand in hand with continuous personal sacrifice.",
+   "example_vi": "Những thành tựu sự nghiệp lớn thường đi liền với những đánh đổi cá nhân liên tục."
+  },
+  {
+   "t": 736.88,
+   "d": 3.52,
+   "phrase": "lay something bare",
+   "ipa": "/leɪ ˈsʌmθɪŋ bɛr/",
+   "quote": "A 2024 report laid the problems bare,",
+   "meaning_vi": "phơi bày, làm rõ thực trạng",
+   "usage_vi": "Dùng khi báo cáo, kiểm toán hoặc phân tích làm lộ ra những điểm yếu hoặc sự thật bị che giấu.",
+   "example_en": "The independent audit laid bare the structural weaknesses of the financial institution.",
+   "example_vi": "Cuộc kiểm toán độc lập đã phơi bày những điểm yếu về mặt cấu trúc của định chế tài chính này."
+  },
+  {
+   "t": 806.72,
+   "d": 5.28,
+   "phrase": "go stratospheric",
+   "ipa": "/ɡoʊ ˌstrætəˈsfɪrɪk/",
+   "quote": "for subcontractors and equipment procurement went stratospheric.",
+   "meaning_vi": "tăng vọt lên mức kỷ lục",
+   "usage_vi": "Dùng để mô tả sự bùng nổ về chi phí, giá cả, độ nổi tiếng hay mức tiêu thụ.",
+   "example_en": "Housing prices in major metropolitan areas have gone stratospheric over the past decade.",
+   "example_vi": "Giá nhà đất tại các khu vực đô thị lớn đã tăng vọt lên mức kỷ lục trong thập kỷ qua."
+  },
+  {
+   "t": 928.64,
+   "d": 4.64,
+   "phrase": "cut something loose",
+   "ipa": "/kʌt ˈsʌmθɪŋ luːs/",
+   "quote": "to keep and if that means cutting something loose then that’s kind of what has to happen.",
+   "meaning_vi": "cắt bỏ, loại trừ thứ kém hiệu quả",
+   "usage_vi": "Dùng trong quản trị doanh nghiệp hoặc tài chính khi quyết định ngừng đầu tư vào một hạng mục tốn kém.",
+   "example_en": "The company decided to cut loose its unprofitable subsidiaries to cut down operating expenses.",
+   "example_vi": "Công ty quyết định cắt bỏ các công ty con không có lãi để giảm bớt chi phí vận hành."
+  }
+ ]
+}

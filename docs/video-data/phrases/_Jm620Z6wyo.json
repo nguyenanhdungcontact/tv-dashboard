@@ -1,0 +1,143 @@
+{
+ "id": "_Jm620Z6wyo",
+ "created": "2026-12-07",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Kurzgesagt cảnh báo về nguy cơ các công cụ AI đang thương mại hóa và làm mất đi giá trị thực sự của quá trình sáng tạo nghệ thuật thủ công. Kênh khẳng định tiếp tục kiên trì chọn con đường sáng tạo bằng tâm huyết của con người và kêu gọi sự ủng hộ từ cộng đồng cho các tác phẩm chân chính.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 40.24,
+   "d": 3.76,
+   "phrase": "disheartening",
+   "ipa": "/dɪsˈhɑːr.t̬ən.ɪŋ/",
+   "quote": "It is incredibly disheartening to see the worst people threatening our",
+   "meaning_vi": "làm nản lòng, gây thất vọng",
+   "usage_vi": "Dùng làm tính từ để mô tả một tình huống, tin tức hoặc trải nghiệm khiến ai đó mất đi động lực hoặc niềm tin.",
+   "example_en": "It is disheartening to see how quickly traditional craft skills are being forgotten.",
+   "example_vi": "Thật nản lòng khi thấy các kỹ năng thủ công truyền thống đang bị lãng quên nhanh chóng đến vậy."
+  },
+  {
+   "t": 98.0,
+   "d": 3.52,
+   "phrase": "power through",
+   "ipa": "/ˈpaʊ.ɚ θruː/",
+   "quote": "experience and power through these unpleasant emotions.",
+   "meaning_vi": "vượt qua khó khăn bằng sự quyết tâm",
+   "usage_vi": "Dùng khi cố gắng làm việc liên tục hoặc kiên trì hoàn thành điều gì đó dù mệt mỏi hay gặp chướng ngại.",
+   "example_en": "She had to power through late hours of studying to meet the IELTS target score.",
+   "example_vi": "Cô ấy đã phải kiên trì thức khuya học bài để đạt được mục tiêu điểm IELTS."
+  },
+  {
+   "t": 104.8,
+   "d": 4.08,
+   "phrase": "feel like a fraud",
+   "ipa": "/fiːl laɪk ə frɔːd/",
+   "quote": "sigh in disappointment and occasionally feel like a fraud.",
+   "meaning_vi": "cảm thấy mình như kẻ giả mạo (hội chứng Impostor)",
+   "usage_vi": "Diễn tả cảm giác hoài nghi bản thân, cho rằng thành công của mình chỉ là do may mắn chứ không phải do thực lực.",
+   "example_en": "Despite receiving the promotion, he couldn't help but feel like a fraud.",
+   "example_vi": "Dù được thăng chức, anh ấy vẫn không thể thoát khỏi cảm giác mình là một kẻ giả mạo."
+  },
+  {
+   "t": 111.2,
+   "d": 3.68,
+   "phrase": "click into place",
+   "ipa": "/klɪk ˈɪn.tuː pleɪs/",
+   "quote": "And then… suddenly everything clicks into place.",
+   "meaning_vi": "trở nên rõ ràng, vào đúng khớp",
+   "usage_vi": "Dùng khi các ý tưởng, mảnh ghép thông tin hoặc kế hoạch đột nhiên trở nên dễ hiểu, mạch lạc hoặc đi đúng hướng.",
+   "example_en": "After weeks of research, all the pieces of the puzzle suddenly clicked into place.",
+   "example_vi": "Sau nhiều tuần nghiên cứu, mọi mảnh ghép của vấn đề đột nhiên trở nên rõ ràng."
+  },
+  {
+   "t": 141.68,
+   "d": 3.36,
+   "phrase": "inch towards",
+   "ipa": "/ɪntʃ tɔːrdz/",
+   "quote": "Inching slowly towards the artist you want to be.",
+   "meaning_vi": "nhích từng chút một tiến về phía",
+   "usage_vi": "Miêu tả sự tiến triển chậm rãi, từng bước nhỏ nhưng kiên trì tiến tới mục tiêu.",
+   "example_en": "The startup is slowly inching towards profitability after years of hard work.",
+   "example_vi": "Công ty khởi nghiệp đang chậm rãi nhích từng chút một tới mức có lợi nhuận sau nhiều năm nỗ lực."
+  },
+  {
+   "t": 147.76,
+   "d": 5.12,
+   "phrase": "seek novel ways",
+   "ipa": "/siːk ˈnɑː.vəl weɪz/",
+   "quote": "find your own creative language and seek novel ways to make better art.",
+   "meaning_vi": "tìm kiếm những phương pháp mới lạ",
+   "usage_vi": "Cụm từ rất hay cho IELTS Speaking/Writing (Lexical Resource) để nói về sự sáng tạo, cải tiến trong công việc hoặc giải quyết vấn đề.",
+   "example_en": "Educators are constantly seeking novel ways to engage students in online learning.",
+   "example_vi": "Các nhà giáo dục liên tục tìm kiếm những phương pháp mới lạ để thu hút học sinh trong việc học trực tuyến."
+  },
+  {
+   "t": 222.72,
+   "d": 4.96,
+   "phrase": "give in to",
+   "ipa": "/ɡɪv ɪn tuː/",
+   "quote": "How hard must it be for young creatives not to give in to the allure of AI?",
+   "meaning_vi": "頭 hàng, nhượng bộ trước",
+   "usage_vi": "Dùng khi bạn không thể kháng cự lại một cám dỗ, áp lực hoặc đòi hỏi nào đó.",
+   "example_en": "Try not to give in to the temptation of skipping your daily exercise routine.",
+   "example_vi": "Hãy cố gắng không nhượng bộ trước sự cám dỗ của việc bỏ thói quen tập thể dục hàng ngày."
+  },
+  {
+   "t": 222.72,
+   "d": 4.96,
+   "phrase": "the allure of",
+   "ipa": "/ði əˈlʊr əv/",
+   "quote": "How hard must it be for young creatives not to give in to the allure of AI?",
+   "meaning_vi": "sự lôi cuốn, quyến rũ của",
+   "usage_vi": "Thường dùng trong văn viết nâng cao (IELTS Task 2) để miêu tả sức hút kỳ diệu hoặc sự hấp dẫn của một điều gì đó.",
+   "example_en": "The allure of big city life continues to attract thousands of young professionals each year.",
+   "example_vi": "Sức hút của cuộc sống thành phố lớn tiếp tục thu hút hàng ngàn chuyên gia trẻ mỗi năm."
+  },
+  {
+   "t": 272.0,
+   "d": 6.4,
+   "phrase": "draw a line in the sand",
+   "ipa": "/drɔː ə laɪn ɪn ðə sænd/",
+   "quote": "But we are drawing a line in the sand here: We are doubling down on human creativity.",
+   "meaning_vi": "vạch ra giới hạn không thể vượt qua",
+   "usage_vi": "Thành ngữ dùng khi bạn đưa ra quyết định kiên quyết dừng một hành động hoặc không chấp nhận sự vượt ngưỡng nào đó.",
+   "example_en": "Management decided to draw a line in the sand regarding workplace safety violations.",
+   "example_vi": "Ban quản lý quyết định vạch ra ranh giới cứng rắn đối với các vi phạm an toàn lao động."
+  },
+  {
+   "t": 272.0,
+   "d": 6.4,
+   "phrase": "double down on",
+   "ipa": "/ˈdʌb.əl daʊn ɑːn/",
+   "quote": "But we are drawing a line in the sand here: We are doubling down on human creativity.",
+   "meaning_vi": "tăng gấp đôi nỗ lực vào",
+   "usage_vi": "Dùng khi quyết định dồn thêm nhiều năng lượng, nguồn lực hoặc niềm tin vào một chiến lược dù gặp rủi ro hay thách thức.",
+   "example_en": "The company chose to double down on renewable energy despite current market volatility.",
+   "example_vi": "Công ty đã chọn dồn thêm nguồn lực vào năng lượng tái tạo bất chấp sự biến động hiện tại của thị trường."
+  },
+  {
+   "t": 307.36,
+   "d": 2.32,
+   "phrase": "retrace one's journey",
+   "ipa": "/riːˈtreɪs wʌnz ˈdʒɝː.ni/",
+   "quote": "Retrace our journey of becoming good at",
+   "meaning_vi": "nhìn lại/đi lại hành trình của ai đó",
+   "usage_vi": "Cụm từ diễn tả việc nhớ lại, chiêm nghiệm lại toàn bộ quá trình phát triển hoặc đi lại con đường quá khứ.",
+   "example_en": "The documentary allows viewers to retrace the band's journey to international stardom.",
+   "example_vi": "Bộ phim tài liệu cho phép người xem nhìn lại hành trình tiến đến ngôi sao quốc tế của ban nhạc."
+  },
+  {
+   "t": 347.36,
+   "d": 6.16,
+   "phrase": "pour one's heart and soul into",
+   "ipa": "/pɔːr wʌnz hɑːrt ænd soʊl ˈɪn.tuː/",
+   "quote": "over 70 creatives that always pour their heart and soul into creating your favorite videos.",
+   "meaning_vi": "dồn hết tâm huyết vào",
+   "usage_vi": "Diễn tả sự tận tụy, hết lòng dốc sức vì một dự án, công việc hay đam mê nào đó.",
+   "example_en": "She poured her heart and soul into creating a memorable dining experience for her guests.",
+   "example_vi": "Cô ấy đã dồn hết tâm huyết vào việc tạo ra một trải nghiệm ẩm thực đáng nhớ cho thực khách."
+  }
+ ]
+}
