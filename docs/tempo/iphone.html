@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="78d4c31ae80d">
+<meta name="tempo-build" content="96b721b52eee">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -508,6 +508,13 @@ html.wide .tabs{padding-left:max(12px,calc((100% - 320px)/2));padding-right:max(
 html.wide .tray{left:auto;right:calc(var(--sar) + 22px);transform:none;width:min(calc((100% - 84px)*.545),680px)}
 html.wide .fab{left:auto;right:calc(var(--sar) + 22px)}
 html.wide .pfbar{left:calc(45.5% + 6px)}
+/* iPad Capture/Plan: each column scrolls on its own */
+html.split,html.split body{height:100%;overflow:hidden}
+html.split .wrap{height:100dvh;grid-template-rows:auto auto minmax(0,1fr);padding-bottom:0}
+html.split #v-capture,html.split #v-plan{min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:calc(var(--sab) + var(--bar) + 40px)}
+html.split #v-capture{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16px);mask-image:linear-gradient(180deg,transparent 0,#000 16px)}
+html.split .pfbar{right:auto;height:56px;padding:0 16px 8px;background:linear-gradient(180deg,rgba(0,0,0,.97) 70%,rgba(0,0,0,0))}
+html.split #v-capture::-webkit-scrollbar,html.split #v-plan::-webkit-scrollbar{display:none}
 html.wide .mc{height:64px}
 html.wide .sheet{border-radius:0 0 26px 26px}
 /* focus tab: same clock, fuse ring and music as Andy's dashboard (iphone-focus.html) */
@@ -717,6 +724,27 @@ html.wide .fpick #fPk{max-height:none;flex:1;min-height:0}
 html.wide.fpk .mscrim{opacity:1;pointer-events:auto}
 html.wide #fGlow{left:26%}
 html.focusing:not(.fawake) #v-focus .fhead{opacity:.22}
+/* iPad landscape Focus: one screen, no page scroll, the clock fills its column */
+@media (orientation:landscape){
+  html.wide.ftab,html.wide.ftab body{height:100%;overflow:hidden}
+  html.wide.ftab .wrap{padding-top:calc(var(--sat) + 12px);padding-bottom:calc(var(--sab) + 6px)}
+  html.wide .fwrap{height:calc(100dvh - var(--sat) - var(--sab) - 18px);gap:10px 32px;grid-template-rows:auto auto minmax(0,1fr) auto auto auto}
+  html.wide #faceWrap{height:auto;min-height:0;align-self:stretch;position:relative;padding:0}
+  html.wide #face{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0!important}
+  html.wide .fcal{overflow:hidden;padding:10px 14px 8px}
+  html.wide .fcal .mcd{display:none}
+  html.wide .fcal{display:flex;flex-direction:column}
+  html.wide .fcal .mgr{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center}
+  html.wide .fcal .mgd{flex:1;min-height:0;grid-auto-rows:minmax(0,1fr);max-height:370px}
+  html.wide .fcal .mc{height:auto;min-height:0;max-height:60px}
+  html.wide .fword{padding:12px 18px}
+  html.wide .fword .ww{font-size:26px}
+  html.wide .fword .we{-webkit-line-clamp:1}
+  html.wide .fword .wv{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  html.wide .fword .wbtn button{width:38px;height:38px}
+  html.wide .ftl{height:86px}
+  html.wide .ftick,html.wide .fmus{height:46px}
+}
 @media (orientation:portrait){
   html.wide .fwrap{max-width:720px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:none;grid-template-areas:"head head" "clock clock" "core core" "word word" "cal cal" "tick mus" "tl tl"}
   html.wide #faceWrap{height:min(80vw,42vh)}
@@ -1019,6 +1047,7 @@ function drawFace(now){if(!fS)return;const cv=$('face'),ctx=cv.getContext('2d'),
 function fLoop(now){fRAF=0;if(UI.tab!=='focus'||document.hidden)return;drawFace(now);fRAF=requestAnimationFrame(fLoop)}
 function fStart(){if(!fRAF){fT0=performance.now();fSize();fRAF=requestAnimationFrame(fLoop)}}
 addEventListener('resize',()=>{if(UI.tab==='focus'){fSize();setTimeout(fSize,400)}});
+if(window.ResizeObserver)new ResizeObserver(()=>{if(UI.tab==='focus'&&fS!==Math.floor(Math.min($('faceWrap').clientWidth,$('faceWrap').clientHeight)))fSize()}).observe($('faceWrap'));
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&UI.tab==='focus'){fStart();fPaint();fWake()}});
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{if(UI.tab==='focus')fSize()});
 function fPaint(){const f=FZ(),ms=fLeft(),busy=f.run||f.left,t=f.id&&T(f.id),p=t&&P(t.projectId),c=t?(p?col(p):'var(--accent)'):'var(--accent)';
@@ -1210,7 +1239,7 @@ function render(){
   $('banner').innerHTML=S.sample?'<div class="banner"><span>These are sample tasks so you can see how it works.</span><button class="mini" data-act="clearSample">Clear samples</button></div>':'';
   document.documentElement.classList.toggle('wide',wide());
   for(const b of $('tabs').children)b.classList.toggle('on',b.dataset.v===UI.tab||(wide()&&b.dataset.v==='capture'&&isPlan()));
-  document.documentElement.classList.toggle('ftab',UI.tab==='focus');for(const v of['capture','plan','cal','proj','focus'])$('v-'+v).classList.toggle('hide',!(v==='capture'?isCap():v==='plan'?isPlan():UI.tab===v));
+  document.documentElement.classList.toggle('ftab',UI.tab==='focus');document.documentElement.classList.toggle('split',wide()&&(UI.tab==='capture'||UI.tab==='plan'));for(const v of['capture','plan','cal','proj','focus'])$('v-'+v).classList.toggle('hide',!(v==='capture'?isCap():v==='plan'?isPlan():UI.tab===v));
   $('tray').classList.toggle('hide',!isPlan()||!!UI.trayMin);$('fab').classList.toggle('hide',!isPlan()||!UI.trayMin);
   if(!isPlan())document.querySelector('.wrap').style.paddingBottom='';
   if(isCap())rCapture();if(isPlan())rPlan();if(UI.tab==='proj')rProj();if(UI.tab==='focus')rFocus();
@@ -1227,7 +1256,7 @@ function rCapture(newId){
   {const dt=$('capDot'),cp=P(capP);dt.style.setProperty('--pc',cp?col(cp):'var(--accent)');dt.classList.toggle('m',capK);dt.style.setProperty('--mc',capM.tag==='o'&&cp?col(cp):MC[capM.tag]);$('capIn').closest('.cap').classList.toggle('msm',capK);
    const mr=$('capMs');if(capK){mr.innerHTML=msRow(capM.tag,capM.rep,'capMsr');bindMs(mr,capM,()=>rCapture())}else mr.innerHTML=''}
   const list=S.tasks.filter(t=>!t.done&&!t.projectId&&!t.date&&!isM(t)).sort((a,b)=>b.created-a.created);
-  $('inbox').innerHTML=`<h4><span>Unsorted</span><span>${list.length}</span></h4>`+(list.length?list.map(t=>`<div class="swr"><div class="row ${t.id===newId?'new':''}" data-swipe="${t.id}"><div class="t" data-act="edit" data-id="${t.id}"><b>${esc(t.title)}</b></div><button class="mini" data-act="today" data-id="${t.id}">Today</button></div></div>`).join(''):'<div class="empty"><b>Inbox zero.</b></div>');
+  $('inbox').innerHTML=`<h4><span>Unsorted</span><span>${list.length}</span></h4>`+(list.length?list.map(t=>`<div class="swr"><div class="row ${t.id===newId?'new':''}" data-swipe="${t.id}"${wide()?` data-drag="${t.id}"`:''}><div class="t" data-act="edit" data-id="${t.id}"><b>${esc(t.title)}</b></div><button class="mini" data-act="today" data-id="${t.id}">Today</button></div></div>`).join(''):'<div class="empty"><b>Inbox zero.</b></div>');
   rMs();requestAnimationFrame(()=>{centerChip($('capProj'));centerChip($('capDate'))});
 }
 function miniCal(){const now=new Date(),first=new Date(now.getFullYear(),now.getMonth()+capPk,1),last=new Date(first.getFullYear(),first.getMonth()+1,0),off=(first.getDay()+6)%7,gs=add(first,-off),n=Math.ceil((off+last.getDate())/7)*7,tk=TK();
@@ -1265,9 +1294,9 @@ function rMs(){if(UI.cdF&&UI.cdF!=='all'&&UI.cdF!=='none'&&!P(UI.cdF))UI.cdF='al
 {let sx=null,sy=0;const el=$('mcal');
  el.addEventListener('touchstart',e=>{if(!e.target.closest('.mgr'))return;const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});
  el.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){calM+=dx<0?1:-1;rMs();const g=document.querySelector('.mgd');g.classList.add(dx<0?'sl':'sr');suppress=true;setTimeout(()=>suppress=false,60)}})}
-function pfSync(){const pl=$('pfPill'),bar=$('pfBar'),on=isPlan()&&!$('v-plan').classList.contains('hide')&&$('planF').getBoundingClientRect().bottom<bar.offsetHeight;bar.classList.toggle('on',on);$('planF').classList.toggle('away',on)}
-addEventListener('scroll',pfSync,{passive:true});
-$('pfPill').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+function pfSync(){const pl=$('pfPill'),bar=$('pfBar'),sp=document.documentElement.classList.contains('split'),vr=$('v-plan').getBoundingClientRect();if(sp){bar.style.top=vr.top+'px';bar.style.left=vr.left-16+'px';bar.style.width=vr.width+32+'px'}else bar.style.top=bar.style.left=bar.style.width='';const on=isPlan()&&!$('v-plan').classList.contains('hide')&&$('planF').getBoundingClientRect().bottom<(sp?vr.top:0)+bar.offsetHeight;bar.classList.toggle('on',on);$('planF').classList.toggle('away',on)}
+addEventListener('scroll',pfSync,{passive:true});$('v-plan').addEventListener('scroll',pfSync,{passive:true});
+$('pfPill').onclick=()=>{scrollTo({top:0,behavior:'smooth'});$('v-plan').scrollTo({top:0,behavior:'smooth'})};
 /* capture gestures: left/right = project, up/down = day */
 {const cap=document.querySelector('.cap');let sx=null,sy=0;
  const bump=(el,c)=>{if(!el)return;el.classList.remove('sl','sr','su','sd');void el.offsetWidth;el.classList.add(c)};
@@ -1324,7 +1353,7 @@ function rTray(newId){
   groups.push({id:'none',name:'No project',c:'var(--ink3)',ts:pool.filter(t=>!t.projectId||!P(t.projectId))});
   const gs=groups.filter(g=>!UI.pf||UI.pf==='all'||g.id===UI.pf);groups.length=0;groups.push(...gs);
   $('trB').innerHTML=groups.map((g,gi)=>`<div class="pg" style="--i:${gi+1}"><div class="pgh" data-drop="proj:${g.id}"><span class="dot" style="--c:${g.c}"></span>${esc(g.name)}<em>${g.ts.length}</em></div><div class="pgt">${g.ts.length?g.ts.map(t=>chip(t).replace('class="tk','class="tk'+(t.date?' sch':''))).join(''):'<span class="none">Nothing waiting</span>'}</div></div>`).join('');
-  document.querySelector('.wrap').style.paddingBottom=isPlan()?`calc(var(--sab) + var(--bar) + ${UI.trayMin?90:Math.round(innerHeight*.4)+40}px)`:'';
+  {const sp=document.documentElement.classList.contains('split'),pb=isPlan()?`calc(var(--sab) + var(--bar) + ${UI.trayMin?90:Math.round(innerHeight*.4)+40}px)`:'';document.querySelector('.wrap').style.paddingBottom=sp?'':pb;$('v-plan').style.paddingBottom=sp?pb:''}
 }
 
 function rCal(){
@@ -1577,7 +1606,7 @@ function pAddGo(){const v=$('pIn').value.trim();if(!v){$('pIn').focus();return}
 /* ---------- swipe the day list to change project filter ---------- */
 function centerChip(c){const o=c&&c.querySelector('.on');if(!o)return;const cr=c.getBoundingClientRect(),orr=o.getBoundingClientRect();c.scrollTo({left:c.scrollLeft+(orr.left-cr.left)-c.clientWidth/2+orr.width/2,behavior:'smooth'})}
 function anchored(fn){let a=null,top=0;for(const r of document.querySelectorAll('#days .day[data-k]')){const t=r.getBoundingClientRect().top;if(t>=-4){a=r.dataset.k;top=t;break}}
-  fn();if(a){const n=document.querySelector(`#days .day[data-k="${a}"]`);if(n){const d=n.getBoundingClientRect().top-top;if(Math.abs(d)>1)scrollBy(0,d)}}}
+  fn();if(a){const n=document.querySelector(`#days .day[data-k="${a}"]`);if(n){const d=n.getBoundingClientRect().top-top;if(Math.abs(d)>1)(document.documentElement.classList.contains('split')?$('v-plan'):window).scrollBy(0,d)}}}
 {let sx=null,sy=0,mode=null,dx=0;const D=$('days');
   const TB=$('trB');let raf=0,anim=false;
   let t0=0;
@@ -1611,7 +1640,7 @@ document.addEventListener('touchend',()=>dlRelease(true));
 document.addEventListener('touchcancel',()=>{if(dl&&dl.fired)dlRelease(false);else dlCancel()});
 document.addEventListener('pointerup',e=>{if(e.pointerType==='mouse')dlRelease(true);else setTimeout(()=>dlRelease(true),0)});
 document.addEventListener('pointercancel',()=>{if(dl&&!dl.fired){dlCancel();suppress=false}});
-document.addEventListener('scroll',()=>{if(dl&&!dl.fired)dlCancel()},{passive:true});
+document.addEventListener('scroll',()=>{if(dl&&!dl.fired)dlCancel()},{passive:true,capture:true});
 let daP=null,daN=0;
 function openDayAdd(k,focusNow=true,msStart=false){const dm={on:!!msStart,tag:'o',rep:''};const openedAt=Date.now();
   const d=pk(k);daN=0;daP=UI.pf&&UI.pf!=='all'&&UI.pf!=='none'&&P(UI.pf)?UI.pf:null;
