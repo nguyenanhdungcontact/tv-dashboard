@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="e836c0442559">
+<meta name="tempo-build" content="075e897e4158">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -599,14 +599,9 @@ html.fawake #miniTab{opacity:.6}
 .fpr.on{background:color-mix(in srgb,var(--c) 14%,transparent);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 50%,transparent);border-bottom-color:transparent}
 .fdotb{position:absolute;top:6px;left:50%;margin-left:8px;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent);animation:twk 1.6s ease-in-out infinite}
 html.wide #v-focus{grid-column:1/-1;grid-row:3}
-html.wide .fwrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:40px;align-items:center;max-width:1180px;width:100%;margin:0 auto}
-html.wide #faceWrap{height:min(46vw,64vh)}
-html.wide .ftime{font-size:clamp(64px,8vw,96px)}
-html.wide .fctl{margin:22px 0 20px}
-html.wide .fgo{width:76px;height:76px}
-html.wide .fside{padding:0 6px}
-html.wide .fpick #fPk{max-height:30vh}
 .fhead,.tabpeek{display:none}
+html:not(.wide) .fyr{display:none}
+html.wide .flun span::before{content:'· '}
 .fhead{align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px;transition:opacity 1.2s}
 .fdow{font:600 12px var(--num);letter-spacing:.26em;color:var(--accent);text-transform:uppercase}
 .fdate{font:300 22px var(--num);margin-top:2px;letter-spacing:-.01em}
@@ -648,14 +643,85 @@ html:not(.wide) .fctl{margin:16px 0 18px}
   #ytMini{bottom:calc(var(--sab) + 16px)}
   #miniTab{bottom:calc(var(--sab) + 60px)}
 }
-@media (orientation:landscape){html.wide #v-focus{--fh:min(46vw,calc(100dvh - 250px - var(--sat) - var(--sab)))}
-html.wide .fwrap{align-items:center}
-html.wide #faceWrap{height:var(--fh)}
-html.wide .fside{height:var(--fh);justify-content:center}
-html.wide .fside .fpick{flex:0 1 auto;min-height:0;display:flex;flex-direction:column;margin-top:16px}
-html.wide .fside #fPk{max-height:none;flex:1 1 auto;min-height:0}}
 html.wide .mmenu{left:auto;width:400px;right:20px}
-@media (orientation:portrait){html.wide .fwrap{display:flex;align-items:stretch;max-width:620px}html.wide #faceWrap{height:min(76vw,46vh)}html.wide .fside{margin-top:10px}}
+/* ---------- iPad Focus: the old dashboard layout ---------- */
+.fword,.fcal,.ftick,.ftl{display:none}
+html.ftab .top{display:none}
+html.wide.ftab .tabs{transform:translate(-50%,115%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+html.wide.ftab.tabsup .tabs{transform:translate(-50%,0)}
+html.wide.ftab:not(.tabsup) .tabpeek{display:grid}
+html.wide.ftab .wrap{max-width:none;padding:calc(var(--sat) + 16px) calc(var(--sar) + 28px) calc(var(--sab) + 16px) calc(var(--sal) + 28px)}
+html.wide .fwrap{display:grid;max-width:1320px;margin:0 auto;gap:12px 32px;grid-template-columns:minmax(0,1fr) minmax(0,.55fr) minmax(0,.45fr);grid-template-rows:auto auto minmax(0,1fr) auto auto auto;
+  grid-template-areas:"clock head head" "clock core core" "clock cal cal" "word cal cal" "tick tick mus" "tl tl tl"}
+html.wide .fside{display:contents}
+html.wide #faceWrap{grid-area:clock;height:min(44vw,calc(100dvh - var(--sat) - var(--sab) - 410px));min-height:300px;margin:0;align-self:center}
+html.wide .fhead{grid-area:head;display:block}
+html.wide .fdow{font-size:13px}
+html.wide .fdate{font-size:clamp(32px,3.2vw,42px);font-weight:300;margin-top:2px}
+html.wide .fdate b{font-weight:600}
+html.wide .flun{text-align:left;font-size:15px;margin-top:4px;color:var(--ink2)}html.wide .flun br{display:none}html.wide .flun span{margin-left:4px}
+html.wide .fcore{grid-area:core;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"time ctl ses" "sub ctl ses" "task task task";align-items:center;column-gap:20px;padding:12px 20px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(180deg,var(--panel2),var(--panel));transition:box-shadow .6s,border-color .6s}
+html.wide.focusing .fcore{border-color:rgba(255,107,44,.45);box-shadow:0 0 0 1px rgba(255,107,44,.15),0 0 40px rgba(255,107,44,.12)}
+html.wide .ftimer{display:contents}
+html.wide .ftime{grid-area:time;font-size:clamp(44px,4.4vw,56px);font-weight:300;text-align:left}
+html.wide .fsub{grid-area:sub;margin-top:2px;font-size:12px;letter-spacing:.14em;text-align:left;text-transform:none}
+html.wide .ftask{grid-area:task;margin:12px 0 0;justify-self:start}
+html.wide .fses{grid-area:ses;margin:0;flex-direction:column;align-items:flex-end;gap:6px}
+html.wide .fsq{justify-content:flex-end;max-width:180px}
+html.wide .fctl{grid-area:ctl;margin:0;justify-content:flex-start;gap:10px}
+html.wide .fseg button{height:44px}
+html.wide .fgo{width:58px;height:58px;font-size:19px}
+html.wide .freset{width:44px;height:44px}
+html.wide .fafter{grid-area:core;align-self:end;justify-self:end;margin:0 16px 10px 0;z-index:1}
+html.wide .fword{grid-area:word;display:block;padding:16px 20px;align-self:end}
+html.wide .fword.hide{display:none!important}
+.fword h4,.ftick .lbl{font:500 11.5px var(--num);letter-spacing:.14em;text-transform:uppercase}
+.fword h4{margin:0 0 6px;color:var(--ink3)}
+.fword .wrow{display:flex;align-items:center;gap:14px}.fword .wbody{flex:1;min-width:0}
+.fword .ww{font:600 30px/1.08 var(--num);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fword .wm{font-size:13px;color:var(--ink3);margin-top:3px}
+.fword .wv{font-size:17px;color:var(--accent);margin-top:6px;font-weight:500}
+.fword .we{font-size:13.5px;color:var(--ink2);margin-top:5px;font-style:italic;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fword .wbtn{display:flex;flex-direction:column;gap:8px}
+.fword .wbtn button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);color:var(--ink2);font-size:16px}
+.fword .wbody.flip{animation:wflip .7s ease}@keyframes wflip{from{opacity:0;transform:translateY(8px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+html.wide .fcal{grid-area:cal;display:block;margin:0;min-height:0;overflow:auto;scrollbar-width:none}
+html.wide .fcal .mc{height:clamp(40px,5vh,56px)}
+html.wide .fcal{padding:12px 14px}html.wide .fcal .mcd{margin-top:8px;padding-top:8px}html.wide .fcal .mcd .cdr{display:none}
+html.wide .tabpeek{top:calc(var(--sat) + 18px);right:calc(var(--sar) + 22px);left:auto;bottom:auto}
+html.wide .fmus #mVol{width:84px}
+html.wide .ftick{grid-area:tick;display:flex;align-items:center;gap:14px;min-width:0;height:52px;border-top:1px solid var(--line);padding-top:8px}
+.ftick .lbl{flex:none;font-weight:600;color:#120700;background:var(--accent);border-radius:999px;padding:5px 11px 4px;letter-spacing:.18em}
+.ftick .vp{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ftick .run{display:inline-flex;white-space:nowrap;will-change:transform;animation:frun var(--dur,120s) linear infinite}
+@keyframes frun{to{transform:translateX(-50%)}}
+.ftick .run span{font-size:15px;color:var(--ink2);padding-right:46px;cursor:pointer}.ftick .run span b{color:var(--ink);font-weight:500}
+.ftick .run span i{font-style:normal;color:var(--c,var(--accent));margin-right:8px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+html.wide .fmus{grid-area:mus;align-self:end;height:52px;margin-top:0}
+html.wide .ftl{grid-area:tl;display:block;position:relative;height:74px;margin:0 6px}
+.ftll{position:absolute;left:0;right:0;top:44px;height:1px;background:linear-gradient(90deg,rgba(255,244,230,.35),rgba(255,107,44,.5) 60%,rgba(255,244,230,.12))}
+.ftn{position:absolute;left:0;top:44px}.ftn i{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;box-shadow:0 0 10px rgba(255,255,255,.5)}
+.ftn em{position:absolute;left:-4px;top:12px;font:500 11px var(--num);letter-spacing:.14em;color:var(--ink3);text-transform:uppercase;font-style:normal;white-space:nowrap}
+.ftm{position:absolute;top:44px;cursor:pointer}.ftm i{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--mc);box-shadow:0 0 12px var(--mc)}
+.ftm b{position:absolute;left:-6px;bottom:10px;white-space:nowrap;font-weight:400;font-size:15px;color:var(--ink)}
+.ftm.lo b{bottom:auto;top:10px}.ftm.r b{left:auto;right:-6px}
+.ftm b em{font:400 13px var(--num);color:var(--mc);margin-right:8px;font-style:normal}.ftm b em strong{font-size:18px;font-weight:700}
+.ftm b small{font:400 12px var(--num);color:var(--ink3);margin-left:7px}
+.ftle{position:absolute;left:24px;top:34px;font-size:13px;color:var(--ink3)}
+html.wide .fpick{position:fixed;z-index:58;left:50%;top:50%;transform:translate(-50%,-50%);width:min(460px,90vw);max-height:70vh;display:none;flex-direction:column;margin:0;box-shadow:0 30px 80px rgba(0,0,0,.8)}
+html.wide.fpk .fpick{display:flex;opacity:1!important}
+html.wide .fpick #fPk{max-height:none;flex:1;min-height:0}
+html.wide.fpk .mscrim{opacity:1;pointer-events:auto}
+html.wide #fGlow{left:26%}
+html.focusing:not(.fawake) #v-focus .fhead{opacity:.22}
+@media (orientation:portrait){
+  html.wide .fwrap{max-width:720px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:none;grid-template-areas:"head head" "clock clock" "core core" "word word" "cal cal" "tick mus" "tl tl"}
+  html.wide #faceWrap{height:min(80vw,42vh)}
+  html.wide .fmus{width:260px}
+  html.wide .fword{align-self:auto}
+  html.wide #fGlow{left:50%}
+}
+
 </style>
 </head>
 <body>
@@ -697,8 +763,13 @@ html.wide .mmenu{left:auto;width:400px;right:20px}
   <section class="view hide" id="v-focus">
     <div class="fwrap">
       <div id="faceWrap"><canvas id="face" aria-label="Clock"></canvas></div>
+      <div class="card fword hide" id="fWord"><h4>Từ đang trôi</h4><div class="wrow"><div class="wbody"><div class="ww" id="wW"></div><div class="wm" id="wM"></div><div class="wv" id="wV"></div><div class="we" id="wE"></div></div><div class="wbtn"><button type="button" id="wSay" aria-label="Đọc">🔊</button><button type="button" id="wNext" aria-label="Từ tiếp">›</button></div></div></div>
+      <div class="card mcal fcal" id="fCal"></div>
+      <div class="ftick"><span class="lbl">TIN</span><div class="vp"><div class="run" id="fRun"></div></div></div>
+      <div class="ftl" id="fTl"></div>
       <div class="fside">
         <div class="fhead"><div><div class="fdow" id="fDow"></div><div class="fdate" id="fDateT"></div></div><div class="flun" id="fLunT"></div></div>
+        <div class="fcore">
         <div class="ftimer">
           <div class="ftime" id="fTime">25:00</div>
           <div class="fsub" id="fSub">Ready</div>
@@ -709,6 +780,7 @@ html.wide .mmenu{left:auto;width:400px;right:20px}
           <div class="fseg" id="fSeg"></div>
           <button type="button" class="fgo" id="fGo" aria-label="Start">▶</button>
           <button type="button" class="freset" id="fReset" aria-label="Reset">↺</button>
+        </div>
         </div>
         <div class="fafter" id="fAfter"></div>
         <div class="fmus">
@@ -951,7 +1023,7 @@ function fPaint(){const f=FZ(),ms=fLeft(),busy=f.run||f.left,t=f.id&&T(f.id),p=t
   document.documentElement.classList.toggle('focusing',!!f.run&&UI.tab==='focus');
   $('fTabDot').classList.toggle('hide',!f.run);document.title=f.run?mmss(ms)+' · Tempo':'Tempo';
   if(UI.tab!=='focus')return;
-  {const k=TK();if($('fDow').dataset.k!==k){const n=new Date(),l=LUN.of(k);$('fDow').dataset.k=k;$('fDow').textContent=['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'][n.getDay()];$('fDateT').textContent=`${n.getDate()} tháng ${n.getMonth()+1}`;$('fLunT').innerHTML=`Âm lịch <b>${l[0]}/${l[1]}${l[3]?' nhuận':''}</b><br>năm ${LUN.yName(l[2])}`}}
+  {const k=TK();if($('fDow').dataset.k!==k){const n=new Date(),l=LUN.of(k);$('fDow').dataset.k=k;$('fDow').textContent=['Chủ nhật','Thứ hai','Thứ ba','Thứ tư','Thứ năm','Thứ sáu','Thứ bảy'][n.getDay()];$('fDateT').innerHTML=`<b>${n.getDate()}</b> tháng ${n.getMonth()+1}<span class="fyr">, ${n.getFullYear()}</span>`;$('fLunT').innerHTML=`Âm lịch <b>${l[0]}/${l[1]}${l[3]?' nhuận':''}</b><br><span>năm ${LUN.yName(l[2])}</span>`}}
   $('fTime').textContent=mmss(ms);$('fSub').textContent=f.run?`Focusing · ${f.min} min`:busy?'Paused':'Ready';
   const th=t?`<span class="dot" style="--c:${c}"></span><span class="fpt">${esc(t.title)}</span>`:'<i>Pick a task to focus on</i>';if($('fTask').dataset.h!==th){$('fTask').dataset.h=th;$('fTask').innerHTML=th}
   const lg=(S.flog||{})[TK()]||[],mins=lg.reduce((a,x)=>a+x.m,0),pc=busy?(1-ms/(f.min*60000))*100:0;
@@ -964,7 +1036,33 @@ function rFocus(){const f=FZ();if(f.id&&!T(f.id))f.id=null;
   const list=open.slice().sort((a,b)=>rank(a)-rank(b)||((a.date||'9')<(b.date||'9')?-1:1)).slice(0,40);
   $('fPkN').textContent=open.length;
   $('fPk').innerHTML=list.length?list.map(t=>{const p=P(t.projectId);return `<button class="fpr ${t.id===f.id?'on':''}" data-act="fPick" data-id="${t.id}" style="--c:${p?col(p):'var(--ink3)'}"><span class="dot"></span><span class="fpt">${esc(t.title)}</span><span class="fpm">${t.fm?t.fm+'′ · ':''}${t.date?esc(fmtShort(t.date)):'Someday'}</span></button>`}).join(''):'<div class="empty"><b>No open tasks.</b></div>';
-  fPaint();fStart()}
+  fPaint();fStart();if(wide()){fLoadWords();fLoadNews();rMs();fTimeline()}}
+/* ---- iPad Focus extras: words, news, milestone timeline (same sources as the home dashboard) ---- */
+const DASHU='https://nguyenanhdungcontact.github.io/tv-dashboard/';
+async function dashJSON(f){for(const u of (location.pathname.includes('/tempo/')?['../'+f]:[]).concat([DASHU+f])){try{const r=await fetch(u,{cache:'no-store'});if(r.ok)return await r.json()}catch(e){}}return null}
+const fShuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let fWords=null,fwi=0,fwT=0,fNews=null;
+async function fLoadWords(){if(fWords)return;fWords=[];const base=await dashJSON('words.json');let saved=[];try{saved=Object.values(JSON.parse(localStorage.getItem('learn.words.v1')||'{}')).filter(o=>o&&o.w&&!o.del)}catch(e){}
+  const have=new Set(saved.map(o=>String(o.w).toLowerCase()));fWords=fShuffle(saved.concat((Array.isArray(base)?base:[]).filter(o=>o&&o.w&&!have.has(String(o.w).toLowerCase()))));fShowWord(0)}
+function fShowWord(i){if(!fWords||!fWords.length){$('fWord').classList.add('hide');return}$('fWord').classList.remove('hide');fwi=(i+fWords.length)%fWords.length;const o=fWords[fwi];
+  $('wW').textContent=o.w;$('wM').textContent=[o.ipa,o.pos].filter(Boolean).join('  ·  ');$('wV').textContent=o.vi||'';$('wE').textContent=o.ex||'';
+  const b=$('fWord').querySelector('.wbody');b.classList.remove('flip');void b.offsetWidth;b.classList.add('flip');fwT=Date.now()}
+$('wNext').onclick=()=>fShowWord(fwi+1);
+$('wSay').onclick=()=>{const o=fWords&&fWords[fwi];if(!o||!window.speechSynthesis)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(o.w);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}};
+const FCAT={'--c-hot':'#ff6b2c','--c-work':'#e7b75f','--c-life':'#c9b79c','--c-heart':'#e0798a'};
+async function fLoadNews(){if(fNews)return;fNews=[];const b=await dashJSON('brief.json');
+  if(!b||!Array.isArray(b.sections)){$('fRun').innerHTML='<span>Chưa tải được bản tin.</span>';return}
+  b.sections.forEach(s=>(s.items||[]).forEach(it=>fNews.push({s,it})));fFillTick()}
+function fFillTick(){if(!fNews||!fNews.length)return;const one=fShuffle(fNews.slice()).slice(0,14).map(({s,it})=>`<span style="--c:${FCAT[s.color]||'#ff6b2c'}" data-l="${/^https?:\/\//.test(it.link||'')?esc(it.link):''}"><i>${esc(s.name)}</i><b>${esc(it.title)}</b></span>`).join('');
+  const r=$('fRun');r.innerHTML=one+one;r.style.animation='none';void r.offsetWidth;r.style.animation='';requestAnimationFrame(()=>r.style.setProperty('--dur',Math.max(60,r.scrollWidth/2/60)+'s'))}
+$('fRun').addEventListener('animationiteration',fFillTick);
+$('fRun').addEventListener('click',e=>{const sp=e.target.closest('[data-l]');if(sp&&sp.dataset.l)window.open(sp.dataset.l,'_blank','noopener')});
+function fTimeline(){const tk=TK(),ev=evMap(tk,dk(add(new Date(),400))),all=[];for(const k of Object.keys(ev).sort())for(const e of ev[k])if(!e.hol&&e.tag==='o')all.push(e);
+  const dd=k=>Math.round((pk(k)-pk(tk))/864e5),list=all.slice(0,6);
+  if(!list.length){$('fTl').innerHTML='<div class="ftll"></div><span class="ftn"><i></i><em>Hôm nay</em></span><div class="ftle">Chưa có milestone nào sắp tới.</div>';return}
+  const RG=Math.max(30,Math.ceil((dd(list[list.length-1].k)+2)/15)*15);
+  $('fTl').innerHTML='<div class="ftll"></div><span class="ftn"><i></i><em>Hôm nay</em></span>'+list.map((e,i)=>{const n=dd(e.k),x=Math.max(2,Math.min(100,n/RG*100)),d=pk(e.k);
+    return `<span class="ftm ${x>62?'r':''} ${i%2?'lo':''}" style="left:${x}%;--mc:${e.c}" ${e.id?`data-act="edit" data-id="${e.id}"`:''}><i></i><b><em>${n===0?'Hôm nay':`<strong>${n}</strong> ngày`}</em>${esc(e.title)}<small>${FDOWS[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}</small></b></span>`}).join('')}
 /* ---- sound ---- */
 let mAC=null;
 function audioCtx(){if(!mAC)mAC=new(window.AudioContext||window.webkitAudioContext)();if(mAC.state==='suspended')mAC.resume();return mAC}
@@ -976,11 +1074,12 @@ function fFinish(){const f=FZ(),t=f.id&&T(f.id),tk=TK();S.flog=S.flog||{};(S.flo
   if(UI.tab==='focus'){rFocus();const c=$('fTime');c.classList.remove('fdone');void c.offsetWidth;c.classList.add('fdone');burst(c.getBoundingClientRect(),18);
     $('fAfter').innerHTML=t?`<span>Nice, ${f.min}′ on this.</span><button class="mini" data-act="fDone" data-id="${t.id}">Mark done</button><button class="mini" data-act="fAgain">Again</button>`:`<span>Session done.</span><button class="mini" data-act="fAgain">Again</button>`}
   else toast('Focus session done · '+f.min+'′');fPaint()}
-setInterval(()=>{const f=FZ();if(UI.tab==='focus')fPaint();else if(f.run){if(fLeft()<=0)fFinish();else if(++fTick%4===0)fPaint()}},250);
+setInterval(()=>{const f=FZ();if(UI.tab==='focus'&&wide()&&fWords&&fWords.length&&Date.now()-fwT>20000)fShowWord(fwi+1);if(UI.tab==='focus')fPaint();else if(f.run){if(fLeft()<=0)fFinish();else if(++fTick%4===0)fPaint()}},250);
 function fAct(act,a){const f=FZ();
   if(act==='fMin'){if(f.run||f.left)return;f.min=+a.dataset.v;save();return rFocus()}
+  if(act==='fToPick'&&wide()){HC.toggle('fpk');return}
   if(act==='fToPick'){$('fPick').scrollIntoView({behavior:'smooth',block:'center'});return}
-  if(act==='fPick'){f.id=f.id===a.dataset.id?null:a.dataset.id;save();rFocus();const b=$('fTask');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');scrollTo({top:0,behavior:'smooth'});return}
+  if(act==='fPick'){f.id=f.id===a.dataset.id?null:a.dataset.id;save();HC.remove('fpk');rFocus();const b=$('fTask');b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop');scrollTo({top:0,behavior:'smooth'});return}
   if(act==='fDone'){const t=T(a.dataset.id);if(t){snap();t.done=true;save();burst(a.getBoundingClientRect(),10);toast('Done',true)}f.id=null;$('fAfter').innerHTML='';return rFocus()}
   if(act==='fAgain'){$('fAfter').innerHTML='';S.focus={...f,end:Date.now()+f.min*60000,left:0,run:true};save();return rFocus()}}
 $('fGo').onclick=()=>{const f=FZ();audioCtx();$('fAfter').innerHTML='';if(f.run){f.left=Math.max(0,f.end-Date.now());f.run=false}else{f.end=Date.now()+(f.left||f.min*60000);f.left=0;f.run=true;fWake();keepAwake();try{navigator.vibrate&&navigator.vibrate(10)}catch(_){}}save();rFocus()};
@@ -1035,7 +1134,7 @@ paintMenu();
 const mClose=()=>{$('mMenu').classList.remove('open');$('mScrim').classList.remove('open')};
 $('mBtn').onclick=e=>{e.stopPropagation();const o=!$('mMenu').classList.contains('open');$('mMenu').classList.toggle('open',o);$('mScrim').classList.toggle('open',o)};
 $('mMenu').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;audioCtx();setMusic(b.dataset.m);mClose()});
-$('mScrim').onclick=mClose;
+$('mScrim').onclick=()=>{mClose();HC.remove('fpk')};
 $('mVol').addEventListener('input',e=>{vol=+e.target.value;mset('dash.vol',vol);if(yt&&yt.setVolume)yt.setVolume(vol);if(gen)gen.g.gain.setTargetAtTime((vol/100)*(gen.kind==='rain'?.5:.8),audioCtx().currentTime,.2)});
 function tuck(on){$('ytMini').classList.toggle('tuck',on);HC.toggle('tucked',on)}
 function mswipe(el,onRight,onLeft,onTap){let x0=null,y0=0,moved=false;
@@ -1154,7 +1253,7 @@ function rMs(){if(UI.cdF&&UI.cdF!=='all'&&UI.cdF!=='none'&&!P(UI.cdF))UI.cdF='al
   g+='</div></div>';
   {const k=calSel,d=pk(k),l=LUN.of(k),es=evMap(k,k)[k]||[];
    g+=`<div class="mcd"><div class="mcdh"><div><b>${DOWL[d.getDay()]}, ${d.getDate()} ${MONL[d.getMonth()]}</b><small>Ngày ${l[0]} tháng ${l[1]}${l[3]?' nhuận':''} năm ${LUN.yName(l[2])}</small></div><button class="mini add" data-act="calAdd" data-k="${k}">${dia(MC.o)}Add</button></div>${es.map(e=>`<div class="cdr" ${e.id?`data-act="edit" data-id="${e.id}"`:''}>${dia(e.c)}<div class="cdrt"><b>${esc(e.title)}</b><small>${e.hol?'Ngày lễ':e.tag==='r'?'Giỗ · Sinh nhật':'Milestone'}${e.t&&e.t.rep?' · '+(e.t.rep==='l'?'every lunar year':'every year'):''}</small></div></div>`).join('')}</div>`}
-  $('mcal').innerHTML=g;
+  $('mcal').innerHTML=g;if(UI.tab==='focus'&&wide())$('fCal').innerHTML=g;
 }
 {let sx=null,sy=0;const el=$('mcal');
  el.addEventListener('touchstart',e=>{if(!e.target.closest('.mgr'))return;const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});
