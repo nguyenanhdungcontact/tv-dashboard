@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="a27020f3aa0a">
+<meta name="tempo-build" content="96b3cf387fb5">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -395,6 +395,18 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .tk.ms.hol{background:transparent;border-style:dashed;color:var(--ink2)}
 .dev{display:inline-flex;align-items:center;gap:6px;min-width:0;flex:0 1 auto;font-size:12.5px;color:var(--mc);opacity:.85}.dev i{font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dev em{font-style:normal;font-size:11px;color:var(--ink3);flex:none}.dev .dia{flex:none}
 .dh .rule{min-width:14px}
+.dev.r{opacity:1;color:#ffb3bf;font-weight:500;background:rgba(224,121,138,.16);border:1px solid rgba(224,121,138,.45);padding:3px 10px 3px 8px;border-radius:999px;box-shadow:0 0 14px rgba(224,121,138,.25)}
+.day.hasr{position:relative;border-radius:16px;background:linear-gradient(90deg,rgba(224,121,138,.10),rgba(224,121,138,0) 70%)}
+.day.hasr::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:2px;background:var(--rose);box-shadow:0 0 10px var(--rose)}
+.day.hasr .dl b,.day.hasr .dl i{color:var(--rose)}
+.prem{display:flex;flex-direction:column;gap:6px;margin:0 0 12px}
+.premi{display:flex;align-items:center;gap:9px;width:100%;padding:10px 14px;border-radius:16px;text-align:left;border:1px solid rgba(224,121,138,.35);background:linear-gradient(90deg,rgba(224,121,138,.16),rgba(224,121,138,.04));color:var(--ink)}
+.premi .dia{flex:none;width:9px;height:9px;transform:rotate(45deg);border-radius:2px;background:var(--rose);box-shadow:0 0 8px var(--rose)}
+.premi b{font-weight:500;font-size:14px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.premi small{font:500 11.5px var(--num);color:var(--ink3);flex:none}
+.premi em{margin-left:auto;flex:none;font:600 12px var(--num);font-style:normal;color:#ffb3bf}
+.premi.now{border-color:var(--rose);animation:prm 2.4s ease-in-out infinite}.premi.now em{color:#fff;background:var(--rose);padding:2px 9px;border-radius:999px}
+@keyframes prm{50%{box-shadow:0 0 18px rgba(224,121,138,.45)}}
+
 .devx{display:flex;flex-direction:column;align-items:flex-start;gap:5px;margin:-12px 0 8px;padding-left:var(--devx,136px);padding-right:60px}.devx .dev{max-width:100%}
 .dmk{display:inline-flex;gap:5px;margin-left:8px;align-items:center}
 .dli.ms{gap:12px;color:var(--ink)}
@@ -1474,6 +1486,8 @@ function rPlan(){
   {const id=UI.pf||'all',p=P(id),pl=$('pfPill'),n=S.tasks.filter(t=>t.date&&t.date>=TK()&&!t.done&&!isM(t)&&mf(t)).length,h=`<span class="dot" style="--c:${id==='all'?'var(--accent)':id==='none'?'var(--ink3)':col(p)}"></span>${id==='all'?'All projects':id==='none'?'No project':esc(p.name)}<em>${n}</em>`;if(pl.innerHTML!==h){const ch=!!pl.innerHTML;pl.innerHTML=h;if(ch&&$('pfBar').classList.contains('on')){pl.classList.remove('bump');void pl.offsetWidth;pl.classList.add('bump')}}requestAnimationFrame(pfSync)}
   $('allT').textContent=UI.dflt!==false?'Collapse all':'Expand all';
   const tk=TK(),base=new Date();let h='';const ev=evMap(tk,dk(add(base,UI.days)));
+  {const rv=evMap(tk,dk(add(base,7))),rr=[];for(const k of Object.keys(rv).sort())for(const e of rv[k])if(!e.hol&&e.tag==='r')rr.push([k,e]);
+    if(rr.length)h+=`<div class="prem">${rr.map(([k,e])=>{const dd=Math.round((pk(k)-pk(tk))/864e5),d=pk(k);return`<button class="premi${dd===0?' now':''}" ${e.id?`data-act="edit" data-id="${e.id}"`:''}><span class="dia"></span><b>${esc(e.title)}</b><small>${DOW[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}</small><em>${dd===0?'Today':dd===1?'Tomorrow':'in '+dd+' days'}</em></button>`}).join('')}</div>`}
   const od=S.tasks.filter(t=>t.date&&t.date<tk&&!t.done&&!isM(t)&&mf(t));
   if(od.length){h+=`<div class="day overdue ${isOpen('od')?'open':''}"><button class="dh" data-act="dayT" data-k="od"><span class="dl"><b>Late</b><i>!</i></span><span class="dm">Overdue</span><span class="rule"></span><span class="cnt">${od.length}</span></button>${isOpen('od')?`<div class="dchips">${od.map(chip).join('')}</div>`:''}</div>`}
   for(let i=0;i<UI.days;i++){
@@ -1481,7 +1495,7 @@ function rPlan(){
     if(i>0&&d.getDay()===1)h+=`<div class="wk">Week of ${d.getDate()} ${MON[d.getMonth()]}</div>`;
     const open=isOpen(k);
     const big=ms.find(e=>!e.hol&&e.tag==='o');
-    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i>${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}</span>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o')),bg=ms.filter(e=>!e.hol&&e.tag==='o');return (bg.length?`<span class="dmk">${bg.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:'')+(il.length?`<span class="dev" style="--mc:${il[0].c}">${dia(il[0].c)}<i>${esc(il[0].title)}</i></span>`:'')})()}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o'));return il.length>1?`<div class="devx">${il.slice(1).map(e=>`<span class="dev" style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></span>`).join('')}</div>`:''})()}${open&&(ts.length||ms.some(e=>!e.hol&&e.tag==='o'))?`<div class="dchips">${ms.filter(e=>!e.hol&&e.tag==='o').map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
+    h+=`<div class="day ${i===0?'today':''} ${d.getDay()===0?'sun':''} ${big?'hasms':''} ${ms.some(e=>!e.hol&&e.tag==='r')?'hasr':''}" ${big?`style="--mc:${big.c}"`:''} data-drop="day:${k}" data-k="${k}"><button class="dh" data-act="dayT" data-k="${k}"><span class="dl"><b>${DOW[d.getDay()]}</b><i>${d.getDate()}</i>${(l=>`<small class="dlu${l[0]===1||l[0]===15?' l1':''}">${l[0]}/${l[1]}</small>`)(LUN.of(k))}</span><span class="dm">${i===0?'Today':i===1?'Tomorrow':MON[d.getMonth()]}</span>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o')),bg=ms.filter(e=>!e.hol&&e.tag==='o');return (bg.length?`<span class="dmk">${bg.slice(0,3).map(e=>dia(e.c)).join('')}</span>`:'')+(il.length?`<span class="dev${il[0].tag==='r'&&!il[0].hol?' r':''}" style="--mc:${il[0].c}">${dia(il[0].c)}<i>${esc(il[0].title)}</i></span>`:'')})()}<span class="rule"></span><span class="cnt ${n?'':'zero'}">${n}</span></button>${(()=>{const il=ms.filter(e=>!(!e.hol&&e.tag==='o'));return il.length>1?`<div class="devx">${il.slice(1).map(e=>`<span class="dev${e.tag==='r'&&!e.hol?' r':''}" style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></span>`).join('')}</div>`:''})()}${open&&(ts.length||ms.some(e=>!e.hol&&e.tag==='o'))?`<div class="dchips">${ms.filter(e=>!e.hol&&e.tag==='o').map(mchip).join('')}${ts.map(chip).join('')}</div>`:''}</div>`;
   }
   h+=`<button class="more" data-act="moreDays">Show ${UI.days<60?'more days':'fewer days'}</button>`;
   $('days').innerHTML=h;
