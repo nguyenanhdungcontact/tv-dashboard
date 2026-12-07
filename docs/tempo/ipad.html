@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="tempo-build" content="f6267c735043">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -492,6 +493,10 @@ html.caplock .cap{border-color:rgba(255,107,44,.35);box-shadow:0 0 0 1px rgba(25
 .day.hasms .dm{color:var(--mc)}
 .dh2{font:500 22px var(--num);margin-bottom:6px}.dnote{font-size:13.5px;color:var(--ink2);line-height:1.5;margin:4px 0}#dMsg{color:var(--accent);min-height:20px;margin-top:10px}
 .sync{cursor:pointer}
+.hrf{display:none;align-items:center;justify-content:center;vertical-align:middle;height:22px;min-width:22px;margin:4px 6px 0 0;padding:0 5px;border-radius:999px;border:1px solid var(--line2);color:var(--ink3);font:500 12px/1 var(--num)}
+html.web .hrf{display:inline-flex}
+.hrf.new{color:#120700;background:var(--accent);border-color:var(--accent);padding:0 9px;box-shadow:0 0 14px rgba(255,107,44,.5);animation:dpop .45s cubic-bezier(.3,1.6,.5,1)}
+.hrf.spin{animation:hspin .7s linear infinite}@keyframes hspin{to{transform:rotate(360deg)}}
 /* iPad: Capture and Plan side by side */
 html.wide .wrap{max-width:1240px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);column-gap:28px;padding-left:calc(var(--sal) + 28px);padding-right:calc(var(--sar) + 28px)}
 html.wide .top,html.wide #banner{grid-column:1/-1}
@@ -617,7 +622,7 @@ html.wide .mmenu{left:auto;width:400px;right:20px}
 <div class="wrap">
   <header class="top">
     <div class="db"><div class="dow" id="hDow"></div><div class="dbig" id="hDate"></div></div>
-    <div class="hs"><div class="n" id="hN">0</div><div class="l" id="hL">open today</div><div class="sync" id="sync" role="button" tabindex="0" data-act="data"><i></i><span>On this device</span></div></div>
+    <div class="hs"><div class="n" id="hN">0</div><div class="l" id="hL">open today</div><button type="button" class="hrf" id="hrf" data-act="hard" aria-label="Reload app">↻</button><div class="sync" id="sync" role="button" tabindex="0" data-act="data"><i></i><span>On this device</span></div></div>
   </header>
   <div id="banner"></div>
 
@@ -998,6 +1003,13 @@ mswipe(document.querySelector('#ytMini .cover'),()=>tuck(true),null,()=>mpeek($(
 mswipe($('miniHide'),()=>tuck(true),null,()=>tuck(true));
 mswipe($('miniTab'),null,()=>tuck(false),()=>tuck(false));
 $('vBtn').onclick=()=>{const on=!$('ytMini').classList.contains('tuck');tuck(on);if(!on)mpeek($('ytMini'))};
+/* ---------- web app: hard refresh + new-version check (home screen apps keep the old page cached) ---------- */
+function hardRefresh(){const b=$('hrf');if(b){b.classList.add('spin');b.textContent='↻'}try{if(window.caches)caches.keys().then(k=>k.forEach(c=>caches.delete(c)))}catch(e){}
+  setTimeout(()=>location.replace(location.pathname+'?v='+Date.now()+location.hash),250)}
+async function checkUpd(){const m=document.querySelector('meta[name="tempo-build"]');if(!m||!navigator.onLine)return;
+  try{const r=await fetch(location.pathname+'?chk='+Date.now(),{cache:'no-store'});if(!r.ok)return;const x=(await r.text()).match(/name="tempo-build" content="([^"]+)"/);
+    if(x&&x[1]!==m.content){const b=$('hrf');if(b&&!b.classList.contains('new')){b.classList.add('new');b.textContent='↻ Update'}}}catch(e){}}
+if(!(window.claude&&claude.use)){document.documentElement.classList.add('web');setTimeout(checkUpd,3000);setInterval(checkUpd,30*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpd()})}
 /* ---------- web app sync: same Firebase store as the home dashboard ---------- */
 function syncCode(){const FBDEF='nhaminh-mrs7zgnr-4uh33v3t';try{const c=localStorage.getItem('learn.sync.code');if(localStorage.getItem('learn.sync.custom')==='1'&&/^[a-z0-9-]{6,64}$/i.test(c||''))return c}catch(e){}return FBDEF}
 async function webSync(){if(!window.fetch)return;const FB='https://tv-video-daily-default-rtdb.asia-southeast1.firebasedatabase.app',url=FB+'/sync/'+syncCode()+'/tempo.json';
@@ -1262,6 +1274,7 @@ document.addEventListener('click',e=>{
   if(act==='capP'){capP=id||null;return rCapture()}
   if(act==='cdF'){UI.cdF=a.dataset.v;saveUI();rMs();const c=document.querySelector('.cdh');if(c){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}return centerChip(document.querySelector('.cdf'))}
   if(act==='data')return openData();
+  if(act==='hard')return hardRefresh();
   if(/^f(Min|Pick|Done|Again|ToPick)$/.test(act))return fAct(act,a);
   if(act==='focusT'){const f=FZ();if(!f.run)f.id=id;save();closeSheet();return go('focus')}
   if(act==='calM'){const v=+a.dataset.v;calM=v?calM+v:0;return rMs()}
