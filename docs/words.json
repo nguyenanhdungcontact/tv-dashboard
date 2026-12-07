@@ -3478,5 +3478,135 @@
       "shy away from responsibility"
     ],
     "added": "2026-12-06"
+  },
+  {
+    "w": "fine-tune",
+    "ipa": "/ˌfaɪn ˈtjuːn/",
+    "pos": "verb",
+    "vi": "tinh chỉnh, điều chỉnh cho chính xác hơn",
+    "ex": "Let’s fine-tune the targeting before we increase the budget tomorrow.",
+    "col": [
+      "fine-tune the bidding strategy",
+      "fine-tune the messaging",
+      "fine-tune the model"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "drill down",
+    "ipa": "/ˈdrɪl daʊn/",
+    "pos": "phrasal verb",
+    "vi": "đi sâu phân tích chi tiết",
+    "ex": "Can we drill down into mobile performance before presenting the results?",
+    "col": [
+      "drill down into the data",
+      "drill down by segment",
+      "drill down to the root cause"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "deploy",
+    "ipa": "/dɪˈplɔɪ/",
+    "pos": "verb",
+    "vi": "triển khai, đưa ra áp dụng",
+    "ex": "We’ll deploy the new creatives across all channels next Monday.",
+    "col": [
+      "deploy a campaign",
+      "deploy the tracking code",
+      "deploy changes gradually"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "miss the target",
+    "ipa": "/mɪs ðə ˈtɑːɡɪt/",
+    "pos": "verb phrase",
+    "vi": "không đạt được mục tiêu",
+    "ex": "We’re close to hitting the target, but cost per lead is creeping up.",
+    "col": [
+      "miss the target by a little",
+      "miss the target number",
+      "on track to miss the target"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "lift",
+    "ipa": "/lɪft/",
+    "pos": "noun",
+    "vi": "mức tăng trưởng, sự cải thiện",
+    "ex": "The test showed a 12% lift in conversions for the new landing page.",
+    "col": [
+      "sales lift",
+      "brand lift study",
+      "a positive lift"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "take stock of",
+    "ipa": "/teɪk stɒk əv/",
+    "pos": "phrasal verb",
+    "vi": "nhìn lại, đánh giá tổng thể",
+    "ex": "Let’s take stock of what worked this quarter before planning the next one.",
+    "col": [
+      "take stock of the situation",
+      "take stock of our progress",
+      "take stock of the options"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "give someone space",
+    "ipa": "/ɡɪv ˈsʌmwʌn speɪs/",
+    "pos": "phrase",
+    "vi": "để ai đó có không gian riêng, không làm phiền",
+    "ex": "I think Anna needs some space after that heated argument in the meeting.",
+    "col": [
+      "give someone space to think",
+      "give yourself some space",
+      "need some space"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "insecure",
+    "ipa": "/ˌɪnsɪˈkjʊə(r)/",
+    "pos": "adjective",
+    "vi": "thiếu tự tin, bất an",
+    "ex": "He felt insecure about his English, so he rarely spoke in meetings.",
+    "col": [
+      "feel insecure about",
+      "deeply insecure",
+      "insecure about the future"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "ashamed",
+    "ipa": "/əˈʃeɪmd/",
+    "pos": "adjective",
+    "vi": "xấu hổ, cảm thấy hổ thẹn",
+    "ex": "She felt ashamed for snapping at her colleague in front of everyone.",
+    "col": [
+      "feel ashamed of",
+      "deeply ashamed",
+      "ashamed of myself"
+    ],
+    "added": "2026-12-07"
+  },
+  {
+    "w": "resentment",
+    "ipa": "/rɪˈzentmənt/",
+    "pos": "noun",
+    "vi": "sự oán giận âm ỉ, bực bội tích tụ",
+    "ex": "Years of unfair workload created quiet resentment between the two teams.",
+    "col": [
+      "build resentment",
+      "deep resentment",
+      "resentment toward someone"
+    ],
+    "added": "2026-12-07"
   }
 ]
