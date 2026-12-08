@@ -3608,5 +3608,135 @@
       "resentment toward someone"
     ],
     "added": "2026-12-07"
+  },
+  {
+    "w": "debrief",
+    "ipa": "/ˌdiːˈbriːf/",
+    "pos": "noun",
+    "vi": "buổi tổng kết, rút kinh nghiệm sau một dự án hoặc chiến dịch",
+    "ex": "Let’s hold a quick debrief after the campaign launches.",
+    "col": [
+      "post-campaign debrief",
+      "hold a debrief",
+      "debrief session"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "negative keyword",
+    "ipa": "/ˈneɡətɪv ˈkiːwɜːd/",
+    "pos": "noun",
+    "vi": "từ khóa phủ định, dùng để loại trừ các tìm kiếm không liên quan",
+    "ex": "Add negative keywords to stop paying for irrelevant searches.",
+    "col": [
+      "add negative keywords",
+      "negative keyword list",
+      "negative keyword match"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "surface",
+    "ipa": "/ˈsɜːfɪs/",
+    "pos": "verb",
+    "vi": "làm lộ ra, phát hiện ra (vấn đề, insight)",
+    "ex": "The audit surfaced a tracking error affecting our conversion data.",
+    "col": [
+      "surface an issue",
+      "surface insights",
+      "surface hidden problems"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "exclude",
+    "ipa": "/ɪkˈskluːd/",
+    "pos": "verb",
+    "vi": "loại trừ, không đưa vào",
+    "ex": "We should exclude returning visitors from the prospecting campaign.",
+    "col": [
+      "exclude from targeting",
+      "exclude certain audiences",
+      "exclude low-quality traffic"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "rule out",
+    "ipa": "/ruːl aʊt/",
+    "pos": "phrasal verb",
+    "vi": "loại trừ khả năng, gạt bỏ một giả thuyết",
+    "ex": "Before blaming creative, let’s rule out tracking issues first.",
+    "col": [
+      "rule out a cause",
+      "rule out the possibility",
+      "can’t rule out"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "heatmap",
+    "ipa": "/ˈhiːtmæp/",
+    "pos": "noun",
+    "vi": "bản đồ nhiệt, thể hiện hành vi click hoặc cuộn trang của người dùng",
+    "ex": "The heatmap shows most users never scroll past the hero section.",
+    "col": [
+      "click heatmap",
+      "scroll heatmap",
+      "heatmap analysis"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "lash out",
+    "ipa": "/læʃ aʊt/",
+    "pos": "phrasal verb",
+    "vi": "bùng nổ, nổi nóng, công kích ai đó",
+    "ex": "She lashed out at her manager after the client call went badly.",
+    "col": [
+      "lash out at someone",
+      "lash out in anger",
+      "lash out verbally"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "let someone down",
+    "ipa": "/let ˈsʌmwʌn daʊn/",
+    "pos": "phrasal verb",
+    "vi": "làm ai đó thất vọng, khiến ai đó không đạt kỳ vọng",
+    "ex": "I hate to let the team down, but I’m missing the deadline.",
+    "col": [
+      "let the team down",
+      "hate to let someone down",
+      "never let my family down"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "stand by someone",
+    "ipa": "/stænd baɪ ˈsʌmwʌn/",
+    "pos": "phrasal verb",
+    "vi": "đứng về phía ai đó, ủng hộ và không bỏ rơi họ",
+    "ex": "Our closest friends stood by us during the hardest months.",
+    "col": [
+      "stand by a friend",
+      "stand by someone through hard times",
+      "stand by your decision"
+    ],
+    "added": "2026-12-08"
+  },
+  {
+    "w": "cool off",
+    "ipa": "/kuːl ɒf/",
+    "pos": "phrasal verb",
+    "vi": "bình tĩnh lại, nguôi giận sau khi tức giận hoặc tranh cãi",
+    "ex": "Let’s cool off overnight and revisit the budget tomorrow morning.",
+    "col": [
+      "cool off after an argument",
+      "let things cool off",
+      "take time to cool off"
+    ],
+    "added": "2026-12-08"
   }
 ]
