@@ -560,7 +560,24 @@
   "MsNeJN9u72c": "quá ngắn",
   "eRDFAQHkUMI": "lỗi: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)",
   "O3Vys5b22lo": "lỗi: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)",
-  "CNFQaOxyJD4": "lỗi: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)"
+  "CNFQaOxyJD4": "lỗi: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)",
+  "Ns23WoPfp-4": "quá ngắn",
+  "6vEMsfuyu7g": "quá ngắn",
+  "UWZVpFuyYo8": "quá ngắn",
+  "YzDlRiEuv-w": "quá ngắn",
+  "JHzlo0Xpf9s": "quá ngắn",
+  "wFPjQ0QD6bw": "quá dài",
+  "zmhxkl6lG2Q": "quá ngắn",
+  "anu2I7Qm8tA": "quá ngắn",
+  "_ak28Nr7JAU": "quá ngắn",
+  "LSlmUU9KUOA": "quá ngắn",
+  "SWWtWpENTwE": "quá ngắn",
+  "khPCRR4CpwI": "quá ngắn",
+  "DRihj5iHtys": "quá ngắn",
+  "Xs35b4nFzWQ": "quá ngắn",
+  "OWNuQqQHhVI": "quá ngắn",
+  "p1f-J1mOp6k": "quá ngắn",
+  "n7_nK6gOwbE": "quá ngắn"
  },
  "retries": {
   "rrkrvAUbU9Y": 2,
@@ -608,6 +625,7 @@
   "2026-12-04": 0,
   "2026-12-05": 0,
   "2026-12-06": 0,
-  "2026-12-07": 12
+  "2026-12-07": 12,
+  "2026-12-08": 0
  }
 }
