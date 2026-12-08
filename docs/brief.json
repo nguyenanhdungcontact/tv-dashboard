@@ -1,7 +1,7 @@
 {
  "date": "2026-12-08",
- "updated": "Cập nhật 06:37 thứ Ba, 08/12/2026",
- "generated_at": "2026-12-08T06:37+07:00",
+ "updated": "Cập nhật 15:02 thứ Ba, 08/12/2026",
+ "generated_at": "2026-12-08T15:02+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,74 +10,14 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "TP HCM sẽ chuyển đại học và bệnh viện ra ngoại vi để giảm ùn tắc",
-     "summary": "Thành phố định hướng di dời các trường đại học lớn, bệnh viện và chung cư cũ ra ngoài trung tâm, đồng thời hạn chế xây cao ốc.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "15:21",
-     "link": "https://vnexpress.net/bi-thu-tran-luu-quang-tp-hcm-phai-chuyen-dai-hoc-benh-vien-khoi-trung-tam-5153315.html"
-    },
-    {
-     "title": "Viện kiểm sát đề nghị án chung thân đối với Shark Thủy",
-     "summary": "Cơ quan công tố cáo buộc Shark Thủy chủ mưu vụ lừa đảo chiếm đoạt tài sản đặc biệt lớn, yêu cầu mức án nghiêm khắc nhất để răn đe.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "10:52",
-     "link": "https://vnexpress.net/shark-thuy-bi-de-nghi-an-chung-than-5152118.html"
-    },
-    {
-     "title": "Thu ngân sách năm 2026 của TP HCM lần đầu vượt một triệu tỷ đồng",
-     "summary": "Số thu ngân sách trên địa bàn thành phố ghi nhận mức kỷ lục, tăng gần 25% so với năm trước đó.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "10:47",
-     "link": "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-hon-mot-trieu-ty-dong-5153150.html"
-    },
-    {
-     "title": "Bộ Chính trị đồng ý thành lập khu kinh tế đặc biệt Long Thành",
-     "summary": "Khu kinh tế mới định hướng trở thành trung tâm công nghệ cao, bán dẫn, trí tuệ nhân tạo và hàng không vũ trụ.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "19:33",
-     "link": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html"
-    },
-    {
-     "title": "Miền Bắc tiếp tục duy trì thời tiết nắng nóng oi bức trái mùa",
-     "summary": "Nhiệt độ cao nhất cả nước đạt gần 34 độ C, tạo cảm giác oi bức khó chịu dù đã gần giữa tháng 12.",
+     "title": "TP.HCM trình đề xuất phát triển kinh tế ban đêm tại các tuyến phố đi bộ",
+     "summary": "UBND TP.HCM trình dự thảo cơ chế ưu đãi nhằm phát triển kinh tế ban đêm gắn với du lịch và văn hóa tại phố đi bộ Nguyễn Huệ, Bùi Viện.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/thoi-tiet-hom-nay-8-12-bot-mua-ca-nuoc-nang-nong-oi-buc-100261207150923606.htm"
-    },
-    {
-     "title": "CSGT hướng dẫn lộ trình thay thế khi thi công metro số 2 ở TP HCM",
-     "summary": "Nhiều tuyến đường quanh khu vực Trường Chinh chuyển sang một chiều để phục vụ thi công, ảnh hưởng đến hướng đi sân bay.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "08/12",
-     "time": "06:00",
-     "link": "https://thanhnien.vn/thi-cong-metro-so-2-o-tphcm-csgt-huong-dan-lo-trinh-qua-duong-truong-chinh-185261207161505459.htm"
-    },
-    {
-     "title": "Hệ thống cống ngăn triều giúp giảm ngập úng tại nhiều tuyến đường TP HCM",
-     "summary": "Dự án gần 10.000 tỷ đồng chính thức vận hành giúp người dân các tuyến đường thường xuyên ngập nước thoát cảnh khốn đốn.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "08/12",
-     "time": "05:49",
-     "link": "https://thanhnien.vn/dieu-bat-ngo-tai-nhung-tuyen-duong-tung-ngap-nang-do-trieu-cuong-o-tphcm-18526120520062323.htm"
+     "time": "15:02",
+     "link": "https://tuoitre.vn/tphcm-du-kien-ho-tro-phat-trien-kinh-te-dem-tai-pho-di-bo-nguyen-hue-bui-vien-100261208114005707.htm"
     }
    ]
   },
@@ -87,8 +27,8 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Quy mô thương mại điện tử Việt Nam dự kiến vượt 37 tỷ USD",
-     "summary": "Bộ Công Thương ghi nhận mức tăng trưởng gần 21% của thị trường thương mại điện tử trong nước năm nay.",
+     "title": "Thương mại điện tử Việt Nam dự kiến vượt 37 tỷ USD trong năm nay",
+     "summary": "Quy mô thị trường thương mại điện tử Việt Nam được Bộ Công Thương ghi nhận tăng trưởng mạnh gần 21% so với năm trước.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -97,64 +37,14 @@
      "link": "https://vnexpress.net/thuong-mai-dien-tu-viet-nam-du-kien-vuot-37-ty-usd-nam-nay-5153422.html"
     },
     {
-     "title": "Doanh nghiệp Nhật Bản thay thế gia đình sáng lập quản lý Thiên Long",
-     "summary": "Tập đoàn văn phòng phẩm hoàn tất bầu cử hội đồng quản trị mới do đối tác chiến lược Kokuyo đề cử.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "12:12",
-     "link": "https://vnexpress.net/nguoi-nhat-thay-ong-co-gia-tho-vao-lanh-dao-thien-long-5153222.html"
-    },
-    {
-     "title": "Chuyên gia Nhật Bản khuyến nghị TP HCM quy hoạch đồng bộ khi làm TOD",
-     "summary": "Mô hình phát triển đô thị gắn với giao thông công cộng đòi hỏi nhiều hơn việc xây dựng các tòa nhà cao tầng quanh nhà ga.",
+     "title": "Giá vàng thế giới bật tăng mạnh và tiến sát mốc 3.800 USD mỗi ounce",
+     "summary": "Thị trường vàng ghi nhận đà phục hồi trước thềm cuộc họp chính sách tiền tệ cuối cùng trong năm của Cục Dự trữ Liên bang Mỹ.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/chuyen-gia-nhat-ban-tphcm-khong-the-chi-xay-metro-khi-lam-tod-100261207214659165.htm"
-    },
-    {
-     "title": "Cộng hòa Czech thí điểm tiếp nhận lao động tay nghề cao từ Việt Nam",
-     "summary": "Hai nước chuẩn bị triển khai chương trình đưa lao động sang làm việc trong lĩnh vực chăm sóc xã hội từ năm 2027.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/czech-thi-diem-nhan-lao-dong-viet-nam-tu-nam-2027-100261207173039566.htm"
-    },
-    {
-     "title": "Vinamilk dẫn đầu danh sách 50 thương hiệu giá trị nhất Việt Nam",
-     "summary": "Doanh nghiệp tiếp tục giữ vững vị trí hàng đầu với định giá thương hiệu hơn 3,3 tỷ USD theo công bố của Forbes.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/vinamilk-dan-dau-bang-xep-hang-thuong-hieu-forbes-15-nam-vao-top50-100261207174959656.htm"
-    },
-    {
-     "title": "Startup trí tuệ nhân tạo Việt Nam huy động thêm hàng triệu USD từ quỹ ngoại",
-     "summary": "Công ty công nghệ AI Hay nâng tổng vốn gọi được lên hơn 26 triệu USD sau vòng đầu tư do quỹ Singapore dẫn dắt.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/tu-chu-cong-nghe-loi-giup-startup-ai-viet-hut-them-trieu-usd-tu-quy-ngoai-10026120715144011.htm"
-    },
-    {
-     "title": "Hãng hàng không mở thêm hàng nghìn chuyến bay đêm dịp Tết Nguyên đán",
-     "summary": "Nhiều khung giờ khuya được bổ sung nhằm giải tỏa nhu cầu đi lại nhưng giá vé vẫn chưa có dấu hiệu hạ nhiệt.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/hang-bay-mo-rong-khung-gio-dem-dip-tet-them-cho-nhung-chua-chac-gia-re-100261207151134141.htm"
+     "time": "15:02",
+     "link": "https://tuoitre.vn/gia-vang-hom-nay-8-12-vang-the-gioi-bat-tang-hon-40-usd-trong-dem-sjc-ban-gia-137-trieu-luong-100261208064833593.htm"
     }
    ]
   },
@@ -164,64 +54,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Cách tắt thông báo tính năng Ảnh tức thì gây phiền toán trên Messenger",
-     "summary": "Người dùng có thể dễ dàng vô hiệu hóa tính năng liên tục gửi thông báo làm phiền này trong phần cài đặt.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "06:00",
-     "link": "https://vnexpress.net/cach-tat-thong-bao-anh-tuc-thi-tren-messenger-5153479.html"
-    },
-    {
-     "title": "Hacker áp dụng chiến thuật đánh cắp dữ liệu rồi chờ công nghệ giải mã",
-     "summary": "Tin tặc lưu trữ các tệp tin mã hóa trong thời gian dài chờ năng lực tính toán tương lai phát triển để khai thác.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "20:00",
-     "link": "https://vnexpress.net/chien-thuat-danh-cap-du-lieu-cho-thoi-giai-ma-cua-hacker-5153428.html"
-    },
-    {
-     "title": "Doanh nghiệp nhập khẩu thiết bị công nghệ cũ trái phép bị phạt nặng",
-     "summary": "Mức phạt tiền lên tới 170 triệu đồng áp dụng cho các hành vi đưa điện thoại và máy tính đã qua sử dụng vào nước này.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "19:10",
-     "link": "https://vnexpress.net/nhap-khau-dien-thoai-may-tinh-cu-bi-phat-den-170-trieu-dong-5153445.html"
-    },
-    {
-     "title": "Giới công nghệ cảnh báo rủi ro khi trí tuệ nhân tạo làm suy yếu bảo mật",
-     "summary": "Nhiều chuyên gia lo ngại các hệ thống an ninh mạng truyền thống có thể bị phá vỡ trước sự tiến bộ của công nghệ mới.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "16:57",
-     "link": "https://vnexpress.net/nguoi-dung-bat-an-truoc-nguy-co-ai-pha-vo-la-chan-the-gioi-so-5153230.html"
-    },
-    {
-     "title": "Sự kiện Techfest mở ra cơ hội tiếp cận nguồn vốn cho startup công nghệ",
-     "summary": "Chương trình hỗ trợ các doanh nghiệp đổi mới sáng tạo đưa sản phẩm ra thị trường nhờ các khung pháp lý mới.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "07/12",
-     "time": "13:00",
-     "link": "https://vnexpress.net/techfest-2026-tao-co-hoi-thi-truong-cho-startup-cong-nghe-viet-5153219.html"
-    },
-    {
-     "title": "Nhà máy sản xuất pin của LG tại nước ngoài bị tấn công mạng",
-     "summary": "Hãng điện tử Hàn Quốc phải tạm ngừng hoạt động một số dây chuyền và kích hoạt hệ thống ứng phó khẩn cấp.",
+     "title": "Chính phủ Mỹ siết chặt quản lý và giám sát các tập đoàn trí tuệ nhân tạo",
+     "summary": "Lãnh đạo các hãng AI lớn xác nhận giới chức Mỹ bắt đầu kiểm soát chặt chẽ các nghiên cứu và hệ thống mã hóa tiên tiến.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/ong-lon-pin-lg-bi-tan-cong-mang-nha-may-phai-dung-hoat-dong-100261207175308969.htm"
+     "time": "15:02",
+     "link": "https://tuoitre.vn/chinh-phu-my-ra-tay-kiem-soat-cac-ong-lon-ai-100261207125707333.htm"
+    },
+    {
+     "title": "Trí tuệ nhân tạo tạo ra nhiều bước tiến đột phá trong lĩnh vực y học",
+     "summary": "Công nghệ AI hỗ trợ các bác sĩ phân tích hình ảnh y khoa, dữ liệu di truyền và tìm kiếm phác đồ điều trị mới cho người bệnh.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "08/12",
+     "time": "14:12",
+     "link": "https://vnexpress.net/ai-thuc-day-nhung-tien-bo-moi-trong-y-hoc-5153736.html"
     }
    ]
   },
@@ -231,34 +81,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Cần giải pháp xử lý nhanh lệnh tạm hoãn xuất cảnh cho kiều bào về nước",
-     "summary": "Nhiều người Việt Nam ở nước ngoài mong mỏi thủ tục gỡ bỏ tạm hoãn do nợ thuế được giải quyết kịp thời dịp Tết.",
+     "title": "TP.HCM hỗ trợ tài chính tới 8 tỷ đồng cho doanh nghiệp thiết kế chip",
+     "summary": "Ngân sách thành phố chi trả 50% chi phí hợp lệ cho các doanh nghiệp đặt trụ sở tại đây và triển khai dự án thiết kế vi mạch bán dẫn.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "08/12",
-     "time": "06:00",
-     "link": "https://thanhnien.vn/can-co-che-go-tam-hoan-xuat-canh-cho-kieu-bao-185261207205853582.htm"
+     "time": "14:15",
+     "link": "https://thanhnien.vn/tphcm-se-ho-tro-toi-da-8-ti-dong-cho-doanh-nghiep-thiet-ke-chip-ban-dan-185261208133703942.htm"
     },
     {
-     "title": "Nhiều ngành nghề đòi hỏi kỹ năng thực tế ít bị ảnh hưởng bởi trí tuệ nhân tạo",
-     "summary": "Các công việc cần sự tương tác trực tiếp và xử lý tình huống linh hoạt giữa con người vẫn giữ vững lợi thế cạnh tranh.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "08/12",
-     "time": "05:45",
-     "link": "https://thanhnien.vn/nhieu-nganh-van-con-loi-the-truoc-lan-song-ai-185261207192621237.htm"
-    },
-    {
-     "title": "Chuyên gia hướng dẫn nông dân Lâm Đồng phương pháp sơ chế cà phê chuẩn",
-     "summary": "Các buổi workshop thực tế giúp người trồng nâng cao chất lượng hạt cà phê Robusta và gia tăng giá trị nông sản.",
+     "title": "Doanh nghiệp Việt xuất khẩu cần xây dựng mạng lưới phân phối chuyên nghiệp",
+     "summary": "Các chuyên gia tại diễn đàn thương mại điện tử xuyên biên giới khuyến nghị thay đổi phương thức vận chuyển rời rạc sang phân phối quy mô.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/bao-tuoi-tre-mang-workshop-nang-gia-tri-ca-phe-robusta-den-lam-dong-100261207171902943.htm"
+     "time": "15:02",
+     "link": "https://tuoitre.vn/hang-viet-ban-sang-my-chau-au-phai-xay-dung-mang-luoi-phan-phoi-chuyen-nghiep-thay-vi-gui-tung-buu-kien-100261208105613055.htm"
     }
    ]
   },
@@ -268,34 +108,14 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Chương trình thiện nguyện mang hàng trăm bát phở đến bệnh nhân ung thư",
-     "summary": "Nhiều suất ăn ấm áp tình thương đã được trao tận tay người bệnh và thân nhân tại bệnh viện ở TP HCM.",
+     "title": "Chàng rể Pháp mở nhà hàng món Việt tại trung tâm TP.HCM",
+     "summary": "Bỏ vị trí quản lý tại Paris, anh Timothée Rousselin đầu tư mở quán ăn và mời mẹ vợ từ Tây Ninh lên làm bếp trưởng.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/pho-hai-thien-mang-500-to-pho-den-benh-vien-ung-buou-huong-ung-ngay-cua-pho-100261207211509441.htm"
-    },
-    {
-     "title": "Làng du lịch giới thiệu các món phở mới phục vụ thực khách thưởng thức",
-     "summary": "Sự kiện ẩm thực mang đến những hương vị mới lạ như phở gà tre và phở bê phục vụ cộng đồng dịp cuối tuần.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "08/12",
-     "time": "06:37",
-     "link": "https://tuoitre.vn/pho-be-miet-vuon-pho-ga-tre-nghe-ten-la-la-nhung-an-ngon-vo-cung-100261207192224679.htm"
-    },
-    {
-     "title": "Bác sĩ hướng dẫn bốn bước điều chỉnh lượng muối bảo vệ sức khỏe tim mạch",
-     "summary": "Người bệnh tăng huyết áp có thể duy trì thói quen ăn uống lành mạnh mà vẫn giữ được hương vị món ăn quen thuộc.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "08/12",
-     "time": "05:32",
-     "link": "https://thanhnien.vn/tang-huyet-ap-bac-si-chi-4-buoc-giam-man-ma-van-giup-bua-an-ngon-mieng-185261205111245409.htm"
+     "time": "06:00",
+     "link": "https://vnexpress.net/bo-viec-o-paris-chang-re-phap-khoi-nghiep-bang-com-me-nau-5152791.html"
     }
    ]
   },
@@ -305,14 +125,14 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Nam thanh niên trẻ tuổi được tín nhiệm bầu làm trưởng thôn ở Đắk Lắk",
-     "summary": "Tốt nghiệp đại học về quê lập nghiệp, chàng trai 21 tuổi nhận được sự tin yêu lớn từ gần 3.000 người dân địa phương.",
+     "title": "Cô gái Việt vượt qua bệnh ung thư để giành giải nhất hùng biện tại Nhật",
+     "summary": "Vượt qua biến cố sức khỏe từ tuổi 17, Mai Ngọc Tú Kiều đã chinh phục cuộc thi tiếng Nhật bằng chính câu chuyện truyền cảm hứng của mình.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "VnExpress",
      "date": "08/12",
-     "time": "05:45",
-     "link": "https://thanhnien.vn/truong-thon-21-tuoi-o-dak-lak-lo-viec-cho-gan-3000-dan-chua-co-nguoi-yeu-185261207171326998.htm"
+     "time": "11:35",
+     "link": "https://vnexpress.net/co-gai-viet-vuot-nghich-canh-de-chinh-phuc-dinh-cao-tieng-nhat-5153104.html"
     }
    ]
   }
