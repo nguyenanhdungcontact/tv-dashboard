@@ -3738,5 +3738,135 @@
       "take time to cool off"
     ],
     "added": "2026-12-08"
+  },
+  {
+    "w": "plateau",
+    "ipa": "/ˈplæt.əʊ/",
+    "pos": "verb",
+    "vi": "ngừng tăng, đi ngang (sau một giai đoạn tăng trưởng)",
+    "ex": "Our click-through rate has plateaued after three weeks of growth.",
+    "col": [
+      "hit a plateau",
+      "reach a plateau",
+      "plateau at"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "fluctuate",
+    "ipa": "/ˈflʌk.tʃu.eɪt/",
+    "pos": "verb",
+    "vi": "dao động, lên xuống thất thường",
+    "ex": "Cost per click fluctuates a lot during the holiday season.",
+    "col": [
+      "fluctuate wildly",
+      "prices fluctuate",
+      "fluctuate between"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "earmark",
+    "ipa": "/ˈɪə.mɑːk/",
+    "pos": "verb",
+    "vi": "dành riêng, phân bổ có mục đích (ngân sách)",
+    "ex": "We’ve earmarked 20% of the budget for video campaigns.",
+    "col": [
+      "earmark funds for",
+      "earmarked for",
+      "earmark a budget"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "volatility",
+    "ipa": "/ˌvɒl.əˈtɪl.ə.ti/",
+    "pos": "noun",
+    "vi": "sự biến động mạnh, độ bất ổn",
+    "ex": "Market volatility made our forecasts much less reliable this quarter.",
+    "col": [
+      "market volatility",
+      "high volatility",
+      "price volatility"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "correlation",
+    "ipa": "/ˌkɒr.əˈleɪ.ʃən/",
+    "pos": "noun",
+    "vi": "mối tương quan (thống kê)",
+    "ex": "There’s a strong correlation between frequency and ad fatigue.",
+    "col": [
+      "strong correlation",
+      "correlation with",
+      "establish a correlation"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "dig into",
+    "ipa": "/dɪɡ ˈɪn.tuː/",
+    "pos": "phrasal verb",
+    "vi": "đi sâu phân tích, tìm hiểu kỹ",
+    "ex": "Let’s dig into the audience data before we change anything.",
+    "col": [
+      "dig into the data",
+      "dig into the details",
+      "dig into the numbers"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "crestfallen",
+    "ipa": "/ˈkrestˌfɔː.lən/",
+    "pos": "adjective",
+    "vi": "buồn bã, thất vọng, chán nản",
+    "ex": "She looked crestfallen after the client rejected her proposal.",
+    "col": [
+      "look crestfallen",
+      "feel crestfallen",
+      "crestfallen expression"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "fume",
+    "ipa": "/fjuːm/",
+    "pos": "verb",
+    "vi": "tức giận âm ỉ, bực bội",
+    "ex": "He fumed quietly for hours after the argument at dinner.",
+    "col": [
+      "fume about",
+      "fume with anger",
+      "fume at someone"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "wary of",
+    "ipa": "/ˈweə.ri əv/",
+    "pos": "adjective phrase",
+    "vi": "cảnh giác, dè chừng",
+    "ex": "I’m wary of trusting numbers that seem too good.",
+    "col": [
+      "wary of risk",
+      "stay wary of",
+      "be wary of strangers"
+    ],
+    "added": "2026-12-09"
+  },
+  {
+    "w": "meet someone halfway",
+    "ipa": "/miːt ˈsʌm.wʌn hɑːfˈweɪ/",
+    "pos": "idiom",
+    "vi": "nhượng bộ, thỏa hiệp với ai đó",
+    "ex": "If you meet me halfway, we can settle this today.",
+    "col": [
+      "meet halfway",
+      "willing to meet halfway",
+      "meet somewhere halfway"
+    ],
+    "added": "2026-12-09"
   }
 ]
