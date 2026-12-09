@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="6b25f4765b9d">
+<meta name="tempo-build" content="44863e6ba1b9">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -407,6 +407,7 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 @keyframes stRain{0%{opacity:0;transform:translateY(-2px)}30%{opacity:1}100%{opacity:0;transform:translateY(3px)}}
 @media (prefers-reduced-motion:reduce){.sti *{animation:none!important}.sti-g .sa{stroke-dashoffset:0}.sti-g .sh,.sti-b .dr{opacity:1}}
 .mlpic{display:inline-grid;place-items:center;width:16px;flex:none}
+.sheet.compact .fld{display:none}.moreset{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:40px;margin:2px 0 4px;border-radius:12px;color:var(--ink3);font-size:13px}.moreset svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;transition:transform .2s}.moreset.open svg{transform:rotate(180deg)}
 .mlog{margin:12px 0 4px;padding:12px;border-radius:16px;border:1px solid rgba(255,107,44,.28);background:linear-gradient(180deg,rgba(255,107,44,.07),transparent)}.mlh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}.mlh b{font-weight:500;font-size:14px;color:var(--ink)}.mlh small{font-size:12px;color:var(--ink3)}.mlog .chips{flex-wrap:wrap;overflow:visible}.chip.ml{height:40px;width:52px;padding:0;justify-content:center}.mlog .chips{gap:10px}.chip.ml{opacity:.55;transition:opacity .2s,background .2s,border-color .2s}.chip.ml.on{opacity:1;border-color:var(--sc);background:color-mix(in srgb,var(--sc) 16%,transparent)}.chip.ml-g{--sc:#56c98a}.chip.ml-o{--sc:#e7b75f}.chip.ml-b{--sc:#9a958f}.sheet textarea.mln{display:block;outline:none;border-bottom:1px solid var(--line2);width:100%;margin-top:10px;min-height:44px;resize:none;overflow:hidden;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);padding:10px 12px;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);white-space:pre-wrap;word-break:break-word}.mlp{margin-top:10px;display:flex;flex-direction:column;gap:6px;max-height:150px;overflow:auto}.mlpi{display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--ink2)}.mlpi small{flex:none;color:var(--ink3);font-size:11.5px;min-width:64px}.mlpi i{font-style:normal;min-width:0;line-height:1.4;white-space:pre-wrap;word-break:break-word}.hml b{font-weight:500;color:var(--accent)}
 .dev.r{opacity:1;font-weight:700;color:#ffa8b8}.dev.r i{padding:10px 14px;margin:-10px -14px;animation:rglow 2.8s ease-in-out infinite}@keyframes rglow{0%,100%{text-shadow:0 0 5px rgba(255,130,155,.65),0 0 12px rgba(224,121,138,.3)}50%{text-shadow:0 0 8px rgba(255,150,170,.95),0 0 20px rgba(224,121,138,.6)}}@media (prefers-reduced-motion:reduce){.dev.r i{animation:none;text-shadow:0 0 7px rgba(255,140,165,.85),0 0 16px rgba(224,121,138,.45)}}
 .prem{display:flex;flex-direction:column;gap:6px;margin:0 0 12px}
@@ -1689,9 +1690,10 @@ function mlogHtml(){if(!isM(sh)||(sh.tag||'o')!=='o')return'';const fd=k=>{const
   return`<div class="mlog"><div class="mlh"><b>How's it going today?</b><small>${fd(tk)}</small></div><div class="chips">${Object.entries(MLS).map(([v,[em,n]])=>`<button type="button" class="chip ml ml-${v} ${e.s===v?'on':''}" data-ml="${v}" aria-label="${n}" title="${n}">${stIc(v,1)}</button>`).join('')}</div>
   <textarea id="shLn" class="mln" rows="1" maxlength="500" placeholder="A note about today (optional)">${esc(e.n||'')}</textarea>
   ${past.length?`<div class="mlp">${past.map(k=>{const x=sh.log[k];return`<div class="mlpi"><span class="mlpic">${x.s?stIc(x.s):''}</span><small>${fd(k)}</small><i>${esc(x.n||'')}</i></div>`}).join('')}</div>`:''}</div>`}
+const shComp=()=>isM(sh)&&(sh.tag||'o')==='o'&&sh.date===TK();
 function drawSheet(){
   const p=P(sh.projectId),t0=TK(),t1=dk(add(new Date(),1)),custom=sh.date&&sh.date!==t0&&sh.date!==t1;
-  $('sheetHost').innerHTML=`<div class="scrim" id="scrim"><div class="sheet" role="dialog" aria-label="Edit task"><textarea id="shT" rows="2" aria-label="Task">${esc(sh.title)}</textarea>${mlogHtml()}
+  $('sheetHost').innerHTML=`<div class="scrim" id="scrim"><div class="sheet${shComp()&&!sh.more?' compact':''}" role="dialog" aria-label="Edit task"><textarea id="shT" rows="2" aria-label="Task">${esc(sh.title)}</textarea>${mlogHtml()}${shComp()?`<button type="button" class="moreset${sh.more?' open':''}" id="shMore">${sh.more?'Hide settings':'More settings'}<svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>`:''}
   <div class="fld"><span class="lbl">Type</span><div class="chips"><button class="chip ${isM(sh)?'':'on'}" data-sk="">Task</button><button class="chip ${isM(sh)?'on':''}" data-sk="m">${dia(MC[sh.tag||'o'])}Milestone</button></div></div>
   ${isM(sh)?`<div class="fld msf"><span class="lbl">Label</span><div id="shMs">${msRow(sh.tag||'o',sh.rep||'','shMsr')}</div></div>`:''}
   <div class="fld"><span class="lbl">Project</span><select id="shP"><option value="">No project</option>${S.projects.map(x=>`<option value="${x.id}" ${x.id===sh.projectId?'selected':''}>${esc(x.name)}</option>`).join('')}</select></div>
@@ -1700,6 +1702,7 @@ function drawSheet(){
   <div class="sbtns"><button class="del" id="shDel">Delete</button>${isM(sh)?'':`<button class="dn" data-act="focusT" data-id="${sh.id}">◷ Focus</button>`}<button class="dn ${sh.done?'on':''} ${isM(sh)?'hide':''}" id="shDone">${sh.done?'Done ✓':'Mark done'}</button><button class="go" id="shSave">Save</button></div></div></div>`;
   $('scrim').onclick=e=>{if(e.target.id==='scrim')closeSheet()};
   $('shT').oninput=e=>sh.title=e.target.value;
+  if($('shMore'))$('shMore').onclick=()=>{sh.more=!sh.more;drawSheet()};
   const tkL=TK(),lset=(f,v)=>{const e={s:'',n:'',...(sh.log[tkL]||{})};e[f]=v;if(e.s||e.n.trim())sh.log[tkL]=e;else delete sh.log[tkL]};
   for(const b of $('sheetHost').querySelectorAll('[data-ml]'))b.onclick=()=>{lset('s',(sh.log[tkL]||{}).s===b.dataset.ml?'':b.dataset.ml);drawSheet()};
   if($('shLn')){const ta=$('shLn'),gw=()=>{ta.style.height='auto';ta.style.height=ta.scrollHeight+2+'px'};gw();ta.oninput=e=>{lset('n',e.target.value.slice(0,500));gw()}}
