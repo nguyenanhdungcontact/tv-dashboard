@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="a43cc6f7209d">
+<meta name="tempo-build" content="aee8e9ea24b5">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -395,7 +395,19 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .tk.ms.hol{background:transparent;border-style:dashed;color:var(--ink2)}
 .dev{display:inline-flex;align-items:center;gap:6px;min-width:0;flex:0 1 auto;font-size:12.5px;color:var(--mc);opacity:.85}.dev i{font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dev em{font-style:normal;font-size:11px;color:var(--ink3);flex:none}.dev .dia{flex:none}
 .dh .rule{min-width:14px}
-.mlog{margin:12px 0 4px;padding:12px;border-radius:16px;border:1px solid rgba(255,107,44,.28);background:linear-gradient(180deg,rgba(255,107,44,.07),transparent)}.mlh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}.mlh b{font-weight:500;font-size:14px;color:var(--ink)}.mlh small{font-size:12px;color:var(--ink3)}.mlog .chips{flex-wrap:wrap;overflow:visible}.chip.ml{height:32px;font-size:13px;padding:0 12px}.chip.ml.on{border-color:var(--accent);color:var(--ink);background:rgba(255,107,44,.16)}.chip.ml-b.on{border-color:var(--rose);background:rgba(224,121,138,.16)}.mln{width:100%;margin-top:8px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);padding:0 12px;font-size:16px;color:var(--ink)}.mlp{margin-top:10px;display:flex;flex-direction:column;gap:6px;max-height:150px;overflow:auto}.mlpi{display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--ink2)}.mlpi small{flex:none;color:var(--ink3);font-size:11.5px;min-width:64px}.mlpi i{font-style:normal;min-width:0}.hml b{font-weight:500;color:var(--accent)}
+.sti{position:relative;display:inline-grid;place-items:center;width:14px;height:14px;flex:none}.sti.big{width:22px;height:22px}
+.sti i{display:block;width:44%;height:44%;border-radius:50%;background:var(--sc);box-shadow:0 0 8px var(--sc),0 0 14px color-mix(in srgb,var(--sc) 50%,transparent)}
+.sti::before,.sti::after{content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none}
+.sti-g{--sc:#ff6b2c}.sti-g::before{border:1.5px solid var(--sc);animation:stPing 1.8s cubic-bezier(.2,.6,.3,1) infinite}.sti-g::after{border:1.5px solid var(--sc);animation:stPing 1.8s cubic-bezier(.2,.6,.3,1) .9s infinite}
+.sti-o{--sc:#e7b75f}.sti-o i{animation:stBreath 3s ease-in-out infinite}.sti-o::before{border:1.5px solid color-mix(in srgb,var(--sc) 55%,transparent)}
+.sti-b{--sc:#e0798a}.sti-b::before{border:1.5px dashed var(--sc);animation:stSpin 4s linear infinite}.sti-b i{animation:stBlink 1.4s ease-in-out infinite}
+@keyframes stPing{0%{transform:scale(.35);opacity:1}100%{transform:scale(1.15);opacity:0}}
+@keyframes stBreath{0%,100%{transform:scale(.85);opacity:.75}50%{transform:scale(1.1);opacity:1}}
+@keyframes stSpin{to{transform:rotate(360deg)}}
+@keyframes stBlink{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.sti::before,.sti::after,.sti i{animation:none!important}}
+.mlpic{display:inline-grid;place-items:center;width:16px;flex:none}
+.mlog{margin:12px 0 4px;padding:12px;border-radius:16px;border:1px solid rgba(255,107,44,.28);background:linear-gradient(180deg,rgba(255,107,44,.07),transparent)}.mlh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}.mlh b{font-weight:500;font-size:14px;color:var(--ink)}.mlh small{font-size:12px;color:var(--ink3)}.mlog .chips{flex-wrap:wrap;overflow:visible}.chip.ml{height:40px;width:52px;padding:0;justify-content:center}.mlog .chips{gap:10px}.chip.ml{opacity:.55;transition:opacity .2s,background .2s,border-color .2s}.chip.ml.on{opacity:1;border-color:var(--sc);background:color-mix(in srgb,var(--sc) 16%,transparent)}.chip.ml-g{--sc:#ff6b2c}.chip.ml-o{--sc:#e7b75f}.chip.ml-b{--sc:#e0798a}.mln{width:100%;margin-top:8px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);padding:0 12px;font-size:16px;color:var(--ink)}.mlp{margin-top:10px;display:flex;flex-direction:column;gap:6px;max-height:150px;overflow:auto}.mlpi{display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--ink2)}.mlpi small{flex:none;color:var(--ink3);font-size:11.5px;min-width:64px}.mlpi i{font-style:normal;min-width:0}.hml b{font-weight:500;color:var(--accent)}
 .dev.r{opacity:1;font-weight:700;color:#ffa8b8}.dev.r i{padding:10px 14px;margin:-10px -14px;animation:rglow 2.8s ease-in-out infinite}@keyframes rglow{0%,100%{text-shadow:0 0 5px rgba(255,130,155,.65),0 0 12px rgba(224,121,138,.3)}50%{text-shadow:0 0 8px rgba(255,150,170,.95),0 0 20px rgba(224,121,138,.6)}}@media (prefers-reduced-motion:reduce){.dev.r i{animation:none;text-shadow:0 0 7px rgba(255,140,165,.85),0 0 16px rgba(224,121,138,.45)}}
 .prem{display:flex;flex-direction:column;gap:6px;margin:0 0 12px}
 .premi{display:flex;align-items:center;gap:9px;width:100%;padding:10px 14px;border-radius:16px;text-align:left;border:1px solid rgba(224,121,138,.35);background:linear-gradient(90deg,rgba(224,121,138,.16),rgba(224,121,138,.04));color:var(--ink)}
@@ -1037,7 +1049,7 @@ const CAN=['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','
 const yName=y=>CAN[(y+6)%10]+' '+CHI[(y+8)%12];
 return{of,toKey,yName}})();
 
-const MLS={g:['🔥','On track'],o:['🙂','OK'],b:['⚠️','Stuck']}; const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
+const MLS={g:['','On track'],o:['','OK'],b:['','Stuck']}; const stIc=(v,big)=>`<span class="sti sti-${v}${big?' big':''}" role="img" aria-label="${MLS[v][1]}"><i></i></span>`; const lastSt=t=>{if(!t||!t.log)return'';const tk=TK(),k=Object.keys(t.log).filter(k=>k<=tk&&t.log[k].s).sort().pop();return k?t.log[k].s:''}; const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
 const isM=t=>t&&t.kind==='m';
 const HOLS=[['01-01','Tết Dương lịch'],['02-14','♥ Valentine'],['03-08','♥ Quốc tế Phụ nữ'],['03-14','♥ Valentine Trắng'],['04-30','Giải phóng miền Nam'],['05-01','Quốc tế Lao động'],['09-02','Quốc khánh'],['10-20','♥ Phụ nữ Việt Nam'],['12-24','♥ Giáng sinh']];
 const HOLL=[[1,1,'Tết Nguyên Đán'],[2,1,'Mùng 2 Tết'],[3,1,'Mùng 3 Tết'],[15,1,'Rằm tháng Giêng'],[10,3,'Giỗ Tổ Hùng Vương'],[15,7,'Vu Lan'],[15,4,'Lễ Phật đản'],[5,5,'Tết Đoan ngọ'],[15,8,'Trung thu'],[23,12,'Ông Công Ông Táo']];
@@ -1477,7 +1489,7 @@ $('pfPill').onclick=()=>{scrollTo({top:0,behavior:'smooth'});$('v-plan').scrollT
 function ago(ts){if(!ts)return'';const m=Math.round((Date.now()-ts)/6e4);if(m<1)return'just now';if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<24)return h+' h ago';const d=Math.round(h/24);return d===1?'yesterday':d+' days ago'}
 const chip=t=>{const p=P(t.projectId);return `<div class="tk ${t.done?'done':''}" data-drag="${t.id}" data-act="tkT" data-id="${t.id}"><span class="dot" style="--c:${p?col(p):'var(--ink3)'}"></span><i>${esc(t.title)}</i></div>`};
 
-const mchip=e=>!e.hol&&e.tag==='o'?`<div class="msb" data-act="edit" data-id="${e.id}" style="--mc:${e.c}"><span class="msi"><span class="dia"></span></span><div class="mst"><b>${esc(e.title)}</b>${P(e.t.projectId)?`<small>${esc(P(e.t.projectId).name)}</small>`:''}</div><span class="msf">${e.t.rep?'↻':'★'}</span></div>`:`<div class="tk ms ${e.hol?'hol':''}" ${e.id?`data-act="edit" data-id="${e.id}"`:''} style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></div>`;
+const mchip=e=>!e.hol&&e.tag==='o'?`<div class="msb" data-act="edit" data-id="${e.id}" style="--mc:${e.c}"><span class="msi">${lastSt(e.t)?stIc(lastSt(e.t)):'<span class="dia"></span>'}</span><div class="mst"><b>${esc(e.title)}</b>${P(e.t.projectId)?`<small>${esc(P(e.t.projectId).name)}</small>`:''}</div><span class="msf">${e.t.rep?'↻':'★'}</span></div>`:`<div class="tk ms ${e.hol?'hol':''}" ${e.id?`data-act="edit" data-id="${e.id}"`:''} style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></div>`;
 const isOpen=k=>UI.open[k]??(UI.dflt!==false);
 const mf=t=>!UI.pf||UI.pf==='all'||(UI.pf==='none'?!t.projectId||!P(t.projectId):t.projectId===UI.pf);
 function rPlan(){
@@ -1674,9 +1686,9 @@ function openSheet(id){
   const t=T(id);if(!t)return;sh={...t,log:{...(t.log||{})}};drawSheet();setTimeout(()=>{const ta=$('shT');if(ta&&matchMedia('(pointer:fine)').matches)ta.focus()},50);
 }
 function mlogHtml(){if(!isM(sh)||(sh.tag||'o')!=='o')return'';const fd=k=>{const d=pk(k);return DOW[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]};const tk=TK(),e=sh.log[tk]||{},past=Object.keys(sh.log).filter(k=>k!==tk).sort().reverse().slice(0,6);
-  return`<div class="mlog"><div class="mlh"><b>How's it going today?</b><small>${fd(tk)}</small></div><div class="chips">${Object.entries(MLS).map(([v,[em,n]])=>`<button type="button" class="chip ml ml-${v} ${e.s===v?'on':''}" data-ml="${v}">${em} ${n}</button>`).join('')}</div>
+  return`<div class="mlog"><div class="mlh"><b>How's it going today?</b><small>${fd(tk)}</small></div><div class="chips">${Object.entries(MLS).map(([v,[em,n]])=>`<button type="button" class="chip ml ml-${v} ${e.s===v?'on':''}" data-ml="${v}" aria-label="${n}" title="${n}">${stIc(v,1)}</button>`).join('')}</div>
   <input id="shLn" class="mln" maxlength="200" placeholder="One line about today (optional)" value="${esc(e.n||'')}" enterkeyhint="done">
-  ${past.length?`<div class="mlp">${past.map(k=>{const x=sh.log[k];return`<div class="mlpi"><span>${x.s?MLS[x.s][0]:'·'}</span><small>${fd(k)}</small><i>${esc(x.n||MLS[x.s]?.[1]||'')}</i></div>`}).join('')}</div>`:''}</div>`}
+  ${past.length?`<div class="mlp">${past.map(k=>{const x=sh.log[k];return`<div class="mlpi"><span class="mlpic">${x.s?stIc(x.s):''}</span><small>${fd(k)}</small><i>${esc(x.n||'')}</i></div>`}).join('')}</div>`:''}</div>`}
 function drawSheet(){
   const p=P(sh.projectId),t0=TK(),t1=dk(add(new Date(),1)),custom=sh.date&&sh.date!==t0&&sh.date!==t1;
   $('sheetHost').innerHTML=`<div class="scrim" id="scrim"><div class="sheet" role="dialog" aria-label="Edit task"><textarea id="shT" rows="2" aria-label="Task">${esc(sh.title)}</textarea>${mlogHtml()}
@@ -1880,7 +1892,7 @@ function hStreak(by){let n=0,d=new Date();const today=!!by[dk(d)];if(!today)d=ad
 function hDayHTML(k,by,max,open){const d=pk(k),tk=TK(),ts=by[k]||[],fm=fMin(k),cl=hCleared(k),lbl=k===tk?'Today':k===dk(add(new Date(),-1))?'Yesterday':DOWL[d.getDay()];
   return`<div class="hday${open?' open':''}${cl?' clr':''}" data-k="${k}"><button class="hdh" data-act="hDay" data-k="${k}"><span class="hdd"><b>${lbl}</b><small>${d.getDate()} ${MON[d.getMonth()]}${d.getFullYear()!==new Date().getFullYear()?' '+d.getFullYear():''}</small></span><span class="hdn">${ts.length?`<b>${ts.length}</b> done`:''}${cl?'<em>✦ cleared</em>':''}${S.wins&&S.wins[k]?`<i>${S.wins[k].s}</i>`:''}</span><span class="hchev">›</span></button>
     <div class="hfb"><span style="width:${max?Math.max(fm?4:0,fm/max*100):0}%"></span><small>${fm?hm(fm)+' focus':'no focus'}</small></div>
-    <div class="hdl">${S.tasks.filter(t=>isM(t)&&t.log&&t.log[k]).map(t=>{const x=t.log[k];return`<div class="hti hml"><span>${x.s?MLS[x.s][0]:'◆'}</span><span><b>${esc(t.title)}</b>${x.n?` · ${esc(x.n)}`:''}</span></div>`}).join('')}${ts.map(t=>{const p=P(t.projectId);return`<div class="hti"><span class="dot" style="--c:${p?col(p):'var(--ink3)'}"></span><span>${esc(t.title)}</span>${t.fm?`<small>${t.fm}′</small>`:''}</div>`}).join('')||(S.tasks.some(t=>isM(t)&&t.log&&t.log[k])?'':'<div class="hti hemp">Focus only, no tasks ticked.</div>')}</div></div>`}
+    <div class="hdl">${S.tasks.filter(t=>isM(t)&&t.log&&t.log[k]).map(t=>{const x=t.log[k];return`<div class="hti hml"><span class="mlpic">${x.s?stIc(x.s):''}</span><span><b>${esc(t.title)}</b>${x.n?` · ${esc(x.n)}`:''}</span></div>`}).join('')}${ts.map(t=>{const p=P(t.projectId);return`<div class="hti"><span class="dot" style="--c:${p?col(p):'var(--ink3)'}"></span><span>${esc(t.title)}</span>${t.fm?`<small>${t.fm}′</small>`:''}</div>`}).join('')||(S.tasks.some(t=>isM(t)&&t.log&&t.log[k])?'':'<div class="hti hemp">Focus only, no tasks ticked.</div>')}</div></div>`}
 function rHist(){const by=hIndex(),tk=TK(),now=new Date(),{n,today}=hStreak(by),tc=(by[tk]||[]).length;
   const lv=Math.min(1,n/14),sz=(1+lv*.9).toFixed(2);
   $('hFl').innerHTML=`<div class="hfwrap${today?'':' cool'}" style="--fs:${sz}"><svg class="flm" viewBox="0 0 100 130" aria-hidden="true"><defs><radialGradient id="fg1" cx="50%" cy="75%" r="65%"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#ffc24d"/><stop offset=".7" stop-color="#ff6b2c"/><stop offset="1" stop-color="#c2310b"/></radialGradient></defs>
