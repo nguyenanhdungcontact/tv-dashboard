@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="aee8e9ea24b5">
+<meta name="tempo-build" content="52ff1605dd64">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -395,19 +395,19 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .tk.ms.hol{background:transparent;border-style:dashed;color:var(--ink2)}
 .dev{display:inline-flex;align-items:center;gap:6px;min-width:0;flex:0 1 auto;font-size:12.5px;color:var(--mc);opacity:.85}.dev i{font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dev em{font-style:normal;font-size:11px;color:var(--ink3);flex:none}.dev .dia{flex:none}
 .dh .rule{min-width:14px}
-.sti{position:relative;display:inline-grid;place-items:center;width:14px;height:14px;flex:none}.sti.big{width:22px;height:22px}
-.sti i{display:block;width:44%;height:44%;border-radius:50%;background:var(--sc);box-shadow:0 0 8px var(--sc),0 0 14px color-mix(in srgb,var(--sc) 50%,transparent)}
-.sti::before,.sti::after{content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none}
-.sti-g{--sc:#ff6b2c}.sti-g::before{border:1.5px solid var(--sc);animation:stPing 1.8s cubic-bezier(.2,.6,.3,1) infinite}.sti-g::after{border:1.5px solid var(--sc);animation:stPing 1.8s cubic-bezier(.2,.6,.3,1) .9s infinite}
-.sti-o{--sc:#e7b75f}.sti-o i{animation:stBreath 3s ease-in-out infinite}.sti-o::before{border:1.5px solid color-mix(in srgb,var(--sc) 55%,transparent)}
-.sti-b{--sc:#e0798a}.sti-b::before{border:1.5px dashed var(--sc);animation:stSpin 4s linear infinite}.sti-b i{animation:stBlink 1.4s ease-in-out infinite}
-@keyframes stPing{0%{transform:scale(.35);opacity:1}100%{transform:scale(1.15);opacity:0}}
-@keyframes stBreath{0%,100%{transform:scale(.85);opacity:.75}50%{transform:scale(1.1);opacity:1}}
-@keyframes stSpin{to{transform:rotate(360deg)}}
-@keyframes stBlink{0%,100%{opacity:1}50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.sti::before,.sti::after,.sti i{animation:none!important}}
+.sti{width:16px;height:16px;flex:none;overflow:hidden;fill:none;stroke:var(--sc);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--sc) 70%,transparent))}.sti.big{width:26px;height:26px}
+.sti-g{--sc:#56c98a}.sti-o{--sc:#e7b75f}.sti-b{--sc:#9a958f}
+.sti-g .sa{stroke-dasharray:1;stroke-dashoffset:1;animation:stDraw 2.8s cubic-bezier(.4,0,.2,1) infinite}.sti-g .sh{opacity:0;animation:stHead 2.8s ease infinite}
+.sti-o .sw{animation:stWave 1.8s linear infinite}
+.sti-b .cl{fill:color-mix(in srgb,var(--sc) 22%,transparent);stroke-width:1.9}.sti-b .sc{animation:stDrift 4s ease-in-out infinite}.sti-b .dr{stroke-width:1.8;opacity:0;animation:stRain 1.6s ease-in infinite}.sti-b .d2{animation-delay:.8s}
+@keyframes stDraw{0%{stroke-dashoffset:1}45%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes stHead{0%,35%{opacity:0;transform:translate(-2px,2px)}50%,85%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes stWave{to{transform:translateX(12px)}}
+@keyframes stDrift{0%,100%{transform:translateX(-.6px)}50%{transform:translateX(.6px)}}
+@keyframes stRain{0%{opacity:0;transform:translateY(-2px)}30%{opacity:1}100%{opacity:0;transform:translateY(3px)}}
+@media (prefers-reduced-motion:reduce){.sti *{animation:none!important}.sti-g .sa{stroke-dashoffset:0}.sti-g .sh,.sti-b .dr{opacity:1}}
 .mlpic{display:inline-grid;place-items:center;width:16px;flex:none}
-.mlog{margin:12px 0 4px;padding:12px;border-radius:16px;border:1px solid rgba(255,107,44,.28);background:linear-gradient(180deg,rgba(255,107,44,.07),transparent)}.mlh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}.mlh b{font-weight:500;font-size:14px;color:var(--ink)}.mlh small{font-size:12px;color:var(--ink3)}.mlog .chips{flex-wrap:wrap;overflow:visible}.chip.ml{height:40px;width:52px;padding:0;justify-content:center}.mlog .chips{gap:10px}.chip.ml{opacity:.55;transition:opacity .2s,background .2s,border-color .2s}.chip.ml.on{opacity:1;border-color:var(--sc);background:color-mix(in srgb,var(--sc) 16%,transparent)}.chip.ml-g{--sc:#ff6b2c}.chip.ml-o{--sc:#e7b75f}.chip.ml-b{--sc:#e0798a}.mln{width:100%;margin-top:8px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);padding:0 12px;font-size:16px;color:var(--ink)}.mlp{margin-top:10px;display:flex;flex-direction:column;gap:6px;max-height:150px;overflow:auto}.mlpi{display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--ink2)}.mlpi small{flex:none;color:var(--ink3);font-size:11.5px;min-width:64px}.mlpi i{font-style:normal;min-width:0}.hml b{font-weight:500;color:var(--accent)}
+.mlog{margin:12px 0 4px;padding:12px;border-radius:16px;border:1px solid rgba(255,107,44,.28);background:linear-gradient(180deg,rgba(255,107,44,.07),transparent)}.mlh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}.mlh b{font-weight:500;font-size:14px;color:var(--ink)}.mlh small{font-size:12px;color:var(--ink3)}.mlog .chips{flex-wrap:wrap;overflow:visible}.chip.ml{height:40px;width:52px;padding:0;justify-content:center}.mlog .chips{gap:10px}.chip.ml{opacity:.55;transition:opacity .2s,background .2s,border-color .2s}.chip.ml.on{opacity:1;border-color:var(--sc);background:color-mix(in srgb,var(--sc) 16%,transparent)}.chip.ml-g{--sc:#56c98a}.chip.ml-o{--sc:#e7b75f}.chip.ml-b{--sc:#9a958f}.mln{width:100%;margin-top:8px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);padding:0 12px;font-size:16px;color:var(--ink)}.mlp{margin-top:10px;display:flex;flex-direction:column;gap:6px;max-height:150px;overflow:auto}.mlpi{display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--ink2)}.mlpi small{flex:none;color:var(--ink3);font-size:11.5px;min-width:64px}.mlpi i{font-style:normal;min-width:0}.hml b{font-weight:500;color:var(--accent)}
 .dev.r{opacity:1;font-weight:700;color:#ffa8b8}.dev.r i{padding:10px 14px;margin:-10px -14px;animation:rglow 2.8s ease-in-out infinite}@keyframes rglow{0%,100%{text-shadow:0 0 5px rgba(255,130,155,.65),0 0 12px rgba(224,121,138,.3)}50%{text-shadow:0 0 8px rgba(255,150,170,.95),0 0 20px rgba(224,121,138,.6)}}@media (prefers-reduced-motion:reduce){.dev.r i{animation:none;text-shadow:0 0 7px rgba(255,140,165,.85),0 0 16px rgba(224,121,138,.45)}}
 .prem{display:flex;flex-direction:column;gap:6px;margin:0 0 12px}
 .premi{display:flex;align-items:center;gap:9px;width:100%;padding:10px 14px;border-radius:16px;text-align:left;border:1px solid rgba(224,121,138,.35);background:linear-gradient(90deg,rgba(224,121,138,.16),rgba(224,121,138,.04));color:var(--ink)}
@@ -1049,7 +1049,7 @@ const CAN=['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','
 const yName=y=>CAN[(y+6)%10]+' '+CHI[(y+8)%12];
 return{of,toKey,yName}})();
 
-const MLS={g:['','On track'],o:['','OK'],b:['','Stuck']}; const stIc=(v,big)=>`<span class="sti sti-${v}${big?' big':''}" role="img" aria-label="${MLS[v][1]}"><i></i></span>`; const lastSt=t=>{if(!t||!t.log)return'';const tk=TK(),k=Object.keys(t.log).filter(k=>k<=tk&&t.log[k].s).sort().pop();return k?t.log[k].s:''}; const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
+const MLS={g:['','Good'],o:['','So-so'],b:['','Off']}; const STSVG={g:'<path class="sa" pathLength="1" d="M3 17.5l5.5-5.5 4 4L20.5 8"/><path class="sh" d="M15 7.5h6v6"/>',o:'<g class="sw"><path d="M-12 12q3-4 6 0t6 0t6 0t6 0t6 0t6 0t6 0"/></g>',b:'<g class="sc"><path class="cl" d="M7.2 15.5h9.6a3.6 3.6 0 0 0 .4-7.2A5.2 5.2 0 0 0 7.4 9a3.3 3.3 0 0 0-.2 6.5z"/></g><path class="dr" d="M10 18.5v2.2"/><path class="dr d2" d="M14 18.5v2.2"/>'}; const stIc=(v,big)=>`<svg class="sti sti-${v}${big?' big':''}" viewBox="0 0 24 24" role="img" aria-label="${MLS[v][1]}">${STSVG[v]}</svg>`; const lastSt=t=>{if(!t||!t.log)return'';const tk=TK(),k=Object.keys(t.log).filter(k=>k<=tk&&t.log[k].s).sort().pop();return k?t.log[k].s:''}; const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
 const isM=t=>t&&t.kind==='m';
 const HOLS=[['01-01','Tết Dương lịch'],['02-14','♥ Valentine'],['03-08','♥ Quốc tế Phụ nữ'],['03-14','♥ Valentine Trắng'],['04-30','Giải phóng miền Nam'],['05-01','Quốc tế Lao động'],['09-02','Quốc khánh'],['10-20','♥ Phụ nữ Việt Nam'],['12-24','♥ Giáng sinh']];
 const HOLL=[[1,1,'Tết Nguyên Đán'],[2,1,'Mùng 2 Tết'],[3,1,'Mùng 3 Tết'],[15,1,'Rằm tháng Giêng'],[10,3,'Giỗ Tổ Hùng Vương'],[15,7,'Vu Lan'],[15,4,'Lễ Phật đản'],[5,5,'Tết Đoan ngọ'],[15,8,'Trung thu'],[23,12,'Ông Công Ông Táo']];
