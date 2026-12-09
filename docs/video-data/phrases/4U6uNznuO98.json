@@ -1,0 +1,132 @@
+{
+ "id": "4U6uNznuO98",
+ "created": "2026-12-10",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn cách tối ưu hóa việc sử dụng các mô hình Google Gemini mới thông qua ứng dụng Anti-Gravity dành cho máy tính. Tác giả phân tích ưu nhược điểm của từng phiên bản, chia sẻ các kỹ năng hữu ích và chỉ ra những hạn chế thực tế giúp người dùng làm việc hiệu quả hơn.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 11.4,
+   "d": 4.7,
+   "phrase": "a lot to take in",
+   "ipa": "/ə lɑːt tə teɪk ɪn/",
+   "quote": "which is a lot to take in. So today I'm",
+   "meaning_vi": "quá nhiều thông tin cần tiếp thu cùng lúc",
+   "usage_vi": "Dùng khi bạn nhận được quá nhiều kiến thức hoặc tin tức mới và cần thời gian để xử lý.",
+   "example_en": "The first day at the new tech company was a lot to take in, but everyone was very helpful.",
+   "example_vi": "Ngày đầu tiên làm việc ở công ty công nghệ mới có quá nhiều thông tin cần tiếp thu, nhưng mọi người đều rất nhiệt tình giúp đỡ."
+  },
+  {
+   "t": 30.2,
+   "d": 3.6,
+   "phrase": "trial and error",
+   "ipa": "/ˈtraɪəl ənd ˈerər/",
+   "quote": "trial and error I went through. Let's",
+   "meaning_vi": "quá trình thử nghiệm và rút kinh nghiệm từ thất bại",
+   "usage_vi": "Thường dùng để miêu tả việc học một kỹ năng mới hoặc giải quyết vấn đề bằng cách tự thử nhiều lần.",
+   "example_en": "Learning how to prompt AI effectively requires a bit of trial and error.",
+   "example_vi": "Việc học cách viết câu lệnh AI hiệu quả đòi hỏi phải thử nghiệm và rút kinh nghiệm nhiều lần."
+  },
+  {
+   "t": 175.79,
+   "d": 4.4,
+   "phrase": "future-proof",
+   "ipa": "/ˈfjuːtʃər pruːf/",
+   "quote": "learning anti-gravity now future-proofs",
+   "meaning_vi": "chuẩn bị để không bị lạc hậu trong tương lai",
+   "usage_vi": "Dùng như động từ hoặc tính từ trong ngữ cảnh công việc, công nghệ, kế hoạch sự nghiệp.",
+   "example_en": "Mastering AI tools is a great way to future-proof your career in the digital age.",
+   "example_vi": "Thành thạo các công cụ AI là một cách tuyệt vời để bảo vệ sự nghiệp của bạn không bị lạc hậu trong kỷ nguyên số."
+  },
+  {
+   "t": 395.3,
+   "d": 4.0,
+   "phrase": "right out of the box",
+   "ipa": "/raɪt aʊt əv ðə bɑːks/",
+   "quote": "right out of the box, meaning a lot less",
+   "meaning_vi": "ngay từ đầu, dùng được ngay mà không cần cài đặt thêm",
+   "usage_vi": "Dùng để khen một phần mềm, công cụ hoặc thiết bị hoạt động tốt ngay khi mới mở ra sử dụng.",
+   "example_en": "This app works impressively well right out of the box without complex configuration.",
+   "example_vi": "Ứng dụng này hoạt động ấn tượng ngay từ đầu mà không cần cấu hình phức tạp."
+  },
+  {
+   "t": 409.89,
+   "d": 3.8,
+   "phrase": "fresh perspective",
+   "ipa": "/freʃ pərˈspektɪv/",
+   "quote": "gives you a generally fresh perspective.",
+   "meaning_vi": "góc nhìn mới mẻ, cách tiếp cận mới",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking/Writing khi thảo luận về giải quyết vấn đề hoặc đổi mới tư duy.",
+   "example_en": "Consulting an outside expert gave our marketing team a fresh perspective on the campaign.",
+   "example_vi": "Tham vấn một chuyên gia bên ngoài đã mang lại cho đội ngũ marketing của chúng tôi một góc nhìn mới mẻ về chiến dịch."
+  },
+  {
+   "t": 424.39,
+   "d": 3.7,
+   "phrase": "out-of-the-box",
+   "ipa": "/aʊt əv ðə bɑːks/",
+   "quote": "out-of-the-box idea to help me stand out",
+   "meaning_vi": "sáng tạo, độc đáo, ngoài quy chuẩn thông thường",
+   "usage_vi": "Thường đi với các danh từ như idea, thinking, solution trong môi trường làm việc chuyên nghiệp.",
+   "example_en": "To solve this complex urban problem, city planners need some out-of-the-box thinking.",
+   "example_vi": "Để giải quyết vấn đề đô thị phức tạp này, các nhà quy hoạch thành phố cần có tư duy mang tính bứt phá."
+  },
+  {
+   "t": 494.9,
+   "d": 4.2,
+   "phrase": "rule of thumb",
+   "ipa": "/ruːl əv θʌm/",
+   "quote": "As a rule of thumb, start your first",
+   "meaning_vi": "quy tắc kinh nghiệm thực tế",
+   "usage_vi": "Dùng khi đưa ra một nguyên tắc hướng dẫn chung dựa trên kinh nghiệm thực tiễn chứ không phải lý thuyết cứng nhắc.",
+   "example_en": "As a general rule of thumb, you should save at least 20 percent of your monthly income.",
+   "example_vi": "Theo một quy tắc kinh nghiệm chung, bạn nên tiết kiệm ít nhất 20 phần trăm thu nhập hàng tháng."
+  },
+  {
+   "t": 520.4,
+   "d": 4.7,
+   "phrase": "self-awareness",
+   "ipa": "/ˌself əˈwernəs/",
+   "quote": "section to show self-awareness, nice,",
+   "meaning_vi": "sự tự nhận thức bản thân",
+   "usage_vi": "Thích hợp dùng trong IELTS khi nói về phát triển bản thân, trí tuệ cảm xúc (EQ) hoặc kỹ năng lãnh đạo.",
+   "example_en": "Developing high self-awareness helps professionals identify their strengths and growth areas.",
+   "example_vi": "Phát triển khả năng tự nhận thức cao giúp người đi làm xác định được điểm mạnh và những điểm cần cải thiện."
+  },
+  {
+   "t": 789.4,
+   "d": 3.1,
+   "phrase": "risk-averse",
+   "ipa": "/ˈrɪsk əˌvɜːrs/",
+   "quote": "that being extremely risk-averse is also",
+   "meaning_vi": "ngại mạo hiểm, thiên về an toàn",
+   "usage_vi": "Dùng để miêu tả tính cách con người, văn hóa doanh nghiệp hoặc chiến lược đầu tư (từ vựng C1/C2 rất tốt cho IELTS).",
+   "example_en": "Traditional financial institutions tend to be more risk-averse than technology startups.",
+   "example_vi": "Các định chế tài chính truyền thống có xu hướng ngại rủi ro hơn so với các công ty khởi nghiệp công nghệ."
+  },
+  {
+   "t": 861.9,
+   "d": 4.1,
+   "phrase": "tie back to",
+   "ipa": "/taɪ bæk tuː/",
+   "quote": "which ties back to the point at start of",
+   "meaning_vi": "liên kết trở lại với, có liên quan đến",
+   "usage_vi": "Dùng để nối các ý tưởng lại với chủ đề chính trong thuyết trình, bài viết IELTS Task 2 hoặc thảo luận công việc.",
+   "example_en": "Every recommendation in your report should tie back to the core objectives of the project.",
+   "example_vi": "Mỗi khuyến nghị trong báo cáo của bạn nên liên kết trở lại với các mục tiêu cốt lõi của dự án."
+  },
+  {
+   "t": 897.9,
+   "d": 3.9,
+   "phrase": "daily driver",
+   "ipa": "/ˈdeɪli ˈdraɪvər/",
+   "quote": "daily driver because of all the issues I",
+   "meaning_vi": "công cụ hoặc thiết bị chính dùng hàng ngày",
+   "usage_vi": "Bắt nguồn từ việc chỉ chiếc xe ô tô đi làm hàng ngày, giờ dùng phổ biến cho điện thoại, ứng dụng, laptop.",
+   "example_en": "Even though I test many new tools, this note-taking app remains my main daily driver.",
+   "example_vi": "Mặc dù tôi thử nghiệm nhiều công cụ mới, ứng dụng ghi chú này vẫn là công cụ chính tôi dùng hàng ngày."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "JUzbH_34tR0",
+ "created": "2026-12-10",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ quy trình 5 bước chi tiết để sáng tạo và kinh doanh sản phẩm kỹ thuật số thành công nhờ sự hỗ trợ của các công cụ AI. Tác giả nhấn mạnh việc chú trọng chất lượng sản phẩm, kiên trì cải tiến và định giá hợp lý thay vì cố gắng bán rẻ hoặc trông chờ vào may mắn.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 37.5,
+   "d": 3.2,
+   "phrase": "come up with an idea",
+   "ipa": "/kʌm ʌp wɪð ən aɪˈdiːə/",
+   "quote": "come up with an idea for a digital",
+   "meaning_vi": "nghĩ ra một ý tưởng",
+   "usage_vi": "Dùng khi nói về việc sáng tạo hoặc tìm ra hướng đi mới trong công việc, học tập.",
+   "example_en": "She came up with a brilliant idea for their new marketing campaign.",
+   "example_vi": "Cô ấy đã nghĩ ra một ý tưởng tuyệt vời cho chiến dịch tiếp thị mới của họ."
+  },
+  {
+   "t": 159.59,
+   "d": 3.4,
+   "phrase": "fall into the trap of",
+   "ipa": "/fɔːl ˈɪntə ðə træp əv/",
+   "quote": "fall into the trap again of, you know,",
+   "meaning_vi": "rơi vào bẫy / mắc sai lầm phổ biến",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking và Writing để thảo luận về thói quen xấu hoặc sai lầm thường gặp.",
+   "example_en": "Many beginners fall into the trap of focusing too much on theory rather than practice.",
+   "example_vi": "Nhiều người mới bắt đầu rơi vào cái bẫy tập trung quá nhiều vào lý thuyết thay vì thực hành."
+  },
+  {
+   "t": 175.09,
+   "d": 4.2,
+   "phrase": "pick and choose",
+   "ipa": "/pɪk ænd tʃuːz/",
+   "quote": "I would pick and choose which ones I",
+   "meaning_vi": "kén chọn / lựa chọn kỹ lưỡng",
+   "usage_vi": "Thường dùng để diễn tả việc chỉ chọn những thứ mình thật sự ưng ý thay vì nhận tất cả.",
+   "example_en": "You cannot pick and choose which rules you want to follow in a company.",
+   "example_vi": "Bạn không thể kén chọn quy định nào bạn muốn tuân theo trong một công ty."
+  },
+  {
+   "t": 188.49,
+   "d": 3.0,
+   "phrase": "make sense",
+   "ipa": "/meɪk sens/",
+   "quote": "are going to buy them. So it only makes sense for me to combine them to have",
+   "meaning_vi": "hợp lý / có lý",
+   "usage_vi": "Dùng để khẳng định một hành động, quyết định hoặc nhận định là đúng đắn và logic.",
+   "example_en": "It makes sense to invest in high-quality equipment if you plan to use it daily.",
+   "example_vi": "Thật hợp lý khi đầu tư vào thiết bị chất lượng cao nếu bạn dự định sử dụng nó hàng ngày."
+  },
+  {
+   "t": 268.09,
+   "d": 3.6,
+   "phrase": "keep iterating",
+   "ipa": "/kiːp ˈɪtəreɪtɪŋ/",
+   "quote": "very important to keep iterating, to",
+   "meaning_vi": "liên tục thử nghiệm và cải tiến",
+   "usage_vi": "Dùng phổ biến trong lĩnh vực thiết kế, công nghệ và khởi nghiệp khi nói về quá trình chỉnh sửa từng bước.",
+   "example_en": "Good software developers keep iterating their designs based on user feedback.",
+   "example_vi": "Các nhà phát triển phần mềm giỏi liên tục cải tiến thiết kế của họ dựa trên phản hồi của người dùng."
+  },
+  {
+   "t": 346.59,
+   "d": 3.6,
+   "phrase": "undercut the market",
+   "ipa": "/ˌʌndərˈkʌt ðə ˈmɑːrkɪt/",
+   "quote": "of sort of undercut the market. Huge",
+   "meaning_vi": "bán phá giá / bán rẻ hơn giá thị trường",
+   "usage_vi": "Thuật ngữ kinh tế rất thích hợp cho IELTS Writing Task 2 và bài thảo luận kinh doanh.",
+   "example_en": "Small business owners often lower prices to undercut the market, but it reduces their profits.",
+   "example_vi": "Chủ doanh nghiệp nhỏ thường hạ giá để bán rẻ hơn thị trường, nhưng điều đó làm giảm lợi nhuận của họ."
+  },
+  {
+   "t": 362.19,
+   "d": 3.5,
+   "phrase": "profit margin",
+   "ipa": "/ˈprɑːfɪt ˈmɑːrdʒɪn/",
+   "quote": "higher profit margins. I would actually",
+   "meaning_vi": "biên lợi nhuận",
+   "usage_vi": "Từ vựng chuyên ngành tài chính - kinh doanh chỉ tỷ lệ lợi nhuận trên giá bán.",
+   "example_en": "Digital products usually offer much higher profit margins than physical goods.",
+   "example_vi": "Sản phẩm kỹ thuật số thường mang lại biên lợi nhuận cao hơn nhiều so với hàng hóa vật lý."
+  },
+  {
+   "t": 464.89,
+   "d": 3.6,
+   "phrase": "test out",
+   "ipa": "/test aʊt/",
+   "quote": "test them out before um we make the",
+   "meaning_vi": "thử nghiệm / kiểm tra tính hiệu quả",
+   "usage_vi": "Dùng khi nói về việc trải nghiệm thử một công cụ, tính năng hoặc giải pháp trước khi áp dụng chính thức.",
+   "example_en": "We need to test out the new software before deploying it to all clients.",
+   "example_vi": "Chúng tôi cần thử nghiệm phần mềm mới trước khi triển khai cho tất cả khách hàng."
+  },
+  {
+   "t": 558.7,
+   "d": 4.5,
+   "phrase": "time and time again",
+   "ipa": "/taɪm ænd taɪm əˈɡen/",
+   "quote": "but I've said this time and time again,",
+   "meaning_vi": "hết lần này đến lần khác / lặp đi lặp lại",
+   "usage_vi": "Thành ngữ nhấn mạnh sự việc diễn ra nhiều lần, nâng điểm Lexical Resource trong IELTS Speaking.",
+   "example_en": "He has proven time and time again that hard work pays off.",
+   "example_vi": "Anh ấy đã chứng minh hết lần này đến lần khác rằng sự chăm chỉ sẽ mang lại thành quả."
+  },
+  {
+   "t": 583.9,
+   "d": 3.7,
+   "phrase": "behind the scenes",
+   "ipa": "/bɪˈhaɪnd ðə siːnz/",
+   "quote": "sort of behind the scenes and shows the",
+   "meaning_vi": "hậu trường / đằng sau công đoạn chính",
+   "usage_vi": "Dùng khi miêu tả quy trình sản xuất hoặc những nỗ lực âm thầm mà người ngoài không thấy.",
+   "example_en": "Showing behind the scenes content helps brands build trust with their customers.",
+   "example_vi": "Việc chia sẻ nội dung hậu trường giúp các thương hiệu xây dựng niềm tin với khách hàng."
+  },
+  {
+   "t": 603.8,
+   "d": 3.2,
+   "phrase": "harsh reality",
+   "ipa": "/hɑːrʃ riˈælɪti/",
+   "quote": "And this is a harsh reality for a lot of",
+   "meaning_vi": "thực tế phũ phàng",
+   "usage_vi": "Dùng để mô tả một sự thật phũ phàng nhưng bắt buộc phải chấp nhận.",
+   "example_en": "The harsh reality is that most startups fail within their first three years.",
+   "example_vi": "Thực tế phũ phàng là hầu hết các công ty khởi nghiệp đều thất bại trong ba năm đầu tiên."
+  },
+  {
+   "t": 634.7,
+   "d": 4.2,
+   "phrase": "get the ball rolling",
+   "ipa": "/ɡet ðə bɔːl ˈroʊlɪŋ/",
+   "quote": "really get the ball rolling, but then",
+   "meaning_vi": "bắt đầu tiến hành công việc",
+   "usage_vi": "Thành ngữ tự nhiên trong giao tiếp công việc và IELTS Speaking khi nói về việc khởi động dự án.",
+   "example_en": "We need a small initial investment just to get the ball rolling.",
+   "example_vi": "Chúng ta cần một khoản đầu tư nhỏ ban đầu chỉ để bắt đầu tiến hành công việc."
+  }
+ ]
+}

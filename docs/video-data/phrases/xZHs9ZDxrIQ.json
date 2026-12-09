@@ -1,0 +1,143 @@
+{
+ "id": "xZHs9ZDxrIQ",
+ "created": "2026-12-10",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn hành trình khám phá thành phố Mexico City qua các địa danh lịch sử, bảo tàng, công viên và kênh đào nổi tiếng từ thời Aztec đến hiện đại. Người xem được cung cấp các mẹo du lịch thực tế để trải nghiệm không gian đa tầng văn hóa một cách thong thả và trọn vẹn nhất.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 0.36,
+   "d": 5.05,
+   "phrase": "spread out",
+   "ipa": "/sprɛd aʊt/",
+   "quote": "Mexico City spreads out below its surrounding hills, a vast, hazy expanse of",
+   "meaning_vi": "trải rộng, lan rộng",
+   "usage_vi": "Dùng để miêu tả một vùng đô thị, cảnh quan hoặc địa hình mở rộng trên diện tích lớn.",
+   "example_en": "From the mountain peak, the picturesque valley spreads out in all directions.",
+   "example_vi": "Từ đỉnh núi, thung lũng tuyệt đẹp trải rộng ra khắp mọi hướng."
+  },
+  {
+   "t": 5.41,
+   "d": 3.13,
+   "phrase": "stretch to the horizon",
+   "ipa": "/strɛtʃ tu ðə həˈraɪzən/",
+   "quote": "rooftops and streets stretching to the horizon.",
+   "meaning_vi": "trải dài tới tận chân trời",
+   "usage_vi": "Dùng trong miêu tả cảnh quan thiên nhiên hoặc đô thị ngút ngàn; rất thích hợp cho IELTS Speaking Part 2.",
+   "example_en": "Standing on the shore, we watched the calm ocean stretch to the horizon.",
+   "example_vi": "Đứng trên bờ biển, chúng tôi ngắm nhìn đại dương êm đềm trải dài đến tận chân trời."
+  },
+  {
+   "t": 85.61,
+   "d": 3.2,
+   "phrase": "allow time to",
+   "ipa": "/əˈlaʊ taɪm tuː/",
+   "quote": "Allow time to sit and look rather than pass through quickly.",
+   "meaning_vi": "dành đủ thời gian để làm gì",
+   "usage_vi": "Dùng khi đưa ra lời khuyên hoặc lập kế hoạch, khuyên không nên vội vã.",
+   "example_en": "You should allow time to double-check your essay before submitting it.",
+   "example_vi": "Bạn nên dành thời gian để kiểm tra kỹ bài luận trước khi nộp."
+  },
+  {
+   "t": 129.59,
+   "d": 3.59,
+   "phrase": "reward slow looking",
+   "ipa": "/rɪˈwɔːrd sloʊ ˈlʊkɪŋ/",
+   "quote": "The collection rewards slow looking, so do not rush the rooms.",
+   "meaning_vi": "thưởng thức thong thả mới thấy hết vẻ đẹp",
+   "usage_vi": "Dùng để miêu tả tác phẩm nghệ thuật, kiến trúc hay không gian đòi hỏi sự chiêm nghiệm tỉ mỉ.",
+   "example_en": "The intricate murals in this historical cathedral truly reward slow looking.",
+   "example_vi": "Những bức tranh tường tinh xảo trong nhà thờ lịch sử này thực sự đem lại trải nghiệm tuyệt vời khi ngắm nhìn kỹ thong thả."
+  },
+  {
+   "t": 136.81,
+   "d": 5.51,
+   "phrase": "come upon",
+   "ipa": "/kʌm əˈpɑːn/",
+   "quote": "In the Centro Histórico you come upon the Palace of Fine Arts, a host of art events",
+   "meaning_vi": "tình cờ bắt gặp",
+   "usage_vi": "Phrasal verb tự nhiên dùng khi kể về việc vô tình tìm thấy hoặc phát hiện ra điều gì thú vị.",
+   "example_en": "While walking through the old town, we came upon a charming local bakery.",
+   "example_vi": "Khi đang đi dạo qua khu phố cổ, chúng tôi tình cờ bắt gặp một tiệm bánh địa phương rất dễ thương."
+  },
+  {
+   "t": 232.88,
+   "d": 4.68,
+   "phrase": "make something the anchor of",
+   "ipa": "/meɪk ˈsʌmθɪŋ ði ˈæŋkər ʌv/",
+   "quote": "Because it can absorb a whole day, make it the anchor of your Chapultepec visit",
+   "meaning_vi": "lấy cái gì làm trọng tâm chính",
+   "usage_vi": "Dùng khi nói về việc xác định yếu tố cốt lõi trong một lịch trình, dự án hoặc bài viết.",
+   "example_en": "She decided to make the museum visit the anchor of her weekend itinerary.",
+   "example_vi": "Cô ấy quyết định lấy chuyến thăm bảo tàng làm điểm nhấn chính cho lịch trình cuối tuần."
+  },
+  {
+   "t": 358.28,
+   "d": 4.43,
+   "phrase": "reward wandering",
+   "ipa": "/rɪˈwɔːrd ˈwɑːndərɪŋ/",
+   "quote": "It rewards wandering rather than a fixed route, with cobbled streets and quiet",
+   "meaning_vi": "đáng để đi dạo thảnh thơi",
+   "usage_vi": "Dùng miêu tả các địa điểm đẹp nơi không cần lịch trình cố định mà chỉ cần thong dong dạo bước.",
+   "example_en": "Venice is a historic city that constantly rewards wandering without a map.",
+   "example_vi": "Venice là một thành phố lịch sử luôn mang lại niềm vui khi bạn thong dong dạo bước mà không cần bản đồ."
+  },
+  {
+   "t": 382.54,
+   "d": 4.94,
+   "phrase": "draw on",
+   "ipa": "/drɔː ɑːn/",
+   "quote": "building of dark volcanic stone that draws on pre-Hispanic architecture.",
+   "meaning_vi": "dựa vào, khai thác, lấy cảm hứng từ",
+   "usage_vi": "Phrasal verb C1 ăn điểm trong IELTS Writing/Speaking khi nói về nghệ thuật, thiết kế hoặc vốn kiến thức.",
+   "example_en": "Modern architects often draw on traditional elements to create unique designs.",
+   "example_vi": "Các kiến trúc sư hiện đại thường khai thác các yếu tố truyền thống để tạo ra những thiết kế độc đáo."
+  },
+  {
+   "t": 399.66,
+   "d": 4.78,
+   "phrase": "book ahead",
+   "ipa": "/bʊk əˈhɛd/",
+   "quote": "A practical tip: book the Casa Azul ahead, then wander without a schedule.",
+   "meaning_vi": "đặt chỗ/đặt vé trước",
+   "usage_vi": "Collocation phổ biến trong đời sống và du lịch khi khuyên ai đó nên chuẩn bị dịch vụ trước.",
+   "example_en": "If you want to secure a table at that popular restaurant, be sure to book ahead.",
+   "example_vi": "Nếu bạn muốn giữ chỗ tại nhà hàng nổi tiếng đó, nhớ đặt trước nhé."
+  },
+  {
+   "t": 462.71,
+   "d": 4.5,
+   "phrase": "orient yourself",
+   "ipa": "/ˈɔːriɛnt jərˈsɛlf/",
+   "quote": "Save it for the end of a Centro day, when you have already oriented yourself on the",
+   "meaning_vi": "định hướng / xác định vị trí của bản thân",
+   "usage_vi": "Dùng khi bắt đầu ở một không gian mới (thành phố mới, môi trường công việc mới) và cần thời gian làm quen địa hình/tình hình.",
+   "example_en": "Take a few minutes to orient yourself on the subway map before boarding.",
+   "example_vi": "Dành vài phút định hướng trên bản đồ tàu điện ngầm trước khi lên tàu."
+  },
+  {
+   "t": 511.31,
+   "d": 4.75,
+   "phrase": "treat something as",
+   "ipa": "/triːt ˈsʌmθɪŋ æz/",
+   "quote": "Because it is away from the Centro, treat it as a half-day trip of its own rather",
+   "meaning_vi": "coi/xem cái gì như là",
+   "usage_vi": "Cấu trúc dùng để thể hiện thái độ hoặc góc nhìn đối với một nhiệm vụ, chuyến đi hay cơ hội.",
+   "example_en": "You should treat this challenging project as a great learning experience.",
+   "example_vi": "Bạn nên coi dự án đầy thử thách này như một trải nghiệm học tập tuyệt vời."
+  },
+  {
+   "t": 609.83,
+   "d": 5.39,
+   "phrase": "ask for",
+   "ipa": "/æsk fɔːr/",
+   "quote": "The altitude and the distances ask for an easy first day and a slow pace after that.",
+   "meaning_vi": "đòi hỏi, cần đến (sức lực, sự kiên nhẫn...)",
+   "usage_vi": "Phrasal verb dùng khi một tình huống hay hoàn cảnh đòi hỏi phẩm chất hoặc thái độ phù hợp.",
+   "example_en": "Trekking in high altitudes asks for good physical stamina and slow pacing.",
+   "example_vi": "Đi bộ đường dài ở độ cao lớn đòi hỏi thể lực tốt và nhịp độ di chuyển thong thả."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "5sB782jdsEo",
+ "created": "2026-12-10",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đưa người xem khám phá vẻ đẹp lịch sử, kiến trúc và văn hóa của Huế, nơi thiên nhiên và di sản nhân tạo hòa quyện tinh tế. Qua hình ảnh dòng sông Hương, các lăng tẩm hoàng gia và làng nghề truyền thống, Huế hiện lên không chỉ như một điểm đến lịch sử mà là một lối sống hài hòa được gìn giữ qua nhiều thế hệ.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 24.84,
+   "d": 5.24,
+   "phrase": "be meant to be",
+   "ipa": "/biː mɛnt tuː biː/",
+   "quote": "because some places are not meant to be",
+   "meaning_vi": "được tạo ra/dành cho mục đích gì",
+   "usage_vi": "Dùng để diễn tả bản chất hoặc mục đích cốt lõi của một sự vật, hiện tượng hoặc trải nghiệm.",
+   "example_en": "Art is not meant to be judged quickly; it is meant to be experienced.",
+   "example_vi": "Nghệ thuật không phải để đánh giá vội vàng; nó được tạo ra để người ta trải nghiệm."
+  },
+  {
+   "t": 126.6,
+   "d": 4.68,
+   "phrase": "remain a constant",
+   "ipa": "/rɪˈmeɪn ə ˈkɑːnstənt/",
+   "quote": "The river remained the constant.",
+   "meaning_vi": "vẫn là một yếu tố bất biến",
+   "usage_vi": "Rất hay dùng trong IELTS Writing Task 2 để nói về một giá trị hoặc yếu tố không đổi giữa nhiều biến động.",
+   "example_en": "Amidst rapid urban changes, family values remain a constant in many traditional societies.",
+   "example_vi": "Giữa những thay đổi đô thị nhanh chóng, giá trị gia đình vẫn là một yếu tố bất biến trong nhiều xã hội truyền thống."
+  },
+  {
+   "t": 268.4,
+   "d": 5.08,
+   "phrase": "fold into",
+   "ipa": "/foʊld ˈɪntuː/",
+   "quote": "Even defense and climate were folded",
+   "meaning_vi": "lồng ghép/tích hợp khéo léo vào",
+   "usage_vi": "Dùng khi mô tả cách các yếu tố, chức năng khác nhau được kết hợp hài hòa vào một thiết kế hay kế hoạch.",
+   "example_en": "Modern eco-friendly features were seamlessly folded into the building's historical design.",
+   "example_vi": "Các tính năng thân thiện với môi trường hiện đại đã được lồng ghép khéo léo vào thiết kế lịch sử của tòa nhà."
+  },
+  {
+   "t": 340.12,
+   "d": 4.68,
+   "phrase": "in careful balance",
+   "ipa": "/ɪn ˈkerfəl ˈbæləns/",
+   "quote": "careful balance.",
+   "meaning_vi": "trong sự cân bằng tinh tế",
+   "usage_vi": "Cụm danh từ trang trọng mô tả trạng thái hài hòa giữa các thành phần đối lập hoặc khác nhau.",
+   "example_en": "The ecosystem relies on keeping predators and prey in careful balance.",
+   "example_vi": "Hệ sinh thái phụ thuộc vào việc giữ loài săn mồi và con mồi trong một sự cân bằng tinh tế."
+  },
+  {
+   "t": 397.84,
+   "d": 6.6,
+   "phrase": "give way to",
+   "ipa": "/ɡɪv weɪ tuː/",
+   "quote": "Mang gives way to steep stairs, dark",
+   "meaning_vi": "nhường chỗ cho, chuyển sang",
+   "usage_vi": "Thường dùng để mô tả sự thay đổi phong cách, giai đoạn lịch sử hoặc sự chuyển biến trong cảm xúc/khung cảnh.",
+   "example_en": "The old wooden houses gradually gave way to high-rise apartments.",
+   "example_vi": "Những ngôi nhà gỗ cũ kỹ dần nhường chỗ cho các căn hộ cao tầng."
+  },
+  {
+   "t": 468.72,
+   "d": 5.08,
+   "phrase": "freeze in time",
+   "ipa": "/friːz ɪn taɪm/",
+   "quote": "meant freezing it in time.",
+   "meaning_vi": "đóng băng theo thời gian, giữ nguyên lịch sử",
+   "usage_vi": "Dùng khi nói về việc bảo tồn di sản mà không cho phép phát triển hay thay đổi theo thời đại.",
+   "example_en": "Preserving a culture does not mean freezing it in time, but letting it adapt naturally.",
+   "example_vi": "Bảo tồn một văn hóa không có nghĩa là đóng băng nó theo thời gian, mà là để nó thích nghi một cách tự nhiên."
+  },
+  {
+   "t": 513.36,
+   "d": 4.32,
+   "phrase": "bring into the same frame",
+   "ipa": "/brɪŋ ˈɪntə ðə seɪm freɪm/",
+   "quote": "into the same frame.",
+   "meaning_vi": "kết hợp/đưa vào cùng một góc nhìn",
+   "usage_vi": "Cụm từ biểu cảm dùng khi miêu tả việc hòa trộn các phong cách, ý tưởng hay trường phái khác nhau.",
+   "example_en": "The exhibition successfully brings traditional craftsmanship and modern art into the same frame.",
+   "example_vi": "Triển lãm đã thành công trong việc đưa tay nghề thủ công truyền thống và nghệ thuật hiện đại vào cùng một góc nhìn."
+  },
+  {
+   "t": 564.32,
+   "d": 3.48,
+   "phrase": "enduring symbol",
+   "ipa": "/ɪnˈdʊrɪŋ ˈsɪmbəl/",
+   "quote": "enduring symbols.",
+   "meaning_vi": "biểu tượng trường tồn",
+   "usage_vi": "Collocation cực tốt cho IELTS Speaking/Writing chủ đề Tourism & Culture khi miêu tả danh lam thắng cảnh.",
+   "example_en": "The Eiffel Tower remains an enduring symbol of French culture and romance.",
+   "example_vi": "Tháp Eiffel vẫn là một biểu tượng trường tồn của văn hóa và sự lãng mạn nước Pháp."
+  },
+  {
+   "t": 592.32,
+   "d": 2.12,
+   "phrase": "catch the eye",
+   "ipa": "/kætʃ ðə aɪ/",
+   "quote": "The colors catch the eye,",
+   "meaning_vi": "thu hút sự chú ý, làm cho bắt mắt",
+   "usage_vi": "Idiom phổ biến dùng trong cả văn nói và văn viết khi mô tả vẻ ngoài bắt mắt của đồ vật, phong cảnh.",
+   "example_en": "The vibrant colors of the handmade lanterns immediately caught the tourists' eye.",
+   "example_vi": "Màu sắc sặc sỡ của những chiếc đèn lồng thủ công ngay lập tức thu hút sự chú ý của du khách."
+  },
+  {
+   "t": 615.48,
+   "d": 6.36,
+   "phrase": "living heritage",
+   "ipa": "/ˈlɪvɪŋ ˈherətɪdʒ/",
+   "quote": "Living heritage survives differently.",
+   "meaning_vi": "di sản sống",
+   "usage_vi": "Thuật ngữ chủ đề văn hóa chỉ những phong tục, nghề thủ công vẫn đang được người dân thực hành hàng ngày.",
+   "example_en": "Traditional craft villages are part of the country's living heritage that needs protection.",
+   "example_vi": "Các làng nghề truyền thống là một phần di sản sống của quốc gia cần được bảo tồn."
+  },
+  {
+   "t": 753.56,
+   "d": 4.96,
+   "phrase": "leave behind",
+   "ipa": "/liːv bɪˈhaɪnd/",
+   "quote": ">> Every kingdom leaves behind monuments.",
+   "meaning_vi": "để lại (di sản, dấu ấn, ký ức)",
+   "usage_vi": "Phrasal verb rất đa năng dùng cho cả nghĩa đen (bỏ lại đồ vật) và nghĩa bóng (để lại gia tài/dấu ấn lịch sử).",
+   "example_en": "Great leaders do not just build structures; they leave behind a lasting legacy of inspiration.",
+   "example_vi": "Những nhà lãnh đạo vĩ đại không chỉ xây dựng công trình; họ để lại một di sản truyền cảm hứng lâu dài."
+  }
+ ]
+}

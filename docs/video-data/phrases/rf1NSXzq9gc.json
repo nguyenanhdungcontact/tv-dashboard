@@ -1,0 +1,132 @@
+{
+ "id": "rf1NSXzq9gc",
+ "created": "2026-12-10",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ các mẹo thực tế giúp giảm lượng token tiêu thụ và tránh chạm giới hạn sử dụng khi dùng các công cụ AI như ChatGPT hay Claude. Tác giả hướng dẫn cách tạo cuộc hội thoại mới, tối ưu câu lệnh ban đầu và phân chia nhiệm vụ cho các tiến trình con (sub-agents).",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 35.63,
+   "d": 1.17,
+   "phrase": "compound",
+   "ipa": "/kəmˈpaʊnd/",
+   "quote": "So it compounds.",
+   "meaning_vi": "tích tụ dồn dập, tăng dần theo thời gian",
+   "usage_vi": "Dùng khi muốn mô tả một yếu tố hay chi phí cộng dồn và trở nên lớn hơn rất nhiều sau thời gian ngắn (rất tốt cho IELTS Task 2).",
+   "example_en": "If you don't address minor technical issues early, the costs will compound over time.",
+   "example_vi": "Nếu bạn không xử lý các sự cố kỹ thuật nhỏ từ sớm, chi phí sẽ tích tụ dồn lên theo thời gian."
+  },
+  {
+   "t": 57.23,
+   "d": 2.77,
+   "phrase": "come down to",
+   "ipa": "/kʌm daʊn tuː/",
+   "quote": "Now, this really comes down to different use cases, different scenarios.",
+   "meaning_vi": "chung quy lại là, phụ thuộc cốt lõi vào",
+   "usage_vi": "Dùng khi giải thích nguyên nhân cốt lõi hoặc yếu tố quyết định của một vấn đề (thường dùng trong IELTS Speaking Part 3).",
+   "example_en": "Choosing between the two job offers really comes down to work-life balance.",
+   "example_vi": "Việc lựa chọn giữa hai lời mời làm việc chung quy lại phụ thuộc vào sự cân bằng giữa công việc và cuộc sống."
+  },
+  {
+   "t": 77.2,
+   "d": 2.33,
+   "phrase": "a fresh start",
+   "ipa": "/ə frɛʃ stɑːrt/",
+   "quote": "it's just sending that message with a sort of fresh start.",
+   "meaning_vi": "một sự khởi đầu mới, làm lại từ đầu",
+   "usage_vi": "Thường dùng trong các chủ đề về thay đổi công việc, chuyển đến nơi ở mới hoặc bắt đầu một dự án mới.",
+   "example_en": "Moving to a new city gave her a fresh start in her marketing career.",
+   "example_vi": "Chuyển đến một thành phố mới đã cho cô ấy một khởi đầu mới trong sự nghiệp marketing."
+  },
+  {
+   "t": 156.63,
+   "d": 2.13,
+   "phrase": "add up",
+   "ipa": "/æd ʌp/",
+   "quote": "that can really add up and use a lot of tokens.",
+   "meaning_vi": "cộng dồn lại thành số lượng lớn",
+   "usage_vi": "Dùng để nói về các khoản chi phí nhỏ hoặc hành động nhỏ khi gộp lại sẽ tạo ra ảnh hưởng lớn.",
+   "example_en": "Small daily expenses like coffee can quickly add up at the end of the month.",
+   "example_vi": "Các chi tiêu nhỏ hàng ngày như cà phê có thể nhanh chóng cộng dồn thành khoản lớn vào cuối tháng."
+  },
+  {
+   "t": 174.7,
+   "d": 3.17,
+   "phrase": "sift through",
+   "ipa": "/sɪft θruː/",
+   "quote": "Then it doesn't have to sift through all of the files to find what you're looking for.",
+   "meaning_vi": "sàng lọc, tìm kiếm kỹ lưỡng qua nhiều dữ liệu",
+   "usage_vi": "Dùng khi nói về việc tìm thông tin trong đống hồ sơ, tài liệu hoặc dữ liệu lớn.",
+   "example_en": "The research team had to sift through hundreds of academic papers to find relevant data.",
+   "example_vi": "Đội ngũ nghiên cứu đã phải sàng lọc qua hàng trăm bài báo khoa học để tìm dữ liệu liên quan."
+  },
+  {
+   "t": 222.2,
+   "d": 1.83,
+   "phrase": "back and forth",
+   "ipa": "/bæk ænd fɔːrθ/",
+   "quote": "and then you don't need to keep going back and forth,",
+   "meaning_vi": "trao đổi qua lại nhiều lần",
+   "usage_vi": "Thường dùng mô tả quá trình thảo luận, thương lượng hoặc trao đổi tin nhắn liên tục giữa hai bên.",
+   "example_en": "After hours of back and forth, the two companies finally signed the agreement.",
+   "example_vi": "Sau nhiều giờ trao đổi qua lại, hai công ty cuối cùng đã ký hợp đồng."
+  },
+  {
+   "t": 241.3,
+   "d": 1.87,
+   "phrase": "get into the habit of",
+   "ipa": "/ɡɛt ˈɪntuː ðə ˈhæbɪt ʌv/",
+   "quote": "I've naturally gotten into the habit",
+   "meaning_vi": "hình thành thói quen làm gì",
+   "usage_vi": "Dùng để diễn tả việc rèn luyện một thói quen tốt hoặc duy trì một nếp sinh hoạt mới.",
+   "example_en": "I'm trying to get into the habit of reviewing my notes every evening.",
+   "example_vi": "Tôi đang cố gắng hình thành thói quen ôn lại ghi chú mỗi buổi tối."
+  },
+  {
+   "t": 251.74,
+   "d": 3.56,
+   "phrase": "spin up",
+   "ipa": "/spɪn ʌp/",
+   "quote": "spin up sub agents and lower models to get the work done.",
+   "meaning_vi": "khởi chạy, kích hoạt nhanh (máy chủ/tiến trình)",
+   "usage_vi": "Cụm từ chuyên ngành công nghệ nhưng ngày càng phổ biến trong công việc khi nói về việc bật máy chủ, tạo môi trường hoặc khởi động công cụ mới.",
+   "example_en": "The developers can spin up a testing server in just a few minutes.",
+   "example_vi": "Các lập trình viên có thể khởi chạy một máy chủ thử nghiệm chỉ trong vài phút."
+  },
+  {
+   "t": 343.23,
+   "d": 3.17,
+   "phrase": "anything and everything",
+   "ipa": "/ˈɛniˌθɪŋ ænd ˈɛvriˌθɪŋ/",
+   "quote": "This is exactly what I've been doing to build nearly anything and everything over the last few months.",
+   "meaning_vi": "bất cứ thứ gì và tất cả mọi thứ",
+   "usage_vi": "Thành ngữ mang tính nhấn mạnh sự toàn diện, không chừa điều gì.",
+   "example_en": "Modern smart assistants can help users with anything and everything related to schedule management.",
+   "example_vi": "Trợ lý thông minh hiện đại có thể giúp người dùng mọi thứ liên quan đến quản lý lịch trình."
+  },
+  {
+   "t": 387.67,
+   "d": 1.43,
+   "phrase": "an absolute bargain",
+   "ipa": "/ən ˈæbsəˌluːt ˈbɑːrɡən/",
+   "quote": "is an absolute bargain",
+   "meaning_vi": "một món hời lớn, cực kỳ đáng tiền",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking Part 1 & 2 khi nói về dịch vụ, khóa học hoặc sản phẩm chất lượng cao với giá hợp lý.",
+   "example_en": "At only ten dollars per month, this online learning platform is an absolute bargain.",
+   "example_vi": "Chỉ với mười đô la mỗi tháng, nền tảng học trực tuyến này là một món hời lớn."
+  },
+  {
+   "t": 459.07,
+   "d": 4.53,
+   "phrase": "day-to-day input",
+   "ipa": "/deɪ tə deɪ ˈɪnˌpʊt/",
+   "quote": "so that it can just make money without me actually having to have day-to-day input on it.",
+   "meaning_vi": "sự can thiệp/đóng góp công sức hàng ngày",
+   "usage_vi": "Dùng trong bối cảnh công việc, quản lý vận hành tự động hóa hoặc khởi nghiệp.",
+   "example_en": "Once the business is automated, it runs smoothly without requiring my day-to-day input.",
+   "example_vi": "Một khi doanh nghiệp đã tự động hóa, nó vận hành trơn tru mà không cần sự can thiệp hàng ngày của tôi."
+  }
+ ]
+}

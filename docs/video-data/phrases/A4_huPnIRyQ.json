@@ -1,0 +1,143 @@
+{
+ "id": "A4_huPnIRyQ",
+ "created": "2026-12-10",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ hệ thống 6 bước giúp ứng dụng AI hiệu quả để nâng cao năng suất và bứt phá trong công việc cũng như cuộc sống. Tác giả nhấn mạnh việc sử dụng AI như một đòn bẩy nhân rộng kỹ năng sẵn có thay vì phụ thuộc hoàn toàn hay để công nghệ thay thế tư duy con người.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 28.71,
+   "d": 3.08,
+   "phrase": "click",
+   "ipa": "/klɪk/",
+   "quote": "And everything seemingly just clicked.",
+   "meaning_vi": "bỗng nhiên rõ ràng, khớp vào nhau",
+   "usage_vi": "Dùng khi bạn đột nhiên hiểu ra một vấn đề hoặc khi các yếu tố kết hợp với nhau trơn tru.",
+   "example_en": "After listening to the explanation twice, everything finally clicked.",
+   "example_vi": "Sau khi nghe giải thích hai lần, mọi thứ cuối cùng cũng rõ ràng đối với tôi."
+  },
+  {
+   "t": 40.25,
+   "d": 3.88,
+   "phrase": "get ahead",
+   "ipa": "/ɡɛt əˈhɛd/",
+   "quote": "AI has literally helped me get ahead in so many ways.",
+   "meaning_vi": "vươn lên, tiến xa hơn",
+   "usage_vi": "Rất hữu ích trong IELTS Speaking/Writing khi nói về thành công trong sự nghiệp hoặc học tập.",
+   "example_en": "Continuous learning is essential if you want to get ahead in today's job market.",
+   "example_vi": "Học tập liên tục là điều thiết yếu nếu bạn muốn vươn lên trong thị trường việc làm ngày nay."
+  },
+  {
+   "t": 130.83,
+   "d": 2.54,
+   "phrase": "change the game",
+   "ipa": "/tʃeɪndʒ ðə ɡeɪm/",
+   "quote": "AI has completely changed the game for me here.",
+   "meaning_vi": "thay đổi cuộc chơi, tạo bước ngoặt",
+   "usage_vi": "Dùng để miêu tả một ý tưởng, phát minh hay công nghệ làm thay đổi hoàn toàn cục diện.",
+   "example_en": "The introduction of remote working has completely changed the game for tech workers.",
+   "example_vi": "Sự ra đời của việc làm từ xa đã hoàn toàn thay đổi cuộc chơi đối với lao động ngành công nghệ."
+  },
+  {
+   "t": 204.81,
+   "d": 3.02,
+   "phrase": "bridge the gap",
+   "ipa": "/brɪdʒ ðə ɡæp/",
+   "quote": "and then you can use AI to bridge that gap.",
+   "meaning_vi": "thu hẹp khoảng cách",
+   "usage_vi": "Cụm từ C1 rất ghi điểm trong IELTS Writing Task 2 khi bàn về giải pháp cho các vấn đề xã hội hay giáo dục.",
+   "example_en": "Practical workshops help bridge the gap between academic theory and real-world skills.",
+   "example_vi": "Các buổi hội thảo thực tế giúp thu hẹp khoảng cách giữa lý thuyết học thuật và kỹ năng thực tế."
+  },
+  {
+   "t": 373.12,
+   "d": 1.46,
+   "phrase": "hot take",
+   "ipa": "/hɑːt teɪk/",
+   "quote": "I do have a hot take.",
+   "meaning_vi": "quan điểm cá nhân táo bạo, gây tranh cãi",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên khi chuẩn bị đưa ra một ý kiến cá nhân khác biệt so với số đông.",
+   "example_en": "My hot take is that paper textbooks will completely disappear within five years.",
+   "example_vi": "Quan điểm táo bạo của tôi là sách giáo khoa giấy sẽ hoàn toàn biến mất trong vòng 5 năm tới."
+  },
+  {
+   "t": 554.17,
+   "d": 2.23,
+   "phrase": "tedious stuff",
+   "ipa": "/ˈtiːdiəs stʌf/",
+   "quote": "It's meant to automate the tedious stuff,",
+   "meaning_vi": "những việc nhàm chán, tẻ nhạt",
+   "usage_vi": "Dùng khi nói về các tác vụ lặp đi lặp lại, tốn thời gian mà không đòi hỏi nhiều tư duy sáng tạo.",
+   "example_en": "Automating tedious stuff allows the team to spend more time on creative strategies.",
+   "example_vi": "Tự động hóa những việc nhàm chán cho phép cả đội dành nhiều thời gian hơn cho các chiến lược sáng tạo."
+  },
+  {
+   "t": 576.21,
+   "d": 3.75,
+   "phrase": "give a different perspective",
+   "ipa": "/ɡɪv ə ˈdɪfrənt pərˈspɛktɪv/",
+   "quote": "a second sort of opinion that can give me a different perspective.",
+   "meaning_vi": "mang lại một góc nhìn khác",
+   "usage_vi": "Phù hợp cho IELTS Speaking Part 3 khi giải thích lợi ích của việc lắng nghe tư vấn hay phản biện.",
+   "example_en": "Talking to a mentor can give you a different perspective on your career goals.",
+   "example_vi": "Nói chuyện với một người cố vấn có thể mang lại cho bạn một góc nhìn khác về mục tiêu sự nghiệp."
+  },
+  {
+   "t": 689.96,
+   "d": 2.92,
+   "phrase": "pick apart",
+   "ipa": "/pɪk əˈpɑːrt/",
+   "quote": "I ask it to pick apart my pricing, understand my pricing,",
+   "meaning_vi": "mổ xẻ, phân tích kỹ để tìm lỗi",
+   "usage_vi": "Dùng khi bạn rà soát tỉ mỉ một kế hoạch, bản thiết kế hoặc lập luận để tìm điểm yếu.",
+   "example_en": "Before submitting the report, we picked it apart to fix any potential flaws.",
+   "example_vi": "Trước khi nộp báo cáo, chúng tôi đã mổ xẻ nó kỹ lưỡng để sửa bất kỳ thiếu sót tiềm ẩn nào."
+  },
+  {
+   "t": 832.71,
+   "d": 1.96,
+   "phrase": "build leverage",
+   "ipa": "/bɪld ˈlɛvərɪdʒ/",
+   "quote": "And then step six, building leverage.",
+   "meaning_vi": "tạo ra đòn bẩy",
+   "usage_vi": "Thường dùng trong chủ đề kinh doanh, tài chính hoặc quản trị hiệu suất công việc.",
+   "example_en": "Adopting automated software helps small businesses build leverage against larger competitors.",
+   "example_vi": "Áp dụng phần mềm tự động giúp các doanh nghiệp nhỏ tạo đòn bẩy để cạnh tranh với các đối thủ lớn hơn."
+  },
+  {
+   "t": 1034.67,
+   "d": 4.25,
+   "phrase": "edge case",
+   "ipa": "/ɛdʒ keɪs/",
+   "quote": "the edge cases, while the agent handles the more basic things.",
+   "meaning_vi": "trường hợp ngoại lệ, tình huống hiếm gặp",
+   "usage_vi": "Dùng trong công nghệ hoặc kinh doanh để nói về những sự cố không nằm trong quy trình chuẩn.",
+   "example_en": "Human agents are still needed to solve complex edge cases that software cannot handle.",
+   "example_vi": "Nhân viên con người vẫn cần thiết để giải quyết các trường hợp ngoại lệ phức tạp mà phần mềm không xử lý được."
+  },
+  {
+   "t": 1054.67,
+   "d": 1.83,
+   "phrase": "compound",
+   "ipa": "/kəmˈpaʊnd/",
+   "quote": "this is where I feel like it compounds the most",
+   "meaning_vi": "cộng dồn, tăng trưởng lũy tiến",
+   "usage_vi": "Dùng khi miêu tả tác động hoặc lợi ích nhỏ tích tụ dần thành kết quả rất lớn theo thời gian.",
+   "example_en": "Small daily habits will compound over time into remarkable personal growth.",
+   "example_vi": "Những thói quen nhỏ hằng ngày sẽ cộng dồn theo thời gian thành sự phát triển cá nhân đáng kinh ngạc."
+  },
+  {
+   "t": 1176.23,
+   "d": 4.19,
+   "phrase": "filter down into",
+   "ipa": "/ˈfɪltər daʊn ˈɪntuː/",
+   "quote": "at using AI, it filters down into all of the other skills you have.",
+   "meaning_vi": "lan tỏa sang, ảnh hưởng dần xuống",
+   "usage_vi": "Dùng khi một kỹ năng cốt lõi hoặc quyết định cấp cao tác động tích cực/tiêu cực đến các khía cạnh khác.",
+   "example_en": "Improvements in managerial skills usually filter down into better team productivity.",
+   "example_vi": "Những cải thiện trong kỹ năng quản lý thường lan tỏa sang nâng cao năng suất của cả đội."
+  }
+ ]
+}

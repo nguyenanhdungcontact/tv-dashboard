@@ -1,0 +1,143 @@
+{
+ "id": "Pci4CP8PsOY",
+ "created": "2026-12-10",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn các chủ doanh nghiệp tối ưu hóa thời gian và quy trình thông qua hai hệ thống cốt lõi: Hệ thống vận hành doanh nghiệp (Business OS) để tự động hóa công việc và Hệ thống vận hành cá nhân (Personal OS) giúp nâng cao hiệu suất làm việc. Việc áp dụng đồng bộ hai hệ thống này giúp doanh nghiệp tăng trưởng bền vững ngay cả khi người quản lý cắt giảm đáng kể số giờ làm việc trực tiếp.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 1.28,
+   "d": 4.32,
+   "phrase": "drown in tasks",
+   "ipa": "/draʊn ɪn tæsks/",
+   "quote": "day, drowning in tasks, but you're still",
+   "meaning_vi": "ngập tràn trong công việc",
+   "usage_vi": "Dùng khi tả trạng thái có quá nhiều nhiệm vụ dồn dập đến mức cảm thấy bế tắc và không xử lý kịp.",
+   "example_en": "After taking on three new projects, I found myself drowning in tasks every evening.",
+   "example_vi": "Sau khi nhận thêm ba dự án mới, tôi thấy mình ngập tràn trong công việc mỗi buổi tối."
+  },
+  {
+   "t": 90.56,
+   "d": 3.44,
+   "phrase": "remove a bottleneck",
+   "ipa": "/rɪˈmuːv ə ˈbɑːtlnek/",
+   "quote": "is build these systems that remove you as a bottleneck. This way, you take the",
+   "meaning_vi": "loại bỏ điểm nghẽn / nút thắt cổ chai",
+   "usage_vi": "Dùng trong công việc hoặc quản trị để chỉ việc giải quyết khâu làm chậm toàn bộ tiến độ của hệ thống.",
+   "example_en": "Automating the approval process helped remove a major bottleneck in our workflow.",
+   "example_vi": "Việc tự động hóa quy trình phê duyệt đã giúp loại bỏ một điểm nghẽn lớn trong dòng công việc của chúng tôi."
+  },
+  {
+   "t": 138.32,
+   "d": 2.64,
+   "phrase": "like herding cats",
+   "ipa": "/laɪk ˈhɜːrdɪŋ kæts/",
+   "quote": "warning you. It can be like hurting cats. You need patience. You have to",
+   "meaning_vi": "vô cùng khó khăn để quản lý / sắp xếp nhiều người",
+   "usage_vi": "Thành ngữ giao tiếp tự nhiên (rất tốt cho IELTS Speaking) dùng để ví việc điều phối một nhóm người hỗn loạn, thiếu tập trung.",
+   "example_en": "Trying to get all ten team members to agree on a meeting time was like herding cats.",
+   "example_vi": "Cố gắng làm cho cả mười thành viên trong đội thống nhất lịch họp giống như việc chăn một đàn mèo vậy."
+  },
+  {
+   "t": 270.16,
+   "d": 3.28,
+   "phrase": "sunshine and rainbows",
+   "ipa": "/ˈsʌnʃaɪn ænd ˈreɪnboʊz/",
+   "quote": "sunshine and rainbows and you're in the",
+   "meaning_vi": "viễn cảnh toàn màu hồng",
+   "usage_vi": "Thường dùng ở dạng phủ định (not all sunshine and rainbows) để diễn tả thực tế không hoàn toàn suôn sẻ hay dễ dàng.",
+   "example_en": "Running your own startup sounds exciting, but it is not all sunshine and rainbows.",
+   "example_vi": "Điều hành công ty khởi nghiệp nghe có vẻ thú vị, nhưng không phải lúc nào mọi thứ cũng toàn màu hồng."
+  },
+  {
+   "t": 397.76,
+   "d": 3.52,
+   "phrase": "be a reflection of",
+   "ipa": "/bi ə rɪˈflekʃn əv/",
+   "quote": "because your business is a reflection of",
+   "meaning_vi": "là phản ánh / hình ảnh phản chiếu của",
+   "usage_vi": "Cấu trúc sang trọng rất phù hợp cho IELTS Writing Task 2 & Speaking Part 3 khi nói về quan hệ nguyên nhân - kết quả.",
+   "example_en": "A company's culture is often a direct reflection of its founder's personal values.",
+   "example_vi": "Văn hóa của một công ty thường phản ánh trực tiếp các giá trị cá nhân của nhà sáng lập."
+  },
+  {
+   "t": 442.16,
+   "d": 2.88,
+   "phrase": "push through",
+   "ipa": "/pʊʃ θruː/",
+   "quote": "work 12 hours a day to push through and",
+   "meaning_vi": "kiên trì vượt qua khó khăn",
+   "usage_vi": "Cụm động từ dùng khi nói về việc tiếp tục nỗ lực làm việc dù đang mệt mỏi, áp lực hoặc gặp rào cản.",
+   "example_en": "Even when he was completely exhausted, he managed to push through and finish the marathon.",
+   "example_vi": "Ngay cả khi đã hoàn toàn kiệt sức, anh ấy vẫn cố gắng kiên trì vượt qua và hoàn thành bài chạy marathon."
+  },
+  {
+   "t": 476.96,
+   "d": 4.08,
+   "phrase": "get out of one's own way",
+   "ipa": "/ɡet aʊt əv wʌnz oʊn weɪ/",
+   "quote": "things. gets you out of your own way,",
+   "meaning_vi": "ngừng tự cản trở bản thân",
+   "usage_vi": "Dùng khi khuyên ai đó gạt bỏ sự nghi ngờ, nỗi sợ hãi hoặc tư duy tiêu cực để tự do phát triển.",
+   "example_en": "Once she learned to get out of her own way, her career advanced rapidly.",
+   "example_vi": "Một khi cô ấy học được cách ngừng tự cản trở bản thân, sự nghiệp của cô đã tiến triển nhanh chóng."
+  },
+  {
+   "t": 487.76,
+   "d": 2.8,
+   "phrase": "stretched thin",
+   "ipa": "/stretʃt θɪn/",
+   "quote": "stretched thin to send me texts like",
+   "meaning_vi": "bị quá tải vì phân tán nguồn lực",
+   "usage_vi": "Dùng khi một cá nhân phải ôm đồm quá nhiều việc hoặc một nhóm thiếu hụt nhân lực cho nhiều dự án.",
+   "example_en": "Managing three different accounts left the marketing team stretched thin.",
+   "example_vi": "Việc quản lý ba tài khoản khác nhau khiến đội ngũ tiếp thị rơi vào tình trạng quá tải."
+  },
+  {
+   "t": 572.88,
+   "d": 4.08,
+   "phrase": "self-sabotage",
+   "ipa": "/ˌselfˈsæbətɑːʒ/",
+   "quote": "self-sabotage and hold yourself back.",
+   "meaning_vi": "tự hủy hoại / tự làm hỏng cơ hội của mình",
+   "usage_vi": "Thuật ngữ tâm lý và phát triển bản thân, chỉ hành vi vô thức ngăn cản bản thân đạt thành công.",
+   "example_en": "Procrastination is a common form of self-sabotage that stops people from reaching their goals.",
+   "example_vi": "Sự trì hoãn là một hình thức tự hủy hoại phổ biến ngăn cản mọi người đạt được mục tiêu."
+  },
+  {
+   "t": 601.68,
+   "d": 2.72,
+   "phrase": "crystal clear",
+   "ipa": "/ˌkrɪstl ˈklɪr/",
+   "quote": "Okay? You need to get crystal clear in",
+   "meaning_vi": "vô cùng rõ ràng",
+   "usage_vi": "Tính từ ghép dùng để nhấn mạnh tính minh bạch, dễ hiểu của mục tiêu, hướng dẫn hoặc tư duy.",
+   "example_en": "The manager gave crystal clear instructions so that everyone knew their exact responsibilities.",
+   "example_vi": "Người quản lý đã đưa ra những hướng dẫn vô cùng rõ ràng để mọi người biết chính xác trách nhiệm của mình."
+  },
+  {
+   "t": 751.44,
+   "d": 3.44,
+   "phrase": "wing it",
+   "ipa": "/wɪŋ ɪt/",
+   "quote": "thing is that instead of winging each",
+   "meaning_vi": "làm ứng biến / không chuẩn bị trước",
+   "usage_vi": "Thành ngữ giao tiếp tự nhiên dùng khi thực hiện nhiệm vụ (bài phát biểu, kỳ thi, cuộc họp) dựa hoàn toàn vào phản xạ linh hoạt.",
+   "example_en": "Instead of preparing a speech, he decided to just wing it on stage.",
+   "example_vi": "Thay vì chuẩn bị bài phát biểu, anh ấy quyết định cứ lên sân khấu rồi ứng biến."
+  },
+  {
+   "t": 886.4,
+   "d": 3.44,
+   "phrase": "dial in",
+   "ipa": "/ˈdaɪəl ɪn/",
+   "quote": "dial in your sleep, your nutrition, your",
+   "meaning_vi": "tinh chỉnh / tối ưu hóa hoàn hảo",
+   "usage_vi": "Phô biến trong môi trường làm việc hiện đại để nói về việc tập trung chi tiết vào một thói quen hoặc quy trình để đạt hiệu suất cao nhất.",
+   "example_en": "If you dial in your daily routine, you will find it much easier to stay focused.",
+   "example_vi": "Nếu bạn tối ưu hóa thói quen hằng ngày của mình, bạn sẽ thấy dễ dàng duy trì sự tập trung hơn nhiều."
+  }
+ ]
+}

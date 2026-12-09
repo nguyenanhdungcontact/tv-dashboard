@@ -599,7 +599,14 @@
   "wgOeLG-FVMY": "quá ngắn",
   "guvFKt_Zjqw": "quá ngắn",
   "QrcHFA_8EWk": "không phải tiếng Anh (hi)",
-  "czsAqtibua4": "không phải tiếng Anh (hi)"
+  "czsAqtibua4": "không phải tiếng Anh (hi)",
+  "erUFPQpOqeQ": "không phải tiếng Anh (hi)",
+  "HcqFFx6xR94": "quá ngắn",
+  "QAbqeJr2otE": "không phải tiếng Anh (uz)",
+  "bFqBPtZ6F1E": "quá ngắn",
+  "yTrxViuZvVo": "lỗi: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)",
+  "bcLkiT__tC8": "không có phụ đề tiếng Anh dùng được",
+  "JB-WYEDX4uo": "không có phụ đề tiếng Anh dùng được"
  },
  "retries": {
   "rrkrvAUbU9Y": 2,
@@ -616,8 +623,8 @@
   "CNFQaOxyJD4": 2,
   "x6okvhmVCQc": 1,
   "up3yGEnyI1Q": 1,
-  "yTrxViuZvVo": 1,
-  "Pci4CP8PsOY": 1
+  "yTrxViuZvVo": 2,
+  "hGfsCxFmZtw": 1
  },
  "added_per_day": {
   "2026-11-10": 11,
@@ -649,6 +656,6 @@
   "2026-12-06": 0,
   "2026-12-07": 12,
   "2026-12-08": 0,
-  "2026-12-09": 0
+  "2026-12-09": 12
  }
 }

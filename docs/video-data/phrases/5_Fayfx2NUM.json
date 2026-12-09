@@ -1,0 +1,143 @@
+{
+ "id": "5_Fayfx2NUM",
+ "created": "2026-12-10",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Tác giả chia sẻ hành trình vượt qua ung thư tinh hoàn giai đoạn muộn nhờ Cisplatin - một loại thuốc hóa trị cực độc nhưng đã tạo ra bước ngoặt y học vĩ đại. Qua trải nghiệm sinh tử này, tác giả gửi gắm góc nhìn tích cực về cuộc sống và niềm tin vào sự phát triển của y học hiện đại.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 6.22,
+   "d": 4.16,
+   "phrase": "vivid memory",
+   "ipa": "/ˈvɪvɪd ˈmɛməri/",
+   "quote": "of my life and my most vivid memory is very funny.",
+   "meaning_vi": "ký ức sâu sắc, rõ rệt",
+   "usage_vi": "Dùng khi miêu tả một kỷ niệm trong quá khứ mà bạn vẫn nhớ rất chi tiết, rất thích hợp cho IELTS Speaking Part 2.",
+   "example_en": "I still have a vivid memory of my first day at university.",
+   "example_vi": "Tôi vẫn còn ký ức rất rõ rệt về ngày đầu tiên bước vào đại học."
+  },
+  {
+   "t": 85.11,
+   "d": 3.36,
+   "phrase": "every nook and cranny",
+   "ipa": "/ˈɛvri nʊk ænd ˈkræni/",
+   "quote": "would spread to every last nook and cranny of my body.",
+   "meaning_vi": "mọi ngóc ngách, khắp mọi nơi",
+   "usage_vi": "Thành ngữ dùng để chỉ việc tìm kiếm hoặc xuất hiện ở tất cả mọi vị trí, khía cạnh.",
+   "example_en": "The detectives searched every nook and cranny of the house for clues.",
+   "example_vi": "Các thám tử đã tìm kiếm từng ngóc ngách của ngôi nhà để tìm manh mối."
+  },
+  {
+   "t": 130.06,
+   "d": 4.8,
+   "phrase": "medical breakthrough",
+   "ipa": "/ˈmɛdəkəl ˈbreɪkˌθru/",
+   "quote": "Its success story, like many medical breakthroughs, began with an accident.",
+   "meaning_vi": "bước đột phá trong y học",
+   "usage_vi": "Cụm danh từ dùng khi nói về một phát minh hoặc khám phá quan trọng giúp điều trị bệnh tật.",
+   "example_en": "The development of mRNA vaccines was a major medical breakthrough.",
+   "example_vi": "Sự phát triển của vắc-xin mRNA là một bước đột phá y học lớn."
+  },
+  {
+   "t": 197.19,
+   "d": 4.88,
+   "phrase": "rocky path",
+   "ipa": "/ˈrɑki pæθ/",
+   "quote": "But it would be a pretty rocky path from mice to human medical trials.",
+   "meaning_vi": "chặng đường chông gai, đầy khó khăn",
+   "usage_vi": "Hình ảnh ẩn dụ dùng để miêu tả quá trình đạt được mục tiêu gặp nhiều trở ngại.",
+   "example_en": "Starting your own business can be a rocky path at first.",
+   "example_vi": "Tự khởi nghiệp có thể là một chặng đường đầy chông gai lúc ban đầu."
+  },
+  {
+   "t": 252.22,
+   "d": 5.28,
+   "phrase": "go into remission",
+   "ipa": "/ɡoʊ ˈɪntu rɪˈmɪʃən/",
+   "quote": "6 responded somewhat, and three… went into complete remission.",
+   "meaning_vi": "thuyên giảm bệnh",
+   "usage_vi": "Thuật ngữ y học thông dụng dùng khi bệnh mãn tính hoặc ung thư tạm thời hoặc vĩnh viễn ngừng phát triển.",
+   "example_en": "After six months of treatment, her cancer finally went into remission.",
+   "example_vi": "Sau sáu tháng điều trị, bệnh ung thư của cô ấy cuối cùng đã thuyên giảm."
+  },
+  {
+   "t": 440.55,
+   "d": 6.76,
+   "phrase": "spring into action",
+   "ipa": "/sprɪŋ ˈɪntu ˈækʃən/",
+   "quote": "Repair molecules spring into action but the chaos and damage is severe and very hard to fix.",
+   "meaning_vi": "lập tức bắt tay vào hành động",
+   "usage_vi": "Dùng khi ai đó hoặc tổ chức nào đó nhanh chóng phản ứng và hành động ngay khi có tình huống xảy ra.",
+   "example_en": "As soon as the alarm sounded, the emergency team sprang into action.",
+   "example_vi": "Ngay khi chuông báo động vang lên, đội cứu hộ đã lập tức hành động."
+  },
+  {
+   "t": 518.78,
+   "d": 3.92,
+   "phrase": "in a nutshell",
+   "ipa": "/ɪn ə ˈnʌtˌʃɛl/",
+   "quote": "In a nutshell, their self destruction button is broken, they are really bad",
+   "meaning_vi": "tóm lại, nói một cách ngắn gọn",
+   "usage_vi": "Cụm từ nối dùng trong văn nói hoặc viết bán trang trọng để tóm tắt ý chính của một vấn đề phức tạp.",
+   "example_en": "In a nutshell, the project failed due to a lack of proper funding.",
+   "example_vi": "Tóm lại, dự án thất bại do thiếu nguồn vốn phù hợp."
+  },
+  {
+   "t": 626.54,
+   "d": 2.0,
+   "phrase": "take it day by day",
+   "ipa": "/teɪk ɪt deɪ baɪ deɪ/",
+   "quote": "Just take it day by day.",
+   "meaning_vi": "sống hoặc giải quyết từng ngày một",
+   "usage_vi": "Dùng để khuyên bảo hoặc diễn tả cách ứng phó với hoàn cảnh khó khăn mà không lo lắng quá xa về tương lai.",
+   "example_en": "Recovering from surgery takes time, so I am just taking it day by day.",
+   "example_vi": "Hồi phục sau phẫu thuật cần thời gian, vì vậy tôi chỉ đang cố gắng từng ngày một."
+  },
+  {
+   "t": 686.38,
+   "d": 3.52,
+   "phrase": "outlook on life",
+   "ipa": "/ˈaʊtˌlʊk ɑn laɪf/",
+   "quote": "But I’m grateful for how it changed my outlook on life.",
+   "meaning_vi": "quan niệm hoặc cách nhìn về cuộc sống",
+   "usage_vi": "Collocation rất hay cho IELTS Speaking/Writing khi thảo luận về thái độ sống, tính cách hoặc sự thay đổi bản thân.",
+   "example_en": "Traveling to developing countries completely changed his outlook on life.",
+   "example_vi": "Đi du lịch đến các quốc gia đang phát triển đã thay đổi hoàn toàn quan niệm sống của anh ấy."
+  },
+  {
+   "t": 692.71,
+   "d": 3.76,
+   "phrase": "emotional whiplash",
+   "ipa": "/ɪˈmoʊʃənəl ˈwɪpˌlæʃ/",
+   "quote": "emotional whiplash was to learn more about my body.",
+   "meaning_vi": "sự thay đổi cảm xúc quá đột ngột",
+   "usage_vi": "Dùng khi diễn tả cảm giác sốc hoặc hoang mang khi trạng thái cảm xúc thay đổi quá nhanh từ cực này sang cực khác.",
+   "example_en": "Moving from total failure to sudden success gave her emotional whiplash.",
+   "example_vi": "Việc chuyển từ thất bại thảm hại sang thành công đột ngột đã khiến cô ấy bị sốc cảm xúc."
+  },
+  {
+   "t": 706.38,
+   "d": 6.64,
+   "phrase": "inch towards",
+   "ipa": "/ɪntʃ tʊˈwɔrdz/",
+   "quote": "To learn how we are inching relentlessly towards a world where we will be able to cure all diseases.",
+   "meaning_vi": "tiến từng chút một hướng về",
+   "usage_vi": "Động từ thể hiện sự tiến triển chậm chạp nhưng kiên trì và chắc chắn hướng tới một mục tiêu.",
+   "example_en": "Scientists are gradually inching towards a cure for Alzheimer's disease.",
+   "example_vi": "Các nhà khoa học đang từng bước tiến dần tới liệu pháp chữa trị bệnh Alzheimer."
+  },
+  {
+   "t": 818.38,
+   "d": 5.52,
+   "phrase": "tedious stuff",
+   "ipa": "/ˈtidiəs stʌf/",
+   "quote": "Spend less time on the tedious stuff and more time on what you love.",
+   "meaning_vi": "những công việc tẻ nhạt, chán ngắt",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên để chỉ những việc lặp đi lặp lại, tốn thời gian và không thú vị như giấy tờ, thủ tục.",
+   "example_en": "Software automation helps employees focus on creative work instead of tedious stuff.",
+   "example_vi": "Tự động hóa phần mềm giúp nhân viên tập trung vào công việc sáng tạo thay vì những việc tẻ nhạt."
+  }
+ ]
+}

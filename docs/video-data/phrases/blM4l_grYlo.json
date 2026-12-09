@@ -1,0 +1,143 @@
+{
+ "id": "blM4l_grYlo",
+ "created": "2026-12-10",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video phân tích sự khác biệt giữa sự thấu cảm giả tạo, thoáng qua của người có tính cách thao túng (narcissist) và sự thấu cảm thực sự ở người bình thường. Tác giả chỉ ra rằng dù ai cũng có lúc mệt mỏi và giảm khả năng thấu cảm, người thao túng sẽ dùng chính sự kiệt sức của bạn để công kích thay vì thông cảm.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 12.68,
+   "d": 4.32,
+   "phrase": "demise",
+   "ipa": "/dɪˈmaɪz/",
+   "quote": "going to lead to the demise of Western",
+   "meaning_vi": "sự suy vong, lụi tàn",
+   "usage_vi": "Dùng trong văn phong trang trọng hoặc IELTS Writing khi nói về sự kết thúc, sụp đổ của một hệ thống, tổ chức hoặc kỷ nguyên.",
+   "example_en": "The sudden demise of the tech start-up shocked many industry investors.",
+   "example_vi": "Sự sụp đổ đột ngột của công ty khởi nghiệp công nghệ đã làm sững sờ nhiều nhà đầu tư trong ngành."
+  },
+  {
+   "t": 99.96,
+   "d": 4.56,
+   "phrase": "inspire wonder",
+   "ipa": "/ɪnˈspaɪər ˈwʌndər/",
+   "quote": "time, but when they do, it inspires wonder in the universe and in the",
+   "meaning_vi": "khơi gợi sự kỳ diệu, kinh ngạc",
+   "usage_vi": "Dùng để diễn tả cảnh vật thiên nhiên, tác phẩm nghệ thuật hoặc thành tựu làm người xem trầm ồ khâm phục.",
+   "example_en": "The breathtaking architecture of the ancient temple continues to inspire wonder.",
+   "example_vi": "Kiến trúc ngoạn mục của ngôi đền cổ tiếp tục khơi gợi sự kỳ diệu cho du khách."
+  },
+  {
+   "t": 194.28,
+   "d": 4.08,
+   "phrase": "be on one's A game",
+   "ipa": "/biː ɑːn wʌnz ˈeɪ ˌɡeɪm/",
+   "quote": "not on our A game.",
+   "meaning_vi": "đạt phong độ tốt nhất",
+   "usage_vi": "Thành ngữ tự nhiên thích hợp cho IELTS Speaking khi nói về việc thể hiện khả năng tốt nhất trong công việc hoặc thi đấu.",
+   "example_en": "You need to be on your A game if you want to pass the final interview.",
+   "example_vi": "Bạn cần phải đạt phong độ tốt nhất nếu muốn vượt qua buổi phỏng vấn cuối cùng."
+  },
+  {
+   "t": 196.72,
+   "d": 4.0,
+   "phrase": "be depleted",
+   "ipa": "/biː dɪˈpliːtɪd/",
+   "quote": "We are depleted.",
+   "meaning_vi": "bị cạn kiệt (năng lượng, tài nguyên)",
+   "usage_vi": "Dùng khi miêu tả trạng thái mệt mỏi hết sức lực hoặc nguồn tài nguyên bị tiêu hao hết sạch.",
+   "example_en": "After working 12 hours straight, my mental energy was completely depleted.",
+   "example_vi": "Sau khi làm việc 12 giờ liên tục, năng lượng tinh thần của tôi đã hoàn toàn cạn kiệt."
+  },
+  {
+   "t": 250.68,
+   "d": 4.32,
+   "phrase": "do the lion's share of",
+   "ipa": "/duː ðə ˌlaɪənz ˈʃer əv/",
+   "quote": "the lion's share of caregiving, or we're",
+   "meaning_vi": "gánh phần lớn, làm phần lớn",
+   "usage_vi": "Cụm từ C1 rất ghi điểm trong IELTS Speaking/Writing khi nói về việc gánh vác phần lớn công việc hoặc chi phí.",
+   "example_en": "She did the lion's share of the preparation for our group presentation.",
+   "example_vi": "Cô ấy đã gánh phần lớn công việc chuẩn bị cho bài thuyết trình nhóm của chúng tôi."
+  },
+  {
+   "t": 257.96,
+   "d": 5.52,
+   "phrase": "take a backseat",
+   "ipa": "/teɪk ə ˈbækˌsiːt/",
+   "quote": "secondary, put in the backseat for us.",
+   "meaning_vi": "trở thành thứ yếu, bị tạm gạt sang bên",
+   "usage_vi": "Dùng khi một việc bị giảm mức độ ưu tiên để nhường chỗ cho nhiệm vụ quan trọng hơn.",
+   "example_en": "Social life had to take a backseat while we were building our business.",
+   "example_vi": "Đời sống xã hội phải tạm gạt sang một bên trong khi chúng tôi xây dựng doanh nghiệp."
+  },
+  {
+   "t": 263.48,
+   "d": 4.44,
+   "phrase": "dividing line",
+   "ipa": "/dɪˈvaɪdɪŋ ˈlaɪn/",
+   "quote": "is often a real dividing line",
+   "meaning_vi": "ranh giới phân định",
+   "usage_vi": "Dùng để chỉ điểm khác biệt rõ ràng phân chia hai khái niệm hoặc hai nhóm tính cách.",
+   "example_en": "There is often a very thin dividing line between self-confidence and arrogance.",
+   "example_vi": "Thường có một ranh giới rất mong manh giữa sự tự tin và tính kiêu ngạo."
+  },
+  {
+   "t": 313.96,
+   "d": 4.76,
+   "phrase": "contextualize",
+   "ipa": "/kənˈtekstʃuəlaɪz/",
+   "quote": "contextualize it. They had a rough day.",
+   "meaning_vi": "đặt vào ngữ cảnh",
+   "usage_vi": "Từ vựng học thuật C1/C2 dùng trong Writing và Speaking khi muốn phân tích bản chất sự việc trong hoàn cảnh cụ thể.",
+   "example_en": "It is difficult to evaluate these test results without contextualizing them.",
+   "example_vi": "Rất khó để đánh giá các kết quả kiểm tra này nếu không đặt chúng vào ngữ cảnh phù hợp."
+  },
+  {
+   "t": 368.96,
+   "d": 5.44,
+   "phrase": "weaponize",
+   "ipa": "/ˈwepənaɪz/",
+   "quote": "will be weaponized.",
+   "meaning_vi": "vũ khí hóa, lợi dụng để tấn công",
+   "usage_vi": "Dùng khi ai đó biến thông tin, cảm xúc hoặc sự sơ hở của người khác thành công cụ đe dọa, hạ bệ.",
+   "example_en": "He tried to weaponize her past mistakes during the argument.",
+   "example_vi": "Anh ta đã cố vũ khí hóa những sai lầm trong quá khứ của cô ấy trong cuộc tranh cãi."
+  },
+  {
+   "t": 463.4,
+   "d": 6.92,
+   "phrase": "vacillation",
+   "ipa": "/ˌvæsəˈleɪʃən/",
+   "quote": "comes from the vacillation.",
+   "meaning_vi": "sự dao động, thay đổi thất thường",
+   "usage_vi": "Danh từ cao cấp dùng để mô tả thái độ không kiên định, thay đổi liên tục gây hoang mang.",
+   "example_en": "His constant vacillation between options made it hard to reach a final decision.",
+   "example_vi": "Sự dao động liên tục của anh ấy giữa các lựa chọn khiến việc đưa ra quyết định cuối cùng trở nên khó khăn."
+  },
+  {
+   "t": 571.64,
+   "d": 4.76,
+   "phrase": "at fault",
+   "ipa": "/æt fɔːlt/",
+   "quote": "at fault.",
+   "meaning_vi": "có lỗi, chịu trách nhiệm cho sai sót",
+   "usage_vi": "Cụm từ tự nhiên dùng để xác định ai là người gây ra lỗi trong mâu thuẫn hoặc tai nạn.",
+   "example_en": "Neither of the drivers was willing to admit that they were at fault.",
+   "example_vi": "Không ai trong hai tài xế chịu thừa nhận rằng mình có lỗi."
+  },
+  {
+   "t": 609.8,
+   "d": 5.92,
+   "phrase": "bite someone in the ass",
+   "ipa": "/baɪt ˈsʌmwʌn ɪn ðə æs/",
+   "quote": "it may come back and bite you in the ass",
+   "meaning_vi": "gậy ông đập lưng ông, gây hậu quả xấu về sau",
+   "usage_vi": "Thành ngữ thân mật (informal) dùng khi một hành động cẩu thả hoặc quyết định sai lầm quay lại hại chính mình.",
+   "example_en": "Ignoring those maintenance issues will eventually come back to bite us in the ass.",
+   "example_vi": "Việc ngó lơ các sự cố bảo trì đó cuối cùng sẽ quay lại gây hậu quả khôn lường cho chúng ta."
+  }
+ ]
+}

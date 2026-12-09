@@ -1,0 +1,121 @@
+{
+ "id": "K3XG7ndEq74",
+ "created": "2026-12-10",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích lợi ích vượt trội của năng lượng mặt trời đối với môi trường và kinh tế thông qua cuộc trò chuyện dí dỏm giữa tác giả Bill McKibben và các em nhỏ. Qua đó, tác giả nhấn mạnh tính cấp bách của việc chuyển dịch sang năng lượng tái tạo nhằm ngăn chặn tác động tiêu cực của biến đổi khí hậu.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 40.7,
+   "d": 4.6,
+   "phrase": "take a big bite out of",
+   "ipa": "/teɪk ə bɪɡ baɪt aʊt əv/",
+   "quote": "the sun could take a big bite out of the",
+   "meaning_vi": "giảm thiểu hoặc giải quyết một phần đáng kể cái gì",
+   "usage_vi": "Dùng khi muốn nói về việc giảm nhẹ chi phí, khối lượng công việc hoặc tác hại của một vấn đề lớn.",
+   "example_en": "Investing in energy-efficient appliances can take a big bite out of your monthly electricity bill.",
+   "example_vi": "Đầu tư vào các thiết bị tiết kiệm năng lượng có thể giảm đáng kể hóa đơn tiền điện hàng tháng của bạn."
+  },
+  {
+   "t": 92.6,
+   "d": 6.0,
+   "phrase": "be bathed in",
+   "ipa": "/biː beɪðd ɪn/",
+   "quote": "ever dreamed of. Our planet is bathed in",
+   "meaning_vi": "ngập tràn trong (ánh sáng, nắng)",
+   "usage_vi": "Dùng trong ngữ cảnh miêu tả không gian tràn ngập ánh nắng hoặc ánh sáng rực rỡ.",
+   "example_en": "The resort's garden was bathed in warm morning sunlight.",
+   "example_vi": "Khu vườn của khu nghỉ dưỡng ngập tràn trong ánh nắng buổi sáng ấm áp."
+  },
+  {
+   "t": 120.69,
+   "d": 4.9,
+   "phrase": "iteration",
+   "ipa": "/ˌɪtəˈreɪʃn/",
+   "quote": "engineers [music] one iteration after",
+   "meaning_vi": "sự cải tiến từng bước, phiên bản lặp lại",
+   "usage_vi": "Thường dùng trong chủ đề công nghệ, thiết kế hoặc quy trình làm việc để chỉ từng bước nâng cấp sản phẩm.",
+   "example_en": "With each iteration, the software becomes faster and more user-friendly.",
+   "example_vi": "Qua mỗi lần cải tiến, phần mềm lại trở nên nhanh hơn và dễ sử dụng hơn."
+  },
+  {
+   "t": 220.09,
+   "d": 5.0,
+   "phrase": "soak up",
+   "ipa": "/soʊk ʌp/",
+   "quote": "spent the afternoon soaking up excess",
+   "meaning_vi": "hấp thụ (năng lượng), tận hưởng (không khí, ánh nắng)",
+   "usage_vi": "Dùng khi nói về việc thu nạp năng lượng, hoặc tận hưởng bầu không khí, kiến thức, ánh nắng mặt trời.",
+   "example_en": "We spent the afternoon on the beach soaking up the sun.",
+   "example_vi": "Chúng tôi dành cả buổi chiều trên bờ biển để tắm nắng."
+  },
+  {
+   "t": 347.19,
+   "d": 4.1,
+   "phrase": "you name it",
+   "ipa": "/juː neɪm ɪt/",
+   "quote": ">> Polar bears, penguins, you name it. Not",
+   "meaning_vi": "bất cứ thứ gì bạn có thể kể ra",
+   "usage_vi": "Đặt ở cuối danh sách liệt kê trong văn nói để nhấn mạnh tính đa dạng, phong phú của sự vật.",
+   "example_en": "This supermarket sells fresh vegetables, seafood, electronics—you name it.",
+   "example_vi": "Siêu thị này bán rau tươi, hải sản, đồ điện tử—bất cứ thứ gì bạn có thể kể tên."
+  },
+  {
+   "t": 377.3,
+   "d": 5.1,
+   "phrase": "be up against it",
+   "ipa": "/bi ʌp əˈɡenst ɪt/",
+   "quote": "and now we're up against it. [music] The",
+   "meaning_vi": "gặp phải khó khăn chồng chất, đối mặt với thách thức lớn",
+   "usage_vi": "Dùng khi mô tả tình thế bất lợi hoặc thiếu hụt thời gian, ngân sách để giải quyết công việc.",
+   "example_en": "With the deadline just hours away, the development team was really up against it.",
+   "example_vi": "Chỉ còn vài giờ nữa là đến hạn chót, đội phát triển thực sự đang gặp khó khăn chồng chất."
+  },
+  {
+   "t": 382.39,
+   "d": 3.9,
+   "phrase": "tipping point",
+   "ipa": "/ˈtɪpɪŋ pɔɪnt/",
+   "quote": "really dangerous tipping points. 40",
+   "meaning_vi": "điểm bùng phát, ngưỡng thay đổi không thể đảo ngược",
+   "usage_vi": "Rất hay dùng trong IELTS Writing & Speaking khi bàn về biến đổi khí hậu, xu hướng thị trường hoặc xã hội.",
+   "example_en": "If global temperatures rise further, we may reach a tipping point in arctic ice loss.",
+   "example_vi": "Nếu nhiệt độ toàn cầu tăng thêm nữa, chúng ta có thể đạt đến ngưỡng bùng phát trong việc tan băng ở Bắc Cực."
+  },
+  {
+   "t": 399.89,
+   "d": 5.0,
+   "phrase": "shave off",
+   "ipa": "/ʃeɪv ɑːf/",
+   "quote": "but about shaving tenths of a degree off",
+   "meaning_vi": "cắt giảm bớt (chi phí, thời gian, nhiệt độ)",
+   "usage_vi": "Dùng khi muốn diễn đạt việc làm giảm bớt một lượng nhỏ nhưng quan trọng từ tổng số.",
+   "example_en": "The new route helped shave ten minutes off our daily commute.",
+   "example_vi": "Tuyến đường mới đã giúp cắt giảm 10 phút khỏi quãng đường đi làm hàng ngày của chúng tôi."
+  },
+  {
+   "t": 448.3,
+   "d": 5.8,
+   "phrase": "wake somebody up",
+   "ipa": "/weɪk ˈsʌmbədi ʌp/",
+   "quote": "beginning to really wake people up.",
+   "meaning_vi": "thức tỉnh ai đó, làm ai nhận ra thực tế",
+   "usage_vi": "Dùng theo nghĩa bóng khi một sự kiện khiến ai đó giật mình nhận ra rủi ro hoặc tầm quan trọng của vấn đề.",
+   "example_en": "The recent extreme weather events have served to wake people up to climate risks.",
+   "example_vi": "Các hiện tượng thời tiết cực đoan gần đây đã giúp thức tỉnh mọi người về các rủi ro khí hậu."
+  },
+  {
+   "t": 532.1,
+   "d": 4.8,
+   "phrase": "get around to",
+   "ipa": "/ɡet əˈraʊnd tuː/",
+   "quote": "If we were smart, we would get around to",
+   "meaning_vi": "rốt cuộc cũng xếp thời gian làm việc gì",
+   "usage_vi": "Dùng khi nói về một việc trì hoãn đã lâu và cuối cùng mới có thời gian bắt tay vào làm.",
+   "example_en": "I finally got around to organizing all my study materials for the IELTS exam.",
+   "example_vi": "Cuối cùng tôi cũng sắp xếp được thời gian để hệ thống lại toàn bộ tài liệu học IELTS của mình."
+  }
+ ]
+}
