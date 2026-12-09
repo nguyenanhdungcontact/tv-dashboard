@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="310215384e8e">
+<meta name="tempo-build" content="aee8e9ea24b5">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -395,6 +395,19 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .tk.ms.hol{background:transparent;border-style:dashed;color:var(--ink2)}
 .dev{display:inline-flex;align-items:center;gap:6px;min-width:0;flex:0 1 auto;font-size:12.5px;color:var(--mc);opacity:.85}.dev i{font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dev em{font-style:normal;font-size:11px;color:var(--ink3);flex:none}.dev .dia{flex:none}
 .dh .rule{min-width:14px}
+.sti{position:relative;display:inline-grid;place-items:center;width:14px;height:14px;flex:none}.sti.big{width:22px;height:22px}
+.sti i{display:block;width:44%;height:44%;border-radius:50%;background:var(--sc);box-shadow:0 0 8px var(--sc),0 0 14px color-mix(in srgb,var(--sc) 50%,transparent)}
+.sti::before,.sti::after{content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none}
+.sti-g{--sc:#ff6b2c}.sti-g::before{border:1.5px solid var(--sc);animation:stPing 1.8s cubic-bezier(.2,.6,.3,1) infinite}.sti-g::after{border:1.5px solid var(--sc);animation:stPing 1.8s cubic-bezier(.2,.6,.3,1) .9s infinite}
+.sti-o{--sc:#e7b75f}.sti-o i{animation:stBreath 3s ease-in-out infinite}.sti-o::before{border:1.5px solid color-mix(in srgb,var(--sc) 55%,transparent)}
+.sti-b{--sc:#e0798a}.sti-b::before{border:1.5px dashed var(--sc);animation:stSpin 4s linear infinite}.sti-b i{animation:stBlink 1.4s ease-in-out infinite}
+@keyframes stPing{0%{transform:scale(.35);opacity:1}100%{transform:scale(1.15);opacity:0}}
+@keyframes stBreath{0%,100%{transform:scale(.85);opacity:.75}50%{transform:scale(1.1);opacity:1}}
+@keyframes stSpin{to{transform:rotate(360deg)}}
+@keyframes stBlink{0%,100%{opacity:1}50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.sti::before,.sti::after,.sti i{animation:none!important}}
+.mlpic{display:inline-grid;place-items:center;width:16px;flex:none}
+.mlog{margin:12px 0 4px;padding:12px;border-radius:16px;border:1px solid rgba(255,107,44,.28);background:linear-gradient(180deg,rgba(255,107,44,.07),transparent)}.mlh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}.mlh b{font-weight:500;font-size:14px;color:var(--ink)}.mlh small{font-size:12px;color:var(--ink3)}.mlog .chips{flex-wrap:wrap;overflow:visible}.chip.ml{height:40px;width:52px;padding:0;justify-content:center}.mlog .chips{gap:10px}.chip.ml{opacity:.55;transition:opacity .2s,background .2s,border-color .2s}.chip.ml.on{opacity:1;border-color:var(--sc);background:color-mix(in srgb,var(--sc) 16%,transparent)}.chip.ml-g{--sc:#ff6b2c}.chip.ml-o{--sc:#e7b75f}.chip.ml-b{--sc:#e0798a}.mln{width:100%;margin-top:8px;height:40px;border-radius:12px;border:1px solid var(--line2);background:var(--panel2);padding:0 12px;font-size:16px;color:var(--ink)}.mlp{margin-top:10px;display:flex;flex-direction:column;gap:6px;max-height:150px;overflow:auto}.mlpi{display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--ink2)}.mlpi small{flex:none;color:var(--ink3);font-size:11.5px;min-width:64px}.mlpi i{font-style:normal;min-width:0}.hml b{font-weight:500;color:var(--accent)}
 .dev.r{opacity:1;font-weight:700;color:#ffa8b8}.dev.r i{padding:10px 14px;margin:-10px -14px;animation:rglow 2.8s ease-in-out infinite}@keyframes rglow{0%,100%{text-shadow:0 0 5px rgba(255,130,155,.65),0 0 12px rgba(224,121,138,.3)}50%{text-shadow:0 0 8px rgba(255,150,170,.95),0 0 20px rgba(224,121,138,.6)}}@media (prefers-reduced-motion:reduce){.dev.r i{animation:none;text-shadow:0 0 7px rgba(255,140,165,.85),0 0 16px rgba(224,121,138,.45)}}
 .prem{display:flex;flex-direction:column;gap:6px;margin:0 0 12px}
 .premi{display:flex;align-items:center;gap:9px;width:100%;padding:10px 14px;border-radius:16px;text-align:left;border:1px solid rgba(224,121,138,.35);background:linear-gradient(90deg,rgba(224,121,138,.16),rgba(224,121,138,.04));color:var(--ink)}
@@ -1036,7 +1049,7 @@ const CAN=['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','
 const yName=y=>CAN[(y+6)%10]+' '+CHI[(y+8)%12];
 return{of,toKey,yName}})();
 
-const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
+const MLS={g:['','On track'],o:['','OK'],b:['','Stuck']}; const stIc=(v,big)=>`<span class="sti sti-${v}${big?' big':''}" role="img" aria-label="${MLS[v][1]}"><i></i></span>`; const lastSt=t=>{if(!t||!t.log)return'';const tk=TK(),k=Object.keys(t.log).filter(k=>k<=tk&&t.log[k].s).sort().pop();return k?t.log[k].s:''}; const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
 const isM=t=>t&&t.kind==='m';
 const HOLS=[['01-01','Tết Dương lịch'],['02-14','♥ Valentine'],['03-08','♥ Quốc tế Phụ nữ'],['03-14','♥ Valentine Trắng'],['04-30','Giải phóng miền Nam'],['05-01','Quốc tế Lao động'],['09-02','Quốc khánh'],['10-20','♥ Phụ nữ Việt Nam'],['12-24','♥ Giáng sinh']];
 const HOLL=[[1,1,'Tết Nguyên Đán'],[2,1,'Mùng 2 Tết'],[3,1,'Mùng 3 Tết'],[15,1,'Rằm tháng Giêng'],[10,3,'Giỗ Tổ Hùng Vương'],[15,7,'Vu Lan'],[15,4,'Lễ Phật đản'],[5,5,'Tết Đoan ngọ'],[15,8,'Trung thu'],[23,12,'Ông Công Ông Táo']];
@@ -1075,7 +1088,7 @@ let S=null;
 function normalize(x){
   const o={v:1,updatedAt:+x?.updatedAt||0,sample:!!x?.sample,seeds:Array.isArray(x?.seeds)?x.seeds.filter(v=>typeof v==='string'):[],projects:[],tasks:[]};
   for(const p of Array.isArray(x?.projects)?x.projects:[]){if(!p||typeof p.id!=='string')continue;o.projects.push({id:p.id,name:String(p.name||'Untitled'),color:(p.color|0)%COLORS.length,sample:!!p.sample,stages:(Array.isArray(p.stages)?p.stages:[]).filter(s=>s&&typeof s.id==='string').map(s=>({id:s.id,name:String(s.name||'')}))})}
-  for(const t of Array.isArray(x?.tasks)?x.tasks:[]){if(!t||typeof t.id!=='string')continue;o.tasks.push({id:t.id,title:String(t.title||''),projectId:typeof t.projectId==='string'?t.projectId:null,stageId:typeof t.stageId==='string'?t.stageId:null,date:okKey(t.date)?t.date:null,kind:t.kind==='m'?'m':'',tag:['o','r','b','g'].includes(t.tag)?(t.tag==='r'&&isBday(t.title)?'b':t.tag):'',rep:['y','l'].includes(t.rep)?t.rep:'',done:!!t.done,created:+t.created||0,sample:!!t.sample,fm:+t.fm||0,da:t.done?(+t.da||-1):0})}
+  for(const t of Array.isArray(x?.tasks)?x.tasks:[]){if(!t||typeof t.id!=='string')continue;o.tasks.push({id:t.id,title:String(t.title||''),projectId:typeof t.projectId==='string'?t.projectId:null,stageId:typeof t.stageId==='string'?t.stageId:null,date:okKey(t.date)?t.date:null,kind:t.kind==='m'?'m':'',tag:['o','r','b','g'].includes(t.tag)?(t.tag==='r'&&isBday(t.title)?'b':t.tag):'',rep:['y','l'].includes(t.rep)?t.rep:'',done:!!t.done,created:+t.created||0,sample:!!t.sample,fm:+t.fm||0,da:t.done?(+t.da||-1):0,...normLog(t.log)})}
   {const fz=x?.focus||{};o.focus={id:typeof fz.id==='string'?fz.id:null,min:[15,25,50,90].includes(+fz.min)?+fz.min:25,end:+fz.end||0,left:+fz.left||0,run:!!fz.run}}
   o.flog={};if(x?.flog&&typeof x.flog==='object')for(const k in x.flog)if(okKey(k)&&Array.isArray(x.flog[k]))o.flog[k]=x.flog[k].filter(e=>e&&+e.m>0).map(e=>({m:+e.m,id:typeof e.id==='string'?e.id:null,at:+e.at||0}));
   o.wins={};if(x?.wins&&typeof x.wins==='object')for(const k in x.wins){const w=x.wins[k];if(okKey(k)&&w)o.wins[k]={at:+w.at||0,s:typeof w.s==='string'?w.s.slice(0,8):'🎉'}}
@@ -1083,6 +1096,7 @@ function normalize(x){
 }
 try{const r=localStorage.getItem(LS);if(r)S=normalize(JSON.parse(r))}catch(e){}
 if(!S)S={v:1,updatedAt:0,sample:false,projects:[],tasks:[]};
+function normLog(l){if(!l||typeof l!=='object')return{};const o={};for(const k in l){const e=l[k];if(okKey(k)&&e&&(MLS[e.s]||e.n))o[k]={s:MLS[e.s]?e.s:'',n:typeof e.n==='string'?e.n.slice(0,200):''}}return Object.keys(o).length?{log:o}:{}}
 function strip(){const n=S.projects.length+S.tasks.length;S.projects=S.projects.filter(p=>!p.sample);S.tasks=S.tasks.filter(t=>!t.sample);const had=S.sample;S.sample=false;return had||n!==S.projects.length+S.tasks.length}
 let UI={tab:'capture',calF:'all',pj:null,all:false,trayMin:false,days:21,open:{}};
 try{Object.assign(UI,JSON.parse(localStorage.getItem(LSU)||'{}'))}catch(e){}
@@ -1475,7 +1489,7 @@ $('pfPill').onclick=()=>{scrollTo({top:0,behavior:'smooth'});$('v-plan').scrollT
 function ago(ts){if(!ts)return'';const m=Math.round((Date.now()-ts)/6e4);if(m<1)return'just now';if(m<60)return m+' min ago';const h=Math.round(m/60);if(h<24)return h+' h ago';const d=Math.round(h/24);return d===1?'yesterday':d+' days ago'}
 const chip=t=>{const p=P(t.projectId);return `<div class="tk ${t.done?'done':''}" data-drag="${t.id}" data-act="tkT" data-id="${t.id}"><span class="dot" style="--c:${p?col(p):'var(--ink3)'}"></span><i>${esc(t.title)}</i></div>`};
 
-const mchip=e=>!e.hol&&e.tag==='o'?`<div class="msb" data-act="edit" data-id="${e.id}" style="--mc:${e.c}"><span class="msi"><span class="dia"></span></span><div class="mst"><b>${esc(e.title)}</b>${P(e.t.projectId)?`<small>${esc(P(e.t.projectId).name)}</small>`:''}</div><span class="msf">${e.t.rep?'↻':'★'}</span></div>`:`<div class="tk ms ${e.hol?'hol':''}" ${e.id?`data-act="edit" data-id="${e.id}"`:''} style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></div>`;
+const mchip=e=>!e.hol&&e.tag==='o'?`<div class="msb" data-act="edit" data-id="${e.id}" style="--mc:${e.c}"><span class="msi">${lastSt(e.t)?stIc(lastSt(e.t)):'<span class="dia"></span>'}</span><div class="mst"><b>${esc(e.title)}</b>${P(e.t.projectId)?`<small>${esc(P(e.t.projectId).name)}</small>`:''}</div><span class="msf">${e.t.rep?'↻':'★'}</span></div>`:`<div class="tk ms ${e.hol?'hol':''}" ${e.id?`data-act="edit" data-id="${e.id}"`:''} style="--mc:${e.c}">${dia(e.c)}<i>${esc(e.title)}</i></div>`;
 const isOpen=k=>UI.open[k]??(UI.dflt!==false);
 const mf=t=>!UI.pf||UI.pf==='all'||(UI.pf==='none'?!t.projectId||!P(t.projectId):t.projectId===UI.pf);
 function rPlan(){
@@ -1669,11 +1683,15 @@ document.addEventListener('click',e=>{
 /* ---------- edit sheet ---------- */
 let sh=null;
 function openSheet(id){
-  const t=T(id);if(!t)return;sh={...t};drawSheet();setTimeout(()=>{const ta=$('shT');if(ta&&matchMedia('(pointer:fine)').matches)ta.focus()},50);
+  const t=T(id);if(!t)return;sh={...t,log:{...(t.log||{})}};drawSheet();setTimeout(()=>{const ta=$('shT');if(ta&&matchMedia('(pointer:fine)').matches)ta.focus()},50);
 }
+function mlogHtml(){if(!isM(sh)||(sh.tag||'o')!=='o')return'';const fd=k=>{const d=pk(k);return DOW[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()]};const tk=TK(),e=sh.log[tk]||{},past=Object.keys(sh.log).filter(k=>k!==tk).sort().reverse().slice(0,6);
+  return`<div class="mlog"><div class="mlh"><b>How's it going today?</b><small>${fd(tk)}</small></div><div class="chips">${Object.entries(MLS).map(([v,[em,n]])=>`<button type="button" class="chip ml ml-${v} ${e.s===v?'on':''}" data-ml="${v}" aria-label="${n}" title="${n}">${stIc(v,1)}</button>`).join('')}</div>
+  <input id="shLn" class="mln" maxlength="200" placeholder="One line about today (optional)" value="${esc(e.n||'')}" enterkeyhint="done">
+  ${past.length?`<div class="mlp">${past.map(k=>{const x=sh.log[k];return`<div class="mlpi"><span class="mlpic">${x.s?stIc(x.s):''}</span><small>${fd(k)}</small><i>${esc(x.n||'')}</i></div>`}).join('')}</div>`:''}</div>`}
 function drawSheet(){
   const p=P(sh.projectId),t0=TK(),t1=dk(add(new Date(),1)),custom=sh.date&&sh.date!==t0&&sh.date!==t1;
-  $('sheetHost').innerHTML=`<div class="scrim" id="scrim"><div class="sheet" role="dialog" aria-label="Edit task"><textarea id="shT" rows="2" aria-label="Task">${esc(sh.title)}</textarea>
+  $('sheetHost').innerHTML=`<div class="scrim" id="scrim"><div class="sheet" role="dialog" aria-label="Edit task"><textarea id="shT" rows="2" aria-label="Task">${esc(sh.title)}</textarea>${mlogHtml()}
   <div class="fld"><span class="lbl">Type</span><div class="chips"><button class="chip ${isM(sh)?'':'on'}" data-sk="">Task</button><button class="chip ${isM(sh)?'on':''}" data-sk="m">${dia(MC[sh.tag||'o'])}Milestone</button></div></div>
   ${isM(sh)?`<div class="fld msf"><span class="lbl">Label</span><div id="shMs">${msRow(sh.tag||'o',sh.rep||'','shMsr')}</div></div>`:''}
   <div class="fld"><span class="lbl">Project</span><select id="shP"><option value="">No project</option>${S.projects.map(x=>`<option value="${x.id}" ${x.id===sh.projectId?'selected':''}>${esc(x.name)}</option>`).join('')}</select></div>
@@ -1682,6 +1700,9 @@ function drawSheet(){
   <div class="sbtns"><button class="del" id="shDel">Delete</button>${isM(sh)?'':`<button class="dn" data-act="focusT" data-id="${sh.id}">◷ Focus</button>`}<button class="dn ${sh.done?'on':''} ${isM(sh)?'hide':''}" id="shDone">${sh.done?'Done ✓':'Mark done'}</button><button class="go" id="shSave">Save</button></div></div></div>`;
   $('scrim').onclick=e=>{if(e.target.id==='scrim')closeSheet()};
   $('shT').oninput=e=>sh.title=e.target.value;
+  const tkL=TK(),lset=(f,v)=>{const e={s:'',n:'',...(sh.log[tkL]||{})};e[f]=v;if(e.s||e.n.trim())sh.log[tkL]=e;else delete sh.log[tkL]};
+  for(const b of $('sheetHost').querySelectorAll('[data-ml]'))b.onclick=()=>{lset('s',(sh.log[tkL]||{}).s===b.dataset.ml?'':b.dataset.ml);drawSheet()};
+  if($('shLn'))$('shLn').oninput=e=>lset('n',e.target.value.slice(0,200));
   $('shP').onchange=e=>{sh.projectId=e.target.value||null;sh.stageId=null;drawSheet()};
   if($('shS'))$('shS').onchange=e=>sh.stageId=e.target.value||null;
   $('shD').onchange=e=>{sh.date=okKey(e.target.value)?e.target.value:null;drawSheet()};
@@ -1690,7 +1711,7 @@ function drawSheet(){
   if($('shMs')){const st={tag:sh.tag||'o',rep:sh.rep||'',auto:sh.repAuto};bindMs($('shMs'),st,()=>{sh.tag=st.tag;sh.rep=st.rep;sh.repAuto=st.auto;drawSheet()})}
   $('shDone').onclick=()=>{sh.done=!sh.done;drawSheet()};
   $('shDel').onclick=()=>{snap();S.tasks=S.tasks.filter(t=>t.id!==sh.id);closeSheet();save();render();toast('Task deleted',true)};
-  $('shSave').onclick=()=>{const t=T(sh.id);if(t){const v=(sh.title||'').trim();if(v)t.title=v.slice(0,300);t.projectId=sh.projectId;t.stageId=sh.stageId;t.date=sh.date;t.done=sh.done;t.kind=sh.kind||'';t.tag=isM(sh)?(sh.tag||'o'):'';t.rep=isM(sh)?(autoRep({tag:sh.tag,rep:sh.rep||'',auto:sh.repAuto},t.title)||''):'';if(isM(t)&&!t.date)t.date=TK();save()}closeSheet();render()};
+  $('shSave').onclick=()=>{const t=T(sh.id);if(t){const v=(sh.title||'').trim();if(v)t.title=v.slice(0,300);t.projectId=sh.projectId;t.stageId=sh.stageId;t.date=sh.date;t.done=sh.done;t.kind=sh.kind||'';{const L={};for(const k in sh.log||{}){const e=sh.log[k];if(e&&(e.s||(e.n||'').trim()))L[k]={s:e.s||'',n:(e.n||'').trim()}}if(isM(sh)&&Object.keys(L).length)t.log=L;else delete t.log}t.tag=isM(sh)?(sh.tag||'o'):'';t.rep=isM(sh)?(autoRep({tag:sh.tag,rep:sh.rep||'',auto:sh.repAuto},t.title)||''):'';if(isM(t)&&!t.date)t.date=TK();save()}closeSheet();render()};
 }
 function closeSheet(){sh=null;$('sheetHost').innerHTML='';if(pendingRemote){pendingRemote=false;render()}}
 
@@ -1871,7 +1892,7 @@ function hStreak(by){let n=0,d=new Date();const today=!!by[dk(d)];if(!today)d=ad
 function hDayHTML(k,by,max,open){const d=pk(k),tk=TK(),ts=by[k]||[],fm=fMin(k),cl=hCleared(k),lbl=k===tk?'Today':k===dk(add(new Date(),-1))?'Yesterday':DOWL[d.getDay()];
   return`<div class="hday${open?' open':''}${cl?' clr':''}" data-k="${k}"><button class="hdh" data-act="hDay" data-k="${k}"><span class="hdd"><b>${lbl}</b><small>${d.getDate()} ${MON[d.getMonth()]}${d.getFullYear()!==new Date().getFullYear()?' '+d.getFullYear():''}</small></span><span class="hdn">${ts.length?`<b>${ts.length}</b> done`:''}${cl?'<em>✦ cleared</em>':''}${S.wins&&S.wins[k]?`<i>${S.wins[k].s}</i>`:''}</span><span class="hchev">›</span></button>
     <div class="hfb"><span style="width:${max?Math.max(fm?4:0,fm/max*100):0}%"></span><small>${fm?hm(fm)+' focus':'no focus'}</small></div>
-    <div class="hdl">${ts.map(t=>{const p=P(t.projectId);return`<div class="hti"><span class="dot" style="--c:${p?col(p):'var(--ink3)'}"></span><span>${esc(t.title)}</span>${t.fm?`<small>${t.fm}′</small>`:''}</div>`}).join('')||'<div class="hti hemp">Focus only, no tasks ticked.</div>'}</div></div>`}
+    <div class="hdl">${S.tasks.filter(t=>isM(t)&&t.log&&t.log[k]).map(t=>{const x=t.log[k];return`<div class="hti hml"><span class="mlpic">${x.s?stIc(x.s):''}</span><span><b>${esc(t.title)}</b>${x.n?` · ${esc(x.n)}`:''}</span></div>`}).join('')}${ts.map(t=>{const p=P(t.projectId);return`<div class="hti"><span class="dot" style="--c:${p?col(p):'var(--ink3)'}"></span><span>${esc(t.title)}</span>${t.fm?`<small>${t.fm}′</small>`:''}</div>`}).join('')||(S.tasks.some(t=>isM(t)&&t.log&&t.log[k])?'':'<div class="hti hemp">Focus only, no tasks ticked.</div>')}</div></div>`}
 function rHist(){const by=hIndex(),tk=TK(),now=new Date(),{n,today}=hStreak(by),tc=(by[tk]||[]).length;
   const lv=Math.min(1,n/14),sz=(1+lv*.9).toFixed(2);
   $('hFl').innerHTML=`<div class="hfwrap${today?'':' cool'}" style="--fs:${sz}"><svg class="flm" viewBox="0 0 100 130" aria-hidden="true"><defs><radialGradient id="fg1" cx="50%" cy="75%" r="65%"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#ffc24d"/><stop offset=".7" stop-color="#ff6b2c"/><stop offset="1" stop-color="#c2310b"/></radialGradient></defs>
@@ -1882,7 +1903,7 @@ function rHist(){const by=hIndex(),tk=TK(),now=new Date(),{n,today}=hStreak(by),
   const ya=new Date(now.getFullYear()-1,now.getMonth(),now.getDate()),yk=dk(ya),yt=by[yk]||[],yf=fMin(yk);
   $('hOtd').innerHTML=`<div class="hoh"><span>On this day</span><small>${ya.getDate()} ${MON[ya.getMonth()]} ${ya.getFullYear()}</small></div>`+(yt.length||yf?`<div class="hos">${yt.length?`<b>${yt.length}</b> done`:''}${yf?` · ${hm(yf)} focus`:''}${S.wins&&S.wins[yk]?' · '+S.wins[yk].s+' won':''}</div><div class="hdl">${yt.slice(0,6).map(t=>`<div class="hti"><span class="dot" style="--c:${P(t.projectId)?col(P(t.projectId)):'var(--ink3)'}"></span><span>${esc(t.title)}</span></div>`).join('')}${yt.length>6?`<div class="hti hemp">+${yt.length-6} more</div>`:''}</div>`:`<div class="hoe">Nothing logged a year ago. Next year, this card will show what you did today.</div>`);
   // feed
-  const ks=[];for(let i=0;i<HS.n;i++){const k=dk(add(now,-i));if((by[k]||[]).length||fMin(k))ks.push(k)}
+  const ks=[];for(let i=0;i<HS.n;i++){const k=dk(add(now,-i));if((by[k]||[]).length||fMin(k)||S.tasks.some(t=>t.log&&t.log[k]))ks.push(k)}
   let older=false;for(const k in by)if(k<dk(add(now,-HS.n+1))){older=true;break}
   const max=Math.max(1,...ks.map(fMin));
   if(!Object.keys(HS.open).length){ks.slice(0,3).forEach(k=>HS.open[k]=1)}
