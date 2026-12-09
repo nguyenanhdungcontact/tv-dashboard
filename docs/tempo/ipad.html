@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="d7c35be4bfbe">
+<meta name="tempo-build" content="61effeb57d9a">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -399,13 +399,15 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .sti-f{--sc:#ffc24d;overflow:visible}.sti-g{--sc:#56c98a}.sti-o{--sc:#d8c06a}.sti-b{--sc:#9a958f}
 .sti-g .ck{stroke-width:2.8;stroke-dasharray:1;stroke-dashoffset:1;animation:stDraw 2.6s cubic-bezier(.5,0,.2,1) infinite}
 .sti-f{filter:drop-shadow(0 0 3px rgba(255,194,77,.85)) drop-shadow(0 0 8px rgba(255,140,60,.45))}
-.sti-f .fr{stroke-width:1.9;stroke-dasharray:.45 1.2;stroke-dashoffset:.45;animation:fwRay 1.7s cubic-bezier(.15,.7,.3,1) infinite}
-.sti-f .f2{stroke:#ff8f4a;stroke-width:1.5;animation-delay:.12s}
-.sti-f .fd{fill:#fff3c4;stroke:none;opacity:0;transform-box:fill-box;transform-origin:center;animation:fwSpark 1.7s ease-out infinite}.sti-f .d2{fill:#ffb36b;animation-delay:.18s}
-.sti-f .fc{fill:#fff6d8;stroke:none;transform-box:fill-box;transform-origin:center;animation:fwCore 1.7s ease-out infinite}
-@keyframes fwRay{0%{stroke-dashoffset:.45;opacity:1}55%{opacity:1}100%{stroke-dashoffset:-1.05;opacity:0}}
-@keyframes fwSpark{0%,35%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1.4)}65%{opacity:.3;transform:scale(.8)}75%{opacity:1;transform:scale(1.1)}100%{opacity:0;transform:scale(.5)}}
-@keyframes fwCore{0%{transform:scale(1.5);opacity:1}30%{transform:scale(.6);opacity:.9}70%{transform:scale(.4);opacity:.25}100%{transform:scale(1.5);opacity:1}}
+.sti-f .rk{stroke:#ffd98a;stroke-width:1.4;opacity:0;animation:fwRk 2.4s cubic-bezier(.3,.6,.4,1) infinite}.sti-f .rkh{fill:#fff3c4;stroke:none;opacity:0;animation:fwRk 2.4s cubic-bezier(.3,.6,.4,1) infinite}
+.sti-f .fr{stroke-width:1.9;stroke-dasharray:.45 1.2;stroke-dashoffset:.45;opacity:0;animation:fwRay 2.4s cubic-bezier(.15,.7,.3,1) infinite}
+.sti-f .f2{stroke:#ff8f4a;stroke-width:1.5;animation-delay:.08s}
+.sti-f .fd{fill:#fff3c4;stroke:none;opacity:0;transform-box:fill-box;transform-origin:center;animation:fwSpark 2.4s ease-out infinite}.sti-f .d2{fill:#ffb36b;animation-delay:.12s}
+.sti-f .fc{fill:#fff6d8;stroke:none;opacity:0;transform-box:fill-box;transform-origin:center;animation:fwCore 2.4s ease-out infinite}
+@keyframes fwRk{0%{opacity:0;transform:translateY(0)}6%{opacity:1}30%{opacity:1;transform:translateY(-10.3px)}33%,100%{opacity:0;transform:translateY(-10.3px)}}
+@keyframes fwRay{0%,31%{stroke-dashoffset:.45;opacity:0}33%{opacity:1;stroke-dashoffset:.45}70%{opacity:1}92%,100%{stroke-dashoffset:-1.05;opacity:0}}
+@keyframes fwSpark{0%,52%{opacity:0;transform:scale(.3)}62%{opacity:1;transform:scale(1.4)}72%{opacity:.3;transform:scale(.8)}80%{opacity:1;transform:scale(1.1)}96%,100%{opacity:0;transform:scale(.5)}}
+@keyframes fwCore{0%,30%{opacity:0;transform:scale(.3)}34%{opacity:1;transform:scale(1.7)}55%{opacity:.8;transform:scale(.7)}85%,100%{opacity:0;transform:scale(.4)}}
 .sti-o .sw{animation:stWave 1.8s linear infinite}
 .sti-b .cl{fill:color-mix(in srgb,var(--sc) 22%,transparent);stroke-width:1.9}.sti-b .sc{animation:stDrift 4s ease-in-out infinite}.sti-b .dr{stroke-width:1.8;opacity:0;animation:stRain 1.6s ease-in infinite}.sti-b .d2{animation-delay:.8s}
 @keyframes stDraw{0%{stroke-dashoffset:1}45%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
@@ -413,9 +415,10 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 @keyframes stWave{to{transform:translateX(12px)}}
 @keyframes stDrift{0%,100%{transform:translateX(-.6px)}50%{transform:translateX(.6px)}}
 @keyframes stRain{0%{opacity:0;transform:translateY(-2px)}30%{opacity:1}100%{opacity:0;transform:translateY(3px)}}
-@media (prefers-reduced-motion:reduce){.sti *{animation:none!important}.sti-g .ck{stroke-dashoffset:0}.sti-f .fr{stroke-dasharray:none}.sti-f .fd,.sti-b .dr{opacity:1}}
+@media (prefers-reduced-motion:reduce){.sti *{animation:none!important}.sti-g .ck{stroke-dashoffset:0}.sti-f .fr{stroke-dasharray:none;opacity:1}.sti-f .fc,.sti-f .fd,.sti-b .dr{opacity:1}.sti-f .rk,.sti-f .rkh{opacity:0}}
 .mlpic{display:inline-grid;place-items:center;width:16px;flex:none}
 .sheet.compact .fld{display:none}.moreset{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;height:40px;margin:2px 0 4px;border-radius:12px;color:var(--ink3);font-size:13px}.moreset svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;transition:transform .2s}.moreset.open svg{transform:rotate(180deg)}
+#rkx{position:fixed;inset:0;width:100vw;height:100vh;z-index:91;pointer-events:none}
 .cheer{position:fixed;inset:0;z-index:130;display:grid;place-items:center;pointer-events:auto;cursor:pointer;opacity:0;transition:opacity .4s}.cheer.on{opacity:1}
 .cheer::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,color-mix(in srgb,var(--sc) 22%,transparent),transparent 60%)}
 .ch-f{--sc:#ffc24d}.ch-g{--sc:#56c98a}.ch-o{--sc:#d8c06a}.ch-b{--sc:#9a958f}
@@ -1069,7 +1072,7 @@ const CAN=['Giáp','Ất','Bính','Đinh','Mậu','Kỷ','Canh','Tân','Nhâm','
 const yName=y=>CAN[(y+6)%10]+' '+CHI[(y+8)%12];
 return{of,toKey,yName}})();
 
-const MLS={f:['','Blast'],g:['','Done'],o:['','So-so'],b:['','Off']}; const STSVG={f:'<path class="fr" pathLength="1" d="M14.60 12.00L21.60 12.00"/><path class="fr f2" pathLength="1" d="M14.03 12.84L17.91 14.45"/><path class="fr" pathLength="1" d="M13.84 13.84L18.79 18.79"/><path class="fr f2" pathLength="1" d="M12.84 14.03L14.45 17.91"/><path class="fr" pathLength="1" d="M12.00 14.60L12.00 21.60"/><path class="fr f2" pathLength="1" d="M11.16 14.03L9.55 17.91"/><path class="fr" pathLength="1" d="M10.16 13.84L5.21 18.79"/><path class="fr f2" pathLength="1" d="M9.97 12.84L6.09 14.45"/><path class="fr" pathLength="1" d="M9.40 12.00L2.40 12.00"/><path class="fr f2" pathLength="1" d="M9.97 11.16L6.09 9.55"/><path class="fr" pathLength="1" d="M10.16 10.16L5.21 5.21"/><path class="fr f2" pathLength="1" d="M11.16 9.97L9.55 6.09"/><path class="fr" pathLength="1" d="M12.00 9.40L12.00 2.40"/><path class="fr f2" pathLength="1" d="M12.84 9.97L14.45 6.09"/><path class="fr" pathLength="1" d="M13.84 10.16L18.79 5.21"/><path class="fr f2" pathLength="1" d="M14.03 11.16L17.91 9.55"/><circle class="fd" cx="21.79" cy="16.06" r=".9"/><circle class="fd d2" cx="16.06" cy="21.79" r=".9"/><circle class="fd" cx="7.94" cy="21.79" r=".9"/><circle class="fd d2" cx="2.21" cy="16.06" r=".9"/><circle class="fd" cx="2.21" cy="7.94" r=".9"/><circle class="fd d2" cx="7.94" cy="2.21" r=".9"/><circle class="fd" cx="16.06" cy="2.21" r=".9"/><circle class="fd d2" cx="21.79" cy="7.94" r=".9"/><circle class="fc" cx="12" cy="12" r="1.9"/>',g:'<path class="ck" pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/>',o:'<g class="sw"><path d="M-12 12q3-4 6 0t6 0t6 0t6 0t6 0t6 0t6 0"/></g>',b:'<g class="sc"><path class="cl" d="M7.2 15.5h9.6a3.6 3.6 0 0 0 .4-7.2A5.2 5.2 0 0 0 7.4 9a3.3 3.3 0 0 0-.2 6.5z"/></g><path class="dr" d="M10 18.5v2.2"/><path class="dr d2" d="M14 18.5v2.2"/>'}; const stIc=(v,big)=>`<svg class="sti sti-${v}${big?' big':''}" viewBox="0 0 24 24" role="img" aria-label="${MLS[v][1]}">${STSVG[v]}</svg>`; const lastSt=t=>{if(!t||!t.log)return'';const tk=TK(),k=Object.keys(t.log).filter(k=>k<=tk&&t.log[k].s).sort().pop();return k?t.log[k].s:''}; const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
+const MLS={f:['','Blast'],g:['','Done'],o:['','So-so'],b:['','Off']}; const STSVG={f:'<path class="rk" d="M12 23.5v-3.2"/><circle class="rkh" cx="12" cy="20.3" r="1.1"/><path class="fr" pathLength="1" d="M14.40 10.00L20.60 10.00"/><path class="fr f2" pathLength="1" d="M13.85 10.77L17.36 12.22"/><path class="fr" pathLength="1" d="M13.70 11.70L18.08 16.08"/><path class="fr f2" pathLength="1" d="M12.77 11.85L14.22 15.36"/><path class="fr" pathLength="1" d="M12.00 12.40L12.00 18.60"/><path class="fr f2" pathLength="1" d="M11.23 11.85L9.78 15.36"/><path class="fr" pathLength="1" d="M10.30 11.70L5.92 16.08"/><path class="fr f2" pathLength="1" d="M10.15 10.77L6.64 12.22"/><path class="fr" pathLength="1" d="M9.60 10.00L3.40 10.00"/><path class="fr f2" pathLength="1" d="M10.15 9.23L6.64 7.78"/><path class="fr" pathLength="1" d="M10.30 8.30L5.92 3.92"/><path class="fr f2" pathLength="1" d="M11.23 8.15L9.78 4.64"/><path class="fr" pathLength="1" d="M12.00 7.60L12.00 1.40"/><path class="fr f2" pathLength="1" d="M12.77 8.15L14.22 4.64"/><path class="fr" pathLength="1" d="M13.70 8.30L18.08 3.92"/><path class="fr f2" pathLength="1" d="M13.85 9.23L17.36 7.78"/><circle class="fd" cx="20.87" cy="13.67" r=".9"/><circle class="fd d2" cx="15.67" cy="18.87" r=".9"/><circle class="fd" cx="8.33" cy="18.87" r=".9"/><circle class="fd d2" cx="3.13" cy="13.67" r=".9"/><circle class="fd" cx="3.13" cy="6.33" r=".9"/><circle class="fd d2" cx="8.33" cy="1.13" r=".9"/><circle class="fd" cx="15.67" cy="1.13" r=".9"/><circle class="fd d2" cx="20.87" cy="6.33" r=".9"/><circle class="fc" cx="12" cy="10" r="1.9"/>',g:'<path class="ck" pathLength="1" d="M5 12.5l4.5 4.5L19 7.5"/>',o:'<g class="sw"><path d="M-12 12q3-4 6 0t6 0t6 0t6 0t6 0t6 0t6 0"/></g>',b:'<g class="sc"><path class="cl" d="M7.2 15.5h9.6a3.6 3.6 0 0 0 .4-7.2A5.2 5.2 0 0 0 7.4 9a3.3 3.3 0 0 0-.2 6.5z"/></g><path class="dr" d="M10 18.5v2.2"/><path class="dr d2" d="M14 18.5v2.2"/>'}; const stIc=(v,big)=>`<svg class="sti sti-${v}${big?' big':''}" viewBox="0 0 24 24" role="img" aria-label="${MLS[v][1]}">${STSVG[v]}</svg>`; const lastSt=t=>{if(!t||!t.log)return'';const tk=TK(),k=Object.keys(t.log).filter(k=>k<=tk&&t.log[k].s).sort().pop();return k?t.log[k].s:''}; const MC={o:'#ff6b2c',r:'#f2645f',b:'#ee7fb0',g:'#56c98a'}; const isRB=t=>t==='r'||t==='b';
 const isM=t=>t&&t.kind==='m';
 const HOLS=[['01-01','Tết Dương lịch'],['02-14','♥ Valentine'],['03-08','♥ Quốc tế Phụ nữ'],['03-14','♥ Valentine Trắng'],['04-30','Giải phóng miền Nam'],['05-01','Quốc tế Lao động'],['09-02','Quốc khánh'],['10-20','♥ Phụ nữ Việt Nam'],['12-24','♥ Giáng sinh']];
 const HOLL=[[1,1,'Tết Nguyên Đán'],[2,1,'Mùng 2 Tết'],[3,1,'Mùng 3 Tết'],[15,1,'Rằm tháng Giêng'],[10,3,'Giỗ Tổ Hùng Vương'],[15,7,'Vu Lan'],[15,4,'Lễ Phật đản'],[5,5,'Tết Đoan ngọ'],[15,8,'Trung thu'],[23,12,'Ông Công Ông Táo']];
@@ -1757,13 +1760,21 @@ function cheerLine(v,note,L){const up=v==='f'||v==='g',m=(note||'').match(/(\d{1
   for(const [re,t] of CHK)if(re.test(note||''))return t[L][up?'up':'dn'];
   const a=CHEER[L][v]||CHEER[L].g;return a[Math.floor(Math.random()*a.length)]}
 const isVi=t=>/[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(t||'');
+function rocket(x,y){let cv=$('rkx');if(!cv){cv=document.createElement('canvas');cv.id='rkx';document.body.appendChild(cv)}const dpr=Math.min(devicePixelRatio||1,2);if(cv.width!==innerWidth*dpr){cv.width=innerWidth*dpr;cv.height=innerHeight*dpr}
+  const x0=x+(Math.random()-.5)*40,y0=innerHeight+10,t0=performance.now(),D=520;rocket.list=(rocket.list||[]).concat([{x0,y0,x,y,t0,D}]);if(!rocket.raf)rocket.raf=requestAnimationFrame(rkLoop)}
+function rkLoop(now){const cv=$('rkx'),c=cv.getContext('2d'),dpr=cv.width/innerWidth;c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,innerWidth,innerHeight);
+  rocket.list=rocket.list.filter(r=>{const k=Math.min(1,(now-r.t0)/r.D),e=1-Math.pow(1-k,3),px=r.x0+(r.x-r.x0)*e,py=r.y0+(r.y-r.y0)*e;
+    const g=c.createLinearGradient(px,py,px,py+60);g.addColorStop(0,'rgba(255,230,160,.95)');g.addColorStop(1,'rgba(255,160,60,0)');c.strokeStyle=g;c.lineWidth=2.4;c.lineCap='round';c.beginPath();c.moveTo(px,py);c.lineTo(px-(r.x-r.x0)*.06,py+60*(1-e*.4));c.stroke();
+    c.fillStyle='#fff3c4';c.shadowColor='#ffc24d';c.shadowBlur=14;c.beginPath();c.arc(px,py,2.6,0,7);c.fill();c.shadowBlur=0;
+    if(k>=1){confetti(r.x,r.y,70,false);return false}return true});
+  rocket.raf=rocket.list.length?requestAnimationFrame(rkLoop):(c.clearRect(0,0,innerWidth,innerHeight),0)}
 let cheerT=0,cheerB=[];
 function cheerOff(){const d=$('cheer');clearTimeout(cheerT);cheerB.forEach(clearTimeout);cheerB=[];if(!d)return;d.classList.remove('on');setTimeout(()=>d.remove(),450)}
 function cheer(v,note){const old=$('cheer');if(old)old.remove();const L=isVi(note)?'vi':'en',d=document.createElement('div');d.id='cheer';d.className='cheer ch-'+v;
   d.innerHTML=`<div class="chc">${stIc(v,1)}<b>${CHT[L][v]}</b><small>${esc(cheerLine(v,note,L))}</small>${note?`<blockquote class="chn">${esc(note)}</blockquote>`:''}<i class="cht"></i><em class="chx">${L==='vi'?'Chạm để đóng':'Tap to close'}</em></div>`;
   document.body.appendChild(d);d.onclick=cheerOff;{const q=d.querySelector('.chn');if(q){const hold=e=>{e.stopPropagation();clearTimeout(cheerT);cheerT=setTimeout(cheerOff,7000);const tl=d.querySelector('.cht');if(tl){tl.style.animation='none';void tl.offsetWidth;tl.style.animation=''}};q.onclick=e=>e.stopPropagation();q.addEventListener('touchstart',hold,{passive:true});q.addEventListener('scroll',()=>{clearTimeout(cheerT);cheerT=setTimeout(cheerOff,7000)},{passive:true});q.addEventListener('wheel',hold,{passive:true})}}requestAnimationFrame(()=>d.classList.add('on'));clearTimeout(cheerT);cheerT=setTimeout(cheerOff,7000);
   const W=innerWidth,H=innerHeight;cheerB.forEach(clearTimeout);cheerB=[];const at=(ms,f)=>cheerB.push(setTimeout(f,ms));
-  if(v==='f'){[[.5,.2,0],[.22,.16,300],[.78,.18,550],[.35,.28,850],[.66,.26,1100],[.5,.12,1400],[.2,.3,2000],[.8,.3,2300],[.5,.2,2700],[.3,.15,3300],[.7,.14,3600],[.5,.25,4200]].forEach(([x,y,t])=>at(t,()=>confetti(W*x,H*y,70,false)));at(1600,()=>confetti(W/2,H*.95,120,true));at(4400,()=>confetti(W/2,H*.95,90,true));try{navigator.vibrate&&navigator.vibrate([20,40,20,40,60])}catch(e){}}
+  if(v==='f'){[[.5,.2,0],[.22,.16,300],[.78,.18,550],[.35,.28,850],[.66,.26,1100],[.5,.12,1400],[.2,.3,2000],[.8,.3,2300],[.5,.2,2700],[.3,.15,3300],[.7,.14,3600],[.5,.25,4200]].forEach(([x,y,t])=>at(t,()=>rocket(W*x,H*y)));at(1600,()=>confetti(W/2,H*.95,120,true));at(4400,()=>confetti(W/2,H*.95,90,true));try{navigator.vibrate&&navigator.vibrate([20,40,20,40,60])}catch(e){}}
   else if(v==='g'){confetti(W/2,H*.3,50,false);at(900,()=>confetti(W*.3,H*.22,30,false));at(1300,()=>confetti(W*.7,H*.22,30,false));try{navigator.vibrate&&navigator.vibrate(25)}catch(e){}}}
 function closeSheet(){sh=null;$('sheetHost').innerHTML='';if(pendingRemote){pendingRemote=false;render()}}
 
