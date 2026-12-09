@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
- "updated": "Cập nhật 04:46 thứ Tư, 09/12/2026",
- "generated_at": "2026-12-09T04:46+07:00",
+ "updated": "Cập nhật 14:30 thứ Tư, 09/12/2026",
+ "generated_at": "2026-12-09T14:30+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,64 +10,74 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "TP HCM dự kiến miễn vé xe buýt toàn bộ tuyến nội tỉnh trong năm 2027",
-     "summary": "Sau 6 tháng thí điểm ghi nhận lượng khách tăng mạnh, thành phố lên kế hoạch miễn phí vé xe buýt trên toàn mạng lưới nội tỉnh để thu hút người dân.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "11:30",
-     "link": "https://vnexpress.net/tp-hcm-du-kien-mien-ve-xe-buyt-cho-toan-dan-nam-2027-5153599.html"
-    },
-    {
-     "title": "Hà Nội bỏ quy định cấm bán lại căn hộ trong 3 năm đầu ở khu đô thị đa mục tiêu",
-     "summary": "Căn hộ tại các khu đô thị đa mục tiêu trên địa bàn thành phố sẽ được chuyển nhượng tự do thay vì phải chịu thời gian hạn chế như trước đây.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "11:16",
-     "link": "https://vnexpress.net/ha-noi-bo-han-che-ban-lai-can-ho-trong-3-nam-dau-tai-khu-do-thi-da-muc-tieu-5153564.html"
-    },
-    {
-     "title": "Cổng đăng ký tham dự Vietnam iContent 2026 đóng sớm vì quá tải",
-     "summary": "Sự kiện ghi nhận gần 6.000 lượt độc giả ghi danh chỉ trong thời gian ngắn, vượt gấp 4 lần sức chứa của nhà thi đấu Quân khu 7 tại TP HCM.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "10:00",
-     "link": "https://vnexpress.net/dong-cong-dang-ky-tham-du-vietnam-icontent-2026-5153417.html"
-    },
-    {
-     "title": "Nhà thờ Đức Bà Sài Gòn thắp sáng hệ thống đèn LED đa sắc đón Giáng sinh",
-     "summary": "Hơn một nghìn km dây đèn trang trí bốn màu được bật sáng từ tối 8/12 đến mùng 3 Tết Nguyên đán, tạo diện mạo rực rỡ cho công trình biểu tượng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "18:20",
-     "link": "https://vnexpress.net/nha-tho-duc-ba-sai-gon-thap-sang-1-000-km-den-led-trong-hai-thang-5153879.html"
-    },
-    {
-     "title": "Đà Nẵng đẩy nhanh tiến độ mở rộng sân bay và cảng biển trong năm 2027",
-     "summary": "Thành phố tập trung khởi công mở rộng nhà ga T1, nâng cấp đường băng sân bay và thúc đẩy các dự án cảng biển trọng điểm có giá trị lớn.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "12:06",
-     "link": "https://vnexpress.net/da-nang-thuc-day-mo-rong-san-bay-ben-cang-trong-nam-2027-5153689.html"
-    },
-    {
-     "title": "TP HCM bổ sung bốn dự án tại Thủ Thiêm vào danh mục bán nhà cho người nước ngoài",
-     "summary": "Các dự án do Công ty Đại Quang Minh làm chủ đầu tư với tổng diện tích đất hơn 92 ha vừa được cấp phép cho tổ chức và cá nhân nước ngoài sở hữu.",
+     "title": "TP.HCM đặt mục tiêu tăng trưởng ít nhất 10,4% và gỡ vướng 415 dự án",
+     "summary": "Chủ tịch UBND TP.HCM Lê Quốc Phong cho biết thành phố tập trung tháo gỡ khó khăn cho hàng trăm dự án để thúc đẩy kinh tế năm 2027.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/tphcm-bo-sung-4-du-an-o-thu-thiem-duoc-ban-nha-cho-nguoi-nuoc-ngoai-100261208230000813.htm"
+     "time": "14:30",
+     "link": "https://tuoitre.vn/chu-tich-ubnd-tphcm-le-quoc-phong-nam-2027-phan-dau-tang-truong-it-nhat-104-go-vuong-415-du-an-100261209123207596.htm"
+    },
+    {
+     "title": "Chủ tịch TP.HCM đánh giá kinh tế tăng trưởng chưa tương xứng vai trò đầu tàu",
+     "summary": "Dù ước tính tăng 10,12% trong năm 2026, thành phố chỉ đứng thứ 16 trong 34 tỉnh thành, khiến lãnh đạo địa phương chưa hài lòng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "12:52",
+     "link": "https://vnexpress.net/chu-tich-tp-hcm-chua-bang-long-voi-thu-hang-tang-truong-16-34-5154156.html"
+    },
+    {
+     "title": "Thủ tướng đề xuất ba định hướng lớn trong chiến lược thu hút vốn FDI",
+     "summary": "Việt Nam cần chuyển trọng tâm từ số lượng sang chất lượng, từ đầu tư đơn thuần sang đồng hành và phát triển theo chuỗi cụm ngành.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "09/12",
+     "time": "14:30",
+     "link": "https://tuoitre.vn/thu-tuong-le-minh-hung-neu-ba-chuyen-doi-trong-tu-duy-thu-hut-fdi-100261209131250848.htm"
+    },
+    {
+     "title": "Liên đoàn Doanh nghiệp TP.HCM đề xuất thí điểm tuyển 50.000 lao động ngoại",
+     "summary": "Đề xuất này nhằm hỗ trợ các nhà máy tại khu vực phía nam giải quyết bài toán thiếu hụt trầm trọng lao động sản xuất.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "10:15",
+     "link": "https://vnexpress.net/de-xuat-tp-hcm-thi-diem-tuyen-50-000-lao-dong-nuoc-ngoai-5154038.html"
+    },
+    {
+     "title": "Nhiều người dân phát hiện bị mạo danh thành lập doanh nghiệp qua ứng dụng thuế",
+     "summary": "Công cụ tra cứu trực tuyến giúp nhiều cá nhân tá hỏa phát hiện thông tin cá nhân bị lợi dụng để đăng ký giấy phép kinh doanh trái phép.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "09/12",
+     "time": "14:22",
+     "link": "https://thanhnien.vn/tra-cuu-thue-qua-etax-mobile-bat-ngo-phat-hien-bi-mao-danh-thanh-lap-doanh-nghiep-185261208180537613.htm"
+    },
+    {
+     "title": "Ngành du lịch Thái Lan lo ngại trước khoảng cách thu hẹp với Việt Nam",
+     "summary": "Sự sụt giảm chênh lệch lượng khách quốc tế trong những năm gần đây khiến giới chuyên gia du lịch nước bạn đặt ra nhiều dấu hỏi.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "07:06",
+     "link": "https://vnexpress.net/vi-sao-thai-lan-lo-viet-nam-vuot-ve-du-lich-5153482.html"
+    },
+    {
+     "title": "Siêu du thuyền trị giá hàng trăm triệu đô la neo đậu trên sông Sài Gòn",
+     "summary": "Phương tiện đường thủy cao cấp thu hút đông đảo sự quan tâm của người dân thành phố khi dừng chân tại khu vực cảng trung tâm.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "08/12",
+     "time": "19:38",
+     "link": "https://vnexpress.net/sieu-du-thuyen-mui-nguoc-300-trieu-usd-neo-tren-song-sai-gon-5153870.html"
     }
    ]
   },
@@ -77,94 +87,94 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Giá sầu riêng miền Tây tăng mạnh lên mức 150.000 đồng mỗi kg",
-     "summary": "Mức giá thu mua hiện tại tăng từ 30 đến 55% so với giai đoạn chính vụ tháng 9, mang lại kỳ vọng lợi nhuận lớn cho các hộ trồng.",
+     "title": "Việt Nam và Mỹ đã hoàn tất đàm phán Hiệp định Thương mại đối ứng",
+     "summary": "Thủ tướng Lê Minh Hưng cho biết hai nước đã kết thúc quá trình đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "09/12",
-     "time": "00:03",
-     "link": "https://vnexpress.net/gia-sau-rieng-len-150-000-dong-mot-kg-5153815.html"
+     "time": "13:43",
+     "link": "https://vnexpress.net/viet-nam-my-hoan-tat-dam-phan-thuong-mai-doi-ung-5154169.html"
     },
     {
-     "title": "Cục Thuế bổ sung tính năng tra cứu tạm hoãn xuất cảnh bằng số hộ chiếu",
-     "summary": "Tiện ích mới hỗ trợ kiều bào kiểm tra nghĩa vụ thuế và tình trạng xuất cảnh dễ dàng hơn khi không nhớ số căn cước công dân.",
+     "title": "World Bank và ADB nâng dự báo tăng trưởng kinh tế Việt Nam năm 2026",
+     "summary": "Nhờ xuất khẩu mạnh và đầu tư công tăng tốc, hai tổ chức tài chính quốc tế đồng loạt nâng dự báo tăng trưởng của Việt Nam lên 9-9,2%.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "08/12",
-     "time": "20:25",
-     "link": "https://vnexpress.net/kieu-bao-co-the-tra-cuu-tam-hoan-xuat-canh-bang-so-ho-chieu-5153898.html"
+     "date": "09/12",
+     "time": "11:44",
+     "link": "https://vnexpress.net/world-bank-adb-dong-loat-nang-du-bao-tang-truong-viet-nam-5154091.html"
     },
     {
-     "title": "Bộ Tài chính đề xuất cho phép đặt cược hợp pháp giải Ngoại hạng Anh tại Việt Nam",
-     "summary": "Theo dự thảo nghị định mới, người hâm mộ có thể tham gia cá cược hợp pháp đối với các giải bóng đá lớn quốc tế từ đầu tháng 3/2027.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "14:52",
-     "link": "https://vnexpress.net/giai-ngoai-hang-anh-co-the-sap-duoc-dat-cuoc-hop-phap-tai-viet-nam-5153743.html"
-    },
-    {
-     "title": "Dự án khí Cá Voi Xanh quy mô hơn 10 tỷ USD dự kiến khởi động lại từ 2027",
-     "summary": "Lãnh đạo Đà Nẵng cho biết các bước đàm phán đang diễn ra thuận lợi để tái triển khai dự án năng lượng trọng điểm này vào năm sau.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "13:36",
-     "link": "https://vnexpress.net/du-an-khi-ca-voi-xanh-tren-10-ty-usd-co-the-tai-khoi-dong-tu-2027-5153650.html"
-    },
-    {
-     "title": "Vinamilk dẫn đầu danh sách 50 thương hiệu giá trị nhất Việt Nam năm 2026",
-     "summary": "Doanh nghiệp đạt định giá thương hiệu 3,32 tỷ USD theo công bố của Forbes, đồng thời duy trì hiệu quả kinh doanh xuất sắc trong nhiều năm liền.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "15:15",
-     "link": "https://vnexpress.net/vinamilk-dan-dau-top-50-thuong-hieu-viet-voi-dinh-gia-3-32-ty-usd-5153793.html"
-    },
-    {
-     "title": "Tiểu thương TP HCM được hỗ trợ chuyển đổi số và hóa đơn điện tử miễn phí",
-     "summary": "Chương trình cầm tay chỉ việc giúp các hộ kinh doanh truyền thống làm quen với quy định minh bạch doanh thu và xuất hóa đơn từ máy tính tiền.",
+     "title": "Mỹ dự báo sản lượng cà phê Việt Nam đạt kỷ lục gần 2 triệu tấn",
+     "summary": "Bộ Nông nghiệp Mỹ nhận định sản lượng và xuất khẩu cà phê của Việt Nam sẽ thiết lập cột mốc mới trong niên vụ 2026-2027.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/tieu-thuong-tphcm-duoc-cam-tay-chi-viec-chuyen-doi-so-mien-phi-100261208170930351.htm"
+     "time": "14:30",
+     "link": "https://tuoitre.vn/my-du-bao-san-luong-ca-phe-viet-nam-lap-ky-luc-tiem-can-2-trieu-tan-100261208172853704.htm"
     },
     {
-     "title": "Cổ phiếu Masan Consumer giao dịch thỏa thuận lớn trong phiên chứng khoán đầu tuần",
-     "summary": "Thị trường ghi nhận áp lực điều chỉnh chung khi nhiều mã lớn giảm điểm, trong khi khối ngoại tiếp tục xu hướng mua ròng ở một số cổ phiếu công nghệ.",
+     "title": "TP.HCM cần tạo động lực từ trung tâm tài chính và mô hình đô thị TOD",
+     "summary": "Chuyên gia kinh tế khuyến nghị thành phố đẩy mạnh các cơ chế thử nghiệm và quản trị hiện đại để tạo bứt phá trong giai đoạn tới.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/mot-co-phieu-ho-masan-giam-san-voi-hon-4170-ti-dong-sang-tay-fpt-nguoc-dong-10026120815442887.htm"
+     "time": "14:30",
+     "link": "https://tuoitre.vn/nam-2027-tphcm-can-nhung-cu-hich-moi-tu-trung-tam-tai-chinh-do-thi-tod-sandbox-100261208153853975.htm"
     },
     {
-     "title": "TP HCM trình phương án phát triển kinh tế ban đêm tại các tuyến phố trung tâm",
-     "summary": "Ủy ban nhân dân thành phố đề xuất cơ chế quản lý và chính sách ưu đãi nhằm thúc đẩy hoạt động kinh tế đêm gắn với du lịch tại các khu vực như Nguyễn Huệ và Bùi Viện.",
+     "title": "Đại biểu HĐND TP.HCM thảo luận về đề xuất tuyển lao động phổ thông nước ngoài",
+     "summary": "Trước tình trạng thiếu hụt nhân công ở các ngành sản xuất, giới chức trách đang cân nhắc kỹ lưỡng các phương án giải quyết.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/tphcm-du-kien-ho-tro-phat-trien-kinh-te-dem-tai-pho-di-bo-nguyen-hue-bui-vien-100261208114005707.htm"
+     "time": "14:30",
+     "link": "https://tuoitre.vn/dai-bieu-hdnd-tphcm-kien-nghi-cho-tuyen-lao-dong-pho-thong-nuoc-ngoai-so-noi-vu-noi-can-than-trong-100261209103600608.htm"
     },
     {
-     "title": "Gần 70% doanh nghiệp Việt Nam dự kiến tăng quy mô nhân sự trong quý đầu năm 2027",
-     "summary": "Khảo sát thị trường cho thấy triển vọng tuyển dụng tích cực, trong đó các ngành xây dựng và bất động sản dẫn đầu về nhu cầu bổ sung nhân lực.",
+     "title": "Tập đoàn Boeing bổ nhiệm giám đốc điều hành phụ trách thị trường Đông Nam Á",
+     "summary": "Ông Hùng Nguyễn sẽ đảm nhận vị trí quản lý hoạt động của tập đoàn hàng không này tại bốn quốc gia từ đầu năm 2027.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/gan-2-3-doanh-nghiep-du-kien-tang-tuyen-dung-xay-dung-va-bat-dong-san-dan-dau-100261208123854958.htm"
+     "time": "14:30",
+     "link": "https://tuoitre.vn/mot-nguoi-viet-duoc-bo-nhiem-lam-giam-doc-dieu-hanh-hoat-dong-boeing-tai-4-nuoc-dong-nam-a-100261209113650924.htm"
+    },
+    {
+     "title": "Tổng công ty Cảng hàng không Việt Nam khởi kiện Bamboo Airways đòi nợ",
+     "summary": "ACV yêu cầu hãng hàng không này thanh toán khoản công nợ lớn cùng các khoản tiền lãi phát sinh do chậm trả.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "09/12",
+     "time": "14:30",
+     "link": "https://tuoitre.vn/bamboo-airways-bi-kien-doi-hon-2936-ti-dong-100261208145729293.htm"
+    },
+    {
+     "title": "Thị trường chứng khoán đối mặt áp lực điều chỉnh và khuyến nghị thận trọng",
+     "summary": "Các công ty chứng khoán cho rằng chỉ số VN-Index có thể lùi về các vùng hỗ trợ thấp hơn và khuyên nhà đầu tư ưu tiên quản trị rủi ro.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "09/12",
+     "time": "14:30",
+     "link": "https://tuoitre.vn/chung-khoan-9-12-vn-index-doi-mat-vung-1600-diem-co-nen-bat-day-100261209081113013.htm"
+    },
+    {
+     "title": "Giá vàng thế giới biến động trước thời điểm Cục Dự trữ Liên bang hạ lãi suất",
+     "summary": "Thị trường kim loại quý quốc tế ghi nhận sự sụt giảm nhẹ trong khi giá vàng miếng và vàng nhẫn trong nước duy trì chênh lệch đáng kể.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "09/12",
+     "time": "14:30",
+     "link": "https://tuoitre.vn/gia-vang-hom-nay-9-12-vang-the-gioi-hut-hoi-vang-nhan-sjc-va-pnj-lech-27-trieu-dong-luong-100261209070144274.htm"
     }
    ]
   },
@@ -174,34 +184,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Techfest 2026 thảo luận giải pháp giữ chân các kỳ lân công nghệ Việt Nam",
-     "summary": "Sự kiện tập trung tìm kiếm phương án thương mại hóa nghiên cứu khoa học, thu hút nguồn vốn đầu tư và ứng dụng trí tuệ nhân tạo vào thực tiễn.",
+     "title": "Người dùng Việt Nam có thể thanh toán trực tiếp ChatGPT qua ví MoMo",
+     "summary": "MoMo trở thành nền tảng trung gian cho phép thanh toán các gói dịch vụ AI trên trang chính thức mà không cần thẻ ngân hàng quốc tế.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "09/12",
+     "time": "14:07",
+     "link": "https://thanhnien.vn/momo-tien-phong-ket-noi-thanh-toan-truc-tiep-tren-chatgptcom-185261209140947345.htm"
+    },
+    {
+     "title": "Công nghệ AI hỗ trợ phát triển lớp phủ từ tính cho ổ cứng dung lượng lớn",
+     "summary": "Nhóm nghiên cứu tại Nhật Bản ứng dụng trí tuệ nhân tạo thành công để tạo ra vật liệu lưu trữ mới có khả năng tăng gấp đôi dung lượng.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "09/12",
+     "time": "14:22",
+     "link": "https://thanhnien.vn/ai-giup-tim-ra-cong-thuc-che-tao-o-cung-dung-luong-60-tb-18526120913473912.htm"
+    },
+    {
+     "title": "Mô hình AnyShot giúp robot hình người ném bóng rổ đạt độ chính xác tuyệt đối",
+     "summary": "Hệ thống điều khiển mới cho phép robot thực hiện chính xác một trăm phần trăm số cú ném liên tiếp từ các vị trí khác nhau trên sân.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "09/12",
-     "time": "00:00",
-     "link": "https://vnexpress.net/techfest-2026-ban-cach-giu-chan-ky-lan-cong-nghe-viet-5153213.html"
+     "time": "13:00",
+     "link": "https://vnexpress.net/mo-hinh-giup-robot-hinh-nguoi-nem-bong-ro-chinh-xac-100-5153631.html"
     },
     {
-     "title": "Viettel đưa vào hoạt động hai trung tâm dữ liệu chuyên biệt cho AI",
-     "summary": "Hệ thống hạ tầng mới tại Hà Nội và TP HCM bổ sung công suất tính toán lớn, đáp ứng nhu cầu phát triển các mô hình trí tuệ nhân tạo trong nước.",
+     "title": "Giá linh kiện điện tử gia tăng mạnh mẽ do chi phí chip nhớ đẩy lên cao",
+     "summary": "Sự biến động của thị trường linh kiện từ năm 2025 làm tăng chi phí sản xuất và đẩy giá bán thiết bị điện tử đến tay người dùng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "08/12",
-     "time": "19:26",
-     "link": "https://vnexpress.net/viet-nam-co-them-hai-trung-tam-du-lieu-ai-5153894.html"
-    },
-    {
-     "title": "Nhà khoa học Việt Nam chế tạo thành công dung dịch tạo lớp phủ gốm cho kim loại",
-     "summary": "Sản phẩm nội địa giúp bảo vệ bề mặt kim loại nhanh chóng với chi phí thấp hơn đáng kể so với dung dịch nano nhập khẩu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "08/12",
-     "time": "18:16",
-     "link": "https://vnexpress.net/nha-khoa-hoc-viet-lam-dung-dich-tao-lop-phu-gom-cho-kim-loai-5153788.html"
+     "date": "09/12",
+     "time": "06:59",
+     "link": "https://vnexpress.net/cach-ai-khien-chiec-iphone-may-tinh-cua-ban-dat-len-5153940.html"
     }
    ]
   },
@@ -211,44 +231,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "THACO đề xuất đầu tư 43.500 tỷ đồng xây dựng xã biên giới kiểu mẫu tại Gia Lai",
-     "summary": "Tập đoàn Trường Hải công bố kế hoạch rót vốn lớn nhằm phát triển hạ tầng và kinh tế xã hội toàn diện tại khu vực biên giới xã Ia Mơ.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/thaco-muon-bom-43500-ti-dong-xay-dung-xa-bien-gioi-kieu-mau-100261208215157266.htm"
-    },
-    {
-     "title": "Làn sóng đầu tư hạ tầng mở ra cơ hội lớn cho ngành vận tải siêu trọng",
-     "summary": "Các dự án giao thông và năng lượng quy mô quốc gia đang triển khai tạo động lực phát triển cho các doanh nghiệp chuyên chở cấu kiện cồng kềnh.",
+     "title": "Nhiều nhân sự văn phòng áp lực nặng nề vì áp lực công việc tăng cao",
+     "summary": "Việc doanh nghiệp cắt giảm nhân sự nhưng giữ nguyên hoặc tăng khối lượng công việc dịp cuối năm khiến nhiều người lao động kiệt sức.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "08/12",
-     "time": "16:00",
-     "link": "https://vnexpress.net/ceo-vietranstimex-lan-song-dau-tu-ha-tang-mo-co-hoi-cho-van-tai-sieu-trong-5153792.html"
+     "date": "09/12",
+     "time": "09:10",
+     "link": "https://vnexpress.net/mat-ngu-kiet-que-vi-bi-ep-chay-kpi-cung-ai-5153043.html"
     },
     {
-     "title": "Cơ quan thuế siết chặt quản lý hoạt động kinh doanh thương mại điện tử",
-     "summary": "Giới chuyên gia khẳng định các hình thức bán hàng trực tuyến hiện đều nằm trong tầm kiểm soát dữ liệu và tuân thủ nghĩa vụ tài chính.",
+     "title": "Nhiều doanh nghiệp tại Việt Nam lên kế hoạch tuyển dụng thêm nhân sự",
+     "summary": "Kết quả khảo sát thị trường cho thấy cơ hội việc làm mở rộng vào đầu năm sau, đòi hỏi người trẻ chuẩn bị tốt các kỹ năng thực tế.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "Thanh Niên",
      "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/khong-con-cho-cho-suy-nghi-ban-online-thi-co-quan-thue-khong-biet-100261208191309708.htm"
-    },
-    {
-     "title": "Đồng bằng sông Cửu Long có tiềm năng lớn sản xuất nhiên liệu hàng không từ rơm rạ",
-     "summary": "Đại diện Boeing đánh giá cao nguồn phụ phẩm nông nghiệp tại Việt Nam trong việc cung cấp nguyên liệu thô cho ngành năng lượng xanh.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/dai-dien-boeing-viet-nam-co-tiem-nang-khai-thac-rom-ra-trau-thanh-nhien-lieu-hang-khong-ben-vung-100261208152202366.htm"
+     "time": "14:00",
+     "link": "https://thanhnien.vn/nhieu-doanh-nghiep-du-kien-tang-nhan-su-gia-tang-co-hoi-viec-lam-cho-nguoi-tre-185261209120300791.htm"
     }
    ]
   },
@@ -258,34 +258,104 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Bổ sung rau củ màu tím vào thực đơn giúp bảo vệ tim mạch và não bộ",
-     "summary": "Các loại thực phẩm như bắp cải tím hay khoai lang tím chứa hàm lượng chất chống oxy hóa cao, hỗ trợ tốt cho tế bào và sức khỏe tổng thể.",
+     "title": "Khu mua sắm dưới ga metro Nhà hát Thành phố trang trí không gian Giáng sinh",
+     "summary": "Địa điểm ngầm ở trung tâm TP.HCM tiếp tục ra mắt không gian lễ hội mới phục vụ người dân và du khách đến tham quan, mua sắm.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "09/12",
-     "time": "00:11",
-     "link": "https://thanhnien.vn/rau-cu-mau-tim-giau-chat-chong-o-xy-hoa-tot-cho-tim-mach-va-nao-bo-185261207173558901.htm"
+     "time": "14:03",
+     "link": "https://thanhnien.vn/xuat-hien-lang-giang-sinh-duoi-ga-metro-nha-hat-thanh-pho-185261209111407188.htm"
     },
     {
-     "title": "BenThanh Tourist triển khai chương trình giảm giá tour dịp sinh nhật lần thứ 37",
-     "summary": "Doanh nghiệp lữ hành áp dụng nhiều chính sách ưu đãi giá vé và quà tặng dịch vụ cho khách hàng trong chuỗi sự kiện kỷ niệm tháng 12.",
+     "title": "Khu đất vàng tại Vũng Tàu được quy hoạch thành công viên cây xanh",
+     "summary": "Khu vực bốn mặt tiền nằm cạnh nhà thờ lịch sử được đầu tư cải tạo thành không gian công cộng phục vụ cộng đồng.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
-     "date": "08/12",
-     "time": "22:35",
-     "link": "https://thanhnien.vn/benthanh-tourist-ky-niem-37-nam-giam-gia-tour-den-5-trieu-dong-185261208222654777.htm"
+     "date": "09/12",
+     "time": "13:04",
+     "link": "https://thanhnien.vn/tphcm-xay-cong-vien-ben-nha-tho-co-vung-tau-co-gi-dac-biet-185261209124402721.htm"
     },
     {
-     "title": "Những mẹo đơn giản giúp giảm thiểu rác thải nhựa trong không gian phòng tắm",
-     "summary": "Việc thay thế chai đựng dung dịch bằng xà phòng bánh hoặc tận dụng vật dụng cũ là giải pháp thiết thực để bảo vệ môi trường sống.",
+     "title": "Nhà thờ Đức Bà Sài Gòn thắp sáng hệ thống đèn LED đón mùa lễ hội",
+     "summary": "Công trình biểu tượng của thành phố thu hút đông đảo người dân tập trung chiêm ngưỡng hệ thống ánh sáng nghệ thuật về đêm.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "05:15",
+     "link": "https://vnexpress.net/nha-tho-duc-ba-sai-gon-len-den-4-mau-hut-khach-check-in-5153942.html"
+    },
+    {
+     "title": "Thời tiết nắng nóng bất thường tác động đến đời sống người dân miền Bắc",
+     "summary": "Nền nhiệt độ cao trái mùa trong tháng mười hai khiến hoạt động kinh doanh mùa đông ế ẩm và người lao động ngoài trời mệt mỏi.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "06:00",
+     "link": "https://vnexpress.net/song-trong-mua-dong-nang-nong-34-do-c-5153825.html"
+    },
+    {
+     "title": "Hải Phòng và Quảng Ninh triển khai chính sách hỗ trợ hệ thống điện mặt trời",
+     "summary": "Chính quyền địa phương hỗ trợ kinh phí trực tiếp cho các hộ dân tự lắp đặt nguồn năng lượng tái tạo từ năm tới.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "11:32",
+     "link": "https://vnexpress.net/nguoi-dan-hai-phong-quang-ninh-duoc-ho-tro-khi-lap-dien-mat-troi-5154085.html"
+    },
+    {
+     "title": "Hà Nội nghiên cứu các phương án cải thiện hệ thống giao thông công cộng",
+     "summary": "Đề xuất miễn phí vé xe buýt toàn thành phố đòi hỏi sự đồng bộ về hạ tầng mạng lưới và nguồn lực tài chính bền vững.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "04:00",
+     "link": "https://vnexpress.net/thach-thuc-neu-ha-noi-mien-phi-xe-buyt-toan-thanh-pho-5153566.html"
+    },
+    {
+     "title": "Hà Nội đề xuất điều chỉnh phương án giao thông trên tuyến buýt nhanh",
+     "summary": "Cơ quan quản lý kiến nghị cho phép các phương tiện buýt thông thường đi chung làn đường với tuyến BRT nhằm giải tỏa ùn tắc.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "09/12",
+     "time": "00:10",
+     "link": "https://vnexpress.net/tiep-tuc-de-xuat-cho-xe-buyt-thuong-di-vao-lan-buyt-nhanh-brt-5153911.html"
+    },
+    {
+     "title": "Phòng Quản lý xuất nhập cảnh Công an TP.HCM chuyển về địa chỉ mới",
+     "summary": "Cơ quan chức năng thông báo thay đổi trụ sở làm việc để phục vụ tốt hơn nhu cầu giải quyết thủ tục hành chính của người dân.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "09/12",
+     "time": "14:30",
+     "link": "https://tuoitre.vn/phong-quan-ly-xuat-nhap-canh-cong-an-tphcm-chuyen-tru-so-tu-ngay-14-12-100261209123005759.htm"
+    },
+    {
+     "title": "Những mẹo nhỏ giúp giảm thiểu lượng rác thải nhựa trong không gian sống",
+     "summary": "Việc thay đổi các vật dụng quen thuộc trong sinh hoạt hàng ngày góp phần bảo vệ môi trường và xây dựng lối sống xanh.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "09/12",
      "time": "00:00",
      "link": "https://vnexpress.net/cach-giam-rac-nhua-tu-nhung-vat-dung-trong-phong-tam-5153607.html"
+    },
+    {
+     "title": "Nhiều người trẻ tìm kiếm thu nhập thời vụ cao trong giai đoạn cuối năm",
+     "summary": "Thị trường việc làm ngắn hạn nhộn nhịp dịp lễ hội mang lại cơ hội gia tăng tài chính đáng kể cho học sinh, sinh viên.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "09/12",
+     "time": "13:15",
+     "link": "https://thanhnien.vn/co-cong-viec-giup-kiem-hon-20-trieu-dong-dip-giang-sinh-185261208231106592.htm"
     }
    ]
   },
@@ -295,24 +365,64 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Cô gái Việt vượt qua nghịch cảnh ung thư để giành giải nhất hùng biện tại Nhật Bản",
-     "summary": "Vượt qua biến cố sức khỏe từ tuổi thiếu niên, Mai Ngọc Tú Kiều đã chinh phục thành công ban giám khảo xứ người bằng nghị lực sống kiên cường.",
+     "title": "Viện Tim TP.HCM tổ chức lễ tưởng niệm Giáo sư Alain Carpentier",
+     "summary": "Sự kiện diễn ra trang nghiêm nhằm tri ân vị giáo sư có nhiều đóng góp lớn lao trong việc cứu chữa hàng ngàn bệnh nhân tim mạch.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "09/12",
+     "time": "13:51",
+     "link": "https://thanhnien.vn/xuc-dong-le-tuong-niem-giao-su-alain-carpentier-nguoi-hoi-sinh-bao-trai-tim-viet-185261209124724173.htm"
+    },
+    {
+     "title": "Hoạt động thiền cà phê quảng bá văn hóa Việt Nam đến bạn bè quốc tế",
+     "summary": "Sự kiện kết hợp giữa nghệ thuật thưởng thức và quảng bá du lịch mang lại trải nghiệm độc đáo cho các đoàn khách ngoại giao.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "09/12",
+     "time": "14:00",
+     "link": "https://thanhnien.vn/trung-nguyen-legend-tiep-tuc-lan-toa-thien-ca-phe-ra-the-gioi-185261209124009162.htm"
+    },
+    {
+     "title": "Chính phủ cam kết tạo mọi điều kiện thuận lợi nhất cho kiều bào về nước",
+     "summary": "Lãnh đạo nhà nước khẳng định kiều bào luôn nhận được sự hỗ trợ tối đa khi đầu tư, kinh doanh và nghiên cứu khoa học tại quê hương.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "08/12",
-     "time": "11:35",
-     "link": "https://vnexpress.net/co-gai-viet-vuot-nghich-canh-de-chinh-phuc-dinh-cao-tieng-nhat-5153104.html"
+     "time": "22:59",
+     "link": "https://vnexpress.net/thu-tuong-tao-dieu-kien-tot-nhat-cho-kieu-bao-ve-nuoc-dau-tu-kinh-doanh-5153927.html"
     },
     {
-     "title": "Đại kiện tướng Lê Quang Liêm giành huy chương vàng ngay khi về nước thi đấu",
-     "summary": "Trở về tham dự Đại hội Thể thao toàn quốc 2026, kỳ thủ số một Việt Nam tiếp tục khẳng định đẳng cấp với chiến thắng ở nội dung cờ nhanh.",
+     "title": "Việt Nam tiếp tục hoàn thiện thủ tục hỗ trợ kiều bào sinh sống và làm việc",
+     "summary": "Các cơ quan ban ngành được yêu cầu cải thiện các quy định về quốc tịch, cư trú và nhà ở để kiều bào gắn kết chặt chẽ hơn với đất nước.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "08/12",
+     "time": "18:52",
+     "link": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-ho-tro-thuan-loi-hon-thu-tuc-cho-kieu-bao-5153874.html"
+    },
+    {
+     "title": "Quỹ hỗ trợ thanh thiếu niên vùng cao triển khai chương trình thiện nguyện",
+     "summary": "Hoạt động thiết thực mang mùa xuân đến với hàng ngàn học sinh và trẻ em sinh sống tại các khu vực biên giới, hải đảo.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "09/12",
-     "time": "04:46",
-     "link": "https://tuoitre.vn/xuat-hien-tai-dai-hoi-the-thao-toan-quoc-le-quang-liem-lap-tuc-gianh-hcv-100261208211740885.htm"
+     "time": "14:30",
+     "link": "https://tuoitre.vn/quy-vi-tuoi-tre-vung-cao-va-hai-dao-tiep-suc-gan-160000-luot-hoc-sinh-sinh-vien-10026120912565232.htm"
+    },
+    {
+     "title": "Chương trình học bổng tiếp sức cho học sinh vùng biên giới Gia Lai",
+     "summary": "Nhiều phần quà ý nghĩa được trao tận tay các em học sinh dân tộc thiểu số có hoàn cảnh khó khăn vươn lên trong học tập.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "09/12",
+     "time": "13:58",
+     "link": "https://thanhnien.vn/bao-thanh-nien-tiep-suc-den-truong-cho-hoc-sinh-xa-bien-gioi-ia-nan-185261209125448669.htm"
     }
    ]
   }
