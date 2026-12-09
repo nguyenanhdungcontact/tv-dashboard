@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="832a1995d158">
+<meta name="tempo-build" content="fa2b23bff281">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -423,7 +423,7 @@ button.pdot::after{content:'';position:absolute;inset:-16px}
 .cheer.on .chc{transform:none}.chc .sti{width:64px;height:64px}.chc b{font:600 22px var(--num);color:var(--sc)}.chc small{font-size:14.5px;color:var(--ink2);line-height:1.45}
 .ch-f .chc b{background:linear-gradient(90deg,#fff3c4,#ffc24d,#ff8f4a,#ffc24d,#fff3c4);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:chShine 1.6s linear infinite}
 @keyframes chShine{to{background-position:-200% 0}}
-.chn{margin:6px 0 0;max-width:100%;padding:8px 12px;border-left:2px solid color-mix(in srgb,var(--sc) 60%,transparent);border-radius:4px 10px 10px 4px;background:rgba(255,255,255,.04);font-size:12.5px;line-height:1.45;color:var(--ink3);text-align:left;font-style:italic;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+.chn{margin:6px 0 0;max-width:100%;padding:8px 12px;border-left:2px solid color-mix(in srgb,var(--sc) 60%,transparent);border-radius:4px 10px 10px 4px;background:rgba(255,255,255,.04);font-size:11px;line-height:1.45;color:var(--ink3);text-align:left;font-style:italic;max-height:6.2em;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;word-break:break-word;white-space:pre-wrap;cursor:auto}
 .cht{position:absolute;left:18px;right:18px;bottom:8px;height:2px;border-radius:2px;background:color-mix(in srgb,var(--sc) 55%,transparent);transform-origin:left;transform:scaleX(1)}.cheer.on .cht{animation:chTime 7s linear forwards}
 @keyframes chTime{to{transform:scaleX(0)}}
 .chx{font-style:normal;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);opacity:.7;margin-top:4px}
@@ -1761,7 +1761,7 @@ let cheerT=0,cheerB=[];
 function cheerOff(){const d=$('cheer');clearTimeout(cheerT);cheerB.forEach(clearTimeout);cheerB=[];if(!d)return;d.classList.remove('on');setTimeout(()=>d.remove(),450)}
 function cheer(v,note){const old=$('cheer');if(old)old.remove();const L=isVi(note)?'vi':'en',d=document.createElement('div');d.id='cheer';d.className='cheer ch-'+v;
   d.innerHTML=`<div class="chc">${stIc(v,1)}<b>${CHT[L][v]}</b><small>${esc(cheerLine(v,note,L))}</small>${note?`<blockquote class="chn">${esc(note)}</blockquote>`:''}<i class="cht"></i><em class="chx">${L==='vi'?'Chạm để đóng':'Tap to close'}</em></div>`;
-  document.body.appendChild(d);d.onclick=cheerOff;requestAnimationFrame(()=>d.classList.add('on'));clearTimeout(cheerT);cheerT=setTimeout(cheerOff,7000);
+  document.body.appendChild(d);d.onclick=cheerOff;{const q=d.querySelector('.chn');if(q){const hold=e=>{e.stopPropagation();clearTimeout(cheerT);cheerT=setTimeout(cheerOff,7000);const tl=d.querySelector('.cht');if(tl){tl.style.animation='none';void tl.offsetWidth;tl.style.animation=''}};q.onclick=e=>e.stopPropagation();q.addEventListener('touchstart',hold,{passive:true});q.addEventListener('scroll',()=>{clearTimeout(cheerT);cheerT=setTimeout(cheerOff,7000)},{passive:true});q.addEventListener('wheel',hold,{passive:true})}}requestAnimationFrame(()=>d.classList.add('on'));clearTimeout(cheerT);cheerT=setTimeout(cheerOff,7000);
   const W=innerWidth,H=innerHeight;cheerB.forEach(clearTimeout);cheerB=[];const at=(ms,f)=>cheerB.push(setTimeout(f,ms));
   if(v==='f'){[[.5,.2,0],[.22,.16,300],[.78,.18,550],[.35,.28,850],[.66,.26,1100],[.5,.12,1400],[.2,.3,2000],[.8,.3,2300],[.5,.2,2700],[.3,.15,3300],[.7,.14,3600],[.5,.25,4200]].forEach(([x,y,t])=>at(t,()=>confetti(W*x,H*y,70,false)));at(1600,()=>confetti(W/2,H*.95,120,true));at(4400,()=>confetti(W/2,H*.95,90,true));try{navigator.vibrate&&navigator.vibrate([20,40,20,40,60])}catch(e){}}
   else if(v==='g'){confetti(W/2,H*.3,50,false);at(900,()=>confetti(W*.3,H*.22,30,false));at(1300,()=>confetti(W*.7,H*.22,30,false));try{navigator.vibrate&&navigator.vibrate(25)}catch(e){}}}
