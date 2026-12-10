@@ -1,0 +1,5 @@
+{
+ "_huong_dan": "Ngày riêng của nhà mình hiện trên lịch TV. date: \"MM-DD\" (lặp mỗi năm), \"YYYY-MM-DD\" (một lần), hoặc \"LMM-DD\" (âm lịch, lặp mỗi năm). Ví dụ: {\"date\": \"L03-15\", \"title\": \"Giỗ ông nội\"}",
+ "events": [
+ ]
+}
