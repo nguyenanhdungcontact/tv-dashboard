@@ -114,7 +114,7 @@ cmd_photos() {
     n=$((n + 1))
     local out; out="$tmp/$stamp-$(printf '%04d' $n).jpg"
     if command -v sips >/dev/null; then
-      sips -s format jpeg -s formatOptions 85 -Z 2560 "$f" --out "$out" >/dev/null 2>&1 || cp "$f" "$out"
+      sips -s format jpeg -s formatOptions 92 -Z 2560 "$f" --out "$out" >/dev/null 2>&1 || cp "$f" "$out"
     else
       cp "$f" "$out"
     fi
