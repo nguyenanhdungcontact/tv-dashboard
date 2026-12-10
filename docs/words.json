@@ -3868,5 +3868,135 @@
       "meet somewhere halfway"
     ],
     "added": "2026-12-09"
+  },
+  {
+    "w": "assumption",
+    "ipa": "/əˈsʌmpʃn/",
+    "pos": "noun",
+    "vi": "giả định, điều được coi là đúng",
+    "ex": "Our whole forecast rests on one shaky assumption.",
+    "col": [
+      "make an assumption",
+      "challenge an assumption",
+      "unfounded assumption"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "anticipate",
+    "ipa": "/ænˈtɪsɪpeɪt/",
+    "pos": "verb",
+    "vi": "lường trước, dự đoán",
+    "ex": "We should anticipate a spike in CPC during Black Friday.",
+    "col": [
+      "anticipate demand",
+      "anticipate problems",
+      "as anticipated"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "incentivize",
+    "ipa": "/ɪnˈsentɪvaɪz/",
+    "pos": "verb",
+    "vi": "khuyến khích bằng ưu đãi hoặc phần thưởng",
+    "ex": "We need to incentivize sales reps to chase qualified leads.",
+    "col": [
+      "incentivize users",
+      "incentivize performance",
+      "incentivize early adoption"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "constraint",
+    "ipa": "/kənˈstreɪnt/",
+    "pos": "noun",
+    "vi": "ràng buộc, giới hạn",
+    "ex": "Budget constraints forced us to cut two underperforming campaigns.",
+    "col": [
+      "budget constraint",
+      "under tight constraints",
+      "resource constraints"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "trajectory",
+    "ipa": "/trəˈdʒektəri/",
+    "pos": "noun",
+    "vi": "xu hướng phát triển, quỹ đạo",
+    "ex": "Conversion trajectory looks promising after the landing page redesign.",
+    "col": [
+      "upward trajectory",
+      "career trajectory",
+      "on a positive trajectory"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "sluggish",
+    "ipa": "/ˈslʌɡɪʃ/",
+    "pos": "adjective",
+    "vi": "chậm chạp, trì trệ",
+    "ex": "Sales have been sluggish since the price increase.",
+    "col": [
+      "sluggish growth",
+      "sluggish market",
+      "sluggish response"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "get choked up",
+    "ipa": "/ɡet tʃoʊkt ʌp/",
+    "pos": "phrasal verb",
+    "vi": "nghẹn ngào, xúc động đến rưng rưng",
+    "ex": "She got choked up when her team surprised her with cake.",
+    "col": [
+      "get choked up about",
+      "get choked up watching",
+      "nearly get choked up"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "bury the hatchet",
+    "ipa": "/ˈberi ðə ˈhætʃɪt/",
+    "pos": "idiom",
+    "vi": "làm hòa, chấm dứt hiềm khích",
+    "ex": "After years of silence, the brothers finally buried the hatchet.",
+    "col": [
+      "bury the hatchet with",
+      "decide to bury the hatchet",
+      "bury the hatchet once and for all"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "clam up",
+    "ipa": "/klæm ʌp/",
+    "pos": "phrasal verb",
+    "vi": "im bặt, không chịu nói",
+    "ex": "He clammed up whenever someone asked about his divorce.",
+    "col": [
+      "clam up completely",
+      "clam up under pressure",
+      "clam up in meetings"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "w": "pour one’s heart out",
+    "ipa": "/pɔːr wʌnz hɑːt aʊt/",
+    "pos": "idiom",
+    "vi": "trút hết nỗi lòng, tâm sự chân thành",
+    "ex": "Over coffee, she poured her heart out about her father’s illness.",
+    "col": [
+      "pour your heart out to",
+      "pour one’s heart out in letters",
+      "finally pour one’s heart out"
+    ],
+    "added": "2026-12-10"
   }
 ]
