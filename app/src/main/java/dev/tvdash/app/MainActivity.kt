@@ -19,6 +19,7 @@ import android.webkit.WebResourceResponse
 import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
+import android.widget.FrameLayout
 
 /**
  * TV Home: the TV's home screen (docs/home.html) plus the existing dashboards (index.html …),
@@ -32,6 +33,7 @@ import android.webkit.WebViewClient
 class MainActivity : Activity() {
 
     private lateinit var web: WebView
+    private lateinit var photo: PhotoSurface
     private lateinit var bridge: HomeBridge
     private val handler = Handler(Looper.getMainLooper())
 
@@ -49,11 +51,17 @@ class MainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
+        // the background photo is drawn at full panel resolution behind a transparent WebView
+        photo = PhotoSurface(this)
         web = WebView(this)
-        web.setBackgroundColor(Color.parseColor("#0B0F1A"))
-        setContentView(web)
+        web.setBackgroundColor(Color.TRANSPARENT)
+        val root = FrameLayout(this).apply { setBackgroundColor(Color.parseColor("#0B0F1A")) }
+        val full = FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT)
+        root.addView(photo, full)
+        root.addView(web, FrameLayout.LayoutParams(full))
+        setContentView(root)
 
-        bridge = HomeBridge(this) { on -> keepAwake(on) }
+        bridge = HomeBridge(this, { on -> keepAwake(on) }, { f -> photo.show(f) })
         web.addJavascriptInterface(bridge, "TVHome")
 
         web.settings.apply {
@@ -88,6 +96,7 @@ class MainActivity : Activity() {
             }
             override fun onPageFinished(view: WebView, url: String) {
                 keepAwake(!isHomePage(url))
+                if (!isHomePage(url)) photo.show(null)
             }
         }
 
@@ -212,6 +221,7 @@ class MainActivity : Activity() {
     override fun onDestroy() {
         handler.removeCallbacksAndMessages(null)
         web.destroy()
+        photo.release()
         super.onDestroy()
     }
 

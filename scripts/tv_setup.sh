@@ -106,7 +106,7 @@ cmd_photos() {
   [ -d "$src" ] || { mkdir -p "$src"; die "Đã tạo thư mục '$src'. Bỏ ảnh yêu thích vào đó rồi chạy lại lệnh."; }
   local tmp="$STATE_DIR/photos_resized"
   rm -rf "$tmp" && mkdir -p "$tmp"
-  say "Thu nhỏ ảnh về 2560px cho nhẹ…"
+  say "Thu nhỏ ảnh về 3840px (4K)…"
   local n=0
   # tên mới mỗi lần chép (theo giờ), để TV không hiện lại ảnh cũ đã lưu tạm
   local stamp; stamp="$(date +%Y%m%d%H%M%S)"
@@ -114,7 +114,7 @@ cmd_photos() {
     n=$((n + 1))
     local out; out="$tmp/$stamp-$(printf '%04d' $n).jpg"
     if command -v sips >/dev/null; then
-      sips -s format jpeg -s formatOptions 92 -Z 2560 "$f" --out "$out" >/dev/null 2>&1 || cp "$f" "$out"
+      sips -s format jpeg -s formatOptions 92 -Z 3840 "$f" --out "$out" >/dev/null 2>&1 || cp "$f" "$out"
     else
       cp "$f" "$out"
     fi

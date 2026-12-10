@@ -27,7 +27,11 @@ import java.io.FileInputStream
  * App pictures and photos are served to the page from the made-up address https://tvhome.local/…
  * (see [serve]), so the page never needs file access.
  */
-class HomeBridge(private val activity: Activity, private val onKeepAwake: (Boolean) -> Unit) {
+class HomeBridge(
+    private val activity: Activity,
+    private val onKeepAwake: (Boolean) -> Unit,
+    private val onShowPhoto: (File?) -> Unit,
+) {
 
     private val pm: PackageManager = activity.packageManager
     private val iconCache = HashMap<String, ByteArray>()
@@ -108,8 +112,19 @@ class HomeBridge(private val activity: Activity, private val onKeepAwake: (Boole
     @JavascriptInterface
     fun keepAwake(on: Boolean) = activity.runOnUiThread { onKeepAwake(on) }
 
+    /**
+     * Shows a photo (by its file name, as in [photos]) full-screen at the panel's real resolution,
+     * behind the page. An empty name clears it.
+     */
     @JavascriptInterface
-    fun version(): Int = 2
+    fun showPhoto(name: String) {
+        val n = android.net.Uri.decode(name.substringAfterLast('/'))
+        val f = if (n.isBlank() || n.startsWith(".")) null else photoDir()?.let { File(it, n) }?.takeIf { it.isFile }
+        onShowPhoto(f)
+    }
+
+    @JavascriptInterface
+    fun version(): Int = 3
 
     private fun photoDir(): File? = activity.getExternalFilesDir("photos")
 

@@ -28,6 +28,8 @@
   h1, h2, h3, .display { font-family: "Bricolage Grotesque", "Be Vietnam Pro", sans-serif; }
 
   /* ---------- photo background ---------- */
+  html.native-photo, html.native-photo body { background: transparent; }
+  html.native-photo #bg { display: none; }
   #bg { position: fixed; inset: 0; overflow: hidden; background:
       radial-gradient(80rem 40rem at 15% 10%, #2b3a7a 0%, transparent 60%),
       radial-gradient(70rem 40rem at 90% 90%, #6a2f5f 0%, transparent 60%),
@@ -428,9 +430,13 @@
     if (list.length) return done(list);
     getJSON('photos.json').then(j => done((j.photos || j).map(p => /^https?:/.test(p) ? p : 'photos/' + p))).catch(() => done([]));
   }
+  // app mới vẽ ảnh nền ở độ phân giải thật của TV (4K) phía sau trang; trang chỉ báo ảnh nào
+  const NATIVE_PHOTO = !!(B && typeof B.showPhoto === 'function');
+  if (NATIVE_PHOTO) document.documentElement.classList.add('native-photo');
   function nextPhoto() {
-    if (!photos.length) return;
+    if (!photos.length) { if (NATIVE_PHOTO) B.showPhoto(''); return; }
     photoIdx = (photoIdx + 1) % photos.length;
+    if (NATIVE_PHOTO) return B.showPhoto(photos[photoIdx]);
     const url = photos[photoIdx], img = new Image();
     img.onload = () => {
       const el = document.createElement('div');
