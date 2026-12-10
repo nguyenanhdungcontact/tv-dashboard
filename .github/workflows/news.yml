@@ -30,7 +30,7 @@ jobs:
           NEWS_MODEL: ${{ vars.NEWS_MODEL }}
         run: python scripts/news_daily.py
 
-      - name: "Bạn có biết" for the TV home screen (once a day)
+      - name: Knowledge ("Bạn có biết") for the TV home screen, once a day
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/knowledge_daily.py || echo "Không tạo được kiến thức mới, giữ bản cũ."
