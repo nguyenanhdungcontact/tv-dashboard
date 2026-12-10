@@ -28,44 +28,50 @@
   h1, h2, h3, .display { font-family: "Bricolage Grotesque", "Be Vietnam Pro", sans-serif; }
 
   /* ---------- photo background ---------- */
+  html.native-photo, html.native-photo body { background: transparent; }
+  html.native-photo #bg { display: none; }
   #bg { position: fixed; inset: 0; overflow: hidden; background:
       radial-gradient(80rem 40rem at 15% 10%, #2b3a7a 0%, transparent 60%),
       radial-gradient(70rem 40rem at 90% 90%, #6a2f5f 0%, transparent 60%),
       linear-gradient(160deg, #101634, #1b1030); }
-  #bg .ph { position: absolute; inset: -3%; background-size: cover; background-position: center;
+  #bg .ph { position: absolute; inset: -1.5%; background-size: cover; background-position: center;
     opacity: 0; transition: opacity 2.4s ease; will-change: transform, opacity; }
   #bg .ph.on { opacity: 1; animation: drift 40s ease-in-out infinite alternate; }
-  @keyframes drift { from { transform: scale(1.02) translate(0, 0); } to { transform: scale(1.09) translate(-1.5%, -1%); } }
+  @keyframes drift { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.04) translate(-.8%, -.5%); } }
   #shade { position: fixed; inset: 0; pointer-events: none; transition: opacity 1.2s;
-    background: linear-gradient(180deg, rgba(5,8,18,.72) 0%, rgba(5,8,18,.18) 30%, rgba(5,8,18,.05) 50%, rgba(5,8,18,.78) 78%, rgba(5,8,18,.92) 100%); }
+    background: linear-gradient(180deg, rgba(5,8,18,.55) 0%, rgba(5,8,18,0) 26%, rgba(5,8,18,0) 62%, rgba(5,8,18,.62) 100%); }
+  body.drawer #shade { background: linear-gradient(180deg, rgba(5,8,18,.55) 0%, rgba(5,8,18,0) 24%, rgba(5,8,18,.45) 42%, rgba(5,8,18,.9) 100%); }
 
   /* ---------- layout ---------- */
-  #ui { position: fixed; inset: 0; padding: 2.4rem 3.2rem 2.2rem; display: flex; flex-direction: column; transition: opacity .9s; }
+  #ui { position: fixed; inset: 0; padding: 2.4rem 3.2rem 2rem; display: flex; flex-direction: column; transition: opacity .9s; }
   header { display: flex; justify-content: space-between; align-items: flex-start; }
-  #clock { font-size: 6.2rem; font-weight: 700; line-height: .95; letter-spacing: -.15rem; text-shadow: 0 .3rem 2rem rgba(0,0,0,.35); }
-  #date { font-size: 1.55rem; margin-top: .5rem; font-weight: 500; }
-  #lunar { font-size: 1.15rem; color: var(--muted); margin-top: .25rem; }
-  #greet { font-size: 1.15rem; color: var(--accent); margin-top: .6rem; font-weight: 500; }
+  #clock { font-size: 4.8rem; font-weight: 700; line-height: .95; letter-spacing: -.15rem; text-shadow: 0 .3rem 2rem rgba(0,0,0,.35); }
+  #date { font-size: 1.35rem; margin-top: .45rem; font-weight: 500; }
+  #lunar { font-size: 1.02rem; color: var(--muted); margin-top: .25rem; }
+  #greet { font-size: 1.02rem; color: var(--accent); margin-top: .45rem; font-weight: 500; }
   .right { display: flex; gap: 1rem; align-items: center; }
   #weather { text-align: right; }
-  #wNow { font-size: 2.6rem; font-weight: 700; }
-  #wDesc { font-size: 1.05rem; color: var(--muted); }
+  #wNow { font-size: 2.2rem; font-weight: 700; }
+  #wDesc { font-size: .95rem; color: var(--muted); }
   .pill { display: flex; align-items: center; gap: .6rem; padding: .7rem 1.1rem; border-radius: 99rem; background: var(--glass);
     border: .1rem solid var(--edge); font-size: 1.05rem; backdrop-filter: blur(1rem); }
 
   .label { font-size: 1.05rem; font-weight: 600; letter-spacing: .08rem; text-transform: uppercase; color: var(--muted); margin: 0 0 .7rem .2rem; }
-  #appsWrap { margin-top: 1.8rem; }
+  header, #weather { text-shadow: 0 .15rem 1.2rem rgba(0,0,0,.45); }
+  #appsWrap { }
+  #more { margin: .5rem 0 0 .2rem; font-size: .95rem; color: var(--muted); text-shadow: 0 .1rem .6rem #000; transition: opacity .3s; }
+  body.drawer #more { display: none; }
   #apps { display: flex; gap: 1.1rem; padding: .9rem 1rem 1rem; margin: -.5rem -1rem 0; overflow: hidden; scroll-behavior: smooth; }
-  .tile { position: relative; flex: 0 0 auto; width: 12.6rem; height: 7.1rem; border-radius: var(--r); overflow: hidden;
+  .tile { position: relative; flex: 0 0 auto; width: 10.4rem; height: 5.85rem; border-radius: var(--r); overflow: hidden;
     background: var(--glass-strong); border: .1rem solid var(--edge); display: flex; align-items: center; justify-content: center;
     transition: transform .18s ease, box-shadow .18s ease; }
   .tile img.banner { width: 100%; height: 100%; object-fit: cover; }
-  .tile img.icon { width: 3.6rem; height: 3.6rem; object-fit: contain; margin-bottom: 1.4rem; }
-  .tile .name { position: absolute; left: .7rem; right: .7rem; bottom: .55rem; font-size: .95rem; font-weight: 600; text-align: center;
+  .tile img.icon { width: 2.9rem; height: 2.9rem; object-fit: contain; margin-bottom: 1.1rem; }
+  .tile .name { position: absolute; left: .7rem; right: .7rem; bottom: .45rem; font-size: .85rem; font-weight: 600; text-align: center;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .tile.banner-ok .name { display: none; }
   .tile.sys { background: rgba(255,255,255,.08); flex-direction: column; gap: .3rem; }
-  .tile.sys .big { font-size: 2.3rem; line-height: 1; margin-bottom: 1.2rem; }
+  .tile.sys .big { font-size: 1.9rem; line-height: 1; margin-bottom: 1rem; }
   .tile.moving { outline: .25rem dashed var(--accent); }
   .tile svg.art { position: absolute; inset: 0; width: 100%; height: 100%; }
   .tile.art-tile { border-color: rgba(255,255,255,.14); }
@@ -73,7 +79,9 @@
   #spacer { flex: 1; }
   #photoNote { align-self: flex-end; font-size: .95rem; color: var(--muted); margin-bottom: .8rem; text-shadow: 0 .1rem .6rem #000; }
 
-  #cards { display: grid; grid-template-columns: 1.05fr 1fr 1fr 1.25fr; gap: 1.2rem; height: 19.5rem; }
+  #cards { display: none; grid-template-columns: 1.05fr 1fr 1fr 1.25fr; gap: 1.2rem; height: 19.5rem; margin-top: 1.3rem; }
+  body.drawer #cards { display: grid; animation: rise .35s ease-out; }
+  @keyframes rise { from { opacity: 0; transform: translateY(3rem); } to { opacity: 1; transform: none; } }
   .card { position: relative; border-radius: calc(var(--r) * 1.3); background: var(--glass); border: .1rem solid var(--edge);
     backdrop-filter: blur(1.4rem) saturate(1.2); -webkit-backdrop-filter: blur(1.4rem) saturate(1.2); padding: 1.3rem 1.4rem;
     overflow: hidden; transition: transform .18s ease, box-shadow .18s ease, background .18s; display: flex; flex-direction: column; }
@@ -130,7 +138,7 @@
   .layer h2 { margin: 0 0 .4rem; font-size: 2.4rem; }
   .layer .sub { color: var(--muted); font-size: 1.1rem; margin-bottom: 1.6rem; }
   #grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.2rem; overflow: hidden; padding: .4rem; align-content: start; flex: 1; }
-  #grid .tile { width: auto; }
+  #grid .tile { width: auto; height: 7.1rem; }
   .pin { position: absolute; top: .45rem; right: .5rem; font-size: .8rem; background: var(--accent); color: #1a1200; border-radius: 1rem; padding: .1rem .5rem; font-weight: 700; }
   #newsList { overflow: hidden; flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.6rem; align-content: start; padding: .4rem; }
   .nCard { background: rgba(255,255,255,.06); border-radius: var(--r); padding: 1.1rem 1.3rem; border: .1rem solid var(--edge); }
@@ -149,6 +157,16 @@
   #toast { position: fixed; left: 50%; bottom: 3rem; transform: translateX(-50%) translateY(2rem); opacity: 0; transition: all .3s;
     background: #fff; color: #0b0f1a; padding: .8rem 1.4rem; border-radius: 99rem; font-size: 1.1rem; font-weight: 600; z-index: 30; }
   #toast.on { opacity: 1; transform: translateX(-50%); }
+
+  /* từ vựng trôi chậm qua khoảng trống giữa màn hình, không có nền để không che ảnh */
+  #drift { position: fixed; left: 0; top: 40%; z-index: 1; pointer-events: none; white-space: nowrap; opacity: 0;
+    text-shadow: 0 .15rem 1.4rem rgba(0,0,0,.75), 0 0 .4rem rgba(0,0,0,.4); }
+  #drift.go { animation: drift-x 34s linear forwards; }
+  #drift b { display: block; font-family: "Bricolage Grotesque", sans-serif; font-size: 3.4rem; font-weight: 700; line-height: 1; letter-spacing: -.05rem; }
+  #drift i { font-style: normal; font-size: 1.15rem; color: var(--accent-2); margin-left: .7rem; }
+  #drift span { display: block; font-size: 1.35rem; font-weight: 500; margin-top: .4rem; color: rgba(255,255,255,.92); }
+  @keyframes drift-x { 0% { transform: translateX(100vw); opacity: 0; } 8% { opacity: .95; } 88% { opacity: .95; } 100% { transform: translateX(-35vw); opacity: 0; } }
+  body.drawer #drift { visibility: hidden; }
 
   /* ambient: after a while without touching the remote, only the photo and a small clock stay */
   body.ambient #ui, body.ambient #shade { opacity: 0; }
@@ -175,13 +193,13 @@
     </div>
   </header>
 
-  <div id="appsWrap">
-    <div class="label">Ứng dụng của mình</div>
-    <div id="apps"></div>
-  </div>
-
   <div id="spacer"></div>
   <div id="photoNote"></div>
+
+  <div id="appsWrap">
+    <div id="apps"></div>
+    <div id="more">▾ Lịch · Từ vựng · Bạn có biết · Tin tức</div>
+  </div>
 
   <div id="cards">
     <div class="card f" id="cCal" tabindex="0" data-act="cal">
@@ -214,6 +232,7 @@
   </div>
 </div>
 
+<div id="drift"><b></b><span></span></div>
 <div id="amb"><b id="ambClock"></b><span id="ambDate"></span></div>
 
 <div class="layer" id="lApps">
@@ -325,6 +344,18 @@
     $('#wEx').textContent = w.ex ? `“${w.ex}”` : '';
     $('#wIdx').textContent = `${(wordStep % 3) + 1}/3`;
   }
+  // từ trôi: lần lượt các từ trong kho, mỗi từ bay ngang màn hình ở một độ cao ngẫu nhiên
+  let driftN = Math.floor(Math.random() * 1000);
+  function driftNext() {
+    const el = $('#drift');
+    if (!words.length) return setTimeout(driftNext, 5000);
+    const w = words[(driftN++) % words.length];
+    el.querySelector('b').innerHTML = `${esc(w.w)}<i>${esc(w.ipa || '')}</i>`;
+    el.querySelector('span').textContent = w.vi || '';
+    el.style.top = (30 + Math.random() * 26) + '%';
+    el.classList.remove('go'); void el.offsetWidth; el.classList.add('go');
+  }
+  $('#drift').addEventListener('animationend', () => setTimeout(driftNext, 4000));
   function speak(text) {
     if (!('speechSynthesis' in window)) return;
     try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = .9; speechSynthesis.speak(u); } catch (e) {}
@@ -399,9 +430,13 @@
     if (list.length) return done(list);
     getJSON('photos.json').then(j => done((j.photos || j).map(p => /^https?:/.test(p) ? p : 'photos/' + p))).catch(() => done([]));
   }
+  // app mới vẽ ảnh nền ở độ phân giải thật của TV (4K) phía sau trang; trang chỉ báo ảnh nào
+  const NATIVE_PHOTO = !!(B && typeof B.showPhoto === 'function');
+  if (NATIVE_PHOTO) document.documentElement.classList.add('native-photo');
   function nextPhoto() {
-    if (!photos.length) return;
+    if (!photos.length) { if (NATIVE_PHOTO) B.showPhoto(''); return; }
     photoIdx = (photoIdx + 1) % photos.length;
+    if (NATIVE_PHOTO) return B.showPhoto(photos[photoIdx]);
     const url = photos[photoIdx], img = new Image();
     img.onload = () => {
       const el = document.createElement('div');
@@ -540,8 +575,11 @@
 
   /* ================= remote control (spatial navigation) ================= */
   function scope() { return $('#menu.open') || layer || $('#ui'); }
+  let lastDock = null;
+  function setDrawer(on) { document.body.classList.toggle('drawer', !!on); }
   function focus(el) {
     if (!el) return;
+    if (el.closest('#apps')) { setDrawer(false); lastDock = el; }
     el.focus({ preventScroll: true });
     // cuộn hàng ứng dụng / lưới cho phần tử đang chọn hiện trong màn hình
     const box = el.closest('#apps, #grid, #newsList, #kList');
@@ -573,7 +611,10 @@
       const score = main + side * 2.2;
       if (score < bestScore) { bestScore = score; best = el; }
     }
-    if (best) focus(best);
+    if (best && dir === 'U' && cur.closest('#cards') && best.closest('#apps') && lastDock && document.contains(lastDock)) return focus(lastDock);
+    if (best) return focus(best);
+    // xuống từ hàng ứng dụng: mở ngăn Lịch / Từ vựng / Bạn có biết / Tin tức
+    if (dir === 'D' && scope().id === 'ui' && !document.body.classList.contains('drawer')) { setDrawer(true); focus($('#cCal')); }
   }
   function activate(el) {
     if (!el) return;
@@ -619,7 +660,7 @@
   function wake() {
     document.body.classList.remove('ambient');
     clearTimeout(idleT);
-    idleT = setTimeout(() => { if (!layer && photos.length) document.body.classList.add('ambient'); }, AMBIENT_MS);
+    idleT = setTimeout(() => { if (!layer && photos.length) { setDrawer(false); focus($('#apps .f')); document.body.classList.add('ambient'); } }, AMBIENT_MS);
   }
 
   /* ================= hooks used by the Android app ================= */
@@ -627,13 +668,14 @@
     if (document.body.classList.contains('ambient')) return wake();
     if ($('#menu.open')) return closeMenu();
     if (closeLayer()) return;
+    setDrawer(false);
     focus($('#apps .f'));
   };
   window.tvShow = function (view) {
     wake();
     if ($('#menu.open')) closeMenu();
     if (view === 'apps') { if (layer && layer.id !== 'lApps') closeLayer(); if (!layer) openLayer('lApps'); return; }
-    closeLayer(); focus($('#apps .f'));
+    closeLayer(); setDrawer(false); focus($('#apps .f'));
   };
   let lastRefresh = Date.now();
   window.tvResume = function () {
@@ -644,7 +686,7 @@
 
   /* ================= start ================= */
   tick(); setInterval(tick, 10 * 1000);
-  getJSON('words.json').then(w => { words = Array.isArray(w) ? w : (w.words || []); renderWord(); }).catch(() => {});
+  getJSON('words.json').then(w => { words = Array.isArray(w) ? w : (w.words || []); renderWord(); driftNext(); }).catch(() => {});
   loadApps(); loadPhotos(); refreshData();
   setInterval(nextPhoto, 45 * 1000);
   setInterval(() => { newsPage++; renderNews(); }, 20 * 1000);
