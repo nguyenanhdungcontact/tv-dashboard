@@ -24,6 +24,52 @@ Không root, không đụng hệ thống: Google TV gốc vẫn còn nguyên, tr
 
 **Trên TV**
 1. Cài đặt → Hệ thống → Giới thiệu → bấm OK 7 lần vào **Bản dựng hệ điều hành Android TV** cho tới khi báo "Bạn đã là nhà phát triển".
+2. Cài đặt → Hệ thống → **Tùy chọn cho nhà phát triển** → bật **Gỡ lỗi USB** và **Gỡ lỗi không dây** (Wireless debugging).
+3. Mở **Gỡ lỗi không dây**: màn hình này hiện **IP:cổng** để kết nối, ví dụ `192.168.50.162:41169`.
+
+**Trên Mac** (Terminal, trong thư mục `tv-dashboard`). Không cần Homebrew: lần đầu script tự tải
+`adb` (Android platform-tools của Google) vào `~/.tv-home/platform-tools`.
+
+Ghép đôi một lần (Android 11 trở lên):
+1. Trên TV, trong Gỡ lỗi không dây, chọn **Ghép nối thiết bị bằng mã ghép nối**. TV hiện mã 6 số và một IP:cổng **ghép đôi** (khác cổng kết nối).
+2. Khi bảng mã còn mở, chạy:
+```bash
+./scripts/tv_setup.sh pair 192.168.50.162:37123 123456   # IP:cổng ghép đôi và mã trên TV
+```
+
+Rồi kết nối và cài:
+```bash
+./scripts/tv_setup.sh connect 192.168.50.162:41169   # IP:cổng hiện ở màn hình Gỡ lỗi không dây
+./scripts/tv_setup.sh install                        # tải APK mới nhất từ GitHub rồi cài
+./scripts/tv_setup.sh home                           # đặt làm màn hình chính + bật bắt nút Home
+```
+
+- TV đời cũ không có "Gỡ lỗi không dây": bỏ bước pair, chỉ cần `connect 192.168.50.162` (cổng 5555).
+- Cổng kết nối đổi mỗi lần TV khởi động lại hoặc tắt/bật Gỡ lỗi không dây. Khi đó chạy lại `connect` với cổng mới; không cần ghép đôi lại.
+- `adb devices` hiện cùng một TV hai lần (một dòng IP:cổng, một dòng `adb-…_adb-tls-connect._tcp`) là bình thường. Script tự chọn đúng một dòng; muốn chỉ định thì `export ANDROID_SERIAL=192.168.50.162:41169`.
+- APK luôn tải được ở trang Releases của repo (`tv-home.apk`); có file sẵn thì `./scripts/tv_setup.sh install đường/dẫn/tv-home.apk`.
+
+**Ảnh yêu thích** làm nền, tự đổi mỗi 45 giây; không bấm remote 3 phút thì thành khung ảnh
+- **Lịch** dương + âm, ngày lễ Việt Nam và ngày riêng của nhà (`docs/events.json`)
+- **Từ vựng hôm nay** (3 từ/ngày lấy từ `words.json`, OK để đọc to và sang từ kế)
+- **Bạn có biết**: 6 kiến thức mới mỗi ngày (`knowledge.json`, Gemini viết lúc 6:00)
+- **Tin hay hôm nay** từ bản tin sẵn có (`brief.json`, cập nhật 6:00 và 17:00)
+- Thời tiết TP.HCM, giờ, lời chào; ô **Sao băng từ vựng** mở dashboard cũ
+
+Không root, không đụng hệ thống: Google TV gốc vẫn còn nguyên, trả lại bằng một lệnh.
+
+## Cách nó chạy
+
+1. App TV Home (thư mục `app/`) là một launcher: hiện trang `docs/home.html`, liệt kê và mở app thật trên TV.
+2. Đặt nó làm màn hình chính bằng ADB (`cmd package set-home-activity`).
+3. Google TV hay "giành lại" nút Home, nên app có thêm một dịch vụ Trợ năng nhỏ: thấy màn hình
+   Google TV hiện lên (hoặc nút Home / nút Ứng dụng trên remote Xiaomi) là mở TV Home ngay.
+   Đây cũng là cách Projectivy Launcher và các bài hướng dẫn mới nhất (cuối 2026) dùng trên TV Xiaomi.
+
+## Cài lần đầu (khoảng 10 phút)
+
+**Trên TV**
+1. Cài đặt → Hệ thống → Giới thiệu → bấm OK 7 lần vào **Bản dựng hệ điều hành Android TV** cho tới khi báo "Bạn đã là nhà phát triển".
 2. Cài đặt → Hệ thống → **Tùy chọn cho nhà phát triển** → bật **Gỡ lỗi USB** (và **Gỡ lỗi qua mạng** nếu có).
 3. Xem IP của TV: Cài đặt → Mạng và Internet → bấm vào mạng Wi-Fi đang dùng.
 
