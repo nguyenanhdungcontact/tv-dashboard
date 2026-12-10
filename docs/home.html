@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TV Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="amlich.js"></script>
+<style>
+  /* 1rem = 1% of the screen width, so the layout is the same on every TV (100rem × 56.25rem). */
+  html { font-size: 1vw; }
+  * { box-sizing: border-box; }
+  :root {
+    --ink: #f5f7ff;
+    --muted: rgba(235, 240, 255, .72);
+    --glass: rgba(12, 16, 30, .52);
+    --glass-strong: rgba(10, 13, 26, .82);
+    --edge: rgba(255, 255, 255, .14);
+    --accent: #ffd27a;
+    --accent-2: #8fd3ff;
+    --focus: #ffffff;
+    --r: .9rem;
+  }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0f1a; color: var(--ink);
+    font-family: "Be Vietnam Pro", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, .display { font-family: "Bricolage Grotesque", "Be Vietnam Pro", sans-serif; }
+
+  /* ---------- photo background ---------- */
+  #bg { position: fixed; inset: 0; overflow: hidden; background:
+      radial-gradient(80rem 40rem at 15% 10%, #2b3a7a 0%, transparent 60%),
+      radial-gradient(70rem 40rem at 90% 90%, #6a2f5f 0%, transparent 60%),
+      linear-gradient(160deg, #101634, #1b1030); }
+  #bg .ph { position: absolute; inset: -3%; background-size: cover; background-position: center;
+    opacity: 0; transition: opacity 2.4s ease; will-change: transform, opacity; }
+  #bg .ph.on { opacity: 1; animation: drift 40s ease-in-out infinite alternate; }
+  @keyframes drift { from { transform: scale(1.02) translate(0, 0); } to { transform: scale(1.09) translate(-1.5%, -1%); } }
+  #shade { position: fixed; inset: 0; pointer-events: none; transition: opacity 1.2s;
+    background: linear-gradient(180deg, rgba(5,8,18,.72) 0%, rgba(5,8,18,.18) 30%, rgba(5,8,18,.05) 50%, rgba(5,8,18,.78) 78%, rgba(5,8,18,.92) 100%); }
+
+  /* ---------- layout ---------- */
+  #ui { position: fixed; inset: 0; padding: 2.4rem 3.2rem 2.2rem; display: flex; flex-direction: column; transition: opacity .9s; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; }
+  #clock { font-size: 6.2rem; font-weight: 700; line-height: .95; letter-spacing: -.15rem; text-shadow: 0 .3rem 2rem rgba(0,0,0,.35); }
+  #date { font-size: 1.55rem; margin-top: .5rem; font-weight: 500; }
+  #lunar { font-size: 1.15rem; color: var(--muted); margin-top: .25rem; }
+  #greet { font-size: 1.15rem; color: var(--accent); margin-top: .6rem; font-weight: 500; }
+  .right { display: flex; gap: 1rem; align-items: center; }
+  #weather { text-align: right; }
+  #wNow { font-size: 2.6rem; font-weight: 700; }
+  #wDesc { font-size: 1.05rem; color: var(--muted); }
+  .pill { display: flex; align-items: center; gap: .6rem; padding: .7rem 1.1rem; border-radius: 99rem; background: var(--glass);
+    border: .1rem solid var(--edge); font-size: 1.05rem; backdrop-filter: blur(1rem); }
+
+  .label { font-size: 1.05rem; font-weight: 600; letter-spacing: .08rem; text-transform: uppercase; color: var(--muted); margin: 0 0 .7rem .2rem; }
+  #appsWrap { margin-top: 1.8rem; }
+  #apps { display: flex; gap: 1.1rem; padding: .9rem 1rem 1rem; margin: -.5rem -1rem 0; overflow: hidden; scroll-behavior: smooth; }
+  .tile { position: relative; flex: 0 0 auto; width: 12.6rem; height: 7.1rem; border-radius: var(--r); overflow: hidden;
+    background: var(--glass-strong); border: .1rem solid var(--edge); display: flex; align-items: center; justify-content: center;
+    transition: transform .18s ease, box-shadow .18s ease; }
+  .tile img.banner { width: 100%; height: 100%; object-fit: cover; }
+  .tile img.icon { width: 3.6rem; height: 3.6rem; object-fit: contain; margin-bottom: 1.4rem; }
+  .tile .name { position: absolute; left: .7rem; right: .7rem; bottom: .55rem; font-size: .95rem; font-weight: 600; text-align: center;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tile.banner-ok .name { display: none; }
+  .tile.sys { background: rgba(255,255,255,.08); flex-direction: column; gap: .3rem; }
+  .tile.sys .big { font-size: 2.3rem; line-height: 1; margin-bottom: 1.2rem; }
+  .tile.moving { outline: .25rem dashed var(--accent); }
+
+  #spacer { flex: 1; }
+  #photoNote { align-self: flex-end; font-size: .95rem; color: var(--muted); margin-bottom: .8rem; text-shadow: 0 .1rem .6rem #000; }
+
+  #cards { display: grid; grid-template-columns: 1.05fr 1fr 1fr 1.25fr; gap: 1.2rem; height: 19.5rem; }
+  .card { position: relative; border-radius: calc(var(--r) * 1.3); background: var(--glass); border: .1rem solid var(--edge);
+    backdrop-filter: blur(1.4rem) saturate(1.2); -webkit-backdrop-filter: blur(1.4rem) saturate(1.2); padding: 1.3rem 1.4rem;
+    overflow: hidden; transition: transform .18s ease, box-shadow .18s ease, background .18s; display: flex; flex-direction: column; }
+  .card h3 { margin: 0 0 .7rem; font-size: 1rem; font-weight: 700; letter-spacing: .08rem; text-transform: uppercase; color: var(--muted);
+    display: flex; justify-content: space-between; }
+  .card h3 small { font-weight: 500; letter-spacing: 0; text-transform: none; }
+  .hint { position: absolute; right: 1.2rem; bottom: .9rem; font-size: .82rem; color: var(--muted); opacity: 0; transition: opacity .2s; }
+  .f:focus .hint, .f.focus .hint { opacity: 1; }
+
+  /* calendar */
+  .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: .1rem .2rem; font-size: .9rem; text-align: center; }
+  .cal .dow { color: var(--muted); font-size: .75rem; padding-bottom: .2rem; }
+  .cal .d { padding: .14rem 0; border-radius: .4rem; line-height: 1.05; }
+  .cal .d small { display: block; font-size: .58rem; color: var(--muted); }
+  .cal .d.out { opacity: .25; }
+  .cal .d.today { background: var(--accent); color: #1a1200; font-weight: 700; }
+  .cal .d.today small { color: #3a2a00; }
+  .cal .d.ev:not(.today) { box-shadow: inset 0 -.18rem 0 var(--accent-2); }
+  .cal .d.sun { color: #ffb0a8; }
+  #calNext { margin-top: auto; font-size: .92rem; line-height: 1.35; color: var(--muted); }
+  #calNext b { color: var(--ink); font-weight: 600; }
+
+  /* word */
+  #wWord { font-family: "Bricolage Grotesque", sans-serif; font-size: 2.7rem; font-weight: 800; line-height: 1; margin-top: .2rem; word-break: break-word; }
+  #wIpa { font-size: 1rem; color: var(--accent-2); margin-top: .35rem; }
+  #wVi { font-size: 1.3rem; font-weight: 600; margin-top: .7rem; }
+  #wEx { font-size: 1rem; color: var(--muted); margin-top: .55rem; font-style: italic; line-height: 1.4; }
+
+  /* knowledge */
+  #kTopic { font-size: .9rem; color: var(--accent); font-weight: 600; }
+  #kTitle { font-size: 1.45rem; font-weight: 700; line-height: 1.25; margin: .35rem 0 .55rem; font-family: "Bricolage Grotesque", sans-serif; }
+  #kBody { font-size: 1.02rem; line-height: 1.45; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+
+  /* news */
+  #nList { display: flex; flex-direction: column; gap: .75rem; }
+  .nItem { display: grid; grid-template-columns: .35rem 1fr; gap: .8rem; align-items: start; }
+  .nItem i { display: block; width: .35rem; height: 100%; min-height: 2.4rem; border-radius: 1rem; background: var(--accent-2); }
+  .nItem b { display: block; font-size: 1.08rem; line-height: 1.32; font-weight: 600; }
+  .nItem span { font-size: .82rem; color: var(--muted); }
+
+  .dots { position: absolute; left: 1.4rem; bottom: 1rem; display: flex; gap: .35rem; }
+  .dots i { width: .45rem; height: .45rem; border-radius: 1rem; background: rgba(255,255,255,.25); }
+  .dots i.on { background: var(--ink); }
+
+  /* focus ring – big and obvious from the sofa */
+  .f { outline: none; }
+  .f:focus, .f.focus { transform: scale(1.06); box-shadow: 0 0 0 .28rem var(--focus), 0 1.2rem 3rem rgba(0,0,0,.55); z-index: 2; }
+  .card.f:focus, .card.f.focus { transform: scale(1.03); background: rgba(16, 20, 40, .74); }
+
+  /* ---------- overlays ---------- */
+  .layer { position: fixed; inset: 0; background: rgba(5, 7, 16, .86); backdrop-filter: blur(1.5rem); -webkit-backdrop-filter: blur(1.5rem);
+    display: none; flex-direction: column; padding: 3rem 4rem; z-index: 10; }
+  .layer.open { display: flex; }
+  .layer h2 { margin: 0 0 .4rem; font-size: 2.4rem; }
+  .layer .sub { color: var(--muted); font-size: 1.1rem; margin-bottom: 1.6rem; }
+  #grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.2rem; overflow: hidden; padding: .4rem; align-content: start; flex: 1; }
+  #grid .tile { width: auto; }
+  .pin { position: absolute; top: .45rem; right: .5rem; font-size: .8rem; background: var(--accent); color: #1a1200; border-radius: 1rem; padding: .1rem .5rem; font-weight: 700; }
+  #newsList { overflow: hidden; flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.6rem; align-content: start; padding: .4rem; }
+  .nCard { background: rgba(255,255,255,.06); border-radius: var(--r); padding: 1.1rem 1.3rem; border: .1rem solid var(--edge); }
+  .nCard .src { font-size: .85rem; color: var(--accent); font-weight: 600; }
+  .nCard b { display: block; font-size: 1.2rem; line-height: 1.35; margin: .3rem 0 .4rem; }
+  .nCard p { margin: 0; font-size: 1rem; line-height: 1.45; color: var(--muted); }
+  .nCard.f:focus, .nCard.f.focus { transform: scale(1.02); background: rgba(255,255,255,.12); }
+  #kList { overflow: hidden; flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 1.6rem; align-content: start; padding: .4rem; }
+
+  #menu { position: fixed; z-index: 20; display: none; min-width: 20rem; background: #151a2e; border: .1rem solid var(--edge); border-radius: var(--r);
+    padding: .6rem; box-shadow: 0 2rem 4rem rgba(0,0,0,.6); }
+  #menu.open { display: block; }
+  #menu .mi { padding: .8rem 1.1rem; border-radius: .6rem; font-size: 1.15rem; }
+  #menu .mi.f:focus, #menu .mi.f.focus { transform: none; background: var(--ink); color: #0b0f1a; box-shadow: none; }
+
+  #toast { position: fixed; left: 50%; bottom: 3rem; transform: translateX(-50%) translateY(2rem); opacity: 0; transition: all .3s;
+    background: #fff; color: #0b0f1a; padding: .8rem 1.4rem; border-radius: 99rem; font-size: 1.1rem; font-weight: 600; z-index: 30; }
+  #toast.on { opacity: 1; transform: translateX(-50%); }
+
+  /* ambient: after a while without touching the remote, only the photo and a small clock stay */
+  body.ambient #ui, body.ambient #shade { opacity: 0; }
+  #amb { position: fixed; right: 3rem; bottom: 2.4rem; text-align: right; opacity: 0; transition: opacity 1.2s; text-shadow: 0 .2rem 1.5rem rgba(0,0,0,.7); }
+  #amb b { display: block; font-size: 4rem; font-family: "Bricolage Grotesque", sans-serif; }
+  #amb span { font-size: 1.2rem; }
+  body.ambient #amb { opacity: 1; }
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="shade"></div>
+
+<div id="ui">
+  <header>
+    <div>
+      <div id="clock" class="display">--:--</div>
+      <div id="date"></div>
+      <div id="lunar"></div>
+      <div id="greet"></div>
+    </div>
+    <div class="right">
+      <div id="weather"><div id="wNow"></div><div id="wDesc"></div></div>
+    </div>
+  </header>
+
+  <div id="appsWrap">
+    <div class="label">Ứng dụng của mình</div>
+    <div id="apps"></div>
+  </div>
+
+  <div id="spacer"></div>
+  <div id="photoNote"></div>
+
+  <div id="cards">
+    <div class="card f" id="cCal" tabindex="0" data-act="cal">
+      <h3><span>Lịch</span><small id="calTitle"></small></h3>
+      <div class="cal" id="cal"></div>
+      <div id="calNext"></div>
+      <div class="hint">OK: tháng sau</div>
+    </div>
+    <div class="card f" id="cWord" tabindex="0" data-act="word">
+      <h3><span>Từ vựng hôm nay</span><small id="wIdx"></small></h3>
+      <div id="wWord"></div>
+      <div id="wIpa"></div>
+      <div id="wVi"></div>
+      <div id="wEx"></div>
+      <div class="hint">OK: từ tiếp theo</div>
+    </div>
+    <div class="card f" id="cKnow" tabindex="0" data-act="know">
+      <h3><span>Bạn có biết</span><small id="kIdx"></small></h3>
+      <div id="kTopic"></div>
+      <div id="kTitle"></div>
+      <div id="kBody"></div>
+      <div class="hint">OK: xem tất cả</div>
+    </div>
+    <div class="card f" id="cNews" tabindex="0" data-act="news">
+      <h3><span>Tin hay hôm nay</span><small id="nUpd"></small></h3>
+      <div id="nList"></div>
+      <div class="dots" id="nDots"></div>
+      <div class="hint">OK: đọc bản tin</div>
+    </div>
+  </div>
+</div>
+
+<div id="amb"><b id="ambClock"></b><span id="ambDate"></span></div>
+
+<div class="layer" id="lApps">
+  <h2>Tất cả ứng dụng</h2>
+  <div class="sub">OK để mở · giữ OK hoặc nút Menu để ghim lên màn hình chính / bỏ ghim · Back để quay lại</div>
+  <div id="grid"></div>
+</div>
+<div class="layer" id="lNews">
+  <h2>Bản tin</h2>
+  <div class="sub" id="newsSub"></div>
+  <div id="newsList"></div>
+</div>
+<div class="layer" id="lKnow">
+  <h2>Bạn có biết</h2>
+  <div class="sub">Kiến thức mới mỗi ngày</div>
+  <div id="kList"></div>
+</div>
+<div id="menu"></div>
+<div id="toast"></div>
+
+<script>
+(() => {
+  const B = window.TVHome || null;            // có khi chạy trong app trên TV
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem('tvhome.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem('tvhome.' + k, JSON.stringify(v)); } catch (e) {} },
+  };
+  const getJSON = (url) => fetch(url + (url.includes('?') ? '&' : '?') + 't=' + Math.floor(Date.now() / 6e5), { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
+  const dayNo = () => Math.floor((today().getTime() - new Date(2026, 0, 1).getTime()) / 864e5);
+  const WD = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+  function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), 2200); }
+
+  /* ================= clock, date, lunar ================= */
+  function tick() {
+    const d = new Date(), hh = String(d.getHours()).padStart(2, '0'), mm = String(d.getMinutes()).padStart(2, '0');
+    $('#clock').textContent = $('#ambClock').textContent = `${hh}:${mm}`;
+    const ds = `${WD[d.getDay()]}, ${d.getDate()} tháng ${d.getMonth() + 1}`;
+    $('#date').textContent = ds + `, ${d.getFullYear()}`;
+    $('#ambDate').textContent = ds;
+    if (window.AmLich) {
+      const l = AmLich.lunar(d);
+      $('#lunar').textContent = `Âm lịch ${l.d}/${l.m}${l.leap ? ' (nhuận)' : ''} · năm ${AmLich.canChiYear(l.y)} · ngày ${AmLich.canChiDay(l.jd)}`;
+    }
+    const h = d.getHours();
+    $('#greet').textContent = h < 5 ? 'Khuya rồi, nghỉ sớm nhé ✨' : h < 11 ? 'Chào buổi sáng ☀️' : h < 14 ? 'Buổi trưa vui vẻ 🍜' : h < 18 ? 'Chào buổi chiều 🌤' : h < 22 ? 'Buổi tối thư giãn 🌙' : 'Tối muộn rồi, nghỉ ngơi thôi 🌙';
+    if (tick.day !== d.getDate()) { tick.day = d.getDate(); renderCal(); renderWord(); loadKnowledge(); }
+  }
+
+  /* ================= calendar ================= */
+  // Ngày lễ dương lịch (tháng-ngày) và âm lịch (L tháng-ngày). Thêm ngày riêng trong events.json.
+  const HOLIDAYS = [
+    ['01-01', 'Tết Dương lịch'], ['02-14', 'Valentine'], ['03-08', 'Quốc tế Phụ nữ'], ['04-30', 'Giải phóng miền Nam'],
+    ['05-01', 'Quốc tế Lao động'], ['06-01', 'Quốc tế Thiếu nhi'], ['09-02', 'Quốc khánh'], ['10-20', 'Phụ nữ Việt Nam'],
+    ['11-20', 'Nhà giáo Việt Nam'], ['12-24', 'Đêm Giáng sinh'], ['12-25', 'Giáng sinh'], ['12-31', 'Đêm giao thừa dương lịch'],
+    ['L01-01', 'Tết Nguyên đán'], ['L01-15', 'Rằm tháng Giêng'], ['L03-10', 'Giỗ Tổ Hùng Vương'], ['L05-05', 'Tết Đoan ngọ'],
+    ['L07-15', 'Vu Lan'], ['L08-15', 'Tết Trung thu'], ['L12-23', 'Ông Công Ông Táo'],
+  ];
+  let personal = [];      // [{date:"MM-DD" | "LMM-DD" | "YYYY-MM-DD", title}]
+  let calOffset = 0;
+  const pad = n => String(n).padStart(2, '0');
+  function eventsOn(d) {
+    const md = `${pad(d.getMonth() + 1)}-${pad(d.getDate())}`, ymd = `${d.getFullYear()}-${md}`;
+    let lkey = null;
+    if (window.AmLich) { const l = AmLich.lunar(d); if (!l.leap) lkey = `L${pad(l.m)}-${pad(l.d)}`; }
+    const out = [];
+    for (const [k, t] of HOLIDAYS) if (k === md || k === lkey) out.push(t);
+    for (const e of personal) if (e.date === md || e.date === ymd || e.date === lkey) out.push(e.title);
+    return out;
+  }
+  function renderCal() {
+    const t = today(), first = new Date(t.getFullYear(), t.getMonth() + calOffset, 1);
+    $('#calTitle').textContent = `Tháng ${first.getMonth() + 1}/${first.getFullYear()}`;
+    let h = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map(x => `<div class="dow">${x}</div>`).join('');
+    const start = new Date(first); start.setDate(1 - ((first.getDay() + 6) % 7));
+    for (let i = 0; i < 42; i++) {
+      const d = new Date(start); d.setDate(start.getDate() + i);
+      if (i >= 35 && d.getMonth() !== first.getMonth()) break;
+      const l = window.AmLich ? AmLich.lunar(d) : null;
+      const cls = ['d'];
+      if (d.getMonth() !== first.getMonth()) cls.push('out');
+      if (+d === +t) cls.push('today');
+      if (d.getDay() === 0) cls.push('sun');
+      if (eventsOn(d).length) cls.push('ev');
+      const ls = l ? (l.d === 1 ? `${l.d}/${l.m}` : l.d) : '';
+      h += `<div class="${cls.join(' ')}">${d.getDate()}<small>${ls}</small></div>`;
+    }
+    $('#cal').innerHTML = h;
+    // 2 sự kiện sắp tới (trong 60 ngày)
+    const next = [];
+    for (let i = 0; i < 60 && next.length < 2; i++) {
+      const d = new Date(t); d.setDate(t.getDate() + i);
+      for (const e of eventsOn(d)) if (next.length < 2) next.push(`<b>${i === 0 ? 'Hôm nay' : i === 1 ? 'Ngày mai' : `${d.getDate()}/${d.getMonth() + 1}`}</b> · ${esc(e)}${i > 1 ? ` <span>(còn ${i} ngày)</span>` : ''}`);
+    }
+    $('#calNext').innerHTML = next.join('<br>');
+  }
+
+  /* ================= word of the day ================= */
+  let words = [], wordStep = 0;
+  function renderWord() {
+    if (!words.length) { $('#wWord').textContent = '…'; return; }
+    const i = (dayNo() * 3 + wordStep) % words.length, w = words[i];
+    $('#wWord').textContent = w.w;
+    $('#wIpa').textContent = [w.ipa, w.pos].filter(Boolean).join(' · ');
+    $('#wVi').textContent = w.vi || '';
+    $('#wEx').textContent = w.ex ? `“${w.ex}”` : '';
+    $('#wIdx').textContent = `${(wordStep % 3) + 1}/3`;
+  }
+  function speak(text) {
+    if (!('speechSynthesis' in window)) return;
+    try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = .9; speechSynthesis.speak(u); } catch (e) {}
+  }
+
+  /* ================= knowledge ================= */
+  let facts = [], factStep = 0;
+  function loadKnowledge() {
+    getJSON('knowledge.json').then(k => { facts = (k.items || []); factStep = 0; renderFact(); renderKnowList(); })
+      .catch(() => { $('#kTitle').textContent = 'Chưa có kiến thức mới hôm nay'; });
+  }
+  function renderFact() {
+    if (!facts.length) return;
+    const f = facts[factStep % facts.length];
+    $('#kTopic').textContent = f.topic || '';
+    $('#kTitle').textContent = f.title || '';
+    $('#kBody').textContent = f.body || '';
+    $('#kIdx').textContent = `${(factStep % facts.length) + 1}/${facts.length}`;
+  }
+  function renderKnowList() {
+    $('#kList').innerHTML = facts.map(f => `<div class="nCard f" tabindex="0"><div class="src">${esc(f.topic)}</div><b>${esc(f.title)}</b><p>${esc(f.body)}</p></div>`).join('');
+  }
+
+  /* ================= news ================= */
+  let news = [], newsPage = 0;
+  function loadNews() {
+    getJSON('brief.json').then(b => {
+      const pick = [];
+      const secs = b.sections || [];
+      // xen kẽ các nhóm để trang đầu có đủ thứ
+      for (let i = 0; i < 12; i++) for (const s of secs) if (s.items[i]) pick.push({ ...s.items[i], sec: s.name });
+      news = pick;
+      $('#nUpd').textContent = (b.updated || '').replace('Cập nhật ', '').split(' ')[0] || '';
+      $('#newsSub').textContent = b.updated || '';
+      renderNews();
+      $('#newsList').innerHTML = news.slice(0, 20).map(n => `<div class="nCard f" tabindex="0"><div class="src">${esc(n.sec)} · ${esc(n.source)} · ${esc(n.time || '')}</div><b>${esc(n.title)}</b><p>${esc(n.summary)}</p></div>`).join('');
+    }).catch(() => { $('#nList').innerHTML = '<span style="color:var(--muted)">Chưa tải được bản tin</span>'; });
+  }
+  function renderNews() {
+    if (!news.length) return;
+    const pages = Math.min(4, Math.ceil(news.length / 3));
+    const p = newsPage % pages;
+    $('#nList').innerHTML = news.slice(p * 3, p * 3 + 3).map(n => `<div class="nItem"><i></i><div><b>${esc(n.title)}</b><span>${esc(n.sec)} · ${esc(n.source)}</span></div></div>`).join('');
+    $('#nDots').innerHTML = Array.from({ length: pages }, (_, i) => `<i class="${i === p ? 'on' : ''}"></i>`).join('');
+  }
+
+  /* ================= weather (Open-Meteo, không cần khóa) ================= */
+  const PLACE = store.get('place', { name: 'TP.HCM', lat: 10.78, lon: 106.70 });
+  const WMO = { 0: ['☀️', 'Trời quang'], 1: ['🌤', 'Ít mây'], 2: ['⛅', 'Có mây'], 3: ['☁️', 'Nhiều mây'], 45: ['🌫', 'Sương mù'], 48: ['🌫', 'Sương mù'],
+    51: ['🌦', 'Mưa phùn'], 53: ['🌦', 'Mưa phùn'], 55: ['🌦', 'Mưa phùn'], 61: ['🌧', 'Mưa nhỏ'], 63: ['🌧', 'Mưa'], 65: ['🌧', 'Mưa to'],
+    80: ['🌦', 'Mưa rào'], 81: ['🌧', 'Mưa rào'], 82: ['⛈', 'Mưa rào lớn'], 95: ['⛈', 'Dông'], 96: ['⛈', 'Dông'], 99: ['⛈', 'Dông'] };
+  function loadWeather() {
+    fetch(`https://api.open-meteo.com/v1/forecast?latitude=${PLACE.lat}&longitude=${PLACE.lon}&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FHo_Chi_Minh&forecast_days=1`)
+      .then(r => r.json()).then(w => {
+        const [ic, tx] = WMO[w.current.weather_code] || ['🌡', ''];
+        $('#wNow').textContent = `${ic} ${Math.round(w.current.temperature_2m)}°`;
+        $('#wDesc').textContent = `${PLACE.name} · ${tx} · ${Math.round(w.daily.temperature_2m_min[0])}–${Math.round(w.daily.temperature_2m_max[0])}° · mưa ${w.daily.precipitation_probability_max[0] ?? 0}%`;
+      }).catch(() => {});
+  }
+
+  /* ================= photos ================= */
+  let photos = [], photoIdx = -1;
+  function loadPhotos() {
+    let list = [];
+    try { if (B) list = JSON.parse(B.photos()); } catch (e) {}
+    const done = l => {
+      const changed = l.join() !== photos.join();
+      photos = l;
+      if (changed) { photoIdx = Math.floor(Math.random() * Math.max(1, l.length)) - 1; nextPhoto(); }
+      $('#photoNote').textContent = photos.length ? '' : 'Thêm ảnh yêu thích: chạy scripts/tv_setup.sh photos';
+    };
+    if (list.length) return done(list);
+    getJSON('photos.json').then(j => done((j.photos || j).map(p => /^https?:/.test(p) ? p : 'photos/' + p))).catch(() => done([]));
+  }
+  function nextPhoto() {
+    if (!photos.length) return;
+    photoIdx = (photoIdx + 1) % photos.length;
+    const url = photos[photoIdx], img = new Image();
+    img.onload = () => {
+      const el = document.createElement('div');
+      el.className = 'ph'; el.style.backgroundImage = `url("${url}")`;
+      $('#bg').appendChild(el);
+      requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('on')));
+      const olds = [...$('#bg').children].slice(0, -1);
+      setTimeout(() => olds.forEach(o => o.remove()), 2600);
+    };
+    img.src = url;
+  }
+
+  /* ================= apps ================= */
+  const DEMO_APPS = [
+    ['com.google.android.youtube.tv', 'YouTube'], ['com.netflix.ninja', 'Netflix'], ['com.spotify.tv.android', 'Spotify'],
+    ['com.fptplay.tv', 'FPT Play'], ['vieon.tv', 'VieON'], ['com.google.android.apps.youtube.music', 'YouTube Music'],
+    ['com.android.tv.settings', 'Cài đặt'], ['com.google.android.play.games', 'Play Games'], ['com.mi.tv.game', 'Mi Game'],
+  ].map(([pkg, label]) => ({ pkg, label, tv: true }));
+  const FAV_HINT = /youtube|netflix|spotify|fpt ?play|vieon|tv360|prime video|disney|galaxy play|mytv|k\+|apple tv|zing|nhaccuatui|vtv|plex|kodi|smarttube/i;
+  const NOT_APPS = /^(com\.android\.tv\.settings|com\.google\.android\.tv\.remote|com\.google\.android\.katniss)$/;
+  let apps = [], pins = store.get('pins', null);
+  function loadApps() {
+    try { apps = B ? JSON.parse(B.apps()) : DEMO_APPS; } catch (e) { apps = []; }
+    apps.sort((a, b) => a.label.localeCompare(b.label, 'vi'));
+    if (!pins) {   // lần đầu: tự đoán những app hay dùng
+      pins = apps.filter(a => FAV_HINT.test(a.label)).map(a => a.pkg).slice(0, 8);
+      if (pins.length < 4) pins = pins.concat(apps.filter(a => a.tv && !pins.includes(a.pkg) && !NOT_APPS.test(a.pkg)).map(a => a.pkg)).slice(0, 6);
+      store.set('pins', pins);
+    }
+    renderApps(); renderGrid();
+  }
+  const iconUrl = pkg => B ? `https://tvhome.local/icon/${encodeURIComponent(pkg)}` : '';
+  function tileHtml(a, extra = '') {
+    const img = B ? `<img src="${iconUrl(a.pkg)}" onload="this.className=this.naturalWidth>this.naturalHeight*1.3?'banner':'icon';this.parentNode.classList.toggle('banner-ok',this.className==='banner')">` : '';
+    return `<div class="tile f" tabindex="0" data-pkg="${esc(a.pkg)}">${img}<div class="name">${esc(a.label)}</div>${extra}</div>`;
+  }
+  function renderApps() {
+    const byPkg = Object.fromEntries(apps.map(a => [a.pkg, a]));
+    const list = pins.map(p => byPkg[p]).filter(Boolean);
+    $('#apps').innerHTML = list.map(a => tileHtml(a)).join('') +
+      `<div class="tile sys f" tabindex="0" data-act="dash"><div class="big">🌠</div><div class="name">Sao băng từ vựng</div></div>` +
+      `<div class="tile sys f" tabindex="0" data-act="all"><div class="big">▦</div><div class="name">Tất cả ứng dụng</div></div>` +
+      `<div class="tile sys f" tabindex="0" data-act="settings"><div class="big">⚙︎</div><div class="name">Cài đặt TV</div></div>`;
+  }
+  function renderGrid() {
+    $('#grid').innerHTML = apps.map(a => tileHtml(a, pins.includes(a.pkg) ? '<div class="pin">Đã ghim</div>' : '')).join('') +
+      `<div class="tile sys f" tabindex="0" data-act="stock"><div class="big">G</div><div class="name">Màn hình Google TV gốc</div></div>`;
+  }
+  function launch(pkg) {
+    if (!B) return toast('Xem thử trên máy tính: trên TV sẽ mở ' + pkg);
+    if (!B.launch(pkg)) toast('Không mở được ứng dụng này');
+  }
+  function togglePin(pkg) {
+    const a = apps.find(x => x.pkg === pkg); if (!a) return;
+    if (pins.includes(pkg)) { pins = pins.filter(p => p !== pkg); toast(`Đã bỏ ${a.label} khỏi màn hình chính`); }
+    else { pins.push(pkg); toast(`Đã ghim ${a.label}`); }
+    store.set('pins', pins); renderApps();
+    const keep = document.activeElement?.dataset.pkg; renderGrid();
+    if (keep) focus($(`#grid [data-pkg="${CSS.escape(keep)}"]`));
+  }
+  function movePin(pkg, dir) {
+    const i = pins.indexOf(pkg), j = i + dir;
+    if (i < 0 || j < 0 || j >= pins.length) return;
+    [pins[i], pins[j]] = [pins[j], pins[i]]; store.set('pins', pins); renderApps();
+    focus($(`#apps [data-pkg="${CSS.escape(pkg)}"]`));
+  }
+
+  /* ================= action menu ================= */
+  let menuFor = null;
+  function openMenu(el) {
+    const pkg = el.dataset.pkg; if (!pkg) return;
+    const inHome = el.closest('#apps'), a = apps.find(x => x.pkg === pkg);
+    const items = [];
+    items.push(['open', 'Mở ' + (a ? a.label : '')]);
+    if (inHome) { items.push(['left', '← Chuyển sang trái'], ['right', 'Chuyển sang phải →']); }
+    items.push(['pin', pins.includes(pkg) ? 'Bỏ khỏi màn hình chính' : 'Ghim lên màn hình chính']);
+    if (B) items.push(['info', 'Thông tin ứng dụng (gỡ, tắt…)']);
+    const m = $('#menu');
+    m.innerHTML = items.map(([k, t]) => `<div class="mi f" tabindex="0" data-mi="${k}">${esc(t)}</div>`).join('');
+    const r = el.getBoundingClientRect();
+    m.classList.add('open');
+    const mw = m.offsetWidth, mh = m.offsetHeight;
+    m.style.left = Math.min(innerWidth - mw - 20, Math.max(20, r.left)) + 'px';
+    m.style.top = (r.bottom + mh + 20 < innerHeight ? r.bottom + 14 : r.top - mh - 14) + 'px';
+    menuFor = el; focus(m.querySelector('.mi'));
+  }
+  function closeMenu() { $('#menu').classList.remove('open'); const el = menuFor; menuFor = null; if (el && document.contains(el)) focus(el); }
+  function menuAction(k) {
+    const pkg = menuFor?.dataset.pkg; closeMenu();
+    if (!pkg) return;
+    if (k === 'open') launch(pkg);
+    if (k === 'left') movePin(pkg, -1);
+    if (k === 'right') movePin(pkg, 1);
+    if (k === 'pin') togglePin(pkg);
+    if (k === 'info') B.openAppInfo(pkg);
+  }
+
+  /* ================= layers ================= */
+  let layer = null, lastMainFocus = null;
+  function openLayer(id) {
+    lastMainFocus = document.activeElement;
+    layer = $('#' + id); layer.classList.add('open');
+    focus(layer.querySelector('.f'));
+  }
+  function closeLayer() {
+    if (!layer) return false;
+    layer.classList.remove('open'); layer = null;
+    focus(lastMainFocus && document.contains(lastMainFocus) ? lastMainFocus : $('#apps .f'));
+    return true;
+  }
+
+  /* ================= remote control (spatial navigation) ================= */
+  function scope() { return $('#menu.open') || layer || $('#ui'); }
+  function focus(el) {
+    if (!el) return;
+    el.focus({ preventScroll: true });
+    // cuộn hàng ứng dụng / lưới cho phần tử đang chọn hiện trong màn hình
+    const box = el.closest('#apps, #grid, #newsList, #kList');
+    if (box) {
+      const r = el.getBoundingClientRect(), b = box.getBoundingClientRect();
+      if (box.id === 'apps') {
+        if (r.right > b.right - 20) box.scrollLeft += r.right - b.right + 40;
+        if (r.left < b.left + 20) box.scrollLeft -= b.left - r.left + 40;
+      } else {
+        if (r.bottom > b.bottom - 10) box.scrollTop += r.bottom - b.bottom + 30;
+        if (r.top < b.top + 10) box.scrollTop -= b.top - r.top + 30;
+      }
+    }
+  }
+  function move(dir) {
+    const cur = document.activeElement, items = [...scope().querySelectorAll('.f')].filter(e => e.offsetParent);
+    if (!cur || !items.includes(cur)) return focus(items[0]);
+    const c = cur.getBoundingClientRect(), cx = c.left + c.width / 2, cy = c.top + c.height / 2;
+    let best = null, bestScore = Infinity;
+    for (const el of items) {
+      if (el === cur) continue;
+      const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+      const dx = x - cx, dy = y - cy;
+      let main, side;
+      if (dir === 'L') { if (r.right > c.left + 2) continue; main = -dx; side = Math.abs(dy); }
+      if (dir === 'R') { if (r.left < c.right - 2) continue; main = dx; side = Math.abs(dy); }
+      if (dir === 'U') { if (r.bottom > c.top + 2) continue; main = -dy; side = Math.abs(dx); }
+      if (dir === 'D') { if (r.top < c.bottom - 2) continue; main = dy; side = Math.abs(dx); }
+      const score = main + side * 2.2;
+      if (score < bestScore) { bestScore = score; best = el; }
+    }
+    if (best) focus(best);
+  }
+  function activate(el) {
+    if (!el) return;
+    if (el.dataset.mi) return menuAction(el.dataset.mi);
+    if (el.dataset.pkg) return launch(el.dataset.pkg);
+    switch (el.dataset.act) {
+      case 'all': openLayer('lApps'); break;
+      case 'dash': location.href = 'index.html'; break;
+      case 'settings': B ? B.openSettings() : toast('Mở Cài đặt của TV'); break;
+      case 'stock': if (B && !B.openStockHome()) toast('Không tìm thấy màn hình gốc'); break;
+      case 'cal': calOffset = (calOffset + 1) % 3; renderCal(); break;
+      case 'word': wordStep++; renderWord(); speak($('#wWord').textContent); break;
+      case 'know': if (facts.length) openLayer('lKnow'); break;
+      case 'news': if (news.length) openLayer('lNews'); break;
+    }
+  }
+
+  let okDown = 0, okLong = false;
+  window.addEventListener('keydown', e => {
+    wake();
+    const k = e.key;
+    if (k === 'ArrowLeft') { e.preventDefault(); move('L'); }
+    else if (k === 'ArrowRight') { e.preventDefault(); move('R'); }
+    else if (k === 'ArrowUp') { e.preventDefault(); move('U'); }
+    else if (k === 'ArrowDown') { e.preventDefault(); move('D'); }
+    else if (k === 'Enter' || k === ' ' || e.keyCode === 23) {
+      e.preventDefault();
+      if (!e.repeat) { okDown = Date.now(); okLong = false; }
+      else if (!okLong && Date.now() - okDown > 600) { okLong = true; openMenu(document.activeElement); }
+    }
+    else if (k === 'ContextMenu' || e.keyCode === 82 || e.keyCode === 93) { e.preventDefault(); openMenu(document.activeElement); }
+    else if (k === 'Escape' || k === 'Backspace') { e.preventDefault(); window.tvBack(); }
+  });
+  window.addEventListener('keyup', e => {
+    if (e.key === 'Enter' || e.key === ' ' || e.keyCode === 23) { e.preventDefault(); if (!okLong) activate(document.activeElement); okLong = false; }
+  });
+  document.addEventListener('click', e => { const f = e.target.closest('.f'); if (f) { focus(f); activate(f); } });
+  document.addEventListener('contextmenu', e => { const f = e.target.closest('.f'); if (f) { e.preventDefault(); openMenu(f); } });
+
+  /* ================= ambient photo-frame mode ================= */
+  const AMBIENT_MS = 3 * 60 * 1000;
+  let idleT = null;
+  function wake() {
+    document.body.classList.remove('ambient');
+    clearTimeout(idleT);
+    idleT = setTimeout(() => { if (!layer && photos.length) document.body.classList.add('ambient'); }, AMBIENT_MS);
+  }
+
+  /* ================= hooks used by the Android app ================= */
+  window.tvBack = function () {
+    if (document.body.classList.contains('ambient')) return wake();
+    if ($('#menu.open')) return closeMenu();
+    if (closeLayer()) return;
+    focus($('#apps .f'));
+  };
+  window.tvShow = function (view) {
+    wake();
+    if ($('#menu.open')) closeMenu();
+    if (view === 'apps') { if (layer && layer.id !== 'lApps') closeLayer(); if (!layer) openLayer('lApps'); return; }
+    closeLayer(); focus($('#apps .f'));
+  };
+  let lastRefresh = Date.now();
+  window.tvResume = function () {
+    wake(); loadApps(); loadPhotos();
+    if (Date.now() - lastRefresh > 20 * 60 * 1000) { lastRefresh = Date.now(); refreshData(); }
+  };
+  function refreshData() { loadNews(); loadWeather(); loadKnowledge(); getJSON('events.json').then(e => { personal = e.events || e; renderCal(); }).catch(() => {}); }
+
+  /* ================= start ================= */
+  tick(); setInterval(tick, 10 * 1000);
+  getJSON('words.json').then(w => { words = Array.isArray(w) ? w : (w.words || []); renderWord(); }).catch(() => {});
+  loadApps(); loadPhotos(); refreshData();
+  setInterval(nextPhoto, 45 * 1000);
+  setInterval(() => { newsPage++; renderNews(); }, 20 * 1000);
+  setInterval(() => { if (document.activeElement?.id !== 'cKnow') { factStep++; renderFact(); } }, 90 * 1000);
+  setInterval(() => { lastRefresh = Date.now(); refreshData(); }, 30 * 60 * 1000);
+  wake();
+  setTimeout(() => focus($('#apps .f')), 50);
+})();
+</script>
+</body>
+</html>

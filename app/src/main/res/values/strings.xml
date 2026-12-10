@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">TV Dashboard</string>
+    <string name="app_name">TV Home</string>
+    <string name="service_name">TV Home – nút Home</string>
+    <string name="service_desc">Khi bấm nút Home trên remote, mở màn hình chính TV Home thay cho màn hình Google TV có quảng cáo.</string>
 </resources>

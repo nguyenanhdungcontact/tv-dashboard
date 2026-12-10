@@ -30,11 +30,17 @@ jobs:
           NEWS_MODEL: ${{ vars.NEWS_MODEL }}
         run: python scripts/news_daily.py
 
+      - name: "Bạn có biết" for the TV home screen (once a day)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/knowledge_daily.py || echo "Không tạo được kiến thức mới, giữ bản cũ."
+
       - name: Commit
         run: |
           git config user.name "tv-dashboard-bot"
           git config user.email "tv-dashboard-bot@users.noreply.github.com"
-          git add docs/brief.json
+          git add docs/brief.json docs/knowledge.json
+          [ -e scripts/knowledge_state.json ] && git add scripts/knowledge_state.json
           if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
           git commit -m "Bản tin $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M')"
           bash scripts/git_sync.sh

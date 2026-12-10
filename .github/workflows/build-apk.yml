@@ -35,7 +35,9 @@ jobs:
       - name: Bundle the dashboard into the app (offline fallback)
         run: |
           mkdir -p app/src/main/assets
-          cp docs/index.html app/src/main/assets/index.html
+          for f in home.html index.html amlich.js learn-core.js words.json brief.json knowledge.json events.json; do
+            [ -e "docs/$f" ] && cp "docs/$f" "app/src/main/assets/$f"
+          done
 
       - name: Build APK
         run: |

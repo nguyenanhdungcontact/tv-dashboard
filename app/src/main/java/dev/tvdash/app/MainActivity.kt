@@ -2,6 +2,7 @@ package dev.tvdash.app
 
 import android.annotation.SuppressLint
 import android.app.Activity
+import android.content.Intent
 import android.graphics.Color
 import android.net.Uri
 import android.os.Bundle
@@ -20,99 +21,135 @@ import android.webkit.WebView
 import android.webkit.WebViewClient
 
 /**
+ * TV Home: the TV's home screen (docs/home.html) plus the existing dashboards (index.html …),
+ * all in one full-screen WebView.
+ *
  * Remote keys:
- * - Back: handled by the page (closes the word card / leaves the news rail). Hold Back ~1s to quit.
- * - Exit (and Escape on a keyboard): quits the app.
- * - Play/Pause: pauses the dashboard.
+ * - Home: always comes back to home.html.
+ * - Back: handled by the page (closes panels). On another page, holding Back ~1s goes home.
+ * - Play/Pause: sent to the page as Space.
  */
 class MainActivity : Activity() {
 
     private lateinit var web: WebView
+    private lateinit var bridge: HomeBridge
     private val handler = Handler(Looper.getMainLooper())
 
-    private val remoteUrl: String = BuildConfig.DASHBOARD_URL
-    private val localUrl = "file:///android_asset/index.html"
-    private val remoteHost: String? = Uri.parse(remoteUrl).host
-    private var showingFallback = false
+    private val baseUrl: String = BuildConfig.DASHBOARD_URL.let { if (it.isBlank() || it.endsWith("/")) it else "$it/" }
+    private val localBase = "file:///android_asset/"
+    private val remoteHost: String? = Uri.parse(baseUrl).host
+    private var usingLocal = baseUrl.isBlank()
 
-    private val reloadEveryMs = 6 * 60 * 60 * 1000L
-    private val reloadAfterAwayMs = 30 * 1000L
-    private var pausedAt = 0L
+    /** The home page is reloaded at most this often, so coming back from an app is instant. */
+    private val homeReloadMs = 3 * 60 * 60 * 1000L
+    private var loadedAt = 0L
     private var backDownAt = 0L
 
-    private val reloader = object : Runnable {
-        override fun run() {
-            loadDashboard()
-            handler.postDelayed(this, reloadEveryMs)
-        }
-    }
-
-    @SuppressLint("SetJavaScriptEnabled")
+    @SuppressLint("SetJavaScriptEnabled", "JavascriptInterface")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
 
         web = WebView(this)
-        web.setBackgroundColor(Color.parseColor("#060A24"))
+        web.setBackgroundColor(Color.parseColor("#0B0F1A"))
         setContentView(web)
+
+        bridge = HomeBridge(this) { on -> keepAwake(on) }
+        web.addJavascriptInterface(bridge, "TVHome")
 
         web.settings.apply {
             javaScriptEnabled = true
             domStorageEnabled = true
             mediaPlaybackRequiresUserGesture = false
-            cacheMode = WebSettings.LOAD_NO_CACHE
+            cacheMode = WebSettings.LOAD_DEFAULT
             useWideViewPort = true
             loadWithOverviewMode = true
+            // offline copy in the APK reads its JSON files from file:///android_asset/
+            allowFileAccess = true
+            allowFileAccessFromFileURLs = true
         }
 
         web.webChromeClient = WebChromeClient()
         web.webViewClient = object : WebViewClient() {
+            override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
+                val u = request.url
+                if (u.host == HomeBridge.HOST) return bridge.serve(u.path ?: "")
+                return null
+            }
             override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
-                if (request.isForMainFrame) useFallback()
+                if (request.isForMainFrame) useLocal()
             }
             override fun onReceivedHttpError(view: WebView, request: WebResourceRequest, response: WebResourceResponse) {
-                if (request.isForMainFrame && response.statusCode >= 400) useFallback()
+                if (request.isForMainFrame && response.statusCode >= 400) useLocal()
             }
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
                 val url = request.url
                 val allowed = url.scheme == "file" || (remoteHost != null && url.host == remoteHost)
                 return !allowed
             }
+            override fun onPageFinished(view: WebView, url: String) {
+                keepAwake(!isHomePage(url))
+            }
         }
 
-        loadDashboard()
+        openPage(if (intent?.getStringExtra(EXTRA_VIEW) == "dashboard") "index.html" else "home.html")
+        intent?.getStringExtra(EXTRA_VIEW)?.let { v -> handler.postDelayed({ showView(v) }, 1500) }
         web.requestFocus()
     }
 
-    private fun loadDashboard() {
-        if (remoteUrl.isBlank()) {
-            showingFallback = true
-            web.loadUrl(localUrl)
+    private fun isHomePage(url: String?) = url != null && url.contains("home.html")
+
+    private fun openPage(page: String) {
+        loadedAt = SystemClock.elapsedRealtime()
+        if (usingLocal) {
+            web.loadUrl(localBase + page)
         } else {
-            showingFallback = false
-            web.settings.cacheMode = WebSettings.LOAD_NO_CACHE
-            val sep = if (remoteUrl.contains("?")) "&" else "?"
-            web.loadUrl(remoteUrl + sep + "t=" + System.currentTimeMillis())
+            web.loadUrl(baseUrl + page + "?t=" + System.currentTimeMillis() / 60000)
         }
     }
 
-    private fun useFallback() {
-        if (!showingFallback) {
-            showingFallback = true
-            web.settings.cacheMode = WebSettings.LOAD_DEFAULT
-            web.loadUrl(localUrl)
+    private fun useLocal() {
+        if (usingLocal) return
+        usingLocal = true
+        val page = Uri.parse(web.url ?: "").lastPathSegment ?: "home.html"
+        web.loadUrl(localBase + page)
+        // try the online version again later
+        handler.postDelayed({ usingLocal = baseUrl.isBlank() }, 10 * 60 * 1000L)
+    }
+
+    private fun keepAwake(on: Boolean) {
+        if (on) window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        else window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+    }
+
+    private fun showView(view: String) {
+        web.evaluateJavascript("window.tvShow && window.tvShow(${org.json.JSONObject.quote(view)});", null)
+    }
+
+    private fun goHome(view: String?) {
+        if (!isHomePage(web.url) || SystemClock.elapsedRealtime() - loadedAt > homeReloadMs) {
+            openPage("home.html")
+            if (view != null) handler.postDelayed({ showView(view) }, 1500)
+        } else {
+            showView(view ?: "home")
         }
     }
 
-    private fun quit() {
-        finish()
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        val view = intent.getStringExtra(EXTRA_VIEW)
+        if (view == "dashboard") { openPage("index.html"); return }
+        val fromHome = intent.hasCategory(Intent.CATEGORY_HOME) || intent.getBooleanExtra(EXTRA_FROM_HOME_KEY, false)
+        if (fromHome || view != null) goHome(view)
     }
 
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
         when (event.keyCode) {
-            // Remote "Exit" button usually arrives as ESCAPE (some remotes use TV-specific codes).
             KeyEvent.KEYCODE_ESCAPE -> {
-                if (event.action == KeyEvent.ACTION_UP) quit()
+                if (event.action == KeyEvent.ACTION_UP) {
+                    if (isHomePage(web.url)) web.evaluateJavascript("window.tvBack && window.tvBack();", null)
+                    else goHome(null)
+                }
                 return true
             }
 
@@ -120,11 +157,16 @@ class MainActivity : Activity() {
                 when (event.action) {
                     KeyEvent.ACTION_DOWN -> {
                         if (event.repeatCount == 0) backDownAt = SystemClock.elapsedRealtime()
-                        // Holding Back for about a second also quits.
-                        if (SystemClock.elapsedRealtime() - backDownAt > 1000) quit()
+                        if (!isHomePage(web.url) && event.repeatCount > 0 &&
+                            SystemClock.elapsedRealtime() - backDownAt > 1000) {
+                            backDownAt = Long.MAX_VALUE / 2
+                            goHome(null)
+                        }
                     }
                     KeyEvent.ACTION_UP -> {
-                        if (SystemClock.elapsedRealtime() - backDownAt <= 1000) {
+                        val held = SystemClock.elapsedRealtime() - backDownAt
+                        if (held in 0..1000) {
+                            // On the home page Back never leaves: this app is the home screen.
                             web.evaluateJavascript("window.tvBack && window.tvBack();", null)
                         }
                     }
@@ -154,16 +196,15 @@ class MainActivity : Activity() {
         super.onResume()
         hideSystemUi()
         web.onResume()
-        if (pausedAt > 0 && SystemClock.elapsedRealtime() - pausedAt > reloadAfterAwayMs) {
-            loadDashboard()
+        web.resumeTimers()
+        if (SystemClock.elapsedRealtime() - loadedAt > homeReloadMs) {
+            openPage(if (isHomePage(web.url)) "home.html" else (Uri.parse(web.url ?: "").lastPathSegment ?: "home.html"))
+        } else {
+            web.evaluateJavascript("window.tvResume && window.tvResume();", null)
         }
-        handler.removeCallbacks(reloader)
-        handler.postDelayed(reloader, reloadEveryMs)
     }
 
     override fun onPause() {
-        pausedAt = SystemClock.elapsedRealtime()
-        handler.removeCallbacks(reloader)
         web.onPause()
         super.onPause()
     }
@@ -172,5 +213,10 @@ class MainActivity : Activity() {
         handler.removeCallbacksAndMessages(null)
         web.destroy()
         super.onDestroy()
+    }
+
+    companion object {
+        const val EXTRA_VIEW = "view"
+        const val EXTRA_FROM_HOME_KEY = "fromHomeKey"
     }
 }
