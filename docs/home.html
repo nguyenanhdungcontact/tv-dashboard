@@ -67,6 +67,8 @@
   .tile.sys { background: rgba(255,255,255,.08); flex-direction: column; gap: .3rem; }
   .tile.sys .big { font-size: 2.3rem; line-height: 1; margin-bottom: 1.2rem; }
   .tile.moving { outline: .25rem dashed var(--accent); }
+  .tile svg.art { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .tile.art-tile { border-color: rgba(255,255,255,.14); }
 
   #spacer { flex: 1; }
   #photoNote { align-self: flex-end; font-size: .95rem; color: var(--muted); margin-bottom: .8rem; text-shadow: 0 .1rem .6rem #000; }
@@ -420,9 +422,32 @@
   ].map(([pkg, label]) => ({ pkg, label, tv: true }));
   const FAV_HINT = /youtube|netflix|spotify|fpt ?play|vieon|tv360|prime video|disney|galaxy play|mytv|k\+|apple tv|zing|nhaccuatui|vtv|plex|kodi|smarttube/i;
   const NOT_APPS = /^(com\.android\.tv\.settings|com\.google\.android\.tv\.remote|com\.google\.android\.katniss)$/;
+  /* logo riêng cho vài ô (thay biểu tượng gốc của app) */
+  const PHIMPAL_ART = `<svg class="art" viewBox="0 0 252 142" aria-hidden="true">
+    <rect width="252" height="142" fill="#111114"/>
+    <circle cx="66" cy="71" r="25" fill="#ff5a36"/>
+    <path d="M59.5 60.5 L78 71 L59.5 81.5 Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <text x="102" y="82" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.8" fill="#fff">Phim<tspan fill="#ff5a36">pal</tspan></text>
+  </svg>`;
+  const SAOBANG_ART = `<svg class="art" viewBox="0 0 252 142" aria-hidden="true">
+    <defs>
+      <linearGradient id="sbSky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1033"/><stop offset=".6" stop-color="#241a5c"/><stop offset="1" stop-color="#5b2a86"/></linearGradient>
+      <linearGradient id="sbTrail" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffd27a" stop-opacity="0"/><stop offset="1" stop-color="#ffe7a8"/></linearGradient>
+      <radialGradient id="sbGlow"><stop offset="0" stop-color="#fff3c4" stop-opacity=".9"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="252" height="142" fill="url(#sbSky)"/>
+    <g fill="#fff"><circle cx="30" cy="22" r="1.2" opacity=".7"/><circle cx="118" cy="16" r="1" opacity=".5"/><circle cx="160" cy="112" r="1.1" opacity=".5"/><circle cx="232" cy="96" r="1.3" opacity=".7"/><circle cx="84" cy="30" r=".9" opacity=".6"/><circle cx="214" cy="128" r=".9" opacity=".5"/></g>
+    <path d="M150 74 L206 30" stroke="url(#sbTrail)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="208" cy="29" r="16" fill="url(#sbGlow)"/>
+    <path d="M208 19 L210.8 26.2 L218 29 L210.8 31.8 L208 39 L205.2 31.8 L198 29 L205.2 26.2 Z" fill="#fffaf0"/>
+    <text x="24" y="86" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#fff">Sao băng</text>
+    <text x="25" y="110" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2" fill="#ffd27a">TỪ VỰNG</text>
+  </svg>`;
+  const CUSTOM_TILES = { 'com.phlox.tvwebbrowser': { label: 'Phimpal', art: PHIMPAL_ART } };
   let apps = [], pins = store.get('pins', null);
   function loadApps() {
     try { apps = B ? JSON.parse(B.apps()) : DEMO_APPS; } catch (e) { apps = []; }
+    apps = apps.map(a => CUSTOM_TILES[a.pkg] ? { ...a, label: CUSTOM_TILES[a.pkg].label } : a);
     apps.sort((a, b) => a.label.localeCompare(b.label, 'vi'));
     if (!pins) {   // lần đầu: tự đoán những app hay dùng
       pins = apps.filter(a => FAV_HINT.test(a.label)).map(a => a.pkg).slice(0, 8);
@@ -433,6 +458,8 @@
   }
   const iconUrl = pkg => B ? `https://tvhome.local/icon/${encodeURIComponent(pkg)}` : '';
   function tileHtml(a, extra = '') {
+    const c = CUSTOM_TILES[a.pkg];
+    if (c) return `<div class="tile f art-tile banner-ok" tabindex="0" data-pkg="${esc(a.pkg)}">${c.art}<div class="name">${esc(a.label)}</div>${extra}</div>`;
     const img = B ? `<img src="${iconUrl(a.pkg)}" onload="this.className=this.naturalWidth>this.naturalHeight*1.3?'banner':'icon';this.parentNode.classList.toggle('banner-ok',this.className==='banner')">` : '';
     return `<div class="tile f" tabindex="0" data-pkg="${esc(a.pkg)}">${img}<div class="name">${esc(a.label)}</div>${extra}</div>`;
   }
@@ -440,7 +467,7 @@
     const byPkg = Object.fromEntries(apps.map(a => [a.pkg, a]));
     const list = pins.map(p => byPkg[p]).filter(Boolean);
     $('#apps').innerHTML = list.map(a => tileHtml(a)).join('') +
-      `<div class="tile sys f" tabindex="0" data-act="dash"><div class="big">🌠</div><div class="name">Sao băng từ vựng</div></div>` +
+      `<div class="tile f art-tile banner-ok" tabindex="0" data-act="dash">${SAOBANG_ART}<div class="name">Sao băng từ vựng</div></div>` +
       `<div class="tile sys f" tabindex="0" data-act="all"><div class="big">▦</div><div class="name">Tất cả ứng dụng</div></div>` +
       `<div class="tile sys f" tabindex="0" data-act="settings"><div class="big">⚙︎</div><div class="name">Cài đặt TV</div></div>`;
   }
