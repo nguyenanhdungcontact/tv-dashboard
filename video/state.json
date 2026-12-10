@@ -606,7 +606,23 @@
   "bFqBPtZ6F1E": "quá ngắn",
   "yTrxViuZvVo": "lỗi: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=300)",
   "bcLkiT__tC8": "không có phụ đề tiếng Anh dùng được",
-  "JB-WYEDX4uo": "không có phụ đề tiếng Anh dùng được"
+  "JB-WYEDX4uo": "không có phụ đề tiếng Anh dùng được",
+  "eVHFB4V2vuo": "quá dài",
+  "nHX3JZMEyxk": "quá ngắn",
+  "HzlCGbeBUBM": "quá ngắn",
+  "Me_vHCoUNbc": "quá ngắn",
+  "dIe6Vk9Pclo": "quá ngắn",
+  "-XamYgXCu7U": "quá dài",
+  "qjHNmIMikdo": "quá ngắn",
+  "fLEZX2joM48": "quá ngắn",
+  "r02LKoVzWNA": "quá ngắn",
+  "zDnWZrITtUw": "quá ngắn",
+  "9VvRfBze_fw": "quá ngắn",
+  "z2mdZaKhyEw": "quá ngắn",
+  "7ptTIzQJU3g": "quá ngắn",
+  "jYkwPxVIjDk": "không phải tiếng Anh (bn)",
+  "UQ5gcgEVJ2g": "không phải tiếng Anh (ml)",
+  "PzJkSOqEIIc": "không phải tiếng Anh (bn)"
  },
  "retries": {
   "rrkrvAUbU9Y": 2,
@@ -627,7 +643,6 @@
   "hGfsCxFmZtw": 1
  },
  "added_per_day": {
-  "2026-11-10": 11,
   "2026-11-11": 0,
   "2026-11-12": 12,
   "2026-11-13": 0,
@@ -656,6 +671,7 @@
   "2026-12-06": 0,
   "2026-12-07": 12,
   "2026-12-08": 0,
-  "2026-12-09": 12
+  "2026-12-09": 12,
+  "2026-12-10": 0
  }
 }
