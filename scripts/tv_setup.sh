@@ -108,9 +108,11 @@ cmd_photos() {
   rm -rf "$tmp" && mkdir -p "$tmp"
   say "Thu nhỏ ảnh về 2560px cho nhẹ…"
   local n=0
+  # tên mới mỗi lần chép (theo giờ), để TV không hiện lại ảnh cũ đã lưu tạm
+  local stamp; stamp="$(date +%Y%m%d%H%M%S)"
   while IFS= read -r -d '' f; do
     n=$((n + 1))
-    local out; out="$tmp/$(printf '%04d' $n).jpg"
+    local out; out="$tmp/$stamp-$(printf '%04d' $n).jpg"
     if command -v sips >/dev/null; then
       sips -s format jpeg -s formatOptions 85 -Z 2560 "$f" --out "$out" >/dev/null 2>&1 || cp "$f" "$out"
     else
