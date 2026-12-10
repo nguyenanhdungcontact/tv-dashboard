@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "updated": "Cập nhật 07:37 thứ Năm, 10/12/2026",
- "generated_at": "2026-12-10T07:37+07:00",
+ "updated": "Cập nhật 18:08 thứ Năm, 10/12/2026",
+ "generated_at": "2026-12-10T18:08+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,64 +10,44 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "TP HCM chi gần 1.700 tỷ đồng hỗ trợ di dời cơ sở sản xuất",
-     "summary": "Hơn 800 cơ sở sản xuất dự kiến nhận hỗ trợ chi phí di dời, thuê nhà xưởng và trợ cấp người lao động khi rời khỏi khu dân cư.",
+     "title": "Việt Nam khai mạc Triển lãm Quốc phòng quốc tế lớn nhất từ trước đến nay",
+     "summary": "Khoảng 80 đoàn đại biểu từ 44 quốc gia dự lễ khai mạc Triển lãm Quốc phòng Quốc tế 2026 với màn trình diễn của trực thăng, UAV và hàng nghìn cán bộ.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "09/12",
-     "time": "15:03",
-     "link": "https://vnexpress.net/tp-hcm-chi-gan-1-700-ty-dong-ho-tro-di-doi-co-so-san-xuat-5153878.html"
+     "date": "10/12",
+     "time": "08:45",
+     "link": "https://vnexpress.net/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-5154365-tong-thuat.html"
     },
     {
-     "title": "Hai sở Du lịch và An toàn thực phẩm TP HCM dừng hoạt động",
-     "summary": "Sở Du lịch sáp nhập vào Sở Văn hóa và Thể thao, còn Sở An toàn thực phẩm chuyển thành chi cục thuộc Sở Y tế từ đầu năm 2027.",
+     "title": "Thủ tướng yêu cầu tuyển đủ hơn 44.700 giáo viên còn thiếu ngay năm học này",
+     "summary": "Các tỉnh thành phải triển khai giải pháp tuyển dụng để đảm bảo đủ số lượng giáo viên theo chỉ tiêu biên chế được giao ngay trong năm học 2026-2027.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "09/12",
-     "time": "15:20",
-     "link": "https://vnexpress.net/hai-so-du-lich-an-toan-thuc-pham-tp-hcm-dung-hoat-dong-5153805.html"
+     "date": "10/12",
+     "time": "09:39",
+     "link": "https://vnexpress.net/thu-tuong-yeu-cau-tuyen-du-giao-vien-con-thieu-ngay-nam-hoc-nay-5154469.html"
     },
     {
-     "title": "TP HCM đặt mục tiêu tăng trưởng kinh tế trên 10,4% vào năm tới",
-     "summary": "Thành phố tập trung tháo gỡ các dự án tồn đọng, phát huy cơ chế đặc thù và thu hút đầu tư để đạt mục tiêu tăng trưởng cao.",
+     "title": "Real Madrid đánh bại Arsenal trong trận đấu tại Champions League",
+     "summary": "Tiền đạo Kylian Mbappe lập cú đúp ngay những phút đầu trận giúp Real Madrid giành chiến thắng 4-2 trước Arsenal ở lượt sáu vòng phân hạng Champions League.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "09/12",
-     "time": "12:52",
-     "link": "https://vnexpress.net/tp-hcm-dat-muc-tieu-tang-truong-tren-10-4-nam-2027-5154156.html"
+     "date": "10/12",
+     "time": "05:17",
+     "link": "https://vnexpress.net/mbappe-giup-real-madrid-nhan-chim-arsenal-o-champions-league-5154413.html"
     },
     {
-     "title": "Miền Nam duy trì thời tiết nóng oi bức dù đang trong tháng 12",
-     "summary": "Trong khi Bắc Bộ đón không khí lạnh và nhiệt độ giảm mạnh, thời tiết các tỉnh Nam Bộ vẫn oi bức trái mùa.",
+     "title": "Không khí lạnh tràn về làm miền Bắc giảm tới 11 độ C",
+     "summary": "Đợt không khí lạnh mạnh bắt đầu ảnh hưởng từ đêm qua khiến nhiệt độ miền Bắc giảm sâu, chấm dứt hoàn toàn chuỗi ngày nóng bất thường giữa mùa đông.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/thoi-tiet-hom-nay-10-12-mien-nam-nong-oi-buc-du-dang-thang-12-100261209170337798.htm"
-    },
-    {
-     "title": "Không khí lạnh tràn về làm miền Bắc giảm 15 độ C và có mưa rét",
-     "summary": "Đợt không khí lạnh mạnh ảnh hưởng đến Đông Bắc bộ, chấm dứt chuỗi ngày nắng ấm và khiến Hà Nội trở rét.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "10/12",
-     "time": "07:14",
-     "link": "https://thanhnien.vn/khong-khi-lanh-tran-ve-mien-bac-giam-15-do-c-co-mua-ret-185261210070527123.htm"
-    },
-    {
-     "title": "Việt Nam nằm trong top đầu thế giới về tốc độ tăng trưởng khách quốc tế",
-     "summary": "Ngành du lịch ghi nhận mức tăng trưởng khách quốc tế đạt 15% trong 9 tháng đầu năm, thuộc nhóm tăng trưởng tích cực nhất toàn cầu.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/viet-nam-co-toc-do-tang-truong-khach-quoc-te-top-dau-the-gioi-100261209211910735.htm"
+     "time": "15:02",
+     "link": "https://vnexpress.net/khong-khi-lanh-tran-ve-mien-bac-giam-11-do-c-5154643.html"
     }
    ]
   },
@@ -77,18 +57,28 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Việt Nam và Mỹ hoàn tất đàm phán Hiệp định Thương mại đối ứng",
-     "summary": "Thủ tướng thông tin Việt Nam đã kết thúc đàm phán hiệp định thương mại công bằng và cân bằng với phía Mỹ.",
+     "title": "Giá USD ngân hàng đảo chiều tăng sau quyết định nâng lãi suất của Fed",
+     "summary": "Tỷ giá USD tại các ngân hàng thương mại tăng trở lại theo diễn biến quốc tế sau khi Cục Dự trữ Liên bang Mỹ quyết định điều chỉnh tăng lãi suất.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "09/12",
-     "time": "13:43",
-     "link": "https://vnexpress.net/viet-nam-my-hoan-tat-dam-phan-thuong-mai-doi-ung-5154169.html"
+     "date": "10/12",
+     "time": "15:54",
+     "link": "https://vnexpress.net/gia-usd-ngan-hang-dao-chieu-tang-khi-fed-nang-lai-suat-5154704.html"
+    },
+    {
+     "title": "Giá xăng tăng nhẹ và dầu diesel giảm mạnh trong kỳ điều hành mới",
+     "summary": "Liên Bộ Công Thương - Tài chính điều chỉnh giá bán lẻ các mặt hàng nhiên liệu theo biến động thị trường thế giới áp dụng từ chiều nay.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "10/12",
+     "time": "14:44",
+     "link": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-10-12-5154601.html"
     },
     {
      "title": "Thị trường ôtô điện Việt Nam tăng trưởng gần 20 lần sau ba năm",
-     "summary": "Lượng xe điện bán ra năm 2025 đạt gần 185.000 chiếc, giúp Việt Nam vượt Thái Lan để thành thị trường lớn nhất Đông Nam Á.",
+     "summary": "Lượng xe điện bán ra trong nước năm 2025 đạt gần 185.000 chiếc, đưa Việt Nam vượt qua nhiều quốc gia để trở thành thị trường lớn nhất khu vực.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -97,74 +87,34 @@
      "link": "https://vnexpress.net/thi-truong-oto-dien-viet-nam-tang-gan-20-lan-sau-3-nam-5154372.html"
     },
     {
-     "title": "World Bank và ADB nâng dự báo tăng trưởng kinh tế Việt Nam lên 9%",
-     "summary": "Nhờ xuất khẩu mạnh mẽ và đầu tư công tăng tốc, các tổ chức quốc tế đồng loạt điều chỉnh triển vọng kinh tế Việt Nam.",
+     "title": "Người dùng Việt Nam có thể thanh toán dịch vụ ChatGPT qua MoMo",
+     "summary": "Nền tảng trí tuệ nhân tạo chính thức tích hợp phương thức thanh toán ví điện tử nội địa giúp người dùng dễ dàng mua các gói trả phí.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "09/12",
-     "time": "11:44",
-     "link": "https://vnexpress.net/world-bank-adb-dong-loat-nang-du-bao-tang-truong-viet-nam-5154091.html"
+     "date": "10/12",
+     "time": "17:00",
+     "link": "https://vnexpress.net/momo-tro-thanh-lua-chon-thanh-toan-tren-chatgpt-tai-viet-nam-5154340.html"
     },
     {
-     "title": "Giá vàng miếng SJC ở mức 136,5 triệu đồng mỗi lượng",
-     "summary": "Giá vàng thế giới biến động mạnh quanh ngưỡng 3.786 USD mỗi ounce trước thềm công bố lãi suất của Cục Dự trữ Liên bang Mỹ.",
+     "title": "Đà Nẵng dự kiến chi trả lương khủng cho Giám đốc Trung tâm Tài chính",
+     "summary": "HĐND thành phố xem xét kế hoạch tài chính với mức lương khởi điểm cho vị trí Giám đốc điều hành Trung tâm Tài chính quốc tế lên tới 850 triệu đồng mỗi tháng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/gia-vang-the-gioi-tang-ngong-fed-cong-bo-lai-suat-sjc-ban-gia-1365-trieu-dong-luong-100261210011524199.htm"
+     "time": "18:08",
+     "link": "https://tuoitre.vn/da-nang-tra-luong-hon-800-trieu-dong-thang-cho-giam-doc-dieu-hanh-trung-tam-tai-chinh-quoc-te-100261210140413378.htm"
     },
     {
-     "title": "Thị trường chứng khoán tăng mạnh gần 30 điểm sau tin thương mại",
-     "summary": "Thông tin hoàn tất đàm phán hiệp định thương mại với Mỹ kích hoạt dòng tiền, giúp VN-Index lấy lại sắc xanh.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "09/12",
-     "time": "15:39",
-     "link": "https://vnexpress.net/vn-index-tang-gan-30-diem-5154286.html"
-    },
-    {
-     "title": "TP HCM cấp miễn phí hơn 15.000 tài khoản AI cho người dân",
-     "summary": "Chương trình cung cấp tài khoản trí tuệ nhân tạo miễn phí nhằm giúp người dân và doanh nghiệp tiếp cận công nghệ mới.",
+     "title": "Nhiều trang web giả mạo thương hiệu lớn để lừa đảo mua sắm cuối năm",
+     "summary": "Kẻ gian lập các fanpage và website mạo hiểm siêu thị, nhãn hàng uy tín đưa ra chương trình giảm giá sâu nhằm chiếm đoạt tài sản của người tiêu dùng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/tphcm-cap-mien-phi-hon-15000-tai-khoan-ai-cho-nguoi-dan-lam-sao-de-nhan-100261209160114724.htm"
-    },
-    {
-     "title": "Nhiều doanh nghiệp công nghệ và ngân hàng tung ưu đãi số kích cầu",
-     "summary": "Hàng trăm nghìn gói dịch vụ và sản phẩm số ưu đãi được triển khai tại TP HCM để hỗ trợ người tiêu dùng và doanh nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/tphcm-kich-cau-tieu-dung-bang-dich-vu-san-pham-so-hang-tram-nghin-uu-dai-cho-nguoi-dan-doanh-nghiep-100261209165753376.htm"
-    },
-    {
-     "title": "Siêu thị tại TP HCM đồng loạt giảm giá sâu hàng hóa phục vụ Tết",
-     "summary": "Không khí mua sắm cuối năm sôi động khi các hệ thống bán lẻ đưa lên kệ hàng loạt sản phẩm thiết yếu với giá ưu đãi.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/sieu-thi-tphcm-giam-gia-sau-loat-mat-hang-san-pham-phuc-vu-tet-ron-rang-len-ke-100261209151411498.htm"
-    },
-    {
-     "title": "Nhiều kiều bào lo lắng về thủ tục nợ thuế khi về quê đón Tết",
-     "summary": "Một số người Việt ở nước ngoài gặp khó khăn khi tra cứu nghĩa vụ thuế cũ và sợ bị tạm hoãn xuất cảnh tại sân bay.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "09/12",
-     "time": "22:03",
-     "link": "https://vnexpress.net/kieu-bao-lo-vuong-no-thue-cu-khi-ve-que-don-tet-5154386.html"
+     "time": "18:08",
+     "link": "https://tuoitre.vn/bay-san-sale-cuoi-nam-gia-mao-fanpage-website-thuong-hieu-lon-ban-hang-giam-gia-70-90-100261210094833063.htm"
     }
    ]
   },
@@ -174,84 +124,34 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Claude vượt qua ChatGPT trên bảng xu hướng tìm kiếm tại Việt Nam",
-     "summary": "Công cụ AI của Anthropic vươn lên vị trí thứ tư trong danh sách các từ khóa và xu hướng tìm kiếm nổi bật trong năm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "09/12",
-     "time": "20:00",
-     "link": "https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html"
-    },
-    {
-     "title": "CEO Telegram cảnh báo iPhone chạy iOS cũ có nguy cơ bị xâm nhập",
-     "summary": "Pavel Durov cho biết người dùng điện thoại Apple sử dụng phiên bản hệ điều hành cũ dễ đối mặt với lỗ hổng bảo mật nghiêm trọng.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
-    },
-    {
-     "title": "Google ra mắt công cụ AI giúp nhà quảng cáo tự tạo video sản phẩm",
-     "summary": "Người làm marketing có thể tận dụng công cụ mới của Google để biến hình ảnh tĩnh thành các video ngắn phục vụ chiến dịch.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
-    },
-    {
-     "title": "FPT Telecom phân phối dịch vụ Internet vệ tinh Starlink tại Việt Nam",
-     "summary": "Doanh nghiệp trong nước bắt đầu cung cấp giải pháp kết nối Internet vệ tinh tốc độ cao cho khách hàng doanh nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "09/12",
-     "time": "12:00",
-     "link": "https://vnexpress.net/fpt-telecom-international-bat-dau-phan-phoi-internet-ve-tinh-starlink-5154110.html"
-    },
-    {
-     "title": "Nhiều công ty an ninh mạng quá tải vì làn sóng tấn công bằng AI",
-     "summary": "Số lượng vụ tấn công mạng tăng vọt khi tin tặc tận dụng trí tuệ nhân tạo để khai thác lỗ hổng doanh nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-don-dap-cong-ty-an-ninh-mang-qua-tai-phai-tu-choi-khach-100261201111900908.htm"
-    },
-    {
-     "title": "Meta xóa hàng loạt tài khoản mạng xã hội của trẻ em tại Úc",
-     "summary": "Hơn 1,5 triệu tài khoản Facebook và Instagram bị vô hiệu hóa sau khi quốc gia này áp luật cấm trẻ dưới 16 tuổi dùng mạng xã hội.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/meta-xoa-hon-15-trieu-tai-khoan-facebook-instagram-cua-tre-duoi-16-tuoi-o-uc-100261207112943555.htm"
-    },
-    {
-     "title": "Chủ tịch Microsoft kêu gọi sớm ban hành quy định kiểm soát AI",
-     "summary": "Brad Smith nhận định công nghệ trí tuệ nhân tạo đang phát triển nhanh và cần khung pháp lý để đảm bảo an toàn.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "09/12",
-     "time": "12:00",
-     "link": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html"
-    },
-    {
-     "title": "Vivo giới thiệu giao diện hệ điều hành mới tích hợp trợ lý AI",
-     "summary": "Phiên bản hệ điều hành mới tập trung cải thiện tốc độ mở ứng dụng, cá nhân hóa giao diện và bổ sung các tính năng thông minh.",
+     "title": "Techfest 2026 quy tụ chuyên gia quốc tế chia sẻ kinh nghiệm phát triển startup",
+     "summary": "Sự kiện công nghệ lớn sắp diễn ra với sự góp mặt của nhiều nhà sáng lập doanh nghiệp tỷ USD và các nhà khoa học để thảo luận về hệ sinh thái đổi mới.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "10/12",
-     "time": "05:00",
-     "link": "https://vnexpress.net/trai-nghiem-he-dieu-hanh-originos-7-muot-hon-them-tro-ly-ai-5154310.html"
+     "time": "17:00",
+     "link": "https://vnexpress.net/dien-gia-quoc-te-se-chia-se-kinh-nghiem-tao-ky-lan-tai-techfest-2026-5154131.html"
+    },
+    {
+     "title": "Tàu vũ trụ Mars Odyssey của NASA chính thức ngừng hoạt động sau 25 năm",
+     "summary": "Cơ quan hàng không vũ trụ Mỹ xác nhận thiết bị bay quanh Sao Hỏa lâu nhất lịch sử đã kết thúc sứ mệnh khoa học do gặp sự cố kỹ thuật nghiêm trọng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "10/12",
+     "time": "16:39",
+     "link": "https://vnexpress.net/tau-vu-tru-bay-lau-nhat-quanh-sao-hoa-ngung-hoat-dong-5154697.html"
+    },
+    {
+     "title": "Trung Quốc phát triển siêu tên lửa có khả năng tái sử dụng toàn bộ hai tầng",
+     "summary": "Các kỹ sư đang thử nghiệm dòng tên lửa mới thiết kế thu hồi cả hai tầng sau khi vận chuyển tải trọng lớn lên quỹ đạo trong tương lai gần.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "10/12",
+     "time": "14:06",
+     "link": "https://vnexpress.net/sieu-ten-lua-trung-quoc-co-kha-nang-tai-su-dung-hoan-toan-5154576.html"
     }
    ]
   },
@@ -261,54 +161,14 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Bộ Giáo dục và Đào tạo làm rõ quy định thời gian làm việc của giáo viên",
-     "summary": "Cơ quan quản lý không bắt buộc giáo viên phải có mặt đủ 8 tiếng mỗi ngày tại trường nhằm giảm áp lực hành chính.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "10/12",
-     "time": "05:54",
-     "link": "https://thanhnien.vn/bo-yeu-cau-lam-8-tieng-ngay-o-truong-giao-vien-co-giam-ap-luc-185261209224550957.htm"
-    },
-    {
-     "title": "Cơ quan thuế lưu ý người làm tiếp thị liên kết cách tránh bị truy thu",
-     "summary": "KOL và người làm tiếp thị trực tuyến cần tách bạch rõ doanh thu bán hàng, hoa hồng và thu nhập từ các nền tảng xuyên biên giới.",
+     "title": "Tỷ lệ người lao động Việt Nam ứng dụng trí tuệ nhân tạo vượt mức toàn cầu",
+     "summary": "Khảo sát cho thấy nhân sự trong nước đưa AI vào công việc rất phổ biến, tuy nhiên hiệu suất thực tế không tự động tăng tương ứng với khối lượng sử dụng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/kol-koc-lam-gi-de-tranh-bi-truy-thu-xu-phat-thue-100261209213520208.htm"
-    },
-    {
-     "title": "Hoạt động kinh doanh và livestream trên mạng chuẩn bị bị siết chặt",
-     "summary": "Cơ quan chức năng yêu cầu người bán hàng trực tuyến và người làm tiếp thị liên kết phải thực hiện xác thực danh tính.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "10/12",
-     "time": "05:55",
-     "link": "https://thanhnien.vn/cho-mang-het-thoi-ban-hang-an-danh-185261209220527019.htm"
-    },
-    {
-     "title": "Doanh nghiệp sử dụng lao động nước ngoài cần lưu ý thủ tục pháp lý",
-     "summary": "Dù một số nhóm lao động được miễn giấy phép, người sử dụng vẫn phải hoàn tất các thủ tục hành chính liên quan khác.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "10/12",
-     "time": "07:06",
-     "link": "https://thanhnien.vn/doanh-nghiep-luu-y-gi-khi-su-dung-lao-dong-duoc-mien-giay-phep-185261209141937938.htm"
-    },
-    {
-     "title": "Nhiều chủ nhà cho thuê gặp lúng túng khi thực hiện kê khai thuế",
-     "summary": "Cá nhân có bất động sản cho thuê vẫn gặp vướng mắc về thủ tục kê khai trong bối cảnh thời hạn sắp hết.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "10/12",
-     "time": "05:54",
-     "link": "https://thanhnien.vn/sap-het-han-van-lung-tung-ke-khai-cho-thue-nha-185261209220536751.htm"
+     "time": "18:08",
+     "link": "https://tuoitre.vn/ti-le-nguoi-lao-dong-viet-nam-dung-ai-vuot-xa-the-gioi-100261210160116235.htm"
     }
    ]
   },
@@ -318,44 +178,34 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "TP HCM tiếp tục duy trì chính sách miễn phí vé xe buýt đến hết năm 2027",
-     "summary": "Nhiều người dân và học sinh, sinh viên hưởng ứng khi các tuyến xe buýt không đồng tiếp tục hoạt động hỗ trợ đi lại.",
+     "title": "Bộ Giáo dục yêu cầu các trường đăng ký nhu cầu sách giáo khoa trước 20/12",
+     "summary": "Quy định mới nhằm chuẩn bị từ sớm số lượng sách cho từng khối lớp, tránh tình trạng khan hiếm sách giáo khoa có thể xảy ra vào đầu năm học mới.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "VnExpress",
      "date": "10/12",
-     "time": "07:00",
-     "link": "https://thanhnien.vn/tphcm-tiep-tuc-mien-phi-ve-xe-buyt-het-nam-2027-da-qua-thanh-pho-minh-oi-185261209192609999.htm"
+     "time": "09:24",
+     "link": "https://vnexpress.net/dang-ky-mua-sach-giao-khoa-nam-hoc-toi-truoc-20-12-5154485.html"
     },
     {
-     "title": "Bác sĩ hướng dẫn cách ăn phở và cơm tấm mà vẫn kiểm soát được đường huyết",
-     "summary": "Người có vấn đề về sức khỏe vẫn có thể thưởng thức món ăn quen thuộc nếu biết điều chỉnh khẩu phần và hạn chế gia vị.",
+     "title": "Chung cư cũ phải tách riêng khu vực để xe điện và xe xăng theo quy chuẩn mới",
+     "summary": "Bộ Xây dựng yêu cầu các tòa nhà chung cư bố trí lại không gian đỗ xe, lắp đặt tường chống cháy và thiết bị cảnh báo khói độc để đảm bảo an toàn.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "VnExpress",
      "date": "10/12",
-     "time": "06:03",
-     "link": "https://thanhnien.vn/hay-an-com-tam-pho-bo-bac-si-chi-meo-kiem-soat-duong-huyet-huyet-ap-185261207191119743.htm"
+     "time": "06:00",
+     "link": "https://vnexpress.net/chung-cu-giu-xe-dien-khac-gi-xe-xang-5154351.html"
     },
     {
-     "title": "Hàng nghìn gia đình tham gia giải chạy thiếu nhi tại TP HCM",
-     "summary": "Sự kiện thể thao gia đình thu hút đông đảo phụ huynh đưa con em tranh tài trong khuôn khổ giải marathon quốc tế.",
+     "title": "TP.HCM khảo sát nhu cầu đi lại để chủ động bố trí xe về quê dịp Tết",
+     "summary": "Sở Xây dựng triển khai hệ thống lấy ý kiến trực tuyến nhằm nắm bắt chính xác lượng hành khách di chuyển bằng xe khách liên tỉnh trong đợt Tết Nguyên đán.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/buoc-chan-nho-ban-linh-lon-khi-the-thao-la-hanh-trinh-cua-ca-gia-dinh-100261209205910567.htm"
-    },
-    {
-     "title": "Tháp Namsan tại Hàn Quốc tạm đóng cửa để tháo gỡ ổ khóa tình yêu",
-     "summary": "Biểu tượng du lịch nổi tiếng này sẽ dừng đón khách trong ba tháng để tiến hành tu sửa không gian và hạ tầng.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "10/12",
-     "time": "07:37",
-     "link": "https://tuoitre.vn/thap-namsan-han-quoc-dong-cua-3-thang-hang-ngan-o-khoa-tinh-yeu-lan-dau-bi-thao-go-100261209231302594.htm"
+     "time": "18:08",
+     "link": "https://tuoitre.vn/tphcm-khao-sat-nhu-cau-ve-que-tet-nguyen-dan-dinh-mui-2027-chu-dong-bo-tri-xe-100261210155217894.htm"
     }
    ]
   },
@@ -365,34 +215,14 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Nghệ nhân Việt sáng tạo đèn lồng gấp gọn đưa đi khắp thế giới",
-     "summary": "Sản phẩm đèn lồng cải tiến giúp thay đổi phương thức làm nghề thủ công truyền thống tại Hội An và vươn xa quốc tế.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "10/12",
-     "time": "04:00",
-     "link": "https://vnexpress.net/nguoi-dua-den-long-hoi-an-di-khap-the-gioi-5153029.html"
-    },
-    {
-     "title": "Nhân viên gác chắn tàu hỏa dũng cảm cứu người thoát nạn trong gang tấc",
-     "summary": "Hành động nhanh trí của hai nữ nhân viên đường sắt đã kịp thời đưa một người đàn ông ngã ra khỏi đường ray tàu hỏa.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "09/12",
-     "time": "14:14",
-     "link": "https://vnexpress.net/hai-nu-nhan-vien-gac-chan-cuu-nguoi-truoc-mui-tau-hoa-5154167.html"
-    },
-    {
-     "title": "Đồng bào Ca Dong gìn giữ nét văn hóa Tết tri ân thiên nhiên",
-     "summary": "Người dân vùng núi Quảng Ngãi duy trì các nghi lễ truyền thống để tạ ơn rừng núi sau mỗi mùa vụ thu hoạch bội thu.",
+     "title": "Hai thế hệ trong một gia đình tại Đắk Lắk suốt 73 năm chăm nom mộ liệt sĩ",
+     "summary": "Từ năm 1953 đến nay, người dân địa phương liên tục thay nhau hương khói, gìn giữ phần mộ của chiến sĩ hy sinh trong thời kỳ kháng chiến chống Pháp.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "10/12",
-     "time": "06:00",
-     "link": "https://thanhnien.vn/nguoi-ca-dong-an-tet-tra-on-ong-khi-khi-lua-da-day-kho-185261127074655704.htm"
+     "time": "17:53",
+     "link": "https://thanhnien.vn/hai-the-he-suot-73-nam-giu-mo-liet-si-chong-phap-o-dak-lak-18526121017082953.htm"
     }
    ]
   }
