@@ -3998,5 +3998,135 @@
       "finally pour one’s heart out"
     ],
     "added": "2026-12-10"
+  },
+  {
+    "w": "sample size",
+    "ipa": "/ˈsɑːmpl saɪz/",
+    "pos": "noun",
+    "vi": "cỡ mẫu",
+    "ex": "The sample size’s too small to draw any reliable conclusions.",
+    "col": [
+      "small sample size",
+      "increase the sample size",
+      "representative sample size"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "overhaul",
+    "ipa": "/ˌəʊvəˈhɔːl/",
+    "pos": "verb",
+    "vi": "đại tu, cải tổ toàn diện",
+    "ex": "We need to overhaul the account structure before next quarter’s launch.",
+    "col": [
+      "complete overhaul",
+      "overhaul the process",
+      "undergo a major overhaul"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "throughput",
+    "ipa": "/ˈθruːpʊt/",
+    "pos": "noun",
+    "vi": "lưu lượng xử lý, năng suất",
+    "ex": "Batch processing improved our data throughput by almost forty percent.",
+    "col": [
+      "data throughput",
+      "high throughput",
+      "system throughput"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "impression share",
+    "ipa": "/ɪmˈpreʃn ʃeə(r)/",
+    "pos": "noun",
+    "vi": "tỷ lệ lượt hiển thị so với mức tối đa có thể",
+    "ex": "Our impression share dropped sharply after the bid cap change.",
+    "col": [
+      "search impression share",
+      "lost impression share",
+      "improve impression share"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "lookback window",
+    "ipa": "/ˈlʊkbæk ˈwɪndəʊ/",
+    "pos": "noun",
+    "vi": "khoảng thời gian ghi nhận chuyển đổi",
+    "ex": "Shortening the lookback window will make conversions look lower.",
+    "col": [
+      "conversion lookback window",
+      "default lookback window",
+      "extend the lookback window"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "phase out",
+    "ipa": "/feɪz aʊt/",
+    "pos": "phrasal verb",
+    "vi": "loại bỏ dần, ngừng dần",
+    "ex": "We’ll phase out the broad match keywords over the next month.",
+    "col": [
+      "phase out gradually",
+      "phase out old campaigns",
+      "phase out legacy tracking"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "hold it together",
+    "ipa": "/həʊld ɪt təˈɡeðə(r)/",
+    "pos": "idiom",
+    "vi": "giữ bình tĩnh, cố gắng không suy sụp",
+    "ex": "She somehow held it together during the whole difficult client call.",
+    "col": [
+      "hold it together under pressure",
+      "barely hold it together",
+      "try to hold it together"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "get something off one’s chest",
+    "ipa": "/ɡet ˈsʌmθɪŋ ɒf wʌnz tʃest/",
+    "pos": "idiom",
+    "vi": "trút bầu tâm sự, nói ra điều đang đè nặng lòng",
+    "ex": "I needed to get this off my chest before it affected work.",
+    "col": [
+      "get it off my chest",
+      "finally get something off one’s chest",
+      "help someone get something off their chest"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "mend fences",
+    "ipa": "/mend ˈfensɪz/",
+    "pos": "idiom",
+    "vi": "hàn gắn quan hệ, làm lành",
+    "ex": "After the argument, we spent weeks trying to mend fences.",
+    "col": [
+      "mend fences with someone",
+      "try to mend fences",
+      "mend fences after a fallout"
+    ],
+    "added": "2026-12-11"
+  },
+  {
+    "w": "lose heart",
+    "ipa": "/luːz hɑːt/",
+    "pos": "idiom",
+    "vi": "nản lòng, mất hy vọng",
+    "ex": "Don’t lose heart; these early campaign results often look worse.",
+    "col": [
+      "never lose heart",
+      "lose heart quickly",
+      "not lose heart"
+    ],
+    "added": "2026-12-11"
   }
 ]
