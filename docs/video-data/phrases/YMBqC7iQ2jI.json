@@ -1,0 +1,132 @@
+{
+ "id": "YMBqC7iQ2jI",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn cách sử dụng công cụ Claude Code để thiết kế website và ứng dụng nhanh chóng ngay cả khi không có kiến thức lập trình. Tác giả minh họa qua các ví dụ thực tế từ tạo ứng dụng đơn giản đến trực tiếp chỉnh sửa giao diện dự án kinh doanh thực tế.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 23.27,
+   "d": 1.06,
+   "phrase": "have a background in",
+   "ipa": "/hæv ə ˈbækɡraʊnd ɪn/",
+   "quote": "I have a design background.",
+   "meaning_vi": "có nền tảng/kinh nghiệm trong lĩnh vực gì",
+   "usage_vi": "Dùng khi giới thiệu về học vấn, chuyên môn hoặc kinh nghiệm làm việc trước đây, rất thích hợp cho IELTS Speaking Part 1 & 2.",
+   "example_en": "Even though she works in marketing now, she has a background in computer science.",
+   "example_vi": "Mặc dù hiện tại cô ấy làm trong ngành tiếp thị, cô ấy có nền tảng về khoa học máy tính."
+  },
+  {
+   "t": 37.47,
+   "d": 0.84,
+   "phrase": "mess around with",
+   "ipa": "/mɛs əˈraʊnd wɪð/",
+   "quote": "to be messing around with the terminal.",
+   "meaning_vi": "tốn thời gian nghịch/loay hoay với cái gì rắc rối",
+   "usage_vi": "Cụm động từ giao tiếp tự nhiên dùng khi mô tả việc phải tự mò mẫm hoặc thao tác với các công cụ kỹ thuật phức tạp.",
+   "example_en": "You don't need to mess around with complex settings; the app configures everything automatically.",
+   "example_vi": "Bạn không cần phải loay hoay với các cài đặt phức tạp; ứng dụng sẽ tự động cấu hình mọi thứ."
+  },
+  {
+   "t": 80.11,
+   "d": 1.96,
+   "phrase": "unbelievably capable",
+   "ipa": "/ˌənbəˈlivəbli ˈkeɪpəbəl/",
+   "quote": "It's just unbelievably capable.",
+   "meaning_vi": "có năng lực/khả năng phi thường",
+   "usage_vi": "Kết hợp trạng từ + tính từ đánh giá cao một cá nhân hoặc công nghệ, giúp nâng điểm Lexical Resource trong IELTS.",
+   "example_en": "Modern AI tools are unbelievably capable of solving intricate mathematical problems.",
+   "example_vi": "Các công cụ AI hiện đại có khả năng giải quyết các bài toán phức tạp một cách phi thường."
+  },
+  {
+   "t": 82.07,
+   "d": 2.02,
+   "phrase": "start off with",
+   "ipa": "/stɑːrt ɒf wɪð/",
+   "quote": "We'll first start off with a couple of easy demos",
+   "meaning_vi": "bắt đầu bằng/với cái gì",
+   "usage_vi": "Dùng để dẫn dắt phần mở đầu của một bài thuyết trình, bài viết hoặc quy trình thực hiện.",
+   "example_en": "To build a healthy routine, start off with small achievable goals each morning.",
+   "example_vi": "Để xây dựng một thói quen lành mạnh, hãy bắt đầu bằng những mục tiêu nhỏ có thể đạt được mỗi sáng."
+  },
+  {
+   "t": 100.47,
+   "d": 2.24,
+   "phrase": "tick off",
+   "ipa": "/tɪk ɒf/",
+   "quote": "an option to tick off items,",
+   "meaning_vi": "đánh dấu hoàn thành trong danh sách",
+   "usage_vi": "Thường dùng trong chủ đề công việc, quản lý thời gian hoặc danh sách mục tiêu cá nhân.",
+   "example_en": "It is deeply satisfying to tick off every item on your daily task list.",
+   "example_vi": "Cảm giác đánh dấu hoàn thành từng mục trong danh sách công việc hàng ngày thật sự rất mãn nguyện."
+  },
+  {
+   "t": 202.77,
+   "d": 1.41,
+   "phrase": "put together",
+   "ipa": "/pʊt təˈɡɛðər/",
+   "quote": "So let's see what it puts together.",
+   "meaning_vi": "lắp ráp, xây dựng hoặc hoàn thành cái gì",
+   "usage_vi": "Dùng khi nói về việc tổng hợp tài liệu, lên kế hoạch hoặc xây dựng một sản phẩm từ nhiều mảnh ghép.",
+   "example_en": "Our team managed to put together a comprehensive proposal in just two days.",
+   "example_vi": "Đội của chúng tôi đã hoàn thành một bản đề xuất toàn diện chỉ trong vòng hai ngày."
+  },
+  {
+   "t": 330.17,
+   "d": 3.26,
+   "phrase": "get stuck",
+   "ipa": "/ɡɛt stʌk/",
+   "quote": "So this is where when you get stuck like me,",
+   "meaning_vi": "gặp bế tắc, bị mắc kẹt",
+   "usage_vi": "Dùng để diễn tả tình huống không biết làm thế nào tiếp theo khi học tập, giải bài tập hay làm việc.",
+   "example_en": "Whenever you get stuck on a difficult writing question, try outlining your main ideas first.",
+   "example_vi": "Bất cứ khi nào bạn gặp bế tắc ở một câu hỏi viết khó, hãy thử phác thảo các ý chính trước."
+  },
+  {
+   "t": 459.89,
+   "d": 3.02,
+   "phrase": "tackle a project",
+   "ipa": "/ˈtækəl ə ˈprɒdʒɛkt/",
+   "quote": "Now, let's tackle an actual project that I'm working on.",
+   "meaning_vi": "bắt tay vào giải quyết một dự án",
+   "usage_vi": "Động từ 'tackle' mang sắc thái chủ động đối mặt với công việc khó khăn, phù hợp cho bài thi IELTS Writing/Speaking.",
+   "example_en": "Before tackling a big project, it is essential to divide it into smaller, manageable tasks.",
+   "example_vi": "Trước khi bắt tay vào một dự án lớn, việc chia nhỏ nó thành các nhiệm vụ dễ quản lý hơn là rất quan trọng."
+  },
+  {
+   "t": 469.92,
+   "d": 2.07,
+   "phrase": "as you go along",
+   "ipa": "/æz juː ɡoʊ əˈlɒŋ/",
+   "quote": "as I've been going along pretty much every week,",
+   "meaning_vi": "vừa làm vừa học/điều chỉnh trong quá trình thực hiện",
+   "usage_vi": "Diễn tả việc điều chỉnh công việc liên tục trong quá trình làm thay vì chuẩn bị tất cả ngay từ đầu.",
+   "example_en": "Don't worry if you don't know all the answers right now; you will figure things out as you go along.",
+   "example_vi": "Đừng lo lắng nếu bây giờ bạn chưa biết hết câu trả lời; bạn sẽ tự hiểu ra mọi thứ trong quá trình làm."
+  },
+  {
+   "t": 499.38,
+   "d": 1.62,
+   "phrase": "sell out of",
+   "ipa": "/sɛl aʊt əv/",
+   "quote": "I've now sold out of two tiers.",
+   "meaning_vi": "bán hết sạch món hàng nào đó",
+   "usage_vi": "Dùng trong bối cảnh thương mại, kinh doanh khi hàng hóa hoặc vé dịch vụ đã bán sạch.",
+   "example_en": "The organizers sold out of early-bird tickets within ten minutes of release.",
+   "example_vi": "Ban tổ chức đã bán hết sạch vé sớm chỉ trong vòng mười phút sau khi mở bán."
+  },
+  {
+   "t": 632.38,
+   "d": 3.17,
+   "phrase": "the limit is your imagination",
+   "ipa": "/ðə ˈlɪmɪt ɪz jʊər ɪˌmædʒɪˈneɪʃən/",
+   "quote": "I feel as though the limit of it is really your imagination.",
+   "meaning_vi": "giới hạn duy nhất là trí tưởng tượng của bạn",
+   "usage_vi": "Diễn đạt mang tính truyền cảm hứng về khả năng sáng tạo không giới hạn khi áp dụng công nghệ mới.",
+   "example_en": "With modern design software, the limit is truly your imagination when creating digital art.",
+   "example_vi": "Với phần mềm thiết kế hiện đại, giới hạn duy nhất thực sự là trí tưởng tượng của bạn khi tạo ra nghệ thuật số."
+  }
+ ]
+}

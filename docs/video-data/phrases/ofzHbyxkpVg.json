@@ -1,0 +1,132 @@
+{
+ "id": "ofzHbyxkpVg",
+ "created": "2026-12-11",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn cách xây dựng một tệp quy chuẩn (conventions file) để huấn luyện các mô hình AI như Claude hay ChatGPT quản lý workspace Notion theo đúng sở thích cá nhân. Nhờ thiết lập quy trình chuẩn ngay từ đầu, người dùng có thể tự động hóa công việc quản lý dữ liệu một cách nhất quán và hiệu quả.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 59.6,
+   "d": 3.92,
+   "phrase": "peace of mind",
+   "ipa": "/piːs əv maɪnd/",
+   "quote": "[music] gives me peace of mind. Taking",
+   "meaning_vi": "cảm giác an tâm, không lo lắng",
+   "usage_vi": "Dùng khi mô tả cảm giác thoải mái khi công việc hay hệ thống đã được sắp xếp cẩn thận.",
+   "example_en": "Having a reliable backup system gives business owners complete peace of mind.",
+   "example_vi": "Có một hệ thống sao lưu đáng tin cậy giúp các chủ doanh nghiệp hoàn toàn an tâm."
+  },
+  {
+   "t": 87.4,
+   "d": 3.92,
+   "phrase": "tedious work",
+   "ipa": "/ˈtiːdiəs wɜːrk/",
+   "quote": "tedious work yourself. Let's get",
+   "meaning_vi": "công việc tẻ nhạt, nhàm chán",
+   "usage_vi": "Dùng để mô tả các tác vụ thủ công, lặp đi lặp lại tốn thời gian trong học tập và công việc.",
+   "example_en": "Automating tedious work allows employees to focus on strategic tasks.",
+   "example_vi": "Tự động hóa các công việc tẻ nhạt cho phép nhân viên tập trung vào các nhiệm vụ mang tính chiến lược."
+  },
+  {
+   "t": 91.32,
+   "d": 4.0,
+   "phrase": "foundational principle",
+   "ipa": "/faʊnˈdeɪʃənl ˈprɪnsəpl/",
+   "quote": "let's first go over a foundational principle when it comes to managing",
+   "meaning_vi": "nguyên tắc nền tảng / cốt lõi",
+   "usage_vi": "Rất phù hợp cho IELTS Writing Task 2 và Speaking Part 3 khi trình bày về lý thuyết cốt lõi của một vấn đề.",
+   "example_en": "Consistency is a foundational principle of successful language learning.",
+   "example_vi": "Sự kiên trì là một nguyên tắc nền tảng của việc học ngôn ngữ thành công."
+  },
+  {
+   "t": 244.44,
+   "d": 4.88,
+   "phrase": "clear and concise",
+   "ipa": "/klɪr ænd kənˈsaɪs/",
+   "quote": "includes a callout with a clear and concise description, followed by the",
+   "meaning_vi": "rõ ràng và súc tích",
+   "usage_vi": "Cụm từ cố định dùng để miêu tả văn phong, lời nói hoặc bản tóm tắt truyền đạt thông tin hiệu quả.",
+   "example_en": "Make sure your research abstract is clear and concise for the examiner.",
+   "example_vi": "Hãy đảm bảo tóm tắt nghiên cứu của bạn rõ ràng và súc tích cho người chấm thi."
+  },
+  {
+   "t": 265.16,
+   "d": 3.24,
+   "phrase": "behind the scenes",
+   "ipa": "/bɪˈhaɪnd ðə siːnz/",
+   "quote": "what's going on behind the scenes here?",
+   "meaning_vi": "phía sau hậu trường, quy trình ngầm",
+   "usage_vi": "Dùng khi muốn giải thích cơ chế hoạt động bên trong mà người dùng bình thường không nhìn thấy.",
+   "example_en": "A lot of preparation happens behind the scenes before an international conference.",
+   "example_vi": "Rất nhiều công tác chuẩn bị diễn ra phía sau hậu trường trước một hội nghị quốc tế."
+  },
+  {
+   "t": 399.2,
+   "d": 4.44,
+   "phrase": "put something to the test",
+   "ipa": "/pʊt ˈsʌmθɪŋ tə ðə test/",
+   "quote": "section. So, let's put this to the test",
+   "meaning_vi": "kiểm chứng, đưa cái gì vào thử nghiệm thực tế",
+   "usage_vi": "Dùng khi đánh giá hiệu quả thực tế của một ý tưởng, công cụ hoặc phương pháp mới.",
+   "example_en": "We will put our team's new project management workflow to the test next week.",
+   "example_vi": "Chúng tôi sẽ kiểm chứng quy trình quản lý dự án mới của đội mình vào tuần tới."
+  },
+  {
+   "t": 558.12,
+   "d": 4.96,
+   "phrase": "in a nutshell",
+   "ipa": "/ɪn ə ˈnʌtʃel/",
+   "quote": ">> Nice. In a nutshell, as long as your AI",
+   "meaning_vi": "nói một cách ngắn gọn, tóm lại",
+   "usage_vi": "Từ nối vô cùng tự nhiên trong giao tiếp và IELTS Speaking dùng khi chốt lại ý chính.",
+   "example_en": "In a nutshell, the application simplifies the complex tax filing process.",
+   "example_vi": "Nói một cách ngắn gọn, ứng dụng này đơn giản hóa quy trình kê khai thuế phức tạp."
+  },
+  {
+   "t": 579.64,
+   "d": 4.48,
+   "phrase": "start from scratch",
+   "ipa": "/stɑːrt frəm skrætʃ/",
+   "quote": "databases so you don't have to start from scratch. Link down below. Now that",
+   "meaning_vi": "bắt đầu lại từ đầu / từ con số 0",
+   "usage_vi": "Dùng khi xây dựng cái gì đó mà không dựa trên mẫu có sẵn hay nền tảng sẵn có.",
+   "example_en": "Using pre-built templates helped us avoid having to start from scratch.",
+   "example_vi": "Sử dụng các mẫu dựng sẵn đã giúp chúng tôi tránh việc phải bắt đầu lại từ con số không."
+  },
+  {
+   "t": 592.2,
+   "d": 5.04,
+   "phrase": "long story short",
+   "ipa": "/lɔːŋ ˈstɔːri ʃɔːrt/",
+   "quote": "databases regularly. Long story short,",
+   "meaning_vi": "tóm lại là, nói ngắn gọn là",
+   "usage_vi": "Cụm từ chuyển ý tự nhiên trong giao tiếp để lược bỏ chi tiết dài dòng và đi thẳng đến kết quả.",
+   "example_en": "Long story short, the software update fixed all our system glitches.",
+   "example_vi": "Tóm lại là, bản cập nhật phần mềm đã khắc phục toàn bộ sự cố hệ thống của chúng tôi."
+  },
+  {
+   "t": 661.08,
+   "d": 3.88,
+   "phrase": "future-proof",
+   "ipa": "/ˈfjuːtʃər pruːf/",
+   "quote": "more future-proof. Let me explain with a",
+   "meaning_vi": "có khả năng thích ứng lâu dài, không bị lạc hậu",
+   "usage_vi": "Thường dùng làm tính từ miêu tả kỹ năng, giải pháp công nghệ có giá trị sử dụng lâu dài.",
+   "example_en": "Learning AI skills is a great way to future-proof your career in tech.",
+   "example_vi": "Học các kỹ năng AI là một cách tuyệt vời để giúp sự nghiệp của bạn trong ngành công nghệ không bị lạc hậu."
+  },
+  {
+   "t": 836.44,
+   "d": 4.08,
+   "phrase": "up front",
+   "ipa": "/ʌp frʌnt/",
+   "quote": "front teaching AI our preferences, and",
+   "meaning_vi": "ngay từ đầu, trước",
+   "usage_vi": "Dùng để chỉ việc đầu tư thời gian, công sức hoặc tiền bạc ngay ở giai đoạn ban đầu.",
+   "example_en": "Spending time planning up front will save you weeks of troubleshooting later.",
+   "example_vi": "Dành thời gian lập kế hoạch ngay từ đầu sẽ giúp bạn tiết kiệm hàng tuần giải quyết rắc rối sau này."
+  }
+ ]
+}

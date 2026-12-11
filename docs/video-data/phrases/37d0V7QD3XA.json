@@ -1,0 +1,132 @@
+{
+ "id": "37d0V7QD3XA",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ 15 sai lầm phổ biến du khách thường gặp khi đi du lịch Nhật Bản liên quan đến lập kế hoạch, di chuyển và thanh toán tiền bạc. Hướng dẫn viên Toshi đưa ra những lời khuyên thiết thực giúp du khách tiết kiệm thời gian, chi phí và ứng xử đúng mực với văn hóa địa phương.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 31.79,
+   "d": 9.47,
+   "phrase": "break down",
+   "ipa": "/breɪk daʊn/",
+   "quote": "So in this video, I’ll break down 15 major mistakes you should avoid before your trip, grouped into three areas: planning, transportation, and money.",
+   "meaning_vi": "phân tích chi tiết, giải thích từng phần",
+   "usage_vi": "Dùng khi muốn trình bày hoặc giải thích một chủ đề phức tạp thành từng mục nhỏ cho dễ hiểu.",
+   "example_en": "The consultant will break down the project costs during tomorrow's presentation.",
+   "example_vi": "Cố vấn sẽ phân tích chi tiết chi phí dự án trong buổi thuyết trình ngày mai."
+  },
+  {
+   "t": 79.05,
+   "d": 5.53,
+   "phrase": "outdated",
+   "ipa": "/ˌaʊtˈdeɪtɪd/",
+   "quote": "Japan has become much hotter in recent years, and older travel advice is often outdated.",
+   "meaning_vi": "lỗi thời, không còn phù hợp",
+   "usage_vi": "Dùng để mô tả thông tin, lời khuyên, công nghệ hoặc quy định đã cũ và không còn đúng ở hiện tại.",
+   "example_en": "Relying on outdated travel guides can cause unnecessary delays on your trip.",
+   "example_vi": "Dựa vào các cuốn sách hướng dẫn du lịch đã lỗi thời có thể gây ra những sự chậm trễ không đáng có trong chuyến đi của bạn."
+  },
+  {
+   "t": 218.95,
+   "d": 5.12,
+   "phrase": "be turned away",
+   "ipa": "/bi tɜːrnd əˈweɪ/",
+   "quote": "Arriving without a booking can mean being turned away or standing in long lines for hours.",
+   "meaning_vi": "bị từ chối cho vào cửa",
+   "usage_vi": "Thường dùng trong ngữ cảnh du lịch, sự kiện khi khách không có vé, không đặt chỗ trước hoặc không đủ điều kiện.",
+   "example_en": "Travelers without advance bookings were turned away at the entrance of the museum.",
+   "example_vi": "Những du khách không đặt chỗ trước đã bị từ chối cho vào tại lối vào của bảo tàng."
+  },
+  {
+   "t": 266.98,
+   "d": 6.86,
+   "phrase": "underestimate travel time",
+   "ipa": "/ˌʌndərˈestɪmeɪt ˈtrævl taɪm/",
+   "quote": "Another big mistake tourists make in Japan is underestimating travel time, especially when using the Shinkansen.",
+   "meaning_vi": "tính thiếu / đánh giá thấp thời gian di chuyển",
+   "usage_vi": "Dùng trong chủ đề du lịch và quản lý thời gian để cảnh báo việc tưởng rằng đi lại sẽ nhanh hơn thực tế.",
+   "example_en": "Many tourists underestimate travel time because they forget to account for train transfers.",
+   "example_vi": "Nhiều du khách tính thiếu thời gian di chuyển vì quên tính đến thời gian chuyển tuyến tàu."
+  },
+  {
+   "t": 327.73,
+   "d": 5.6,
+   "phrase": "think in terms of",
+   "ipa": "/θɪŋk ɪn tɜːrmz əv/",
+   "quote": "Always think in terms of actual travel time, not geography.",
+   "meaning_vi": "suy nghĩ theo khía cạnh / tiêu chí",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking và Writing khi giải thích góc nhìn hoặc tiêu chí đánh giá một vấn đề.",
+   "example_en": "When budgeting for a holiday, you should think in terms of total daily expense rather than just room rates.",
+   "example_vi": "Khi lập ngân sách cho kỳ nghỉ, bạn nên suy nghĩ theo khía cạnh tổng chi phí hàng ngày thay vì chỉ tính giá phòng."
+  },
+  {
+   "t": 409.64,
+   "d": 2.67,
+   "phrase": "save hassle",
+   "ipa": "/seɪv ˈhæsl/",
+   "quote": "It saves you a huge amount of time and hassle.",
+   "meaning_vi": "tránh rắc rối, tiết kiệm phiền phức",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên để chỉ việc làm gì đó giúp giản lược thủ tục hoặc tránh sự bất tiện.",
+   "example_en": "Buying an e-SIM online before departure will save you a lot of hassle at the airport.",
+   "example_vi": "Mua e-SIM trực tuyến trước khi khởi hành sẽ giúp bạn tiết kiệm được rất nhiều phiền phức tại sân bay."
+  },
+  {
+   "t": 619.96,
+   "d": 2.53,
+   "phrase": "a different story",
+   "ipa": "/ə ˈdɪfrənt ˈstɔːri/",
+   "quote": "But digital Suica is a different story.",
+   "meaning_vi": "chuyện hoàn toàn khác, tình huống khác hẳn",
+   "usage_vi": "Dùng để tạo sự đối lập rõ rệt giữa hai tình huống hoặc hai đối tượng.",
+   "example_en": "Canceling a hotel reservation is easy, but getting a refund on train tickets is a different story.",
+   "example_vi": "Hủy đặt phòng khách sạn thì dễ, nhưng hoàn tiền vé tàu lại là một chuyện hoàn toàn khác."
+  },
+  {
+   "t": 754.6,
+   "d": 5.97,
+   "phrase": "transition towards",
+   "ipa": "/trænˈzɪʃn təˈwɔːrdz/",
+   "quote": "Although Japan is transitioning towards a cashless society, cash is still king in many places.",
+   "meaning_vi": "chuyển dịch sang, dần thay đổi theo hướng",
+   "usage_vi": "Dùng trong bài thi IELTS Speaking/Writing để mô tả xu hướng phát triển của xã hội, công nghệ hoặc thói quen.",
+   "example_en": "Many modern cities are rapidly transitioning towards a fully cashless economy.",
+   "example_vi": "Nhiều thành phố hiện đại đang nhanh chóng chuyển dịch sang một nền kinh tế hoàn toàn không dùng tiền mặt."
+  },
+  {
+   "t": 780.21,
+   "d": 6.34,
+   "phrase": "be left scrambling to",
+   "ipa": "/bi left ˈskræmblɪŋ tuː/",
+   "quote": "If you’re left with small coins at the end of your trip, you won’t be able to exchange them back into your local currency. This…",
+   "meaning_vi": "rơi vào thế phải cuống quýt / vội vã làm gì",
+   "usage_vi": "Dùng khi ai đó gặp sự cố bất ngờ và phải xoay xở gấp mà không có sự chuẩn bị trước.",
+   "example_en": "Without a backup plan, you might be left scrambling to find accommodation late at night.",
+   "example_vi": "Nếu không có kế hoạch dự phòng, bạn có thể rơi vào thế phải cuống quýt tìm chỗ ở vào lúc nửa đêm."
+  },
+  {
+   "t": 861.1,
+   "d": 4.98,
+   "phrase": "reflect the emphasis on",
+   "ipa": "/rɪˈflekt ðə ˈemfəsɪs ɑːn/",
+   "quote": "This small action reflects the emphasis on respect and order in Japanese culture.",
+   "meaning_vi": "thể hiện sự chú trọng vào",
+   "usage_vi": "Cấu trúc diễn đạt trang trọng, ăn điểm cao trong IELTS khi bình luận về văn hóa, hành vi hoặc chính sách.",
+   "example_en": "The custom of using two hands to hand over money reflects the emphasis on respect in local culture.",
+   "example_vi": "Tập quán dùng hai tay khi đưa tiền thể hiện sự chú trọng vào sự tôn trọng trong văn hóa địa phương."
+  },
+  {
+   "t": 1008.07,
+   "d": 5.74,
+   "phrase": "base for sightseeing",
+   "ipa": "/beɪs fər ˈsaɪtsiːɪŋ/",
+   "quote": "But Narita is actually about two hours away, which makes it a terrible base for sightseeing.",
+   "meaning_vi": "nơi lưu trú tiện lợi để đi tham quan",
+   "usage_vi": "Dùng trong chủ đề du lịch để chỉ vị trí khách sạn tốt, giúp thuận tiện đi lại đến các điểm du lịch.",
+   "example_en": "Staying near a major train station provides an excellent base for sightseeing around the city.",
+   "example_vi": "Ở gần một ga tàu lớn mang lại một nơi lưu trú tuyệt vời để thuận tiện đi tham quan quanh thành phố."
+  }
+ ]
+}

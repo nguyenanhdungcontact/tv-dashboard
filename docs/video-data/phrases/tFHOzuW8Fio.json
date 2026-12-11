@@ -1,0 +1,132 @@
+{
+ "id": "tFHOzuW8Fio",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích lý do Vancouver được xếp hạng là một trong những thành phố đáng sống và lành mạnh nhất thế giới nhờ sự kết hợp giữa hệ sinh thái tự nhiên độc đáo và triết lý quy hoạch đô thị bền vững mang tên Vancouverism. Thông qua các cột mốc quan trọng như từ chối xây đường cao tốc, tổ chức Expo 86 và Olympic 2010, thành phố đã ưu tiên người đi bộ, giao thông công cộng và không gian xanh gắn liền với đời sống thường nhật.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 28.96,
+   "d": 4.96,
+   "phrase": "get to something",
+   "ipa": "/ɡɛt tu ˈsʌmθɪŋ/",
+   "quote": "called Vancouverism? That's actually a real word, and we'll get to that in a bit. So,",
+   "meaning_vi": "đề cập/bàn tới cái gì đó sau",
+   "usage_vi": "Thường dùng trong văn nói hoặc bài thuyết trình/IELTS Speaking Part 3 để dẫn dắt chuyển ý đến một chủ đề sẽ giải thích chi tiết ở phần sau.",
+   "example_en": "We will get to the financial details later in the presentation.",
+   "example_vi": "Chúng ta sẽ bàn đến chi tiết tài chính ở phần sau của bài thuyết trình."
+  },
+  {
+   "t": 108.24,
+   "d": 6.64,
+   "phrase": "mitigate",
+   "ipa": "/ˈmɪtɪɡeɪt/",
+   "quote": "in the summer and mitigating that heat release in the winter. Their large root sectors help connect",
+   "meaning_vi": "giảm thiểu, làm dịu bớt tác động tiêu cực",
+   "usage_vi": "Từ vựng trang trọng, cực kỳ hữu ích trong IELTS Writing Task 2 (chủ đề môi trường, đô thị, công nghệ, biến đổi khí hậu).",
+   "example_en": "Planting more trees can help mitigate the urban heat island effect.",
+   "example_vi": "Trồng nhiều cây xanh hơn có thể giúp giảm thiểu hiệu ứng đảo nhiệt đô thị."
+  },
+  {
+   "t": 152.48,
+   "d": 4.88,
+   "phrase": "build upon something",
+   "ipa": "/bɪld əˈpɑn ˈsʌmθɪŋ/",
+   "quote": "of Vancouver city planning that have built upon this model. The most important one was the first",
+   "meaning_vi": "phát triển/kế thừa dựa trên nền tảng sẵn có",
+   "usage_vi": "Dùng khi nói về sự tiến bộ, cải tiến trong công việc, học tập hoặc các chính sách phát triển.",
+   "example_en": "The new policy aims to build upon the success of previous green initiatives.",
+   "example_vi": "Chính sách mới nhằm mục đích phát triển dựa trên thành công của các sáng kiến xanh trước đó."
+  },
+  {
+   "t": 217.28,
+   "d": 4.56,
+   "phrase": "lean in on something",
+   "ipa": "/lin ɪn ɑn ˈsʌmθɪŋ/",
+   "quote": "and by then we were already leaning in on public transit. We were sort of making some of the first",
+   "meaning_vi": "đầu tư mạnh mẽ / tập trung dồn sức vào cái gì",
+   "usage_vi": "Cụm từ tự nhiên thể hiện sự quyết tâm dồn nguồn lực hoặc sự chú ý vào một xu hướng, giải pháp nào đó.",
+   "example_en": "Many modern cities are leaning in on public transit to reduce traffic congestion.",
+   "example_vi": "Nhiều thành phố hiện đại đang tập trung mạnh vào giao thông công cộng để giảm ùn tắc giao thông."
+  },
+  {
+   "t": 264.24,
+   "d": 5.6,
+   "phrase": "a catalyst for something",
+   "ipa": "/ə ˈkætəlɪst fɔr ˈsʌmθɪŋ/",
+   "quote": "organizers. We bid on the Olympics to have it be a catalyst for better and particularly more",
+   "meaning_vi": "chất xúc tác / động lực thúc đẩy sự thay đổi",
+   "usage_vi": "Collocation cao cấp rất ghi điểm trong IELTS Speaking/Writing khi giải thích nguyên nhân dẫn đến sự chuyển biến tích cực.",
+   "example_en": "The international festival served as a catalyst for local economic growth.",
+   "example_vi": "Lễ hội quốc tế đã đóng vai trò là chất xúc tác cho sự phát triển kinh tế địa phương."
+  },
+  {
+   "t": 336.24,
+   "d": 5.6,
+   "phrase": "be woven into something",
+   "ipa": "/bi woʊvən ˈɪntu ˈsʌmθɪŋ/",
+   "quote": "to seek adventure and to keep moving. This is a city where nature is woven into everyday life.",
+   "meaning_vi": "được đan xen / gắn kết chặt chẽ vào cái gì",
+   "usage_vi": "Dùng theo nghĩa ẩn dụ để mô tả yếu tố nào đó đã trở thành một phần không thể thiếu của văn hóa, đời sống hay hệ thống.",
+   "example_en": "Traditional values are deeply woven into the fabric of everyday life here.",
+   "example_vi": "Các giá trị truyền thống được gắn kết sâu sắc vào nếp sống hàng ngày ở đây."
+  },
+  {
+   "t": 420.4,
+   "d": 4.72,
+   "phrase": "sense of place",
+   "ipa": "/sɛns ʌv pleɪs/",
+   "quote": "sense of place in the city that you are part of a larger natural world. There's something",
+   "meaning_vi": "cảm giác thuộc về / bản sắc không gian kiến trúc - địa lý",
+   "usage_vi": "Thuật ngữ hay dùng trong chủ đề du lịch, địa lý, kiến trúc và trải nghiệm sống để chỉ cảm giác đặc trưng khiến một nơi chốn trở nên khác biệt.",
+   "example_en": "Historic buildings help preserve a city's identity and give residents a strong sense of place.",
+   "example_vi": "Các tòa nhà lịch sử giúp duy trì bản sắc của thành phố và mang lại cho cư dân cảm giác gắn kết không gian mạnh mẽ."
+  },
+  {
+   "t": 425.12,
+   "d": 6.32,
+   "phrase": "draw someone to something",
+   "ipa": "/drɔ ˈsʌmwʌn tu ˈsʌmθɪŋ/",
+   "quote": "in its geography that draws people to live here because of the access to nature, hiking trails,",
+   "meaning_vi": "thu hút ai đó đến với cái gì",
+   "usage_vi": "Dùng để giải thích lý do một điểm đến, công việc hay hoạt động thu hút người khác.",
+   "example_en": "The vibrant arts scene is what draws so many young creative professionals to this town.",
+   "example_vi": "Đời sống nghệ thuật sôi động là điều thu hút rất nhiều người trẻ làm trong ngành sáng tạo đến thị trấn này."
+  },
+  {
+   "t": 479.76,
+   "d": 6.0,
+   "phrase": "fall shy of something",
+   "ipa": "/fɔl ʃaɪ ʌv ˈsʌmθɪŋ/",
+   "quote": "perhaps the US's most well-known walking city, still falls shy of Vancouver with 56% of adults",
+   "meaning_vi": "chưa đạt tới / thấp hơn mức mong đợi hoặc mục tiêu",
+   "usage_vi": "Cụm diễn đạt tự nhiên khi so sánh số liệu, tiêu chuẩn hoặc mục tiêu (tương tự như 'fall short of').",
+   "example_en": "Despite our best efforts, sales this month fell just shy of our target.",
+   "example_vi": "Dù chúng tôi đã nỗ lực hết sức, doanh số tháng này vẫn suýt soát chưa đạt mục tiêu."
+  },
+  {
+   "t": 529.92,
+   "d": 7.2,
+   "phrase": "be worthy of something",
+   "ipa": "/bi ˈwɜrði ʌv ˈsʌmθɪŋ/",
+   "quote": "we've said for decades is we need to build a city that's worthy of its setting and that invites its",
+   "meaning_vi": "xứng đáng với cái gì",
+   "usage_vi": "Dùng khi đánh giá một điều gì đó đạt phẩm chất, giá trị tương xứng với một tiêu chuẩn hoặc bối cảnh nào đó.",
+   "example_en": "The museum's impressive design makes it truly worthy of national recognition.",
+   "example_vi": "Thiết kế ấn tượng của bảo tàng khiến nó hoàn toàn xứng đáng nhận được sự công nhận cấp quốc gia."
+  },
+  {
+   "t": 541.92,
+   "d": 6.64,
+   "phrase": "be in someone's DNA",
+   "ipa": "/bi ɪn ˈsʌmwʌnz ˌdi-ɛn-ˈeɪ/",
+   "quote": "in our DNA. And maybe other North American cities could learn a valuable lesson from Vancouverism.",
+   "meaning_vi": "là bản chất / ăn sâu vào máu của ai/tổ chức nào",
+   "usage_vi": "Thành ngữ thân mật nhưng ấn tượng, mô tả một đặc tính tự nhiên, ăn sâu vào tính cách hoặc văn hóa của một tập thể/thành phố.",
+   "example_en": "Hospitality is simply in the local people's DNA.",
+   "example_vi": "Sự hiếu khách đơn giản là đã ăn sâu vào máu của người dân địa phương nơi đây."
+  }
+ ]
+}

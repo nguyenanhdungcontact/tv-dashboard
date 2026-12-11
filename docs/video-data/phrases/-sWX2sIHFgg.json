@@ -1,0 +1,143 @@
+{
+ "id": "-sWX2sIHFgg",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video thuyết minh về quá trình xây dựng tòa tháp Jeddah Tower tại Ả Rập Xê Út với tham vọng trở thành công trình đầu tiên vượt độ cao 1.000 mét trên thế giới. Qua đó, video phân tích những thách thức kỹ thuật khốc liệt, các biến cố khiến dự án gián đoạn và khao khát chinh phục độ cao vượt giới hạn của con người.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 41.68,
+   "d": 6.56,
+   "phrase": "feat of engineering",
+   "ipa": "/fiːt ʌv ˌɛndʒəˈnɪrɪŋ/",
+   "quote": "in construction can be. This project undoubtedly makes for an impressive feat of engineering. But",
+   "meaning_vi": "thành tựu kỳ diệu về kỹ thuật",
+   "usage_vi": "Dùng trong IELTS Writing/Speaking khi mô tả các công trình kiến trúc, phần mềm hoặc đột phá công nghệ ấn tượng.",
+   "example_en": "The Channel Tunnel between Britain and France is a remarkable feat of engineering.",
+   "example_vi": "Đường hầm qua eo biển Anh nối giữa Anh và Pháp là một thành tựu kỹ thuật vô cùng đáng kinh ngạc."
+  },
+  {
+   "t": 149.92,
+   "d": 6.8,
+   "phrase": "raise the bar",
+   "ipa": "/reɪz ðə bɑːr/",
+   "quote": "to a relay race. Each building raises the bar, builds on technology, and sets the standard for",
+   "meaning_vi": "nâng cao tiêu chuẩn hoặc kỳ vọng",
+   "usage_vi": "Cụm từ rất phổ biến khi thảo luận về cạnh tranh, phát triển bản thân, công nghệ hoặc chất lượng dịch vụ.",
+   "example_en": "The new smartphone model has raised the bar for battery life in the tech industry.",
+   "example_vi": "Mẫu điện thoại thông minh mới đã nâng cao tiêu chuẩn về thời lượng pin trong ngành công nghệ."
+  },
+  {
+   "t": 182.88,
+   "d": 4.56,
+   "phrase": "be an understatement",
+   "ipa": "/bi ən ˌʌndərˈsteɪtmənt/",
+   "quote": "understatement. [music] The title went from the Empire State Building to the World Trade Center",
+   "meaning_vi": "nói vậy vẫn còn quá nhẹ (thực tế còn kinh khủng/ấn tượng hơn)",
+   "usage_vi": "Thường dùng với câu điều kiện 'would be an understatement' để nhấn mạnh mức độ nghiêm trọng hoặc quy mô của sự việc.",
+   "example_en": "To say that the exam was difficult would be a massive understatement.",
+   "example_vi": "Nói rằng bài thi đó khó thì vẫn còn là nói quá nhẹ."
+  },
+  {
+   "t": 202.96,
+   "d": 7.68,
+   "phrase": "make a quantum leap",
+   "ipa": "/meɪk ə ˈkwɑːntəm liːp/",
+   "quote": "requires some serious engineering, and Jedha Tower plans to do it by making a quantum leap.",
+   "meaning_vi": "tạo ra bước tiến vượt bậc",
+   "usage_vi": "Thích hợp cho bài thi IELTS khi nói về sự phát triển vượt trội trong khoa học, công nghệ, hoặc sự nghiệp.",
+   "example_en": "Artificial intelligence has made a quantum leap in natural language processing over recent years.",
+   "example_vi": "Trí tuệ nhân tạo đã tạo ra một bước tiến vượt bậc trong xử lý ngôn ngữ tự nhiên trong những năm gần đây."
+  },
+  {
+   "t": 538.08,
+   "d": 5.04,
+   "phrase": "get to the crux of",
+   "ipa": "/ɡɛt tu ðə krʌks ʌv/",
+   "quote": "marketing. And this is where we start getting to the crux of an age-old debate. [music] You see,",
+   "meaning_vi": "đi vào mấu chốt/cốt lõi của vấn đề",
+   "usage_vi": "Dùng khi thảo luận sâu vào nguyên nhân chính hoặc điểm quan trọng nhất của một cuộc tranh luận hay vấn đề phức tạp.",
+   "example_en": "After hours of discussion, the committee finally got to the crux of the financial crisis.",
+   "example_vi": "Sau nhiều giờ thảo luận, ủy ban cuối cùng cũng đã đi vào cốt lõi của khủng hoảng tài chính."
+  },
+  {
+   "t": 580.56,
+   "d": 5.92,
+   "phrase": "loss leader",
+   "ipa": "/ˈlɔːs ˌliːdər/",
+   "quote": "it's out to become a kind of lost leader for the wider developments and grasp that most coveted of",
+   "meaning_vi": "món hàng/dự án chịu lỗ để thu hút khách hàng hoặc đầu tư",
+   "usage_vi": "Thuật ngữ kinh doanh/thương mại hữu ích cho IELTS Writing Task 2 chủ đề kinh tế và chiến lược kinh doanh.",
+   "example_en": "The supermarket sold milk below cost as a loss leader to attract more shoppers.",
+   "example_vi": "Siêu thị bán sữa dưới giá vốn như một sản phẩm chịu lỗ để thu hút thêm người mua hàng."
+  },
+  {
+   "t": 599.92,
+   "d": 8.56,
+   "phrase": "be tantamount to",
+   "ipa": "/bi ˈtæntəmaʊnt tuː/",
+   "quote": "innovation, overblown budgets, and backstabbing. Going after it is tantamount to madness. But",
+   "meaning_vi": "chẳng khác nào / tương đương với (thường mang ý tiêu cực)",
+   "usage_vi": "Cấu trúc trang trọng (C2/C1) dùng trong IELTS Writing để so sánh hành động này với một hậu quả xấu hoặc ngông cuồng.",
+   "example_en": "Leaving your password written on your desk is tantamount to inviting hackers into your account.",
+   "example_vi": "Việc để lại mật khẩu viết trên bàn làm việc chẳng khác nào mời tin tặc xâm nhập vào tài khoản của bạn."
+  },
+  {
+   "t": 723.84,
+   "d": 6.48,
+   "phrase": "kick off",
+   "ipa": "/kɪk ɔːf/",
+   "quote": "planning, construction actually kicked off on April Fool's Day 2013. Teams arrived at what",
+   "meaning_vi": "bắt đầu, khởi động (dự án, sự kiện)",
+   "usage_vi": "Phrasal verb tự nhiên dùng trong giao tiếp hằng ngày và IELTS Speaking Part 1 & 2 khi nói về các sự kiện hay công việc.",
+   "example_en": "The international film festival is scheduled to kick off next Monday.",
+   "example_vi": "Liên hoan phim quốc tế dự kiến sẽ khởi động vào thứ Hai tuần tới."
+  },
+  {
+   "t": 1083.2,
+   "d": 5.52,
+   "phrase": "out of the blue",
+   "ipa": "/aʊt ʌv ðə bluː/",
+   "quote": "Yeah, I got a I got a phone call out of the blue from Saudi Bin Laden Group who had just signed the",
+   "meaning_vi": "hoàn toàn bất ngờ, không báo trước",
+   "usage_vi": "Idiom rất phổ biến trong IELTS Speaking Part 2 khi kể về một sự việc bất ngờ xảy ra trong quá khứ.",
+   "example_en": "I hadn't heard from my high school friend for years, then she called me out of the blue.",
+   "example_vi": "Tôi đã không nghe tin tức gì từ bạn cấp ba nhiều năm liền, rồi cô ấy đột ngột gọi cho tôi hoàn toàn bất ngờ."
+  },
+  {
+   "t": 1288.8,
+   "d": 7.28,
+   "phrase": "negotiate a truce",
+   "ipa": "/nɪˈɡoʊʃieɪt ə truːs/",
+   "quote": "winds are the arch nemesis of tall buildings. Any skyscraper has to negotiate a kind of truce with",
+   "meaning_vi": "đạt được sự thỏa hiệp/đình chiến (nghĩa bóng: thích nghi để sống chung)",
+   "usage_vi": "Có thể dùng theo nghĩa đen (chính trị/chiến tranh) hoặc nghĩa bóng (thích nghi với thiên nhiên, môi trường làm việc).",
+   "example_en": "Coastal cities must negotiate a truce with rising sea levels through better flood defenses.",
+   "example_vi": "Các thành phố ven biển phải tìm cách thỏa hiệp với mực nước biển dâng bằng các hệ thống phòng chống lũ tốt hơn."
+  },
+  {
+   "t": 1626.24,
+   "d": 8.08,
+   "phrase": "insatiable yearning",
+   "ipa": "/ɪnˈseɪʃəbəl ˈjɜːrnɪŋ/",
+   "quote": "as a species. These towers try, often in vain, to satisfy our collective insatiable yearning to go",
+   "meaning_vi": "khao khát vô bờ/không bao giờ thỏa mãn",
+   "usage_vi": "Collocation nâng cao (C2) thích hợp cho IELTS Writing Task 2 khi nói về ước muốn khám phá, tiêu dùng hoặc thành tựu của con người.",
+   "example_en": "Humanity has an insatiable yearning to explore the unknown reaches of deep space.",
+   "example_vi": "Nhân loại có một khao khát vô bờ là khám phá những vùng không gian bao la chưa ai biết tới."
+  },
+  {
+   "t": 1653.92,
+   "d": 7.52,
+   "phrase": "blur the line between",
+   "ipa": "/blɜːr ðə laɪn bɪˈtwiːn/",
+   "quote": "All in the name of status and a coveted title. The higher our skyscrapers, the more the line between creating good urban density and an…",
+   "meaning_vi": "làm mờ ranh giới giữa hai điều",
+   "usage_vi": "Dùng trong tranh luận IELTS Speaking/Writing khi hai khái niệm (ví dụ: công việc và đời tư, thực và ảo) trở nên khó phân biệt.",
+   "example_en": "Working from home often blurs the line between professional duties and personal life.",
+   "example_vi": "Làm việc tại nhà thường làm mờ ranh giới giữa trách nhiệm công việc và cuộc sống cá nhân."
+  }
+ ]
+}

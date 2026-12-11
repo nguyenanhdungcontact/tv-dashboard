@@ -622,7 +622,23 @@
   "7ptTIzQJU3g": "quá ngắn",
   "jYkwPxVIjDk": "không phải tiếng Anh (bn)",
   "UQ5gcgEVJ2g": "không phải tiếng Anh (ml)",
-  "PzJkSOqEIIc": "không phải tiếng Anh (bn)"
+  "PzJkSOqEIIc": "không phải tiếng Anh (bn)",
+  "64eP0AdCM5Y": "quá ngắn",
+  "xJ5byhbUA2I": "quá ngắn",
+  "nsdCmc7e8xs": "quá ngắn",
+  "H0Y2WjB_PBE": "quá ngắn",
+  "0gkj84tRkA4": "quá ngắn",
+  "BmTHYR57nXo": "không phải tiếng Anh (hi)",
+  "q5OrD-AnNvc": "không phải tiếng Anh (ja)",
+  "NREpBGUmWu4": "quá ngắn",
+  "n7B4l6wDKag": "quá dài",
+  "3tl6oQ5SPys": "không phải tiếng Anh (es)",
+  "6VFZYEg0SbI": "quá ngắn",
+  "OLyuGsNVL0k": "không phải tiếng Anh (hi)",
+  "q6cD7615U-8": "quá ngắn",
+  "RzyFBuSWzs0": "không phải tiếng Anh (hi)",
+  "RA7ZfWoDYDM": "không phải tiếng Anh (ne)",
+  "N-AW9nrcomc": "không lấy được phụ đề (VideoUnplayable)"
  },
  "retries": {
   "rrkrvAUbU9Y": 2,
@@ -637,13 +653,12 @@
   "eRDFAQHkUMI": 2,
   "O3Vys5b22lo": 2,
   "CNFQaOxyJD4": 2,
-  "x6okvhmVCQc": 1,
   "up3yGEnyI1Q": 1,
   "yTrxViuZvVo": 2,
-  "hGfsCxFmZtw": 1
+  "gvgZfrIBT4s": 1,
+  "HdGhHTbtbkc": 1
  },
  "added_per_day": {
-  "2026-11-11": 0,
   "2026-11-12": 12,
   "2026-11-13": 0,
   "2026-11-14": 0,
@@ -672,6 +687,7 @@
   "2026-12-07": 12,
   "2026-12-08": 0,
   "2026-12-09": 12,
-  "2026-12-10": 0
+  "2026-12-10": 0,
+  "2026-12-11": 12
  }
 }

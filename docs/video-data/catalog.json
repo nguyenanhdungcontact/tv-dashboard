@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "rows": [
   {
    "id": "travel",
@@ -1264,6 +1264,138 @@
    "dur": "8:23",
    "added": "2026-12-09",
    "published": "2026-09-09",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "-sWX2sIHFgg",
+   "row": "travel",
+   "title": "Will They Actually Finish The World’s Tallest Building?",
+   "channel": "The B1M",
+   "dur": "30:02",
+   "added": "2026-12-11",
+   "published": "2026-12-09",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "hGfsCxFmZtw",
+   "row": "travel",
+   "title": "This $110M Bridge Could Change Construction Forever",
+   "channel": "The B1M",
+   "dur": "13:15",
+   "added": "2026-12-11",
+   "published": "2026-12-07",
+   "level": "C1",
+   "n": 13
+  },
+  {
+   "id": "37d0V7QD3XA",
+   "row": "travel",
+   "title": "Stop Wasting Money in Japan! 15 Costly Tourist Mistakes Most Japanese Never Make (2026)",
+   "channel": "Toshi Guide from Japan",
+   "dur": "17:18",
+   "added": "2026-12-11",
+   "published": "2026-07-04",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "4qEA3z6S5PI",
+   "row": "tech",
+   "title": "How to get dangerously good with AI agents",
+   "channel": "Oliur Online",
+   "dur": "16:33",
+   "added": "2026-12-11",
+   "published": "2026-12-10",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "soZgjJi7xNw",
+   "row": "tech",
+   "title": "Stop AI slop and making stuff look vibe coded",
+   "channel": "Oliur Online",
+   "dur": "11:51",
+   "added": "2026-12-11",
+   "published": "2026-09-04",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "ofzHbyxkpVg",
+   "row": "learn",
+   "title": "I knew AI + Notion would be good, but this... wow.",
+   "channel": "Jeff Su",
+   "dur": "14:21",
+   "added": "2026-12-11",
+   "published": "2026-10-27",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "oVWem9yjsLY",
+   "row": "ted",
+   "title": "Your Phone Is Disgusting. Here’s How to Clean It | Lotti Tajouri | TED",
+   "channel": "TED",
+   "dur": "14:21",
+   "added": "2026-12-11",
+   "published": "2026-12-10",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "x6okvhmVCQc",
+   "row": "biz",
+   "title": "He Doubled His Business In 21 days by Overcoming Procrastination",
+   "channel": "Ross Harkness",
+   "dur": "7:33",
+   "added": "2026-12-11",
+   "published": "2026-11-29",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "tFHOzuW8Fio",
+   "row": "world",
+   "title": "Vancouverism, explained",
+   "channel": "Vox",
+   "dur": "9:29",
+   "added": "2026-12-11",
+   "published": "2026-12-10",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "RYAip7nIOOI",
+   "row": "travel",
+   "title": "Day Trip from Tokyo: Kamakura",
+   "channel": "Japan Guide",
+   "dur": "8:32",
+   "added": "2026-12-11",
+   "published": "2026-06-18",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "5QjvztLQUrU",
+   "row": "travel",
+   "title": "KYOTO Summer Guide 2026: What You Need to Know before coming in Japan (by a Local)",
+   "channel": "Ookini KYOTO - mochi & mah",
+   "dur": "15:27",
+   "added": "2026-12-11",
+   "published": "2026-06-27",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "YMBqC7iQ2jI",
+   "row": "tech",
+   "title": "Claude Code is SO EASY. Anyone can do it.",
+   "channel": "Oliur Online",
+   "dur": "10:46",
+   "added": "2026-12-11",
+   "published": "2026-07-11",
    "level": "B2",
    "n": 11
   }

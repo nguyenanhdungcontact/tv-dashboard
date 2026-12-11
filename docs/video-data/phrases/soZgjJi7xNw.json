@@ -1,0 +1,132 @@
+{
+ "id": "soZgjJi7xNw",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn cách cải thiện giao diện do trí tuệ nhân tạo (AI) tạo ra để sản phẩm bớt đơn điệu và mang đậm phong cách cá nhân hơn. Bằng cách kết hợp các câu lệnh prompt chuẩn và dành thời gian tinh chỉnh những chi tiết nhỏ, người dùng có thể dễ dàng biến một thiết kế cơ bản thành sản phẩm chuyên nghiệp và tinh tế.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 18.6,
+   "d": 1.92,
+   "phrase": "generic",
+   "ipa": "/dʒəˈnɛrɪk/",
+   "quote": "Why does it look very generic?",
+   "meaning_vi": "chung chung, thiếu nét đặc trưng",
+   "usage_vi": "Dùng để mô tả thiết kế, sản phẩm hoặc ý tưởng trông giống hệt những thứ đại trà khác, thiếu sự sáng tạo độc đáo.",
+   "example_en": "Many AI-generated logos look quite generic because they rely on overused design templates.",
+   "example_vi": "Nhiều logo do AI tạo ra trông khá chung chung vì chúng dựa trên các mẫu thiết kế đã được dùng quá nhiều."
+  },
+  {
+   "t": 56.03,
+   "d": 3.6,
+   "phrase": "come up with",
+   "ipa": "/kʌm ʌp wɪð/",
+   "quote": "I've come up with what I like to think is my own sort of system",
+   "meaning_vi": "nảy ra, nghĩ ra (ý tưởng/giải pháp)",
+   "usage_vi": "Cụm động từ phổ biến dùng khi tìm ra một hệ thống, phương pháp hoặc ý tưởng mới sau khi suy nghĩ.",
+   "example_en": "The marketing team came up with a clever strategy to boost international sales.",
+   "example_vi": "Đội ngũ tiếp thị đã nghĩ ra một chiến lược thông minh để đẩy mạnh doanh số quốc tế."
+  },
+  {
+   "t": 103.33,
+   "d": 4.5,
+   "phrase": "refine",
+   "ipa": "/rɪˈfaɪn/",
+   "quote": "But if you are willing to spend some time refining,",
+   "meaning_vi": "tinh chỉnh, trau chuốt",
+   "usage_vi": "Từ vựng rất hay cho IELTS Writing/Speaking khi nói về việc cải thiện sản phẩm, kỹ năng hoặc kế hoạch bằng những chỉnh sửa nhỏ.",
+   "example_en": "Candidates should spend time refining their writing style before taking the IELTS exam.",
+   "example_vi": "Thí sinh nên dành thời gian trau chuốt văn phong của mình trước khi bước vào kỳ thi IELTS."
+  },
+  {
+   "t": 212.1,
+   "d": 1.23,
+   "phrase": "nitty-gritty",
+   "ipa": "/ˈnɪti ˈɡrɪti/",
+   "quote": "into the sort of nitty-gritty,",
+   "meaning_vi": "chi tiết cốt lõi, chi tiết thực tế",
+   "usage_vi": "Thường dùng trong thành ngữ 'get down to the nitty-gritty' khi đi sâu giải quyết những chi tiết thực tế của một vấn đề.",
+   "example_en": "Let's skip the small talk and get down to the nitty-gritty of the project budget.",
+   "example_vi": "Hãy bỏ qua chuyện phiếm và đi thẳng vào chi tiết thực tế của ngân sách dự án."
+  },
+  {
+   "t": 224.07,
+   "d": 2.3,
+   "phrase": "subjective",
+   "ipa": "/səbˈdʒɛktɪv/",
+   "quote": "I think the great thing about design is that it's subjective.",
+   "meaning_vi": "mang tính chủ quan",
+   "usage_vi": "Dùng để diễn tả quan điểm, đánh giá phụ thuộc vào cảm nhận cá nhân chứ không dựa trên tiêu chuẩn cố định.",
+   "example_en": "Art appreciation is entirely subjective, as everyone interprets a painting differently.",
+   "example_vi": "Thưởng thức nghệ thuật hoàn toàn mang tính chủ quan, vì mỗi người đều cảm nhận một bức tranh theo cách khác nhau."
+  },
+  {
+   "t": 300.53,
+   "d": 3.37,
+   "phrase": "legible",
+   "ipa": "/ˈlɛdʒəbəl/",
+   "quote": "a bit larger, a bit more legible compared to the previous design.",
+   "meaning_vi": "rõ ràng, dễ đọc",
+   "usage_vi": "Dùng để miêu tả chữ viết, phông chữ hoặc phần hiển thị văn bản dễ nhìn và dễ đọc.",
+   "example_en": "Make sure the text size on your presentation slides is large enough to be legible.",
+   "example_vi": "Hãy đảm bảo kích thước chữ trên slide thuyết trình của bạn đủ lớn để dễ đọc."
+  },
+  {
+   "t": 325.77,
+   "d": 5.4,
+   "phrase": "add finesse to",
+   "ipa": "/æd fɪˈnɛs tuː/",
+   "quote": "So I think a prompt like that is just a good way to add some finesse to your typography.",
+   "meaning_vi": "thêm sự tinh tế/khéo léo vào",
+   "usage_vi": "Dùng khi làm cho một sản phẩm, bài viết hoặc kỹ năng trở nên chuyên nghiệp và trau chuốt hơn.",
+   "example_en": "A good interior designer knows how to add finesse to a simple room layout.",
+   "example_vi": "Một nhà thiết kế nội thất giỏi biết cách thêm sự tinh tế vào bố cục của một căn phòng đơn giản."
+  },
+  {
+   "t": 409.43,
+   "d": 4.1,
+   "phrase": "make minor tweaks",
+   "ipa": "/meɪk ˈmaɪnər twiːks/",
+   "quote": "And this is where I think if you just spend a little bit of time making some minor tweaks",
+   "meaning_vi": "thực hiện những điều chỉnh nhỏ",
+   "usage_vi": "Dùng khi không thay đổi toàn bộ mà chỉ chỉnh sửa nhẹ nhàng từng chi tiết để kết quả hoàn thiện hơn.",
+   "example_en": "After making minor tweaks to the recipe, the chef created a delicious new dish.",
+   "example_vi": "Sau khi thực hiện vài điều chỉnh nhỏ cho công thức, người đầu bếp đã tạo ra một món ăn mới tuyệt ngon."
+  },
+  {
+   "t": 440.83,
+   "d": 3.07,
+   "phrase": "come across",
+   "ipa": "/kʌm əˈkrɔs/",
+   "quote": "And in here, whenever I come across anything cool on the internet,",
+   "meaning_vi": "tình cờ bắt gặp",
+   "usage_vi": "Dùng khi vô tình tìm thấy thông tin, tài liệu hoặc ý tưởng hay mà không lên kế hoạch trước.",
+   "example_en": "While researching online, I came across a useful website for learning vocabulary.",
+   "example_vi": "Trong lúc tìm kiếm thông tin trên mạng, tôi tình cờ bắt gặp một trang web rất hữu ích để học từ vựng."
+  },
+  {
+   "t": 658.17,
+   "d": 2.43,
+   "phrase": "let something do the talking",
+   "ipa": "/lɛt ˈsʌmθɪŋ duː ðə ˈtɔːkɪŋ/",
+   "quote": "And I'd rather let the content do the talking",
+   "meaning_vi": "để cái gì tự lên tiếng/khẳng định giá trị",
+   "usage_vi": "Dùng khi muốn chất lượng công việc, hành động hoặc nội dung tự chứng minh mà không cần giải thích hay quảng cáo nhiều.",
+   "example_en": "Instead of bragging about his skills, he prefers to let his work do the talking.",
+   "example_vi": "Thay vì khoe khoang về kỹ năng của mình, anh ấy thích để kết quả công việc tự lên tiếng hơn."
+  },
+  {
+   "t": 690.67,
+   "d": 2.9,
+   "phrase": "an abundance of",
+   "ipa": "/ən əˈbʌndəns əv/",
+   "quote": "because there is an abundance of information out there,",
+   "meaning_vi": "sự dồi dào, nguồn phong phú",
+   "usage_vi": "Cụm danh từ nâng cao (C1) ghi điểm tốt trong IELTS để thay cho 'a lot of' khi nói về tài nguyên, thông tin hay cơ hội.",
+   "example_en": "The internet provides an abundance of educational resources for self-directed learners.",
+   "example_vi": "Internet cung cấp một nguồn tài nguyên giáo dục dồi dào cho những người tự học."
+  }
+ ]
+}
