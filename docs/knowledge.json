@@ -1,12 +1,36 @@
 {
- "date": "2026-12-10",
- "model": "seed",
+ "date": "2026-12-11",
+ "model": "gemini-flash-lite-latest",
  "items": [
-  {"topic": "Vũ trụ", "title": "Một ngày trên sao Kim dài hơn một năm của nó", "body": "Sao Kim tự quay rất chậm: một vòng tự quay mất khoảng 243 ngày Trái Đất, trong khi một vòng quanh Mặt Trời chỉ khoảng 225 ngày. Nó còn quay ngược chiều với hầu hết các hành tinh khác."},
-  {"topic": "Động vật", "title": "Bạch tuộc có ba quả tim và máu màu xanh", "body": "Hai tim bơm máu qua mang, một tim bơm máu đi khắp cơ thể. Máu của bạch tuộc dùng hemocyanin chứa đồng để chở oxy, nên có màu xanh lam thay vì đỏ."},
-  {"topic": "Ẩm thực", "title": "Mật ong gần như không bao giờ hỏng", "body": "Mật ong rất ít nước và có tính axit nhẹ nên vi khuẩn khó sống được. Mật ong đậy kín có thể để rất nhiều năm; nếu bị kết tinh, chỉ cần ngâm lọ vào nước ấm là lỏng lại."},
-  {"topic": "Cơ thể người", "title": "Bạn cao hơn một chút vào buổi sáng", "body": "Khi ngủ nằm, các đĩa đệm giữa đốt sống được giãn ra và hút lại nước. Suốt ngày đứng và ngồi, chúng bị nén lại, nên tối đến ta thường thấp hơn buổi sáng khoảng 1 cm."},
-  {"topic": "Ngôn ngữ", "title": "Chữ Quốc ngữ được các giáo sĩ phương Tây góp phần tạo ra", "body": "Vào thế kỷ 17, các giáo sĩ như Francisco de Pina và Alexandre de Rhodes dùng chữ Latinh để ghi âm tiếng Việt. Cuốn từ điển Việt–Bồ–La năm 1651 là một dấu mốc quan trọng của chữ Quốc ngữ."},
-  {"topic": "Tâm lý học", "title": "Viết việc cần làm ra giấy giúp ngủ ngon hơn", "body": "Một nghiên cứu của Đại học Baylor cho thấy người dành vài phút trước khi ngủ để viết danh sách việc ngày mai thì vào giấc nhanh hơn. Đầu óc bớt phải 'giữ' những việc còn dang dở."}
+  {
+   "topic": "Cơ thể người",
+   "title": "Axit trong dạ dày mạnh đến mức nào?",
+   "body": "Axit dạ dày của con người có độ pH từ 1.5 đến 3.5, đủ mạnh để làm mòn lưỡi dao cạo bằng kim loại. Tuy nhiên, lớp niêm mạc dạ dày tự tái tạo cực nhanh nên chúng ta không bị tiêu hóa từ bên trong."
+  },
+  {
+   "topic": "Vũ trụ",
+   "title": "Kim cương rơi như mưa ở các hành tinh khí khổng lồ?",
+   "body": "Trên hai hành tinh Sao Mộc và Sao Thổ, bầu khí quyển giàu mêtan khi kết hợp với bão sấm chớp sẽ biến đổi carbon thành than chì, sau đó nén chặt chúng thành những trận mưa kim cương lấp lánh."
+  },
+  {
+   "topic": "Lịch sử Việt Nam",
+   "title": "Nguồn gốc tên gọi Sài Gòn có từ đâu?",
+   "body": "Theo các nhà nghiên cứu, tên gọi Sài Gòn xuất phát từ tiếng Khmer là Prey Nokor, có nghĩa là thành phố rừng cây. Khi người Việt đến định cư, họ đã phiên âm và cải biên lại để phù hợp với phát âm của mình."
+  },
+  {
+   "topic": "Động vật",
+   "title": "Hươu cao cổ ngủ rất ít mỗi ngày?",
+   "body": "Để cảnh giác với kẻ săn mồi trong tự nhiên, hươu cao cổ chỉ ngủ từ 30 phút đến 2 tiếng mỗi ngày. Thậm chí chúng thường ngủ đứng và mỗi giấc ngủ sâu chỉ kéo dài vài phút."
+  },
+  {
+   "topic": "Ẩm thực",
+   "title": "Nguồn gốc bất ngờ của món bánh mì Việt Nam?",
+   "body": "Bánh mì baguette được người Pháp mang vào Việt Nam từ thế kỷ 19 dưới dạng ổ bánh mì cứng. Sau năm 1954, người Việt tại Sài Gòn đã biến tấu nguyên liệu để ruột xốp hơn, vỏ giòn hơn và kẹp thêm thịt nguội, đồ chua tạo nên kiệt tác ẩm thực đường phố."
+  },
+  {
+   "topic": "Tâm lý học",
+   "title": "Hiệu ứng tâm lý khiến bạn nhớ nhung một ai đó?",
+   "body": "Hiệu ứng Zeigarnik chỉ ra rằng con người có xu hướng ghi nhớ những công việc hoặc mối quan hệ chưa hoàn thành rõ ràng lâu hơn là những việc đã kết thúc, lý giải vì sao ta hay nghĩ về người cũ."
+  }
  ]
 }
