@@ -622,7 +622,21 @@
   "7ptTIzQJU3g": "quá ngắn",
   "jYkwPxVIjDk": "không phải tiếng Anh (bn)",
   "UQ5gcgEVJ2g": "không phải tiếng Anh (ml)",
-  "PzJkSOqEIIc": "không phải tiếng Anh (bn)"
+  "PzJkSOqEIIc": "không phải tiếng Anh (bn)",
+  "64eP0AdCM5Y": "quá ngắn",
+  "xJ5byhbUA2I": "quá ngắn",
+  "nsdCmc7e8xs": "quá ngắn",
+  "H0Y2WjB_PBE": "quá ngắn",
+  "0gkj84tRkA4": "quá ngắn",
+  "q5OrD-AnNvc": "không phải tiếng Anh (ja)",
+  "NREpBGUmWu4": "quá ngắn",
+  "n7B4l6wDKag": "quá dài",
+  "r6oS8POD5ss": "quá ngắn",
+  "3tl6oQ5SPys": "không phải tiếng Anh (es)",
+  "0pahGmTZIGw": "không phải tiếng Anh (es-419)",
+  "6VFZYEg0SbI": "quá ngắn",
+  "q6cD7615U-8": "quá ngắn",
+  "RA7ZfWoDYDM": "không phải tiếng Anh (ne)"
  },
  "retries": {
   "rrkrvAUbU9Y": 2,
@@ -643,7 +657,6 @@
   "hGfsCxFmZtw": 1
  },
  "added_per_day": {
-  "2026-11-11": 0,
   "2026-11-12": 12,
   "2026-11-13": 0,
   "2026-11-14": 0,
@@ -672,6 +685,7 @@
   "2026-12-07": 12,
   "2026-12-08": 0,
   "2026-12-09": 12,
-  "2026-12-10": 0
+  "2026-12-10": 0,
+  "2026-12-11": 0
  }
 }
