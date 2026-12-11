@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "updated": "Cập nhật 10:03 thứ Sáu, 11/12/2026",
- "generated_at": "2026-12-11T10:03+07:00",
+ "updated": "Cập nhật 18:55 thứ Sáu, 11/12/2026",
+ "generated_at": "2026-12-11T18:55+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,44 +10,14 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Nhiều tập đoàn quốc phòng giới thiệu súng bộ binh hiện đại tại Hà Nội",
-     "summary": "Hàng chục mẫu súng ngắn, súng trường tự động và súng bắn tỉa thế hệ mới được trưng bày tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
+     "title": "Sức ép nghìn tỷ của hàng nhập khẩu giá thấp đặt ra bài toán cho nội địa",
+     "summary": "Doanh số nghìn tỷ đồng từ hàng nhập khẩu dưới một triệu đồng đòi hỏi cơ quan quản lý cân bằng lợi ích giữa người tiêu dùng và sản xuất trong nước.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "11/12",
-     "time": "06:00",
-     "link": "https://vnexpress.net/dan-sung-bo-binh-hien-dai-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-5154752.html"
-    },
-    {
-     "title": "Không khí lạnh mạnh tràn về khiến nhiệt độ miền Bắc giảm sâu",
-     "summary": "Đợt không khí lạnh từ đêm qua làm nhiệt độ miền Bắc giảm từ 7 đến 11 độ C, chấm dứt hoàn toàn đợt nóng bất thường giữa mùa đông.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "10/12",
-     "time": "15:02",
-     "link": "https://vnexpress.net/khong-khi-lanh-tran-ve-mien-bac-giam-11-do-c-5154643.html"
-    },
-    {
-     "title": "Tạp chí Time bình chọn CEO Anthropic Dario Amodei là Nhân vật của năm",
-     "summary": "Tạp chí Time vinh danh nhà lãnh đạo của công ty phát triển AI Claude, ghi nhận tầm ảnh hưởng lớn của công nghệ này trong năm 2026.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "10/12",
-     "time": "21:53",
-     "link": "https://vnexpress.net/ong-chu-ai-claude-duoc-time-chon-la-nhan-vat-cua-nam-5154816.html"
-    },
-    {
-     "title": "TP.HCM tiếp tục duy trì chính sách miễn phí xe buýt đến hết năm 2027",
-     "summary": "Quyết định kéo dài thời gian miễn phí vé xe buýt nhằm thúc đẩy thói quen sử dụng giao thông công cộng và phát triển giao thông xanh.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "11/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/tphcm-tiep-tuc-mien-phi-xe-buyt-nam-2027-giu-nhip-kien-tao-giao-thong-xanh-100261210201651987.htm"
+     "time": "07:02",
+     "link": "https://vnexpress.net/suc-ep-nghin-ty-cua-hang-nhap-online-gia-thap-5154312.html"
     }
    ]
   },
@@ -57,44 +27,54 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Thị trường vàng và chứng khoán Mỹ ghi nhận phiên bán tháo mạnh",
-     "summary": "Giá vàng thế giới giảm gần 150 USD mỗi ounce trong khi các chỉ số chứng khoán Mỹ đồng loạt sụt giảm khoảng 3% trong phiên giao dịch.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "11/12",
-     "time": "07:26",
-     "link": "https://vnexpress.net/vang-chung-khoan-my-cung-bi-ban-thao-5154856.html"
-    },
-    {
-     "title": "Tỷ giá USD tại ngân hàng đảo chiều tăng sau quyết định của Fed",
-     "summary": "Đồng bạc xanh tăng giá trở lại theo đà điều chỉnh nâng lãi suất thêm 25 điểm cơ bản của Cục Dự trữ Liên bang Mỹ.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "10/12",
-     "time": "15:54",
-     "link": "https://vnexpress.net/gia-usd-ngan-hang-dao-chieu-tang-khi-fed-nang-lai-suat-5154704.html"
-    },
-    {
-     "title": "Người dùng Việt Nam có thể thanh toán ChatGPT qua ví MoMo",
-     "summary": "Nền tảng thanh toán điện tử MoMo chính thức hỗ trợ người dùng Việt mua các gói trả phí của ChatGPT trực tiếp trên website chính thức.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "10/12",
-     "time": "17:00",
-     "link": "https://vnexpress.net/momo-tro-thanh-lua-chon-thanh-toan-tren-chatgpt-tai-viet-nam-5154340.html"
-    },
-    {
-     "title": "Sân bay Tân Sơn Nhất chuẩn bị lắp đặt cổng kiểm soát tự động mới",
-     "summary": "Các cổng autogate dự kiến vận hành từ quý 2 năm 2027 và thu thập sinh học khách nước ngoài vào cuối năm để đẩy nhanh thủ tục xuất nhập cảnh.",
+     "title": "Chuyên gia đưa ra ba tiêu chí chọn cổ phiếu đón sóng chuyển sàn HoSE",
+     "summary": "Gần 300 cổ phiếu trên HNX sắp chuyển sang HoSE mở ra dòng tiền mới, đòi hỏi nhà đầu tư cân nhắc kỹ lưỡng thay vì mua đuổi theo kỳ vọng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "11/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/tan-son-nhat-lap-them-cong-tu-dong-huong-toi-thu-thap-sinh-trac-hoc-khach-nuoc-ngoai-100261210173418223.htm"
+     "time": "18:55",
+     "link": "https://tuoitre.vn/don-song-chuyen-san-hose-chuyen-gia-chi-ra-ba-tieu-chi-chon-co-phieu-100261211162921088.htm"
+    },
+    {
+     "title": "Ngân hàng nâng giá bán đô la Mỹ sát mốc 26300 đồng trên thị trường",
+     "summary": "Tỷ giá USD tại các ngân hàng thương mại tiếp tục tăng phiên thứ hai liên tiếp và vượt mức giao dịch trên thị trường tự do.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "11/12",
+     "time": "17:32",
+     "link": "https://vnexpress.net/gia-usd-ngan-hang-cao-hon-thi-truong-tu-do-5155108.html"
+    },
+    {
+     "title": "Ngân hàng được phép đóng tài khoản không giao dịch từ ba năm trở lên",
+     "summary": "Các tài khoản không phát sinh giao dịch trong ba năm chưa cập nhật sinh trắc học sẽ bị đóng, số dư còn lại được hoàn trả khi có yêu cầu.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "11/12",
+     "time": "13:08",
+     "link": "https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html"
+    },
+    {
+     "title": "Thị trường trực tuyến 37 tỷ USD bước vào tuần lễ mua sắm lớn nhất năm",
+     "summary": "Bộ Công Thương chính thức kích hoạt Ngày Thương mại điện tử quốc gia và chuỗi sự kiện kích cầu mua sắm trực tuyến toàn quốc.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "11/12",
+     "time": "18:55",
+     "link": "https://tuoitre.vn/thi-truong-truc-tuyen-37-ti-usd-buoc-vao-tuan-le-mua-sam-lon-nhat-nam-100261211133304385.htm"
+    },
+    {
+     "title": "Giá vàng thế giới giảm sâu kéo theo sự sụt giảm mạnh trong nước",
+     "summary": "Giá vàng thế giới mất gần 200 USD mỗi ounce trong thời gian ngắn khiến thị trường trong nước đồng loạt điều chỉnh giảm mạnh.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "11/12",
+     "time": "18:55",
+     "link": "https://tuoitre.vn/gia-vang-the-gioi-mat-gan-200-usd-ounce-trong-nuoc-giam-12-trieu-dong-luong-100261211115811059.htm"
     }
    ]
   },
@@ -104,44 +84,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Chuyên gia FPT phát hiện ba lỗ hổng bảo mật được Microsoft công bố",
-     "summary": "Microsoft ghi nhận và phát hành bản vá cho các lỗ hổng trên Microsoft Office và ASP.NET Core do FPT Smart Cloud phát hiện.",
+     "title": "Thủ tướng đề xuất Nhà nước là khách hàng tiên phong của startup công nghệ",
+     "summary": "Các bộ ngành được khuyến khích chủ động đặt hàng và tạo thị trường đầu ra để hỗ trợ các doanh nghiệp khởi nghiệp công nghệ.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "11/12",
-     "time": "08:00",
-     "link": "https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html"
+     "time": "16:35",
+     "link": "https://vnexpress.net/thu-tuong-muon-nha-nuoc-la-khach-hang-dau-tien-cua-startup-cong-nghe-5155118.html"
     },
     {
-     "title": "FPT Telecom International trở thành đại lý ủy quyền Starlink tại Việt Nam",
-     "summary": "FPT chính thức giới thiệu và cung cấp giải pháp internet vệ tinh của Starlink phục vụ nhu cầu kết nối của doanh nghiệp trong nước.",
+     "title": "Kỹ sư lâu năm của Google từ chức do lo ngại về vấn đề an toàn trí tuệ nhân tạo",
+     "summary": "Nhân sự cấp cao này quyết định rời công ty sau khi không thể thay đổi cách tiếp cận phát triển trí tuệ nhân tạo thiếu thận trọng.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "11/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
-    },
-    {
-     "title": "Google ra mắt công cụ AI giúp nhà quảng cáo dựng video tự động",
-     "summary": "Công cụ Google Flow cho phép tạo các phân cảnh ngắn và dựng video quảng cáo từ hình ảnh sản phẩm có sẵn của doanh nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "11/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
-    },
-    {
-     "title": "CEO Telegram cảnh báo rủi ro bảo mật trên các dòng iPhone cũ",
-     "summary": "Pavel Durov khuyến cáo người dùng iPhone chạy iOS phiên bản cũ có nguy cơ bị xâm nhập hệ thống khi truy cập các trang web thông thường.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "11/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
+     "time": "14:19",
+     "link": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html"
     }
    ]
   },
@@ -151,78 +111,34 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Google tích hợp số liệu Generative AI từ Search Console vào Analytics",
-     "summary": "Người làm tối ưu hóa công cụ tìm kiếm nay có thể theo dõi hiệu suất website trong các tính năng AI Overviews trực tiếp qua Google Analytics.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "11/12",
-     "time": "03:10",
-     "link": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html"
-    },
-    {
-     "title": "Google Ads phát hành bản cập nhật API phiên bản mới",
-     "summary": "Google Ads vừa tung ra bản cập nhật API phiên bản 26.3 với các thay đổi về tài liệu phê duyệt đa bên và đo lường thống kê.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "11/12",
-     "time": "00:16",
-     "link": "https://www.seroundtable.com/google-ads-api-version-262-42739.html"
-    },
-    {
-     "title": "Google cập nhật tài liệu hướng dẫn chất lượng tìm kiếm sau 15 tháng",
-     "summary": "Tài liệu hướng dẫn dành cho người đánh giá chất lượng tìm kiếm được bổ sung thêm bảy trang nội dung trong bản cập nhật mới nhất.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "11/12",
-     "time": "00:00",
-     "link": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html"
-    }
-   ]
-  },
-  {
-   "id": "life",
-   "name": "Cuộc sống",
-   "color": "--c-life",
-   "items": [
-    {
-     "title": "Người lớn tuổi sống độc thân tại Singapore đối mặt với nhiều nỗi lo",
-     "summary": "Thông tin về những người cao tuổi qua đời mà không có người thân phát hiện kịp thời khiến cộng đồng người độc thân lâu năm cảm thấy bất an.",
+     "title": "Sinh viên công nghệ thông tin mới ra trường đối mặt mức lương giảm sút",
+     "summary": "Nhu cầu tuyển dụng nhân sự phần mềm dưới một năm kinh nghiệm giảm mạnh, đẩy mức lương khởi điểm phổ biến xuống còn 8 đến 14 triệu đồng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "10/12",
-     "time": "14:09",
-     "link": "https://vnexpress.net/noi-lo-chet-khong-ai-hay-cua-nguoi-lon-tuoi-o-singapore-5152220.html"
+     "date": "11/12",
+     "time": "05:51",
+     "link": "https://vnexpress.net/sinh-vien-it-moi-ra-truong-hep-cua-xin-viec-luong-lui-ve-8-14-trieu-dong-5154554.html"
     },
     {
-     "title": "Khu vực Nhà thờ Đức Bà trang trí ánh sáng thu hút người dân TP.HCM",
-     "summary": "Không gian xung quanh Nhà thờ Đức Bà được thắp sáng rực rỡ nhân dịp Giáng sinh, thu hút đông đảo bạn trẻ đến tham quan và chụp ảnh.",
+     "title": "Shopee đẩy mạnh các phiên livestream giới thiệu hàng Việt Nam cuối năm",
+     "summary": "Nền tảng thương mại điện tử triển khai chuỗi phát sóng kéo dài gần 24 giờ nhằm kết nối người tiêu dùng với các thương hiệu nội địa uy tín.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "11/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/nha-tho-duc-ba-len-den-photobooth-dao-len-doi-100261210215933127.htm"
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "name": "Ý nghĩa",
-   "color": "--c-heart",
-   "items": [
+     "time": "18:55",
+     "link": "https://tuoitre.vn/shopee-day-manh-hoat-dong-gioi-thieu-hang-viet-dip-cuoi-nam-100261211153515205.htm"
+    },
     {
-     "title": "Công an TP.HCM triển khai giải pháp ngăn chặn bạo lực học đường",
-     "summary": "Lực lượng chức năng tăng cường biện pháp xử lý và nhấn mạnh vai trò của gia đình trong việc định hướng tâm lý cho thanh thiếu niên.",
+     "title": "Thủ tướng nhấn mạnh doanh nghiệp phải xem đổi mới sáng tạo là chiến lược",
+     "summary": "Chính phủ yêu cầu tháo gỡ rào cản thể chế, tạo lập thị trường cho công nghệ mới và kêu gọi doanh nghiệp đầu tư nghiêm túc vào sáng tạo.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "Thanh Niên",
      "date": "11/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/lam-gi-de-ngan-mau-thuan-nho-thanh-nhung-cuoc-hon-chien-o-thanh-thieu-nien-100261208091226579.htm"
+     "time": "17:23",
+     "link": "https://thanhnien.vn/thu-tuong-khat-vong-viet-nam-phai-duoc-khang-dinh-bang-nang-luc-sang-tao-185261211165131096.htm"
     }
    ]
   }
