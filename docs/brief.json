@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
- "updated": "Cập nhật 10:03 thứ Bảy, 12/12/2026",
- "generated_at": "2026-12-12T10:03+07:00",
+ "updated": "Cập nhật 19:13 thứ Bảy, 12/12/2026",
+ "generated_at": "2026-12-12T19:13+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,44 +10,24 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "TP HCM dự kiến khởi công 7 dự án hạ tầng hơn 246.000 tỷ đồng vào cuối tháng 12",
-     "summary": "Các công trình trọng điểm như đường liên cảng Cát Lái và mở rộng quốc lộ 22 thuộc nhóm dự án chuẩn bị khởi công.",
+     "title": "Cán bộ TP HCM thức đêm canh hệ thống để minh chứng KPI",
+     "summary": "Hệ thống đánh giá KPI quý 4 mở cửa khiến nhiều nhân sự phải đăng nhập từ 3h sáng nhưng vẫn gặp tình trạng quá tải.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "12/12",
-     "time": "00:00",
-     "link": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ty-dong-cuoi-thang-12-5155177.html"
+     "time": "05:00",
+     "link": "https://vnexpress.net/can-bo-tp-hcm-canh-3h-sang-de-minh-chung-kpi-5155216.html"
     },
     {
-     "title": "Khai mạc Ngày của Phở 2026 tại công viên Lê Văn Tám với chuỗi hoạt động văn hóa",
-     "summary": "Sự kiện diễn ra trong hai ngày 12 và 13 tháng 12 với sự góp mặt của gần 30 thương hiệu phở trên cả nước.",
+     "title": "Phường ở TP HCM thí điểm dạy Toán bằng tiếng Anh và Pháp",
+     "summary": "Bốn trường tiểu học và trung học cơ sở tại phường Chánh Hưng chuẩn bị triển khai các tiết học Toán và Khoa học Tự nhiên bằng ngoại ngữ.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "12/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/khai-mac-ngay-cua-pho-2026-hai-ngay-pho-tu-bac-chi-nam-doi-ban-o-cong-vien-le-van-tam-100261212043446953.htm"
-    },
-    {
-     "title": "Thể thao TP HCM giành lại ngôi đầu bảng tổng sắp Đại hội Thể thao toàn quốc",
-     "summary": "Đoàn thể thao thành phố bứt phá thành công để đứng đầu sau 24 năm chờ đợi tại kỳ đại hội năm 2026.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "12/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/nho-dau-tphcm-tro-lai-ngoi-dau-dai-hoi-the-thao-toan-quoc-sau-24-nam-100261211195349526.htm"
-    },
-    {
-     "title": "Nam Bộ và TP HCM ghi nhận đợt nắng nóng trên 35 độ C trong tháng 12",
-     "summary": "Khu vực miền Nam xuất hiện đợt nắng nóng diện rộng được đánh giá là khá hiếm gặp vào thời điểm tháng 12.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "12/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/thoi-tiet-hom-nay-12-12-nam-bo-va-tphcm-nang-nong-tren-35-do-c-100261211200250876.htm"
+     "time": "00:02",
+     "link": "https://vnexpress.net/phuong-dau-tien-o-tp-hcm-thi-diem-day-toan-bang-tieng-anh-phap-5155218.html"
     }
    ]
   },
@@ -57,14 +37,74 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "TP HCM triển khai loạt chương trình kích cầu mua sắm và du lịch dịp cuối năm",
-     "summary": "Nhiều hoạt động quy mô lớn như City Sale và Liên hoan Âm nhạc quốc tế Hò Dô được tổ chức nhằm thu hút khách du lịch.",
+     "title": "Bộ Tài chính bác đề xuất tăng giá vé số lên 50.000 đồng",
+     "summary": "Cơ quan quản lý không đồng tình nâng mệnh giá vé số truyền thống vì lo ngại ảnh hưởng đến người có thu nhập thấp.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "00:05",
+     "link": "https://vnexpress.net/bo-tai-chinh-khong-dong-y-tang-gia-ve-so-len-50-000-dong-5155188.html"
+    },
+    {
+     "title": "TP HCM chuẩn bị khởi công bảy dự án quy mô lớn cuối tháng 12",
+     "summary": "Nhóm bảy dự án hạ tầng trọng điểm với tổng vốn đầu tư hơn 246.000 tỷ đồng sắp được thành phố triển khai.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ty-dong-cuoi-thang-12-5155177.html"
+    },
+    {
+     "title": "Green SM tạm ngừng dịch vụ giao đồ ăn để nâng cấp hệ thống",
+     "summary": "Nền tảng giao đồ ăn của hãng sẽ dừng hoạt động từ ngày 11/1/2027 sau hơn một năm ra mắt thị trường.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "13:30",
+     "link": "https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-de-nang-cap-nen-tang-5155394.html"
+    },
+    {
+     "title": "Gia đình ông Đặng Phước Thành nắm quyền chi phối hãng Vinasun",
+     "summary": "Tỷ lệ sở hữu của gia đình tại doanh nghiệp taxi này đã vượt mốc 51% sau các giao dịch thỏa thuận cổ phiếu.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "04:04",
+     "link": "https://vnexpress.net/gia-dinh-ong-dang-phuoc-thanh-kiem-soat-hang-taxi-vinasun-5155154.html"
+    },
+    {
+     "title": "Vietjet nhận danh hiệu thương hiệu hàng không tăng trưởng nhanh nhất",
+     "summary": "Brand Finance vinh danh hãng hàng không này nhờ mức tăng trưởng giá trị thương hiệu đạt 117% trong năm 2026.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "17:00",
+     "link": "https://vnexpress.net/vietjet-nhan-giai-thuong-hieu-hang-khong-tang-truong-nhanh-nhat-2026-5155406.html"
+    },
+    {
+     "title": "Vietjet khai trương đường bay thẳng kết nối Nha Trang và Singapore",
+     "summary": "Hãng bổ sung đường bay mới với tần suất bốn chuyến khứ hồi mỗi tuần nhằm phục vụ nhu cầu di chuyển quốc tế.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "12/12",
-     "time": "10:03",
-     "link": "https://tuoitre.vn/thang-12-tphcm-tung-nhieu-hoat-dong-kich-cau-cuoi-nam-huong-den-ca-khach-quoc-te-100261211222221827.htm"
+     "time": "19:13",
+     "link": "https://tuoitre.vn/vietjet-khai-truong-duong-bay-nha-trang-singapore-100261212125440714.htm"
+    },
+    {
+     "title": "Chuỗi tráng miệng nổi tiếng Thái Lan sắp khai trương tại TP HCM",
+     "summary": "Thương hiệu cà phê và món ngọt After You dự kiến mở cửa hàng đầu tiên tại Việt Nam vào đầu năm tới.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "19:13",
+     "link": "https://tuoitre.vn/chuoi-banh-ngot-noi-tieng-thai-lan-after-you-sap-co-mat-tai-tphcm-100261211234005781.htm"
     }
    ]
   },
@@ -74,14 +114,91 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "FPT Telecom International chính thức phân phối giải pháp Internet vệ tinh Starlink",
-     "summary": "Đơn vị này trở thành đại lý ủy quyền cung cấp dịch vụ Internet vệ tinh của Starlink phục vụ khách hàng doanh nghiệp.",
+     "title": "Bill Gates cảnh báo rủi ro tấn công mạng gia tăng khi hacker dùng AI",
+     "summary": "Các mô hình trí tuệ nhân tạo tiên tiến có thể bị kẻ xấu tận dụng để thực hiện các chiến dịch mã độc thường xuyên hơn.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "18:00",
+     "link": "https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html"
+    },
+    {
+     "title": "Nền tảng gọi bài hát qua mã QR giành giải quán quân Techfest 2026",
+     "summary": "Startup Loudio chiến thắng cuộc thi nhờ giải pháp cho phép thực khách tương tác âm nhạc tại quán cà phê bằng điện thoại.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "03:18",
+     "link": "https://vnexpress.net/startup-cho-khach-chon-nhac-bang-ma-qr-thang-giai-nhat-techfest-2026-5155240.html"
+    },
+    {
+     "title": "Nghiên cứu dự báo AI có thể vượt trội con người vào năm 2028",
+     "summary": "Các chuyên gia kinh tế đánh giá khả năng trí tuệ nhân tạo tự cải tiến và vượt qua con người trong nhiều lĩnh vực đang tăng cao.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "12/12",
-     "time": "10:03",
+     "time": "19:13",
+     "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm"
+    },
+    {
+     "title": "Sân bay Changi đối mặt vụ tấn công mạng làm lộ dữ liệu hành khách",
+     "summary": "Hệ thống của cảng hàng không xác nhận thông tin cá nhân và hộ chiếu của khoảng 1,7 triệu khách hàng bị truy cập trái phép.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "19:13",
+     "link": "https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm"
+    },
+    {
+     "title": "FPT Telecom International phân phối Internet vệ tinh Starlink",
+     "summary": "Đơn vị này trở thành đại lý ủy quyền cung cấp giải pháp kết nối vệ tinh tốc độ cao cho khách hàng doanh nghiệp tại Việt Nam.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "19:13",
      "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
+    },
+    {
+     "title": "Meta xóa hơn 1,5 triệu tài khoản mạng xã hội của trẻ em tại Úc",
+     "summary": "Hãng công nghệ thực thi quy định cấm người dưới 16 tuổi sử dụng nền tảng trực tuyến theo luật mới của quốc gia này.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "19:13",
+     "link": "https://tuoitre.vn/meta-xoa-hon-15-trieu-tai-khoan-facebook-instagram-cua-tre-duoi-16-tuoi-o-uc-100261207112943555.htm"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "name": "Quảng cáo & AI",
+   "color": "--c-work",
+   "items": [
+    {
+     "title": "Sân bay Đà Nẵng hiển thị thời gian chờ thủ tục xuất nhập cảnh bằng AI",
+     "summary": "Hành khách tại nhà ga quốc tế có thể theo dõi số phút chờ đợi qua màn hình thông minh tích hợp công nghệ.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "12/12",
+     "time": "17:39",
+     "link": "https://vnexpress.net/khach-di-san-bay-da-nang-se-biet-so-phut-cho-thu-tuc-5155453.html"
+    },
+    {
+     "title": "Sa Pa dẫn đầu xu hướng tìm kiếm du lịch Việt Nam năm 2026 trên Google",
+     "summary": "Báo cáo Year in Search ghi nhận địa danh này vượt qua nhiều điểm đến khác để đứng đầu danh mục du lịch.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "12/12",
+     "time": "17:42",
+     "link": "https://thanhnien.vn/bat-ngo-diem-den-dan-dau-xu-huong-tim-kiem-du-lich-viet-nam-2026-tren-google-185261212163340453.htm"
     }
    ]
   },
@@ -91,14 +208,34 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Nhà trọ 0 đồng tại TP HCM hỗ trợ miễn phí cho người đưa con đi chữa bệnh",
-     "summary": "Căn nhà nằm trong cư xá Bình Thới trang bị sẵn chỗ ngủ, bếp ăn và phương tiện di chuyển cho các gia đình khó khăn.",
+     "title": "Hơn 2.000 người tham gia sự kiện thực hành kỹ năng sơ cứu tại TP HCM",
+     "summary": "Sinh viên và giảng viên cùng thực hành động tác ép tim ngoài lồng ngực trên mô hình để nâng cao kỹ năng xử lý tình huống.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "19:13",
+     "link": "https://tuoitre.vn/hon-2000-sinh-vien-giang-vien-hoc-ky-nang-ep-tim-de-san-sang-cuu-nguoi-100261212152827016.htm"
+    },
+    {
+     "title": "Tiệm bánh mì tại Quảng Ngãi bị phạt nặng sau sự cố ngộ độc thực phẩm",
+     "summary": "Chủ cơ sở phải đóng tiền phạt và dừng toàn bộ hoạt động kinh doanh sau khi làm 15 khách hàng phải nhập viện điều trị.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "19:13",
+     "link": "https://tuoitre.vn/phat-85-trieu-dong-chu-tiem-banh-mi-khien-15-nguoi-ngo-doc-100261212150324083.htm"
+    },
+    {
+     "title": "Miền Bắc đón đợt không khí lạnh mới khiến nền nhiệt giảm sâu",
+     "summary": "Khu vực đồng bằng và vùng núi phía Bắc chuẩn bị chịu ảnh hưởng của đợt rét đậm với nhiệt độ xuống thấp.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "12/12",
-     "time": "08:56",
-     "link": "https://thanhnien.vn/nha-tro-0-dong-don-khach-ca-luc-nua-dem-185261211222856502.htm"
+     "time": "17:36",
+     "link": "https://thanhnien.vn/sap-co-dot-khong-khi-lanh-moi-mien-bac-ret-manh-hon-18526121217012043.htm"
     }
    ]
   }
