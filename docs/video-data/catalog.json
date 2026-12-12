@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "rows": [
   {
    "id": "travel",
@@ -1396,6 +1396,138 @@
    "dur": "10:46",
    "added": "2026-12-11",
    "published": "2026-07-11",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "bxOzLTEIeco",
+   "row": "travel",
+   "title": "Walk With Me Through Vlora's Old Town | 360° Immersive Experience",
+   "channel": "Renaissance Spirit",
+   "dur": "17:41",
+   "added": "2026-12-12",
+   "published": "2026-08-21",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "CG3lOXGx_vk",
+   "row": "travel",
+   "title": "Every Insanely Well Designed European City Explained",
+   "channel": "Urban Planner Explained",
+   "dur": "9:29",
+   "added": "2026-12-12",
+   "published": "2026-06-18",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "Mqr2WYQEhBw",
+   "row": "tech",
+   "title": "Hermes vs Claude vs OpenClaw: You HAVE to try it.",
+   "channel": "Oliur Online",
+   "dur": "10:38",
+   "added": "2026-12-12",
+   "published": "2026-06-27",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "gvgZfrIBT4s",
+   "row": "life",
+   "title": "Where did all the minimalists go?",
+   "channel": "Matt D'Avella",
+   "dur": "22:29",
+   "added": "2026-12-12",
+   "published": "2026-07-07",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "U9x_GUhRs5A",
+   "row": "biz",
+   "title": "I'm begging you to manage your time like this",
+   "channel": "Ross Harkness",
+   "dur": "10:31",
+   "added": "2026-12-12",
+   "published": "2026-10-04",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "HdI_aYzgJIg",
+   "row": "learn",
+   "title": "Personal Agents, Clearly Explained",
+   "channel": "Jeff Su",
+   "dur": "15:21",
+   "added": "2026-12-12",
+   "published": "2026-10-13",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "D13TGdKO-6I",
+   "row": "talk",
+   "title": "Is Narcissism Even Real?",
+   "channel": "DoctorRamani",
+   "dur": "16:23",
+   "added": "2026-12-12",
+   "published": "2026-12-05",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "smdGqiV2oyk",
+   "row": "world",
+   "title": "My two worst fears, in one place.",
+   "channel": "Tom Scott",
+   "dur": "16:12",
+   "added": "2026-12-12",
+   "published": "2026-12-07",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "S2AdBOvAf04",
+   "row": "travel",
+   "title": "Unexpected Germany: Hattingen’s Fairytale Old Town",
+   "channel": "World With Wife",
+   "dur": "13:51",
+   "added": "2026-12-12",
+   "published": "2026-12-04",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "IlbPO9Vmuuo",
+   "row": "travel",
+   "title": "What's Wrong With Germany?",
+   "channel": "Bloomberg Originals",
+   "dur": "12:29",
+   "added": "2026-12-12",
+   "published": "2026-08-21",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "hy9nqA3X40A",
+   "row": "travel",
+   "title": "Zons am Rhein : The Secret History of Germany's Most Fortified Little Town",
+   "channel": "World With Wife",
+   "dur": "13:20",
+   "added": "2026-12-12",
+   "published": "2026-12-11",
+   "level": "B2",
+   "n": 10
+  },
+  {
+   "id": "udhkofVugAo",
+   "row": "tech",
+   "title": "I built a product with AI that prints money",
+   "channel": "Oliur Online",
+   "dur": "11:25",
+   "added": "2026-12-12",
+   "published": "2026-06-22",
    "level": "B2",
    "n": 11
   }

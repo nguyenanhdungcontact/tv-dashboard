@@ -1,0 +1,132 @@
+{
+ "id": "udhkofVugAo",
+ "created": "2026-12-12",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ câu chuyện thực tế về việc tạo và bán một bộ hình nền máy tính/điện thoại bằng công nghệ AI (Midjourney), mang lại doanh thu hơn 40.000 USD chỉ sau thời gian ngắn sản xuất. Tác giả nhấn mạnh rằng chìa khóa thành công không nằm ở công cụ phức tạp hay có sẵn người theo dõi, mà ở việc thấu hiểu thẩm mỹ và tạo ra sản phẩm đáp ứng đúng nhu cầu thực tế của người dùng.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 60.79,
+   "d": 1.89,
+   "phrase": "along those lines",
+   "ipa": "/əˈlɔŋ ðoʊz laɪnz/",
+   "quote": "but I remember it sort of being along those lines",
+   "meaning_vi": "tương tự như vậy, đại loại thế",
+   "usage_vi": "Dùng khi đưa ra ý tưởng hoặc ví dụ tương tự mà không cần diễn đạt chính xác tuyệt đối.",
+   "example_en": "We are planning a quiet evening at home with board games or something along those lines.",
+   "example_vi": "Chúng tôi đang lên kế hoạch cho một buổi tối yên tĩnh tại nhà với các trò chơi bàn cờ hoặc đại loại như thế."
+  },
+  {
+   "t": 125.1,
+   "d": 3.15,
+   "phrase": "get a return",
+   "ipa": "/ɡɛt ə rɪˈtɜːrn/",
+   "quote": "hoping to get a return when I can just experiment",
+   "meaning_vi": "thu về lợi nhuận, hoàn vốn",
+   "usage_vi": "Dùng trong ngữ cảnh tài chính, đầu tư kinh doanh hoặc khi nói về thành quả nhận lại sau khi bỏ thời gian, công sức.",
+   "example_en": "Small businesses often have to wait a couple of years before they get a return on their investment.",
+   "example_vi": "Các doanh nghiệp nhỏ thường phải chờ vài năm trước khi thu được lợi nhuận từ khoản đầu tư của mình."
+  },
+  {
+   "t": 168.48,
+   "d": 0.62,
+   "phrase": "end up doing something",
+   "ipa": "/ɛnd ʌp ˈduːɪŋ ˌsʌmθɪŋ/",
+   "quote": "What I ended up doing",
+   "meaning_vi": "rốt cuộc là làm gì, kết cục làm gì",
+   "usage_vi": "Dùng khi nói về một kết quả ngoài dự định ban đầu hoặc là điểm dừng cuối cùng của một chuỗi hành động.",
+   "example_en": "After arguing for hours about where to go, we ended up staying home and watching a movie.",
+   "example_vi": "Sau nhiều giờ tranh cãi về việc đi đâu, rốt cuộc chúng tôi lại ở nhà xem phim."
+  },
+  {
+   "t": 228.48,
+   "d": 5.34,
+   "phrase": "have an eye for something",
+   "ipa": "/hæv æn aɪ fɔːr ˌsʌmθɪŋ/",
+   "quote": "I like to think that I have quite an eye for aesthetic and design.",
+   "meaning_vi": "có mắt thẩm mỹ, tinh mắt nhận ra cái đẹp",
+   "usage_vi": "Rất hữu ích trong IELTS Speaking khi nói về nghệ thuật, thiết kế, thời trang, nhiếp ảnh hoặc trang trí.",
+   "example_en": "My sister has a great eye for detail, which makes her an incredible photographer.",
+   "example_vi": "Em gái tôi có mắt quan sát rất tinh tế, điều đó giúp cô ấy trở thành một nhiếp ảnh gia tuyệt vời."
+  },
+  {
+   "t": 255.42,
+   "d": 2.26,
+   "phrase": "appeal of something",
+   "ipa": "/əˈpiːl əv ˌsʌmθɪŋ/",
+   "quote": "purely because the appeal of them isn't as wide",
+   "meaning_vi": "sức hút, sự hấp dẫn của cái gì",
+   "usage_vi": "Dùng để giải thích lý do một sản phẩm, xu hướng hay địa điểm du lịch thu hút được nhiều người.",
+   "example_en": "The main appeal of remote work is the flexibility it offers to young families.",
+   "example_vi": "Sức hút lớn nhất của làm việc từ xa là sự linh hoạt mà nó mang lại cho các gia đình trẻ."
+  },
+  {
+   "t": 382.65,
+   "d": 3.24,
+   "phrase": "profit margin",
+   "ipa": "/ˈprɑːfɪt ˌmɑːrdʒɪn/",
+   "quote": "What's also really important here is the profit margins.",
+   "meaning_vi": "biên lợi nhuận, tỷ suất lợi nhuận",
+   "usage_vi": "Thuật ngữ kinh tế/thương mại rất ghi điểm trong IELTS Writing Task 2 và Speaking Part 3.",
+   "example_en": "Digital products usually have much higher profit margins than physical goods.",
+   "example_vi": "Các sản phẩm kỹ thuật số thường có biên lợi nhuận cao hơn nhiều so với hàng hóa vật lý."
+  },
+  {
+   "t": 442.61,
+   "d": 1.7,
+   "phrase": "get something backwards",
+   "ipa": "/ɡɛt ˈsʌmθɪŋ ˈbækwərdz/",
+   "quote": "but I think a lot of people get it backwards",
+   "meaning_vi": "hiểu ngược vấn đề, làm sai thứ tự",
+   "usage_vi": "Dùng khi muốn chỉ ra rằng ai đó đang nhận thức sai logic hoặc làm ngược lại quy trình đúng.",
+   "example_en": "You've got it backwards; you need to write the essay first before creating the presentation slides.",
+   "example_vi": "Bạn làm ngược rồi; bạn cần viết bài luận trước khi tạo các trang trình chiếu."
+  },
+  {
+   "t": 474.0,
+   "d": 2.52,
+   "phrase": "get one's head around something",
+   "ipa": "/ɡɛt wʌnz hɛd əˈraʊnd ˌsʌmθɪŋ/",
+   "quote": "And I think that's what people need to get their head around.",
+   "meaning_vi": "thấu hiểu, tiếp thu một ý tưởng/thực tế phức tạp",
+   "usage_vi": "Thành ngữ tự nhiên trong giao tiếp để diễn tả việc dần hiểu ra hoặc chấp nhận một khái niệm khó.",
+   "example_en": "It took me a while to get my head around the complex regulations of the new market.",
+   "example_vi": "Tôi đã mất một thời gian mới hiểu thấu được những quy định phức tạp của thị trường mới."
+  },
+  {
+   "t": 503.31,
+   "d": 1.56,
+   "phrase": "come across",
+   "ipa": "/kʌm əˈkrɔːs/",
+   "quote": "they just came across an Instagram post",
+   "meaning_vi": "tình cờ thấy, ngẫu nhiên bắt gặp",
+   "usage_vi": "Phrasal verb phổ biến dùng khi kể về việc tìm thấy thông tin, tài liệu hay bài đăng nào đó một cách tình cờ.",
+   "example_en": "I came across an interesting article about artificial intelligence while browsing the news yesterday.",
+   "example_vi": "Tôi tình cờ thấy một bài báo thú vị về trí tuệ nhân tạo khi đang đọc tin tức hôm qua."
+  },
+  {
+   "t": 553.23,
+   "d": 1.83,
+   "phrase": "demand for something",
+   "ipa": "/dɪˈmænd fɔːr ˌsʌmθɪŋ/",
+   "quote": "or style that there's real demand for.",
+   "meaning_vi": "nhu cầu đối với cái gì",
+   "usage_vi": "Dùng khi phân tích thị trường, xu hướng tiêu dùng hoặc nhu cầu tuyển dụng trong công việc.",
+   "example_en": "There is a growing demand for eco-friendly products among young consumers.",
+   "example_vi": "Ngày càng có nhiều nhu cầu đối với các sản phẩm thân thiện với môi trường trong giới tiêu dùng trẻ."
+  },
+  {
+   "t": 648.86,
+   "d": 1.62,
+   "phrase": "get it in one's head that",
+   "ipa": "/ɡɛt ɪt ɪn wʌnz hɛd ðæt/",
+   "quote": "They've got it in their head that it's not possible.",
+   "meaning_vi": "đinh ninh trong đầu rằng, nuôi suy nghĩ rằng",
+   "usage_vi": "Dùng khi diễn tả việc ai đó cố chấp tin vào một nhận định nào đó (thường là suy nghĩ sai lầm hoặc bi quan).",
+   "example_en": "He got it in his head that he couldn't pass the exam, so he almost gave up studying.",
+   "example_vi": "Anh ấy đinh ninh trong đầu rằng mình không thể đỗ kỳ thi, nên đã suýt từ bỏ việc học."
+  }
+ ]
+}

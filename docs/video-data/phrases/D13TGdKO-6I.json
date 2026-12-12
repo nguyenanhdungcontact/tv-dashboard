@@ -1,0 +1,143 @@
+{
+ "id": "D13TGdKO-6I",
+ "created": "2026-12-12",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video phản bác mạnh mẽ quan điểm cho rằng sự thao túng vị kỷ (narcissism) chỉ là một mốt nhất thời, đồng thời vạch ra tổn thương sâu sắc mà các mối quan hệ độc hại này gây ra cho nạn nhân. Tác giả nhấn mạnh rằng việc nhận diện đúng bản chất và dám buông bỏ là bước quan trọng để bảo vệ bản thân thay vì tiếp tục tự dằn dằn dặt.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 16.9,
+   "d": 4.4,
+   "phrase": "pathological selfishness",
+   "ipa": "/ˌpæθəˈlɑːdʒɪkl ˈsɛlfɪʃnəs/",
+   "quote": "low empathy and pathological selfishness",
+   "meaning_vi": "sự ích kỷ bệnh lý",
+   "usage_vi": "Dùng trong ngữ cảnh tâm lý hoặc xã hội để miêu tả thói ích kỷ cực đoan, mãn tính và gây hại đến người khác.",
+   "example_en": "His pathological selfishness eventually drove away all of his close friends.",
+   "example_vi": "Sự ích kỷ bệnh lý của anh ấy rốt cuộc đã đẩy tất cả bạn bè thân thiết ra xa."
+  },
+  {
+   "t": 133.39,
+   "d": 5.5,
+   "phrase": "deteriorate into",
+   "ipa": "/dɪˈtɪriəreɪt ˈɪntuː/",
+   "quote": "And from there it deteriorates into",
+   "meaning_vi": "suy biến thành / biến tướng thành",
+   "usage_vi": "Dùng khi một tình huống, mối quan hệ hay cuộc thảo luận từ xấu trở nên tệ hơn hoặc biến thành trạng thái tồi tệ.",
+   "example_en": "What started as a friendly debate quickly deteriorated into a heated argument.",
+   "example_vi": "Những gì bắt đầu như một cuộc tranh luận thân thiện đã nhanh chóng suy biến thành một cuộc cãi vã gay gắt."
+  },
+  {
+   "t": 218.99,
+   "d": 5.3,
+   "phrase": "take a toll on",
+   "ipa": "/teɪk ə toʊl ɑːn/",
+   "quote": "it's not healthy and it's taking a toll",
+   "meaning_vi": "gây tổn hại / bào mòn",
+   "usage_vi": "Rất phổ biến trong IELTS Speaking/Writing khi nói về tác động tiêu cực của áp lực, làm việc quá sức lên sức khỏe hay mối quan hệ.",
+   "example_en": "Working continuous night shifts has taken a heavy toll on her health.",
+   "example_vi": "Làm ca đêm liên tục đã gây tổn hại nặng nề đến sức khỏe của cô ấy."
+  },
+  {
+   "t": 228.29,
+   "d": 4.5,
+   "phrase": "jumping-off point",
+   "ipa": "/ˈdʒʌmpɪŋ ɔːf pɔɪnt/",
+   "quote": "And from that jumping off point,",
+   "meaning_vi": "điểm xuất phát / bước đệm",
+   "usage_vi": "Dùng để chỉ một nền tảng hoặc ý tưởng ban đầu làm cơ sở để bắt đầu một hành trình, dự án mới.",
+   "example_en": "This preliminary report will serve as a great jumping-off point for our new project.",
+   "example_vi": "Bản báo cáo sơ bộ này sẽ đóng vai trò là điểm xuất phát tuyệt vời cho dự án mới của chúng ta."
+  },
+  {
+   "t": 373.6,
+   "d": 4.5,
+   "phrase": "bulldoze",
+   "ipa": "/ˈbʊldoʊz/",
+   "quote": "bulldozing them and not even regarding",
+   "meaning_vi": "áp đặt / gạt phăng ý kiến người khác",
+   "usage_vi": "Nghĩa đen là dùng xe ủi; nghĩa bóng dùng khi ai đó dùng quyền lực hoặc sự lấn lướt để đè bẹp cảm xúc/ý kiến của người khác.",
+   "example_en": "The manager tended to bulldoze his team members into accepting his ideas without discussion.",
+   "example_vi": "Người quản lý có xu hướng gạt phăng ý kiến của các thành viên trong đội để họ phải chấp nhận ý tưởng của ông ấy mà không thảo luận."
+  },
+  {
+   "t": 540.0,
+   "d": 4.5,
+   "phrase": "catch-22",
+   "ipa": "/ˌkætʃ twenti ˈtuː/",
+   "quote": "a catch-22. It's a double bind. It's a",
+   "meaning_vi": "tình thế tiến thoái lưỡng nan",
+   "usage_vi": "Thành ngữ C1 chỉ một hoàn cảnh vô lý mà bạn không thể thắng hoặc thoát ra vì các điều kiện mâu thuẫn lẫn nhau.",
+   "example_en": "Without work experience you cannot get a job, but without a job you cannot gain experience—it is a classic catch-22.",
+   "example_vi": "Không có kinh nghiệm làm việc thì không tìm được việc, nhưng không có việc thì lại không thể tích lũy kinh nghiệm—đó là một tình thế tiến thoái lưỡng nan điển hình."
+  },
+  {
+   "t": 550.2,
+   "d": 5.8,
+   "phrase": "in good faith",
+   "ipa": "/ɪn ɡʊd feɪθ/",
+   "quote": "win in these relationships, and in good faith going into therapy or couples",
+   "meaning_vi": "với thiện chí / chân thành",
+   "usage_vi": "Dùng khi bạn làm điều gì đó với sự trung thực, thành thật và mong muốn kết quả tốt đẹp.",
+   "example_en": "We entered the negotiations in good faith, hoping to reach a fair compromise.",
+   "example_vi": "Chúng tôi đã tham gia đàm phán với thiện chí, hy vọng đạt được một sự thỏa hiệp công bằng."
+  },
+  {
+   "t": 721.5,
+   "d": 4.1,
+   "phrase": "it takes two to tango",
+   "ipa": "/ɪt teɪks tuː tə ˈtæŋɡoʊ/",
+   "quote": "their partner that it takes two to damn tango.",
+   "meaning_vi": "cần có nỗ lực/lỗi từ cả hai phía",
+   "usage_vi": "Thành ngữ B2/C1 dùng để nhắc nhở rằng một xung đột hay thành công trong mối quan hệ đều cần sự tham gia của cả hai bên.",
+   "example_en": "Don't blame everything on your partner; remember that it takes two to tango.",
+   "example_vi": "Đừng đổ mọi lỗi lầm cho đối phương; hãy nhớ rằng chuyện gì cũng cần đến từ cả hai phía."
+  },
+  {
+   "t": 825.9,
+   "d": 5.3,
+   "phrase": "passing fancy",
+   "ipa": "/ˈpæsɪŋ ˈfænsi/",
+   "quote": "passing fancy, it's a sound bite, it's a",
+   "meaning_vi": "sở thích thoáng qua / trào lưu nhất thời",
+   "usage_vi": "Dùng khi muốn mô tả một điều gì đó chỉ thu hút sự chú ý trong thời gian ngắn rồi biến mất.",
+   "example_en": "Many critics believed that cryptocurrency was just a passing fancy, but it has reshaped modern finance.",
+   "example_vi": "Nhiều nhà bình luận từng tin rằng tiền điện tử chỉ là một trào lưu nhất thời, nhưng nó đã tái định hình tài chính hiện đại."
+  },
+  {
+   "t": 864.4,
+   "d": 5.7,
+   "phrase": "throw someone under the bus",
+   "ipa": "/θroʊ ˈsʌmwʌn ˈʌndər ðə bʌs/",
+   "quote": "are being thrown under the bus.",
+   "meaning_vi": "đổ lỗi / hy sinh ai đó vì lợi ích cá nhân",
+   "usage_vi": "Thành ngữ cực kỳ phổ biến trong môi trường làm việc hay giao tiếp xã hội khi ai đó biến đồng nghiệp/bạn bè thành dê gánh tội.",
+   "example_en": "To save his own reputation, the senior executive threw his junior assistant under the bus.",
+   "example_vi": "Để cứu vãn uy tín của chính mình, vị giám đốc cấp cao đã đổ hết tội lên đầu vị trợ lý cấp dưới."
+  },
+  {
+   "t": 923.9,
+   "d": 5.0,
+   "phrase": "soul-sapping",
+   "ipa": "/ˈsoʊl ˌsæpɪŋ/",
+   "quote": "and soul-sapping.",
+   "meaning_vi": "vắt kiệt tinh thần / làm kiệt quệ tâm trí",
+   "usage_vi": "Tính từ cao cấp (C1/C2) mô tả một công việc, trải nghiệm hay mối quan hệ làm hút sạch sinh lực và niềm vui sống.",
+   "example_en": "Spending ten hours a day doing repetitive paperwork was a soul-sapping experience.",
+   "example_vi": "Dành mười tiếng một ngày để làm công việc giấy tờ lặp đi lặp lại là một trải nghiệm vắt kiệt tinh thần."
+  },
+  {
+   "t": 939.7,
+   "d": 6.2,
+   "phrase": "write off",
+   "ipa": "/raɪt ɔːf/",
+   "quote": "off as difficult or that's just how he",
+   "meaning_vi": "gạt bỏ / coi thường / xem như bỏ đi",
+   "usage_vi": "Phrasal verb dùng khi bạn quyết định rằng ai đó hoặc cái gì đó hoàn toàn vô giá trị hay không thể cứu vãn được.",
+   "example_en": "Never write off someone's potential just because they failed their first attempt.",
+   "example_vi": "Đừng bao giờ gạt bỏ tiềm năng của ai đó chỉ vì họ thất bại trong lần thử đầu tiên."
+  }
+ ]
+}

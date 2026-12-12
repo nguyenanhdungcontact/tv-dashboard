@@ -1,0 +1,143 @@
+{
+ "id": "gvgZfrIBT4s",
+ "created": "2026-12-12",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video khám phá sự thoái trào của chủ nghĩa tối giản và lý giải vì sao lối sống này không thể sửa chữa những bất công xã hội vốn bị chi phối bởi sự bất bình đẳng giàu nghèo ngày càng gia tăng. Qua đó, tác giả nhấn mạnh rằng chủ nghĩa tối giản chỉ là một công cụ quản lý cá nhân, còn việc thay đổi cục diện xã hội đòi hỏi những cải cách hệ thống mang tính quy mô hơn.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 2.64,
+   "d": 3.52,
+   "phrase": "in the span of",
+   "ipa": "/ɪn ðə spæn ʌv/",
+   "quote": "in the span of 1 month took over the",
+   "meaning_vi": "trong khoảng thời gian",
+   "usage_vi": "Nhấn mạnh sự việc diễn ra hoặc hoàn thành nhanh chóng chỉ trong một khoảng thời gian nhất định.",
+   "example_en": "She managed to master basic conversational French in the span of three months.",
+   "example_vi": "Cô ấy đã thành thạo tiếng Pháp giao tiếp cơ bản chỉ trong vòng ba tháng."
+  },
+  {
+   "t": 43.48,
+   "d": 4.16,
+   "phrase": "a rehash of",
+   "ipa": "/ə ˈriːhæʃ ʌv/",
+   "quote": ">> This isn't a rehash of old ideas. It's a",
+   "meaning_vi": "sự xào nấu lại (ý tưởng cũ)",
+   "usage_vi": "Dùng để đánh giá tiêu cực một ý tưởng, cuốn sách hay bộ phim thiếu tính sáng tạo mà chỉ lặp lại cái cũ.",
+   "example_en": "The new movie felt like a cheap rehash of the original 90s classic.",
+   "example_vi": "Bộ phim mới cảm giác như một bản xào nấu rẻ tiền từ tác phẩm kinh điển thập niên 90."
+  },
+  {
+   "t": 97.36,
+   "d": 3.68,
+   "phrase": "deep dive",
+   "ipa": "/diːp daɪv/",
+   "quote": "years doing deep dive videos into",
+   "meaning_vi": "sự phân tích / nghiên cứu sâu",
+   "usage_vi": "Thường dùng trong công việc hoặc phân tích chủ đề khi muốn đi sâu vào chi tiết toàn diện.",
+   "example_en": "In the next meeting, we will take a deep dive into our market strategies.",
+   "example_vi": "Trong cuộc họp tới, chúng ta sẽ phân tích sâu về các chiến lược thị trường của công ty."
+  },
+  {
+   "t": 173.84,
+   "d": 2.24,
+   "phrase": "fight against the current",
+   "ipa": "/faɪt əˈɡɛnst ðə ˈkɜːrənt/",
+   "quote": "we're fighting against the current,",
+   "meaning_vi": "bơi ngược dòng / chống lại xu thế chung",
+   "usage_vi": "Dùng khi miêu tả nỗ lực khó khăn để đi ngược lại đám đông, thói quen chung hoặc xu hướng xã hội.",
+   "example_en": "Trying to limit screen time these days feels like fighting against the current.",
+   "example_vi": "Cố gắng hạn chế thời gian dùng điện thoại ngày nay giống như đang chống lại dòng chảy chung."
+  },
+  {
+   "t": 207.6,
+   "d": 4.0,
+   "phrase": "tap into",
+   "ipa": "/tæp ˈɪntuː/",
+   "quote": "out in like recent memory that tapped",
+   "meaning_vi": "khai thác / đánh trúng (tâm lý, nguồn lực)",
+   "usage_vi": "Rất hữu ích cho IELTS khi nói về việc tận dụng nguồn lực, tiềm năng hoặc đánh trúng nhu cầu, cảm xúc.",
+   "example_en": "Successful brands know how to tap into customers' desire for self-expression.",
+   "example_vi": "Các thương hiệu thành công biết cách khai thác mong muốn thể hiện bản thân của khách hàng."
+  },
+  {
+   "t": 261.04,
+   "d": 2.84,
+   "phrase": "conspicuous consumption",
+   "ipa": "/kənˈspɪkjuəs kənˈsʌmpʃən/",
+   "quote": "excessive waste and conspicuous consumption.",
+   "meaning_vi": "sự tiêu dùng phô trương",
+   "usage_vi": "Thuật ngữ xã hội học / kinh tế điểm cao cho IELTS Writing Task 2, chỉ thói quen mua đồ đắt tiền để khoe khoang vị thế.",
+   "example_en": "The rise of social media has significantly accelerated conspicuous consumption among young adults.",
+   "example_vi": "Sự phát triển của mạng xã hội đã thúc đẩy mạnh mẽ sự tiêu dùng phô trương ở giới trẻ."
+  },
+  {
+   "t": 440.32,
+   "d": 5.28,
+   "phrase": "scrape by",
+   "ipa": "/skreɪp baɪ/",
+   "quote": "increasingly scraping [music]",
+   "meaning_vi": "sống chật vật / xoay xở đủ sống",
+   "usage_vi": "Cụm động từ tự nhiên tả hoàn cảnh tài chính khó khăn, thu nhập vừa đủ trang trải nhu cầu tối thiểu.",
+   "example_en": "Many low-income families are struggling to scrape by due to rising inflation.",
+   "example_vi": "Nhiều gia đình thu nhập thấp đang phải vật lộn sống qua ngày do lạm phát gia tăng."
+  },
+  {
+   "t": 501.16,
+   "d": 3.96,
+   "phrase": "out of reach",
+   "ipa": "/aʊt ʌv riːtʃ/",
+   "quote": "humble single-family home has become out of reach for so many.",
+   "meaning_vi": "vượt quá tầm tay / ngoài khả năng",
+   "usage_vi": "Dùng để diễn tả giá cả quá đắt đỏ hoặc mục tiêu quá xa tầm với.",
+   "example_en": "Soaring property prices have put homeownership out of reach for most young people.",
+   "example_vi": "Giá bất động sản tăng vọt đã khiến việc sở hữu nhà nằm ngoài tầm tay của hầu hết giới trẻ."
+  },
+  {
+   "t": 751.44,
+   "d": 2.96,
+   "phrase": "wear off",
+   "ipa": "/wɛr ɒf/",
+   "quote": "of wore off. That's not to say that",
+   "meaning_vi": "mất dần hiệu lực / phai nhạt dần",
+   "usage_vi": "Dùng khi sự hứng thú, tính mới mẻ của một sự vật hoặc tác dụng của thuốc giảm dần theo thời gian.",
+   "example_en": "Once the novelty of moving to a new city wore off, he began to feel homesick.",
+   "example_vi": "Khi sự mới mẻ của việc chuyển đến thành phố mới phai nhạt dần, anh ấy bắt đầu thấy nhớ nhà."
+  },
+  {
+   "t": 796.64,
+   "d": 3.64,
+   "phrase": "existential crisis",
+   "ipa": "/ˌɛɡzɪˈstɛnʃəl ˈkraɪsɪs/",
+   "quote": "we're having an existential crisis in so",
+   "meaning_vi": "khủng hoảng hiện sinh",
+   "usage_vi": "Dùng khi cá nhân hoặc tập thể hoài nghi sâu sắc về ý nghĩa, mục đích sống hoặc sự tồn tại của mình.",
+   "example_en": "Career setbacks often trigger an existential crisis in ambitious young professionals.",
+   "example_vi": "Những thất bại trong sự nghiệp thường kích hoạt một cuộc khủng hoảng hiện sinh ở những người trẻ giàu tham vọng."
+  },
+  {
+   "t": 1029.52,
+   "d": 4.0,
+   "phrase": "become numb to",
+   "ipa": "/bɪˈkʌm nʌm tuː/",
+   "quote": "that people are becoming numb to it all.",
+   "meaning_vi": "trở nên trơ lì / vô cảm trước cái gì",
+   "usage_vi": "Dùng khi ai đó tiếp xúc quá nhiều với áp lực hoặc tin tiêu cực tới mức không còn cảm xúc hay phản ứng.",
+   "example_en": "People have become somewhat numb to the constant stream of negative news on social media.",
+   "example_vi": "Mọi người dường như đã trở nên trơ lì trước dòng tin tức tiêu cực liên tục trên mạng xã hội."
+  },
+  {
+   "t": 1332.88,
+   "d": 3.8,
+   "phrase": "resonate with",
+   "ipa": "/ˈrɛzəneɪt wɪð/",
+   "quote": "the ones that that are resonating with",
+   "meaning_vi": "tạo sự đồng cảm / gợi kết nối với",
+   "usage_vi": "Cụm từ rất hay trong IELTS Speaking/Writing dùng khi giải thích vì sao một ý tưởng hoặc câu chuyện lại chạm đến lòng người.",
+   "example_en": "The speaker's message about work-life balance deeply resonated with the audience.",
+   "example_vi": "Thông điệp của diễn giả về sự cân bằng giữa công việc và cuộc sống đã chạm đến trái tim khán giả."
+  }
+ ]
+}

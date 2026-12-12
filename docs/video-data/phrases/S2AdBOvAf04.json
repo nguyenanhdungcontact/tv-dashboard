@@ -1,0 +1,143 @@
+{
+ "id": "S2AdBOvAf04",
+ "created": "2026-12-12",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đưa người xem khám phá thị trấn cổ Hattingen ở vùng Ruhr của Đức, nơi sở hữu kiến trúc nhà gỗ độc đáo và lịch sử lâu đời. Qua từng lối đi nhỏ và quán cà phê bình yên, hành trình mang lại trải nghiệm du lịch thong thả và đầy cảm hứng.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 15.84,
+   "d": 11.52,
+   "phrase": "worth a detour",
+   "ipa": "/wɜrθ ə ˈdiːtʊr/",
+   "quote": "wonderfully odd stories. So, what makes this old town worth a detour? Why don’t we follow her in?",
+   "meaning_vi": "đáng để đi ghé qua / đi chệch lộ trình chính",
+   "usage_vi": "Dùng trong chủ đề du lịch để mô tả địa điểm đáng ghé thăm dù không nằm trên tuyến đường trực tiếp.",
+   "example_en": "The historic coastal village is definitely worth a detour if you are traveling through southern France.",
+   "example_vi": "Ngôi làng ven biển lịch sử này chắc chắn rất đáng để ghé thăm nếu bạn đang đi du lịch qua miền nam nước Pháp."
+  },
+  {
+   "t": 154.56,
+   "d": 10.32,
+   "phrase": "be well provided for",
+   "ipa": "/bi wɛl prəˈvaɪdɪd fɔr/",
+   "quote": "First, a stop at Mexx. Salad, pasta, pizza. Our afternoon is well provided for.",
+   "meaning_vi": "được chuẩn bị/đáp ứng đầy đủ nhu cầu",
+   "usage_vi": "Dùng khi nói về việc có đầy đủ thức ăn, tiện nghi hoặc điều kiện vật chất cho một chuyến đi hay sự kiện.",
+   "example_en": "With ample food options and comfortable seating, all participants were well provided for.",
+   "example_vi": "Với nhiều lựa chọn đồ ăn và chỗ ngồi thoải mái, tất cả người tham gia đều được chăm sóc đầy đủ."
+  },
+  {
+   "t": 230.96,
+   "d": 6.32,
+   "phrase": "put something aside",
+   "ipa": "/pʊt ˈsʌmθɪŋ əˈsaɪd/",
+   "quote": "Inside, I put the guidebook thoughts aside. There’s something moving about entering a",
+   "meaning_vi": "gạt cái gì sang một bên",
+   "usage_vi": "Dùng khi bạn tạm thời gác lại suy nghĩ, cảm xúc hoặc công việc để tập trung vào điều khác.",
+   "example_en": "We decided to put our work worries aside and enjoy the weekend concert.",
+   "example_vi": "Chúng tôi quyết định gạt bỏ những lo âu công việc sang một bên để thưởng thức buổi hòa nhạc cuối tuần."
+  },
+  {
+   "t": 251.2,
+   "d": 4.88,
+   "phrase": "take over",
+   "ipa": "/teɪk ˈoʊvər/",
+   "quote": "Outside again, ordinary life takes over.",
+   "meaning_vi": "tiếp quản, chiếm ưu thế",
+   "usage_vi": "Dùng khi một trạng thái, công việc hoặc tình huống bắt đầu làm chủ không gian hoặc thời gian.",
+   "example_en": "After the formal ceremony finished, a festive atmosphere took over the hall.",
+   "example_vi": "Sau khi lễ nghi chính thức kết thúc, bầu không khí hội hè đã bao trùm toàn bộ khán phòng."
+  },
+  {
+   "t": 272.48,
+   "d": 7.76,
+   "phrase": "carry on with",
+   "ipa": "/ˈkæri ɑn wɪð/",
+   "quote": "while carrying on with the ordinary business of being somebody’s hometown.",
+   "meaning_vi": "tiếp tục thực hiện công việc gì",
+   "usage_vi": "Thường dùng trong văn nói và IELTS Speaking để diễn tả việc duy trì một hoạt động thường nhật.",
+   "example_en": "Despite the rain, the street vendors carried on with their daily business.",
+   "example_vi": "Mặc cho cơn mưa, những người bán hàng rong vẫn tiếp tục công việc kinh doanh hàng ngày."
+  },
+  {
+   "t": 360.24,
+   "d": 5.44,
+   "phrase": "give way to",
+   "ipa": "/ɡɪv weɪ tu/",
+   "quote": "broad shopping street gives way to a passage. The passage opens into",
+   "meaning_vi": "nhường chỗ cho, chuyển sang",
+   "usage_vi": "Rất hay dùng trong IELTS Writing Task 1/2 và Speaking để miêu tả sự thay đổi từ trạng thái này sang trạng thái khác.",
+   "example_en": "As we walked further, the busy commercial area gave way to quiet residential streets.",
+   "example_vi": "Khi chúng tôi đi xa hơn, khu thương mại sầm uất nhường chỗ cho những con phố residential yên tĩnh."
+  },
+  {
+   "t": 535.84,
+   "d": 15.68,
+   "phrase": "on a much smaller scale",
+   "ipa": "/ɑn ə mʌtʃ ˈsmɔlər skeɪl/",
+   "quote": "on a much smaller scale. A doorway, a bench, a café table, somebody crossing the square.",
+   "meaning_vi": "ở quy mô nhỏ hơn nhiều",
+   "usage_vi": "Cụm từ C1 rất tốt cho IELTS Writing Task 2 khi so sánh phạm vi hoặc quy mô của sự việc.",
+   "example_en": "The local festival recreates the national parade, but on a much smaller scale.",
+   "example_vi": "Lễ hội địa phương tái hiện lại cuộc diễu hành cấp quốc gia, nhưng ở quy mô nhỏ hơn nhiều."
+  },
+  {
+   "t": 571.44,
+   "d": 8.48,
+   "phrase": "prevailing explanation",
+   "ipa": "/prɪˈveɪlɪŋ ˌɛkspləˈneɪʃən/",
+   "quote": "that spire really does lean. The regional Hanse Association describes the prevailing explanation.",
+   "meaning_vi": "giải thích phổ biến / được chấp nhận rộng rãi",
+   "usage_vi": "Dùng trong thảo luận học thuật hoặc IELTS Speaking Part 3 để đưa ra quan điểm phổ biến về một hiện tượng.",
+   "example_en": "The prevailing explanation for the monument's shape relates to ancient astronomical observations.",
+   "example_vi": "Lời giải thích phổ biến cho hình dáng của đài tưởng niệm có liên quan đến các quan sát thiên văn cổ đại."
+  },
+  {
+   "t": 629.68,
+   "d": 5.52,
+   "phrase": "make a persuasive argument",
+   "ipa": "/meɪk ə pərˈsweɪsɪv ˈɑrɡjəmənt/",
+   "quote": "After all those façades, the cake counter makes a persuasive argument of its own.",
+   "meaning_vi": "đưa ra lập luận thuyết phục / có sức thuyết phục",
+   "usage_vi": "Cụm collocations cao cấp dùng trong IELTS Speaking Part 3 và Writing Task 2 khi tranh luận hoặc miêu tả sự lôi cuốn.",
+   "example_en": "The tour guide made a persuasive argument for visiting the art gallery early in the morning.",
+   "example_vi": "Người hướng dẫn viên đã đưa ra một lý do đầy thuyết phục cho việc ghé thăm phòng trưng bày nghệ thuật vào sáng sớm."
+  },
+  {
+   "t": 707.84,
+   "d": 5.28,
+   "phrase": "cluster around",
+   "ipa": "/ˈklʌstər əˈraʊnd/",
+   "quote": "houses and historic monuments, all clustered around St. George’s Church.",
+   "meaning_vi": "tập trung / vây quanh một điểm",
+   "usage_vi": "Dùng khi miêu tả vị trí địa lý của các tòa nhà, đám đông hoặc đối tượng xung quanh một trung tâm.",
+   "example_en": "Charming souvenir shops cluster around the central train station.",
+   "example_vi": "Các cửa hàng lưu niệm duyên dáng tập trung xung quanh ga tàu trung tâm."
+  },
+  {
+   "t": 752.88,
+   "d": 7.2,
+   "phrase": "in serious decline",
+   "ipa": "/ɪn ˈsɪriəs dɪˈklaɪn/",
+   "quote": "were in serious decline. Restoration helped preserve the setting we’re enjoying today. It",
+   "meaning_vi": "trên đà suy giảm nghiêm trọng / xuống cấp",
+   "usage_vi": "Cụm từ ăn điểm trong IELTS Writing Task 2 chủ đề đô thị, kinh tế hoặc di sản văn hóa.",
+   "example_en": "Without urban regeneration projects, many old industrial districts would be in serious decline.",
+   "example_vi": "Nếu không có các dự án tái thiết đô thị, nhiều khu công nghiệp cũ sẽ rơi vào tình trạng xuống cấp nghiêm trọng."
+  },
+  {
+   "t": 768.24,
+   "d": 13.92,
+   "phrase": "unhurried",
+   "ipa": "/ʌnˈhɜriːd/",
+   "quote": "houses. If you’re staying around Essen, I’d leave yourself an unhurried afternoon here.",
+   "meaning_vi": "thong thả, không vội vã",
+   "usage_vi": "Tính từ C1 miêu tả nhịp sống, phong cách du lịch hoặc trải nghiệm thư thái.",
+   "example_en": "We spent an unhurried afternoon exploring the cobblestone alleys and local bakeries.",
+   "example_vi": "Chúng tôi đã dành một buổi chiều thong thả khám phá những con hẻm lát đá cội và các lò bánh mì địa phương."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "U9x_GUhRs5A",
+ "created": "2026-12-12",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ phương pháp quản lý thời gian hiệu quả cho chủ doanh nghiệp thông qua việc kiểm toán thời gian, lập kế hoạch công việc cố định và ủy quyền hợp lý. Tác giả nhấn mạnh việc thay đổi tư duy và xây dựng nhận thức bản thân là yếu tố then chốt để duy trì sự tập trung và làm việc năng suất hơn.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 7.04,
+   "d": 3.6,
+   "phrase": "how on earth",
+   "ipa": "/haʊ ɑːn ɜːrθ/",
+   "quote": "thinking, \"How on earth am I going to",
+   "meaning_vi": "làm thế nào mà (dùng để nhấn mạnh sự ngạc nhiên hoặc bế tắc)",
+   "usage_vi": "Dùng trong văn nói (đặc biệt IELTS Speaking) khi muốn nhấn mạnh sự thắc mắc hoặc ngạc nhiên tột độ.",
+   "example_en": "How on earth did you manage to finish all those reports before noon?",
+   "example_vi": "Làm thế nào mà bạn có thể hoàn thành tất cả các báo cáo đó trước buổi trưa được hay vậy?"
+  },
+  {
+   "t": 19.36,
+   "d": 4.72,
+   "phrase": "fall behind on",
+   "ipa": "/fɔːl bɪˈhaɪnd ɑːn/",
+   "quote": "fall behind on my to-do list, and that I",
+   "meaning_vi": "tụt lại phía sau, chậm tiến độ (công việc, việc học)",
+   "usage_vi": "Cụm động từ phổ biến khi nói về tiến độ công việc hoặc lịch trình học tập bị chậm trễ.",
+   "example_en": "If you don't stick to your study schedule, you will easily fall behind on your IELTS preparation.",
+   "example_vi": "Nếu bạn không bám sát lịch học, bạn sẽ rất dễ bị chậm tiến độ luyện thi IELTS."
+  },
+  {
+   "t": 130.72,
+   "d": 3.2,
+   "phrase": "recurring task",
+   "ipa": "/rɪˈkɜːrɪŋ tæsk/",
+   "quote": "typically a recurring task. you do it",
+   "meaning_vi": "nhiệm vụ lặp đi lặp lại theo định kỳ",
+   "usage_vi": "Dùng trong ngữ cảnh công việc, quản lý dự án để chỉ các việc lặp lại hàng ngày, hàng tuần.",
+   "example_en": "Automating recurring tasks can save your team hours of redundant effort every week.",
+   "example_vi": "Việc tự động hóa các nhiệm vụ định kỳ có thể tiết kiệm cho đội ngũ của bạn hàng giờ nỗ lực dư thừa mỗi tuần."
+  },
+  {
+   "t": 263.52,
+   "d": 2.56,
+   "phrase": "done and dusted",
+   "ipa": "/dʌn ænd ˈdʌstɪd/",
+   "quote": "put them off and you get them done and dusted earlier when you're going to be",
+   "meaning_vi": "hoàn thành xong xuôi, gọn gàng",
+   "usage_vi": "Thành ngữ tự nhiên trong văn nói tiếng Anh Anh và Anh Úc/Mỹ, rất tốt để ghi điểm Lexical Resource trong IELTS Speaking.",
+   "example_en": "We got the main client presentation done and dusted before lunch.",
+   "example_vi": "Chúng tôi đã hoàn thành xong xuôi bài thuyết trình cho khách hàng chính trước giờ ăn trưa."
+  },
+  {
+   "t": 274.4,
+   "d": 3.6,
+   "phrase": "buffer time",
+   "ipa": "/ˈbʌfər taɪm/",
+   "quote": "some buffer time in, do [music] that.",
+   "meaning_vi": "thời gian dự phòng",
+   "usage_vi": "Dùng khi lập kế hoạch để chỉ khoảng thời gian trống thêm vào nhằm xử lý sự cố ngoài dự kiến.",
+   "example_en": "Always build in some buffer time between meetings in case one runs over schedule.",
+   "example_vi": "Luôn dành ra một chút thời gian dự phòng giữa các cuộc họp phòng trường hợp có cuộc họp kéo dài quá lịch."
+  },
+  {
+   "t": 310.88,
+   "d": 3.36,
+   "phrase": "hard stop",
+   "ipa": "/hɑːrd stɑːp/",
+   "quote": "example, if you have a hard stop time,",
+   "meaning_vi": "thời điểm bắt buộc phải dừng làm việc",
+   "usage_vi": "Dùng trong giao tiếp công sở để thông báo thời gian cố định bạn phải kết thúc công việc hoặc rời đi.",
+   "example_en": "I have a hard stop at 5 p.m. today because I need to pick up my kids from school.",
+   "example_vi": "Tôi phải dừng công việc chính xác lúc 5 giờ chiều hôm nay vì tôi cần đi đón con đi học về."
+  },
+  {
+   "t": 481.52,
+   "d": 3.84,
+   "phrase": "sustained focus",
+   "ipa": "/səˈsteɪnd ˈfoʊkəs/",
+   "quote": "creating the conditions for sustained focus and flow. And look, focus is a",
+   "meaning_vi": "sự tập trung liên tục, bền vững",
+   "usage_vi": "Kết hợp từ (collocation) trang trọng, phù hợp dùng trong IELTS Writing Task 2 hoặc Speaking Part 3 khi bàn về kỹ năng làm việc.",
+   "example_en": "Deep work requires sustained focus without constant notifications from your smartphone.",
+   "example_vi": "Làm việc sâu đòi hỏi sự tập trung liên tục mà không bị gián đoạn bởi thông báo từ điện thoại thông minh."
+  },
+  {
+   "t": 492.24,
+   "d": 4.48,
+   "phrase": "task at hand",
+   "ipa": "/tæsk æt hænd/",
+   "quote": "back to the task at hand. Okay? Don't",
+   "meaning_vi": "nhiệm vụ đang làm, công việc hiện tại",
+   "usage_vi": "Cụm từ cố định dùng để nhấn mạnh sự chú ý vào công việc đang diễn ra ngay lúc này.",
+   "example_en": "To work efficiently, you should ignore distractions and give your full attention to the task at hand.",
+   "example_vi": "Để làm việc hiệu quả, bạn nên phớt lờ các xao nhãng và dành trọn sự chú ý cho công việc hiện tại."
+  },
+  {
+   "t": 494.0,
+   "d": 4.08,
+   "phrase": "beat oneself up",
+   "ipa": "/biːt wʌnˈsɛlf ʌp/",
+   "quote": "beat yourself up. Just refocus. And over",
+   "meaning_vi": "tự dằn dỗi, tự trách bản thân quá mức",
+   "usage_vi": "Thành ngữ phổ biến trong văn nói hàng ngày khi ai đó quá khắt khe với lỗi lầm của chính mình.",
+   "example_en": "Don't beat yourself up if you fail the practice test on your first try; just learn from your mistakes.",
+   "example_vi": "Đừng tự trách bản thân nếu bạn làm bài thi thử không tốt trong lần đầu tiên; hãy học hỏi từ những sai lầm."
+  },
+  {
+   "t": 559.44,
+   "d": 2.8,
+   "phrase": "deliberately",
+   "ipa": "/dɪˈlɪbərətli/",
+   "quote": "using their time deliberately,",
+   "meaning_vi": "một cách có chủ đích, cố ý",
+   "usage_vi": "Trạng từ C1 dùng để diễn tả hành động được tính toán và thực hiện có mục đích rõ ràng.",
+   "example_en": "Successful individuals use their morning hours deliberately to work on high-priority goals.",
+   "example_vi": "Những người thành công sử dụng các giờ buổi sáng một cách có chủ đích để thực hiện các mục tiêu ưu tiên hàng đầu."
+  },
+  {
+   "t": 562.24,
+   "d": 4.0,
+   "phrase": "follow through",
+   "ipa": "/ˈfɑːloʊ θruː/",
+   "quote": "following through. So ask yourself, how",
+   "meaning_vi": "theo đuổi đến cùng, hoàn thành cam kết",
+   "usage_vi": "Cụm động từ chỉ năng lực giữ lời hứa hoặc hoàn thành việc đã bắt đầu.",
+   "example_en": "It is easy to set ambitious resolutions, but much harder to follow through on them.",
+   "example_vi": "Đặt ra những quyết tâm lớn thì dễ, nhưng kiên trì thực hiện đến cùng mới khó hơn nhiều."
+  }
+ ]
+}

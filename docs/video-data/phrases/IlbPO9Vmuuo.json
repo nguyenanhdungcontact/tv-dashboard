@@ -1,0 +1,143 @@
+{
+ "id": "IlbPO9Vmuuo",
+ "created": "2026-12-12",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video phân tích nguyên nhân khiến nền kinh tế Đức suy thoái do mất nguồn khí đốt giá rẻ, sự cạnh tranh công nghệ khốc liệt từ Trung Quốc và lao động già hóa. Dù đối mặt với rủi ro đánh mất vị thế đầu tàu Châu Âu, Đức vẫn đang tìm kiếm động lực tăng trưởng mới thông qua đổi mới sáng tạo và ứng dụng AI công nghiệp.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 52.38,
+   "d": 3.13,
+   "phrase": "run out of time",
+   "ipa": "/rʌn aʊt ʌv taɪm/",
+   "quote": "and why do some experts think it's running out of time to fix it?",
+   "meaning_vi": "hết thời gian, không còn nhiều thời gian",
+   "usage_vi": "Dùng khi nhấn mạnh sự cấp bách cần giải quyết vấn đề trước khi quá muộn.",
+   "example_en": "If we do not start working on the proposal now, we will run out of time before the deadline.",
+   "example_vi": "Nếu chúng ta không bắt đầu làm bản đề xuất ngay từ bây giờ, chúng ta sẽ hết thời gian trước hạn chót."
+  },
+  {
+   "t": 151.73,
+   "d": 2.42,
+   "phrase": "go downhill",
+   "ipa": "/ɡoʊ ˌdaʊnˈhɪl/",
+   "quote": "and it's been pretty much downhill ever since.",
+   "meaning_vi": "đi xuống, sa sút",
+   "usage_vi": "Dùng để diễn tả tình hình kinh doanh, sức khỏe hoặc hiệu suất ngày càng tồi tệ hơn.",
+   "example_en": "The company's profits started going downhill after their main product was recalled.",
+   "example_vi": "Lợi nhuận của công ty bắt đầu đi xuống sau khi sản phẩm chính của họ bị thu hồi."
+  },
+  {
+   "t": 181.43,
+   "d": 3.42,
+   "phrase": "cyclical downturn",
+   "ipa": "/ˈsɪklɪkl ˈdaʊntɜːrn/",
+   "quote": "that this is not just a cyclical downturn the German economy",
+   "meaning_vi": "sự suy thoái theo chu kỳ",
+   "usage_vi": "Thuật ngữ kinh tế rất hay dùng trong IELTS Writing Task 2 hoặc Speaking Part 3 về kinh tế.",
+   "example_en": "Small businesses often struggle to survive during a severe cyclical downturn.",
+   "example_vi": "Các doanh nghiệp nhỏ thường gặp khó khăn trong việc tồn tại qua một đợt suy thoái theo chu kỳ nghiêm trọng."
+  },
+  {
+   "t": 191.9,
+   "d": 3.0,
+   "phrase": "start to sputter",
+   "ipa": "/stɑːrt tuː ˈspʌtər/",
+   "quote": "So where did the machine start to sputter?",
+   "meaning_vi": "bắt đầu trục trặc, chững lại",
+   "usage_vi": "Ẩn dụ từ động cơ xe nổ lụp bụp, dùng chỉ dự án hoặc nền kinh tế đang gặp bất ổn.",
+   "example_en": "After years of rapid growth, the country's real estate market has started to sputter.",
+   "example_vi": "Sau nhiều năm tăng trưởng nhanh chóng, thị trường bất động sản của quốc gia này đã bắt đầu trục trặc."
+  },
+  {
+   "t": 293.58,
+   "d": 2.29,
+   "phrase": "a prime example",
+   "ipa": "/ə praɪm ɪɡˈzæmpl/",
+   "quote": "The chemical industry is a prime example",
+   "meaning_vi": "ví dụ điển hình nhất",
+   "usage_vi": "Rất hiệu quả trong IELTS Writing và Speaking để đưa ra dẫn chứng thuyết phục.",
+   "example_en": "Smart cities are a prime example of how technology can improve urban living standards.",
+   "example_vi": "Thành phố thông minh là một ví dụ điển hình cho thấy công nghệ có thể cải thiện tiêu chuẩn sống ở đô thị như thế nào."
+  },
+  {
+   "t": 365.62,
+   "d": 1.79,
+   "phrase": "hit home",
+   "ipa": "/hɪt hoʊm/",
+   "quote": "something that is currently hitting home.",
+   "meaning_vi": "thấm khía, tác động mạnh mẽ đến nhận thức",
+   "usage_vi": "Dùng khi ai đó đột ngột nhận ra thực tế nghiêm trọng của một tình huống.",
+   "example_en": "The reality of climate change really hit home when the drought directly affected our town.",
+   "example_vi": "Thực tế về biến đổi khí hậu thực sự thấm khía khi đợt hạn hán trực tiếp ảnh hưởng đến thị trấn của chúng tôi."
+  },
+  {
+   "t": 419.71,
+   "d": 3.34,
+   "phrase": "leapfrog",
+   "ipa": "/ˈliːpfrɔːɡ/",
+   "quote": "China leapfrogged the largest automakers in the world.",
+   "meaning_vi": "nhảy vọt, vượt mặt đối thủ",
+   "usage_vi": "Dùng khi một doanh nghiệp hay quốc gia bỏ qua các giai đoạn trung gian để tiến thẳng lên vị trí dẫn đầu.",
+   "example_en": "Many developing nations leapfrogged traditional landlines to adopt mobile networks directly.",
+   "example_vi": "Nhiều quốc gia đang phát triển đã nhảy vọt qua điện thoại bàn truyền thống để áp dụng thẳng mạng di động."
+  },
+  {
+   "t": 428.09,
+   "d": 1.33,
+   "phrase": "switch gears",
+   "ipa": "/swɪtʃ ɡɪrz/",
+   "quote": "They switched gears now,",
+   "meaning_vi": "thay đổi chiến lược/hướng đi nhanh chóng",
+   "usage_vi": "Dùng khi thay đổi cách tiếp cận công việc, kế hoạch kinh doanh hoặc chủ đề nói chuyện.",
+   "example_en": "After realizing the original plan was failing, the team decided to switch gears immediately.",
+   "example_vi": "Sau khi nhận ra kế hoạch ban đầu thất bại, cả đội đã quyết định chuyển hướng chiến lược ngay lập tức."
+  },
+  {
+   "t": 550.17,
+   "d": 2.0,
+   "phrase": "balancing act",
+   "ipa": "/ˈbælənsɪŋ ækt/",
+   "quote": "He's got to have that tricky balancing act,",
+   "meaning_vi": "sự cân bằng giữa các yếu tố xung đột",
+   "usage_vi": "Dùng để mô tả nỗ lực dung hòa hai hay nhiều nghĩa vụ/mục tiêu khó khăn.",
+   "example_en": "Working full-time while raising two young children is a demanding balancing act.",
+   "example_vi": "Làm việc toàn thời gian trong khi nuôi hai con nhỏ là một nỗ lực cân bằng đầy áp lực."
+  },
+  {
+   "t": 642.68,
+   "d": 2.17,
+   "phrase": "vicious cycle",
+   "ipa": "/ˈvɪʃəs ˈsaɪkl/",
+   "quote": "So it's a kind of a vicious cycle.",
+   "meaning_vi": "vòng lẩn quẩn tiêu cực",
+   "usage_vi": "Rất thích hợp cho việc giải thích mối quan hệ nguyên nhân - kết quả trong tranh luận.",
+   "example_en": "High stress causes poor sleep, which in turn leads to even more stress, creating a vicious cycle.",
+   "example_vi": "Căng thẳng cao gây ra ngủ kém, và điều đó lại dẫn đến nhiều căng thẳng hơn, tạo thành một vòng lẩn quẩn."
+  },
+  {
+   "t": 712.67,
+   "d": 3.75,
+   "phrase": "get an edge",
+   "ipa": "/ɡet æn edʒ/",
+   "quote": "or from China and kind of get an edge there.",
+   "meaning_vi": "có được lợi thế cạnh tranh",
+   "usage_vi": "Dùng trong công việc hoặc kinh doanh khi có một ưu thế vượt trội hơn đối thủ.",
+   "example_en": "Continuous learning helps professionals get an edge over their peers in the job market.",
+   "example_vi": "Học tập liên tục giúp người đi làm có được lợi thế cạnh tranh so với đồng nghiệp trên thị trường lao động."
+  },
+  {
+   "t": 727.89,
+   "d": 2.71,
+   "phrase": "get back on track",
+   "ipa": "/ɡet bæk ɑːn træk/",
+   "quote": "and getting back on track.",
+   "meaning_vi": "trở lại đúng hướng, khôi phục tiến độ",
+   "usage_vi": "Dùng khi một dự án, nền kinh tế hoặc cá nhân vượt qua khó khăn để tiếp tục phát triển.",
+   "example_en": "With clear management leadership, the delayed project quickly got back on track.",
+   "example_vi": "Với sự lãnh đạo rõ ràng từ quản lý, dự án bị trễ hạn đã nhanh chóng trở lại đúng hướng."
+  }
+ ]
+}

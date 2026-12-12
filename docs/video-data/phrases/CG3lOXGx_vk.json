@@ -1,0 +1,132 @@
+{
+ "id": "CG3lOXGx_vk",
+ "created": "2026-12-12",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giới thiệu cách các thành phố lớn tại châu Âu như Edinburgh, Milan, Berlin hay Vienna cải tạo quy hoạch đô thị để ưu tiên người đi bộ và giao thông công cộng. Những chính sách táo bạo này không chỉ giúp giảm ô nhiễm môi trường mà còn đem lại không gian sống xanh và nâng cao chất lượng cuộc sống cho người dân.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 17.84,
+   "d": 5.84,
+   "phrase": "open the door to",
+   "ipa": "/ˈoʊpən ðə dɔːr tuː/",
+   "quote": "shrink them. That choice opened the door to some insanely well-designed cities. In 2026, Edinburgh",
+   "meaning_vi": "mở ra cơ hội / tạo điều kiện cho",
+   "usage_vi": "Dùng khi nói về một quyết định hoặc chính sách giúp tạo tiền đề cho những kết quả tích cực sau đó.",
+   "example_en": "Investing in green technology will open the door to sustainable economic growth.",
+   "example_vi": "Đầu tư vào công nghệ xanh sẽ mở ra cơ hội cho sự phát triển kinh tế bền vững."
+  },
+  {
+   "t": 55.28,
+   "d": 5.52,
+   "phrase": "sky-high",
+   "ipa": "/ˌskaɪ ˈhaɪ/",
+   "quote": "the parks, basically everything, sky-high marks. 91% of residents said the city actually makes",
+   "meaning_vi": "vô cùng cao / chót vót",
+   "usage_vi": "Dùng để miêu tả giá cả, tỉ lệ hoặc mức độ đánh giá đạt mức rất cao.",
+   "example_en": "Property prices in the capital remain sky-high despite the recent housing policy.",
+   "example_vi": "Giá bất động sản ở thủ đô vẫn ở mức cao chót vót dù có chính sách nhà ở mới."
+  },
+  {
+   "t": 124.88,
+   "d": 5.52,
+   "phrase": "wean oneself off",
+   "ipa": "/wiːn wʌnˈsɛlf ɑːf/",
+   "quote": "Even though it's a massive city, it managed to wean itself off the car. By 2023, only 22% of",
+   "meaning_vi": "dần từ bỏ / giảm sự phụ thuộc vào",
+   "usage_vi": "Dùng khi mô tả quá trình cắt giảm dần một thói quen hoặc sự phụ thuộc vào thứ gì đó.",
+   "example_en": "The government is encouraging citizens to wean themselves off single-use plastics.",
+   "example_vi": "Chính phủ đang khuyến khích người dân dần từ bỏ đồ nhựa dùng một lần."
+  },
+  {
+   "t": 148.08,
+   "d": 6.64,
+   "phrase": "crown jewel",
+   "ipa": "/kraʊn ˈdʒuːəl/",
+   "quote": "And the crown jewel... Tempelhofer Feld. It used to be a real airport. Berlin shut it down and",
+   "meaning_vi": "điểm sáng nhất / tài sản quý giá nhất",
+   "usage_vi": "Dùng để ví von phần tốt nhất hoặc có giá trị nhất trong một hệ thống, dự án hay thành phố.",
+   "example_en": "The newly renovated park is considered the crown jewel of the city's urban plan.",
+   "example_vi": "Công viên mới được cải tạo được coi là điểm sáng nhất trong quy hoạch đô thị của thành phố."
+  },
+  {
+   "t": 173.68,
+   "d": 5.68,
+   "phrase": "play the long game",
+   "ipa": "/pleɪ ðə lɔːŋ ɡeɪm/",
+   "quote": "playing the long game with technology. In 2016, it launched an app called Whim, bundling transit,",
+   "meaning_vi": "chơi cuộc chơi dài hạn / tính đường dài",
+   "usage_vi": "Dùng khi nhấn mạnh chiến lược tập trung vào lợi ích lâu dài thay vì chạy theo kết quả ngắn hạn.",
+   "example_en": "Successful companies often play the long game by heavily investing in research and development.",
+   "example_vi": "Các công ty thành công thường tính đường dài bằng cách đầu tư mạnh vào nghiên cứu và phát triển."
+  },
+  {
+   "t": 263.28,
+   "d": 5.28,
+   "phrase": "get by",
+   "ipa": "/ɡɛt baɪ/",
+   "quote": "They built the metro line before anyone even moved in. So nobody ever needed a car just to get by.",
+   "meaning_vi": "xoay xở / đi lại hoặc sống ổn thỏa",
+   "usage_vi": "Cụm động từ rất tự nhiên dùng trong giao tiếp và IELTS Speaking để nói về việc xoay xở cuộc sống hoặc đi lại.",
+   "example_en": "With efficient public transit, residents can easily get by without owning a car.",
+   "example_vi": "Nhờ giao thông công cộng hiệu quả, cư dân có thể dễ dàng xoay xở mà không cần sở hữu xe hơi."
+  },
+  {
+   "t": 281.52,
+   "d": 2.32,
+   "phrase": "pull off",
+   "ipa": "/pʊl ɑːf/",
+   "quote": "Bilbao. It pulled off the greatest comeback in",
+   "meaning_vi": "thực hiện thành công (dù khó khăn)",
+   "usage_vi": "Dùng để nói về việc hoàn thành xuất sắc một mục tiêu thách thức hoặc tạo nên một cú lội ngược dòng.",
+   "example_en": "The urban planning team managed to pull off an incredible transformation of the downtown area.",
+   "example_vi": "Đội ngũ quy hoạch đô thị đã thực hiện thành công một sự thay đổi đáng kinh ngạc cho khu vực trung tâm."
+  },
+  {
+   "t": 322.4,
+   "d": 4.96,
+   "phrase": "be the spark",
+   "ipa": "/biː ðə spɑːrk/",
+   "quote": "most of us miss. The museum was just the spark. The entire rebuild was run transparently through",
+   "meaning_vi": "là ngòi nổ / yếu tố châm ngòi",
+   "usage_vi": "Dùng để miêu tả một sự kiện hay hành động khởi đầu làm bùng nổ chuỗi thay đổi lớn.",
+   "example_en": "The opening of the new art gallery was the spark that revitalized the entire neighborhood.",
+   "example_vi": "Việc khai trương phòng triển lãm nghệ thuật mới chính là ngòi nổ làm hồi sinh toàn bộ khu phố."
+  },
+  {
+   "t": 361.28,
+   "d": 6.4,
+   "phrase": "gridlock",
+   "ipa": "/ˈɡrɪdlɑːk/",
+   "quote": "core dropped by about 20%. Less gridlock. And that means cleaner air. Then look at Hammarby Sjöstad,",
+   "meaning_vi": "tình trạng kẹt xe nghiêm trọng",
+   "usage_vi": "Từ vựng nâng cao rất hay cho chủ đề Giao thông / Đô thị trong IELTS Speaking và Writing.",
+   "example_en": "Congestion pricing has helped reduce severe gridlock during peak hours.",
+   "example_vi": "Phí ùn tắc đã giúp giảm tình trạng kẹt xe nghiêm trọng trong giờ cao điểm."
+  },
+  {
+   "t": 519.28,
+   "d": 4.88,
+   "phrase": "foot traffic",
+   "ipa": "/ˈfʊt ˌtræfɪk/",
+   "quote": "business owners panicked. Then foot traffic went UP about 10%. Turns out, when people don't have to",
+   "meaning_vi": "lượng người đi bộ qua lại",
+   "usage_vi": "Thuật ngữ phổ biến trong kinh doanh và quy hoạch đô thị để chỉ lưu lượng người đi bộ ghé thăm các khu thương mại.",
+   "example_en": "Pedestrianizing the main street resulted in a noticeable boost in foot traffic for local shops.",
+   "example_vi": "Việc biến con phố chính thành phố đi bộ đã giúp tăng đáng kể lượng khách đi bộ cho các cửa hàng địa phương."
+  },
+  {
+   "t": 556.32,
+   "d": 6.4,
+   "phrase": "sacred ground",
+   "ipa": "/ˈseɪkrɪd ˈɡraʊnd/",
+   "quote": "like sacred ground. Oslo, though, saw it as wasted space... and got a far better city back in return.",
+   "meaning_vi": "điều bất khả xâm phạm / vùng đất linh thiêng",
+   "usage_vi": "Nghĩa bóng dùng để miêu tả một thứ được coi trọng tới mức không ai dám thay đổi hay động đến.",
+   "example_en": "In many North American cities, free parking space is still treated like sacred ground.",
+   "example_vi": "Ở nhiều thành phố Bắc Mỹ, chỗ đậu xe miễn phí vẫn được coi là điều bất khả xâm phạm."
+  }
+ ]
+}
