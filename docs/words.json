@@ -4128,5 +4128,135 @@
       "not lose heart"
     ],
     "added": "2026-12-11"
+  },
+  {
+    "w": "sunk cost",
+    "ipa": "/ˌsʌŋk ˈkɒst/",
+    "pos": "noun",
+    "vi": "chi phí đã chìm, không thu hồi được",
+    "ex": "We should stop funding it; the sunk cost’s not a reason.",
+    "col": [
+      "a sunk cost",
+      "treat it as a sunk cost",
+      "ignore sunk costs"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "feedback loop",
+    "ipa": "/ˈfiːdbæk luːp/",
+    "pos": "noun",
+    "vi": "vòng phản hồi",
+    "ex": "Shorter feedback loops help us catch bad creatives faster.",
+    "col": [
+      "close the feedback loop",
+      "create a feedback loop",
+      "tight feedback loop"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "implement",
+    "ipa": "/ˈɪmplɪment/",
+    "pos": "verb",
+    "vi": "triển khai, áp dụng",
+    "ex": "Let’s implement the new bidding strategy before Monday’s launch.",
+    "col": [
+      "implement a change",
+      "implement the plan",
+      "fully implement"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "agenda",
+    "ipa": "/əˈdʒendə/",
+    "pos": "noun",
+    "vi": "chương trình nghị sự, danh sách việc cần bàn",
+    "ex": "Could you add budget pacing to tomorrow’s agenda?",
+    "col": [
+      "set the agenda",
+      "on the agenda",
+      "hidden agenda"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "post-mortem",
+    "ipa": "/ˌpəʊstˈmɔːtəm/",
+    "pos": "noun",
+    "vi": "buổi rà soát sau sự việc (chiến dịch, sự cố) để rút kinh nghiệm",
+    "ex": "We’ll run a post-mortem once the campaign wraps up.",
+    "col": [
+      "run a post-mortem",
+      "hold a post-mortem",
+      "post-mortem analysis"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "cost-per-click",
+    "ipa": "/ˌkɒst pər ˈklɪk/",
+    "pos": "noun",
+    "vi": "chi phí trung bình cho mỗi lượt nhấp",
+    "ex": "Cost-per-click jumped after the auction changes last week.",
+    "col": [
+      "lower cost-per-click",
+      "high cost-per-click",
+      "average cost-per-click"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "elated",
+    "ipa": "/ɪˈleɪtɪd/",
+    "pos": "adjective",
+    "vi": "vui sướng, phấn khởi",
+    "ex": "She was elated when the campaign beat its target.",
+    "col": [
+      "feel elated",
+      "elated about the results",
+      "elated by the news"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "keep one’s chin up",
+    "ipa": "/kiːp wʌnz tʃɪn ʌp/",
+    "pos": "idiomatic phrase",
+    "vi": "giữ tinh thần lạc quan, đừng nản lòng",
+    "ex": "Don’t worry; keep your chin up, we’ll recover next quarter.",
+    "col": [
+      "keep your chin up",
+      "keep chin up through hard times",
+      "tell someone to keep their chin up"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "take something to heart",
+    "ipa": "/teɪk ˈsʌmθɪŋ tuː hɑːt/",
+    "pos": "idiomatic phrase",
+    "vi": "để tâm, nghiêm túc tiếp nhận (góp ý, lời nhận xét)",
+    "ex": "I took your feedback to heart and rewrote the headlines.",
+    "col": [
+      "take criticism to heart",
+      "take it to heart",
+      "take to heart"
+    ],
+    "added": "2026-12-12"
+  },
+  {
+    "w": "let bygones be bygones",
+    "ipa": "/let ˈbaɪɡɒnz biː ˈbaɪɡɒnz/",
+    "pos": "idiomatic phrase",
+    "vi": "bỏ qua chuyện cũ, xí xóa",
+    "ex": "After the argument, we agreed to let bygones be bygones.",
+    "col": [
+      "agree to let bygones be bygones",
+      "decide to let bygones be bygones",
+      "let bygones be bygones at last"
+    ],
+    "added": "2026-12-12"
   }
 ]
