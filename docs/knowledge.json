@@ -1,36 +1,36 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Cơ thể người",
-   "title": "Axit trong dạ dày mạnh đến mức nào?",
-   "body": "Axit dạ dày của con người có độ pH từ 1.5 đến 3.5, đủ mạnh để làm mòn lưỡi dao cạo bằng kim loại. Tuy nhiên, lớp niêm mạc dạ dày tự tái tạo cực nhanh nên chúng ta không bị tiêu hóa từ bên trong."
+   "topic": "Địa lý",
+   "title": "TP.HCM đang từ từ trôi về đâu?",
+   "body": "Ít ai biết mảng kiến tạo chứa Đông Nam Á đang dịch chuyển chậm. TP.HCM đang di chuyển vài centimet mỗi năm hướng về phía Đông Nam do sự va chạm giữa các mảng lục địa lớn."
   },
   {
-   "topic": "Vũ trụ",
-   "title": "Kim cương rơi như mưa ở các hành tinh khí khổng lồ?",
-   "body": "Trên hai hành tinh Sao Mộc và Sao Thổ, bầu khí quyển giàu mêtan khi kết hợp với bão sấm chớp sẽ biến đổi carbon thành than chì, sau đó nén chặt chúng thành những trận mưa kim cương lấp lánh."
+   "topic": "Lịch sử thế giới",
+   "title": "Nữ hoàng Cleopatra sống gần thời đại nào hơn?",
+   "body": "Nữ hoàng Cleopatra của Ai Cập cổ đại sống gần với thời kỳ phát minh ra iPhone hơn là thời điểm xây dựng Đại kim tự tháp Giza. Lịch sử cổ đại thực ra không xa xôi như chúng ta vẫn tưởng."
   },
   {
-   "topic": "Lịch sử Việt Nam",
-   "title": "Nguồn gốc tên gọi Sài Gòn có từ đâu?",
-   "body": "Theo các nhà nghiên cứu, tên gọi Sài Gòn xuất phát từ tiếng Khmer là Prey Nokor, có nghĩa là thành phố rừng cây. Khi người Việt đến định cư, họ đã phiên âm và cải biên lại để phù hợp với phát âm của mình."
+   "topic": "Công nghệ",
+   "title": "Mật khẩu an toàn nhất thế giới do ai tạo ra?",
+   "body": "Chính nhà toán học Alan Turing, cha đẻ của ngành khoa học máy tính hiện đại, từng đề xuất hệ thống mật khẩu sử dụng cả chữ cái viết hoa, viết thường và ký tự đặc biệt từ thế kỷ trước."
   },
   {
-   "topic": "Động vật",
-   "title": "Hươu cao cổ ngủ rất ít mỗi ngày?",
-   "body": "Để cảnh giác với kẻ săn mồi trong tự nhiên, hươu cao cổ chỉ ngủ từ 30 phút đến 2 tiếng mỗi ngày. Thậm chí chúng thường ngủ đứng và mỗi giấc ngủ sâu chỉ kéo dài vài phút."
+   "topic": "Tài chính cá nhân",
+   "title": "Nguồn gốc bất ngờ của thuật ngữ Phố Wall",
+   "body": "Cái tên Wall Street (Phố Wall) tại New York bắt nguồn từ một bức tường gỗ thật sự được người Hà Lan dựng lên vào thế kỷ 17 để phòng thủ trước các cuộc tấn công và thú dữ."
   },
   {
-   "topic": "Ẩm thực",
-   "title": "Nguồn gốc bất ngờ của món bánh mì Việt Nam?",
-   "body": "Bánh mì baguette được người Pháp mang vào Việt Nam từ thế kỷ 19 dưới dạng ổ bánh mì cứng. Sau năm 1954, người Việt tại Sài Gòn đã biến tấu nguyên liệu để ruột xốp hơn, vỏ giòn hơn và kẹp thêm thịt nguội, đồ chua tạo nên kiệt tác ẩm thực đường phố."
+   "topic": "Khoa học",
+   "title": "Nước đá có thể cháy ở nhiệt độ thường?",
+   "body": "Dưới áp suất cực lớn sâu trong lòng các hành tinh băng như Hải Vương Tinh, nước tồn tại ở dạng tinh thể đặc biệt có màu đen và nhiệt độ cực cao, khiến nó trông giống như than đang cháy."
   },
   {
-   "topic": "Tâm lý học",
-   "title": "Hiệu ứng tâm lý khiến bạn nhớ nhung một ai đó?",
-   "body": "Hiệu ứng Zeigarnik chỉ ra rằng con người có xu hướng ghi nhớ những công việc hoặc mối quan hệ chưa hoàn thành rõ ràng lâu hơn là những việc đã kết thúc, lý giải vì sao ta hay nghĩ về người cũ."
+   "topic": "Ngôn ngữ",
+   "title": "Nguồn gốc thú vị của từ 'OK'",
+   "body": "Từ OK phổ biến toàn cầu thực ra xuất phát từ một trò đùa chính tả cố ý vào thập niên 1830 tại Mỹ, viết tắt của cụm từ 'oll korrect' thay cho 'all correct'."
   }
  ]
 }

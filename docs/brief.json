@@ -1,7 +1,7 @@
 {
- "date": "2026-12-11",
- "updated": "Cập nhật 18:55 thứ Sáu, 11/12/2026",
- "generated_at": "2026-12-11T18:55+07:00",
+ "date": "2026-12-12",
+ "updated": "Cập nhật 10:03 thứ Bảy, 12/12/2026",
+ "generated_at": "2026-12-12T10:03+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,14 +10,44 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Sức ép nghìn tỷ của hàng nhập khẩu giá thấp đặt ra bài toán cho nội địa",
-     "summary": "Doanh số nghìn tỷ đồng từ hàng nhập khẩu dưới một triệu đồng đòi hỏi cơ quan quản lý cân bằng lợi ích giữa người tiêu dùng và sản xuất trong nước.",
+     "title": "TP HCM dự kiến khởi công 7 dự án hạ tầng hơn 246.000 tỷ đồng vào cuối tháng 12",
+     "summary": "Các công trình trọng điểm như đường liên cảng Cát Lái và mở rộng quốc lộ 22 thuộc nhóm dự án chuẩn bị khởi công.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "11/12",
-     "time": "07:02",
-     "link": "https://vnexpress.net/suc-ep-nghin-ty-cua-hang-nhap-online-gia-thap-5154312.html"
+     "date": "12/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ty-dong-cuoi-thang-12-5155177.html"
+    },
+    {
+     "title": "Khai mạc Ngày của Phở 2026 tại công viên Lê Văn Tám với chuỗi hoạt động văn hóa",
+     "summary": "Sự kiện diễn ra trong hai ngày 12 và 13 tháng 12 với sự góp mặt của gần 30 thương hiệu phở trên cả nước.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "10:03",
+     "link": "https://tuoitre.vn/khai-mac-ngay-cua-pho-2026-hai-ngay-pho-tu-bac-chi-nam-doi-ban-o-cong-vien-le-van-tam-100261212043446953.htm"
+    },
+    {
+     "title": "Thể thao TP HCM giành lại ngôi đầu bảng tổng sắp Đại hội Thể thao toàn quốc",
+     "summary": "Đoàn thể thao thành phố bứt phá thành công để đứng đầu sau 24 năm chờ đợi tại kỳ đại hội năm 2026.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "10:03",
+     "link": "https://tuoitre.vn/nho-dau-tphcm-tro-lai-ngoi-dau-dai-hoi-the-thao-toan-quoc-sau-24-nam-100261211195349526.htm"
+    },
+    {
+     "title": "Nam Bộ và TP HCM ghi nhận đợt nắng nóng trên 35 độ C trong tháng 12",
+     "summary": "Khu vực miền Nam xuất hiện đợt nắng nóng diện rộng được đánh giá là khá hiếm gặp vào thời điểm tháng 12.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "10:03",
+     "link": "https://tuoitre.vn/thoi-tiet-hom-nay-12-12-nam-bo-va-tphcm-nang-nong-tren-35-do-c-100261211200250876.htm"
     }
    ]
   },
@@ -27,54 +57,14 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Chuyên gia đưa ra ba tiêu chí chọn cổ phiếu đón sóng chuyển sàn HoSE",
-     "summary": "Gần 300 cổ phiếu trên HNX sắp chuyển sang HoSE mở ra dòng tiền mới, đòi hỏi nhà đầu tư cân nhắc kỹ lưỡng thay vì mua đuổi theo kỳ vọng.",
+     "title": "TP HCM triển khai loạt chương trình kích cầu mua sắm và du lịch dịp cuối năm",
+     "summary": "Nhiều hoạt động quy mô lớn như City Sale và Liên hoan Âm nhạc quốc tế Hò Dô được tổ chức nhằm thu hút khách du lịch.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "11/12",
-     "time": "18:55",
-     "link": "https://tuoitre.vn/don-song-chuyen-san-hose-chuyen-gia-chi-ra-ba-tieu-chi-chon-co-phieu-100261211162921088.htm"
-    },
-    {
-     "title": "Ngân hàng nâng giá bán đô la Mỹ sát mốc 26300 đồng trên thị trường",
-     "summary": "Tỷ giá USD tại các ngân hàng thương mại tiếp tục tăng phiên thứ hai liên tiếp và vượt mức giao dịch trên thị trường tự do.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "11/12",
-     "time": "17:32",
-     "link": "https://vnexpress.net/gia-usd-ngan-hang-cao-hon-thi-truong-tu-do-5155108.html"
-    },
-    {
-     "title": "Ngân hàng được phép đóng tài khoản không giao dịch từ ba năm trở lên",
-     "summary": "Các tài khoản không phát sinh giao dịch trong ba năm chưa cập nhật sinh trắc học sẽ bị đóng, số dư còn lại được hoàn trả khi có yêu cầu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "11/12",
-     "time": "13:08",
-     "link": "https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html"
-    },
-    {
-     "title": "Thị trường trực tuyến 37 tỷ USD bước vào tuần lễ mua sắm lớn nhất năm",
-     "summary": "Bộ Công Thương chính thức kích hoạt Ngày Thương mại điện tử quốc gia và chuỗi sự kiện kích cầu mua sắm trực tuyến toàn quốc.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "11/12",
-     "time": "18:55",
-     "link": "https://tuoitre.vn/thi-truong-truc-tuyen-37-ti-usd-buoc-vao-tuan-le-mua-sam-lon-nhat-nam-100261211133304385.htm"
-    },
-    {
-     "title": "Giá vàng thế giới giảm sâu kéo theo sự sụt giảm mạnh trong nước",
-     "summary": "Giá vàng thế giới mất gần 200 USD mỗi ounce trong thời gian ngắn khiến thị trường trong nước đồng loạt điều chỉnh giảm mạnh.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "11/12",
-     "time": "18:55",
-     "link": "https://tuoitre.vn/gia-vang-the-gioi-mat-gan-200-usd-ounce-trong-nuoc-giam-12-trieu-dong-luong-100261211115811059.htm"
+     "date": "12/12",
+     "time": "10:03",
+     "link": "https://tuoitre.vn/thang-12-tphcm-tung-nhieu-hoat-dong-kich-cau-cuoi-nam-huong-den-ca-khach-quoc-te-100261211222221827.htm"
     }
    ]
   },
@@ -84,61 +74,31 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Thủ tướng đề xuất Nhà nước là khách hàng tiên phong của startup công nghệ",
-     "summary": "Các bộ ngành được khuyến khích chủ động đặt hàng và tạo thị trường đầu ra để hỗ trợ các doanh nghiệp khởi nghiệp công nghệ.",
+     "title": "FPT Telecom International chính thức phân phối giải pháp Internet vệ tinh Starlink",
+     "summary": "Đơn vị này trở thành đại lý ủy quyền cung cấp dịch vụ Internet vệ tinh của Starlink phục vụ khách hàng doanh nghiệp.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "11/12",
-     "time": "16:35",
-     "link": "https://vnexpress.net/thu-tuong-muon-nha-nuoc-la-khach-hang-dau-tien-cua-startup-cong-nghe-5155118.html"
-    },
-    {
-     "title": "Kỹ sư lâu năm của Google từ chức do lo ngại về vấn đề an toàn trí tuệ nhân tạo",
-     "summary": "Nhân sự cấp cao này quyết định rời công ty sau khi không thể thay đổi cách tiếp cận phát triển trí tuệ nhân tạo thiếu thận trọng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "11/12",
-     "time": "14:19",
-     "link": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html"
+     "source": "Tuổi Trẻ",
+     "date": "12/12",
+     "time": "10:03",
+     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
     }
    ]
   },
   {
-   "id": "work",
-   "name": "Quảng cáo & AI",
-   "color": "--c-work",
+   "id": "life",
+   "name": "Cuộc sống",
+   "color": "--c-life",
    "items": [
     {
-     "title": "Sinh viên công nghệ thông tin mới ra trường đối mặt mức lương giảm sút",
-     "summary": "Nhu cầu tuyển dụng nhân sự phần mềm dưới một năm kinh nghiệm giảm mạnh, đẩy mức lương khởi điểm phổ biến xuống còn 8 đến 14 triệu đồng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "11/12",
-     "time": "05:51",
-     "link": "https://vnexpress.net/sinh-vien-it-moi-ra-truong-hep-cua-xin-viec-luong-lui-ve-8-14-trieu-dong-5154554.html"
-    },
-    {
-     "title": "Shopee đẩy mạnh các phiên livestream giới thiệu hàng Việt Nam cuối năm",
-     "summary": "Nền tảng thương mại điện tử triển khai chuỗi phát sóng kéo dài gần 24 giờ nhằm kết nối người tiêu dùng với các thương hiệu nội địa uy tín.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "11/12",
-     "time": "18:55",
-     "link": "https://tuoitre.vn/shopee-day-manh-hoat-dong-gioi-thieu-hang-viet-dip-cuoi-nam-100261211153515205.htm"
-    },
-    {
-     "title": "Thủ tướng nhấn mạnh doanh nghiệp phải xem đổi mới sáng tạo là chiến lược",
-     "summary": "Chính phủ yêu cầu tháo gỡ rào cản thể chế, tạo lập thị trường cho công nghệ mới và kêu gọi doanh nghiệp đầu tư nghiêm túc vào sáng tạo.",
+     "title": "Nhà trọ 0 đồng tại TP HCM hỗ trợ miễn phí cho người đưa con đi chữa bệnh",
+     "summary": "Căn nhà nằm trong cư xá Bình Thới trang bị sẵn chỗ ngủ, bếp ăn và phương tiện di chuyển cho các gia đình khó khăn.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
-     "date": "11/12",
-     "time": "17:23",
-     "link": "https://thanhnien.vn/thu-tuong-khat-vong-viet-nam-phai-duoc-khang-dinh-bang-nang-luc-sang-tao-185261211165131096.htm"
+     "date": "12/12",
+     "time": "08:56",
+     "link": "https://thanhnien.vn/nha-tro-0-dong-don-khach-ca-luc-nua-dem-185261211222856502.htm"
     }
    ]
   }
