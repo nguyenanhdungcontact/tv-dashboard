@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="0ec96c27a3c8">
+<meta name="tempo-build" content="d0ccacc99558">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -1154,15 +1154,6 @@ function merge3(b,l,r){b=b?normalize(b):null;b=b||null;const bb=b||{};l=normaliz
 const sameData=(a,b)=>{const f=o=>{const n=normalize(o);delete n.updatedAt;return JSON.stringify(n)};return f(a)===f(b)};
 function showState(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}const a=document.activeElement;if(drag||(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.id!=='capIn')||$('sheetHost').firstChild){pendingRemote=true}else render()}
 backup('Opened app');
-/* one-time recovery (12 Dec 2026): items rebuilt from the 7 Dec copy in Claude and Andy's 9 Dec screenshots; adds only what is missing (by id or title) */
-const REC1212={"projects":[{"id":"cvht8obsxn","name":"Wedding","color":0,"stages":[{"id":"4pml3uzt4m","name":"Nhà hàng"},{"id":"c1fhbkzzt3","name":"Mời khách"},{"id":"hdbg070800","name":"Chương trình"}]},{"id":"rb18xzuiyh","name":"Google","color":3,"stages":[]},{"id":"bsgaewn2bn","name":"Tet 27","color":2,"stages":[]},{"id":"tswz1zslj9","name":"Family","color":3,"stages":[]},{"id":"fkszrde9se","name":"Friends","color":1,"stages":[]}],"tasks":[{"id":"5wg2a2b09u","title":"Gọi chỗ làm thiệp trong này đẹp","projectId":"cvht8obsxn","date":"2026-12-07","created":1796583292208,"done":true,"da":-1},{"id":"pe1anjoobb","title":"Xem lại menu nhà hàng","projectId":"cvht8obsxn","date":"2026-12-09","created":1796583929879,"done":false},{"id":"q4tt60pvuz","title":"Nhắn hẹn nhà hàng T4 gặp","projectId":"cvht8obsxn","date":"2026-12-07","created":1796583986315,"done":true,"da":-1},{"id":"jvewaisp4n","title":"Nhắn hẹn MC T5","projectId":"cvht8obsxn","date":"2026-12-08","created":1796584117559,"done":true,"da":-1},{"id":"2ddwpyt2uq","title":"Confirm phần phụ rể","projectId":"cvht8obsxn","date":"2026-12-09","created":1796584135346,"done":false},{"id":"prsdvzv35y","title":"Done book building (contactability check)","projectId":"rb18xzuiyh","date":"2026-12-07","created":1796584229067,"done":true,"da":-1},{"id":"zqxarbx044","title":"Review điểm book & action (won before 25 please)","projectId":"rb18xzuiyh","date":"2026-12-09","created":1796584318426,"done":false},{"id":"p9um81x6bo","title":"1:1 prep","projectId":"rb18xzuiyh","date":"2026-12-07","created":1796584326475,"done":true,"da":-1},{"id":"kyw5ztxq13","title":"Prep PAS meeting","projectId":"rb18xzuiyh","date":"2026-12-07","created":1796584352015,"done":true,"da":-1},{"id":"07ss0izxh0","title":"Nhắc duyệt ảnh","projectId":"cvht8obsxn","date":"2026-12-09","created":1796584454964,"done":false},{"id":"fcy29o1o0u","title":"Chốt áo vest - chốt váy cô dâu ở quê và ở sg","projectId":"cvht8obsxn","date":"2026-12-12","created":1796584536030,"done":false},{"id":"0aveoennqq","title":"Mua vé xe về tết","projectId":"bsgaewn2bn","date":"2026-12-12","created":1796587241714,"done":false},{"id":"10rai3qs9x","title":"Đám cưới nhà vợ","projectId":"cvht8obsxn","date":"2026-12-26","created":1796587387557,"done":false,"kind":"m","tag":"o"},{"id":"v8jzknr3w2","title":"Đám cưới nhà trai","projectId":"cvht8obsxn","date":"2026-12-27","created":1796587402610,"done":false,"kind":"m","tag":"o"},{"id":"c8u1pjsz04","title":"Gọi ba má - giỗ bà","projectId":"tswz1zslj9","date":"2027-01-07","created":1796589169204,"done":false},{"id":"o13nph77qn","title":"Mua tivi cho 2 nhà","projectId":"bsgaewn2bn","date":"2027-01-22","created":1796589833711,"done":false},{"id":"b6p83e9s8y","title":"Finished points 25.4k","projectId":"rb18xzuiyh","date":"2026-12-24","created":1796610108994,"done":false,"kind":"m","tag":"o"},{"id":"h669rwb50n","title":"20k points","projectId":"rb18xzuiyh","date":"2026-12-17","created":1796610172199,"done":false,"kind":"m","tag":"o"},{"id":"il8jalcudb","title":"Flight home","projectId":"cvht8obsxn","date":"2026-12-19","created":1796610251711,"done":false,"kind":"m","tag":"o"},{"id":"ge462zdl1r","title":"Đám cưới Đạt","projectId":"fkszrde9se","date":"2026-12-20","created":1796610286287,"done":false},{"id":"t35nq7gzuq","title":"19k points","projectId":"rb18xzuiyh","date":"2026-12-11","created":1796610445442,"done":false,"kind":"m","tag":"o"},{"id":"rc-roar","title":"Present at ROAR","projectId":"rb18xzuiyh","date":"2026-12-09","created":1796800000000,"done":false,"kind":"m","tag":"o","log":{"2026-12-09":{"s":"f","n":"Its been an amazing chance for me to share at SEA level about AI Max and thanks to good preparation with Aaron, I… (phần còn lại của ghi chú bị mất)"}}},{"id":"rc-karofi","title":"Email Karofi","projectId":"rb18xzuiyh","date":"2026-12-09","created":1796800000001,"done":false},{"id":"rc-uaa","title":"Deep scan for 4 UAA","projectId":"rb18xzuiyh","date":"2026-12-09","created":1796800000002,"done":false},{"id":"rc-thiep","title":"Đi xem chỗ in thiệp cưới","projectId":"cvht8obsxn","date":"2026-12-09","created":1796800000003,"done":false},{"id":"rc-invite","title":"Send out the online invitation for the team","projectId":"cvht8obsxn","date":"2026-12-09","created":1796800000004,"done":true,"da":-1}]}
-;
-function recover1212(){if(!Array.isArray(S.seeds))S.seeds=[];if(S.seeds.includes('rec1212'))return 0;const nt=x=>String(x||'').toLowerCase().replace(/\s+/g,' ').trim();let a=0;
-  for(const p of REC1212.projects)if(!S.projects.some(q=>q.id===p.id||nt(q.name)===nt(p.name))){S.projects.push(normalize({projects:[p]}).projects[0]);a++}
-  const pid=id=>{const r=REC1212.projects.find(p=>p.id===id);if(!r||S.projects.some(q=>q.id===id))return id;const q=S.projects.find(q=>nt(q.name)===nt(r.name));return q?q.id:id};
-  for(const t of REC1212.tasks)if(!S.tasks.some(x=>x.id===t.id||nt(x.title)===nt(t.title))){S.tasks.push(normalize({tasks:[{...t,projectId:pid(t.projectId)}]}).tasks[0]);a++}
-  S.seeds.push('rec1212');return a||-1}
-function runRecover(){if((S.seeds||[]).includes('rec1212'))return;backup('Before recovery');const a=recover1212();if(a){save();render();if(a>0)toast('Restored '+a+' items',true)}}
 /* ---------- sync ---------- */
 let ref=null,writing=false,dirty=false,wt=null,syncS='local',pendingRemote=false;
 function setSync(){const el=$('sync');el.className='sync'+(syncS==='ok'?' ok':syncS==='err'?' err':'');el.lastChild.textContent=syncS==='ok'?'Synced':syncS==='saving'?'Saving…':syncS==='err'?'Not synced':syncS==='full'?'Storage full':'On this device'}
@@ -1188,7 +1179,7 @@ document.addEventListener('focusout',()=>setTimeout(()=>{if(pendingRemote&&!drag
     const d=s.data()||{};
     if((+d.updatedAt||0)>(S.updatedAt||0))applyRemote(d);
     else if((+d.updatedAt||0)<(S.updatedAt||0)&&!s.metadata.fromCache)flush();
-    if(!s.metadata.fromCache&&!seedGio.done){seedGio.done=1;if(seedGio()){save();render()}runRecover()}
+    if(!s.metadata.fromCache&&!seedGio.done){seedGio.done=1;if(seedGio()){save();render()}}
     if(!s.metadata.fromCache){clearTimeout(lt);if(!writing){syncS='ok';setSync()}}
   },e=>{clearTimeout(lt);syncS='err';setSync();ref=null});
 }catch(e){}})();
@@ -1429,7 +1420,7 @@ async function webSync(){if(!window.fetch)return;const FB='https://tv-video-dail
   syncS='saving';setSync();
   const onDoc=d=>{const first=!pulled;pulled=true;if(first&&dirty)setTimeout(flush,0);if(!d||typeof d!=='object'){if(!seedGio.done){seedGio.done=1;seedGio();S.updatedAt=Date.now();render()}flush();return}
     if((+d.updatedAt||0)>(S.updatedAt||0))applyRemote(d);else if((+d.updatedAt||0)<(S.updatedAt||0))flush();else if(sameData(d,S))setBase(d);
-    if(!seedGio.done){seedGio.done=1;if(seedGio()){save();render()}runRecover()}
+    if(!seedGio.done){seedGio.done=1;if(seedGio()){save();render()}}
     if(!writing){syncS='ok';setSync()}};
   const pull=()=>fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(onDoc).catch(()=>{syncS='err';setSync()});
   await pull();
