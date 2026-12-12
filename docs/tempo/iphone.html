@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="d0ccacc99558">
+<meta name="tempo-build" content="a8e451b34d1e">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -777,9 +777,18 @@ html.wide .flun span::before{content:'· '}
 .fdow{font:600 12px var(--num);letter-spacing:.26em;color:var(--accent);text-transform:uppercase}
 .fdate{font:300 22px var(--num);margin-top:2px;letter-spacing:-.01em}
 .flun{font:12.5px/1.5 var(--num);color:var(--ink3);text-align:right}.flun b{color:var(--gold);font-weight:500}
-.tabpeek{position:fixed;z-index:31;left:calc(var(--sal) + 12px);bottom:calc(var(--sab) + 12px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:rgba(19,17,15,.7);color:var(--ink2);place-items:center;opacity:.35;transition:opacity .8s}
-.tabpeek svg{width:18px;height:18px}
-html.fawake .tabpeek{opacity:.8}
+.tabpeek{position:fixed;z-index:31;left:calc(var(--sal) + 12px);bottom:calc(var(--sab) + 12px);width:40px;height:40px;border-radius:50%;border:1px solid var(--line2);background:rgba(19,17,15,.7);color:var(--ink2);place-items:center;opacity:.55;transition:opacity .8s}
+.tabpeek svg{width:20px;height:20px;overflow:visible}
+.tabpeek{color:var(--accent);border-color:rgba(255,107,44,.35)}
+.tabpeek .tph{transform-box:view-box;transform-origin:12px 13px;animation:tpspin 6s linear infinite}
+.tabpeek .tpr{stroke-dasharray:50.3;stroke-dashoffset:0}
+html.focusing .tabpeek .tph{animation-duration:2.4s}
+html.focusing .tabpeek .tpr{animation:tpburn 3s ease-in-out infinite}
+html.focusing .tabpeek{box-shadow:0 0 14px rgba(255,107,44,.35)}
+@keyframes tpspin{to{transform:rotate(360deg)}}
+@keyframes tpburn{0%,100%{stroke-dashoffset:0;opacity:1}50%{stroke-dashoffset:14;opacity:.7}}
+@media (prefers-reduced-motion:reduce){.tabpeek .tph,.tabpeek .tpr{animation:none!important}}
+html.fawake .tabpeek{opacity:.85}
 /* phone: focus fills the screen between the top inset and the tab bar, with the clock taking the space left */
 html.ftab:not(.wide) .top{display:none}
 html:not(.wide) #faceWrap{height:clamp(200px,calc(100dvh - var(--sat) - var(--sab) - var(--bar) - 390px),calc(100vw - 40px));padding:0;margin-top:26px}
@@ -1042,7 +1051,7 @@ html.focusing:not(.fawake) #v-focus .fhead{opacity:.22}
   <button data-act="tab" data-v="proj" role="menuitem"><i>☰</i><span><b>Projects</b><small>Steps and milestones</small></span></button>
 </div>
 <div class="pfbar" id="pfBar"><button class="pfpill" id="pfPill" aria-label="Current project, tap to change"></button></div>
-<button type="button" class="tabpeek" id="tabPeek" aria-label="Show tabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<button type="button" class="tabpeek" id="tabPeek" aria-label="Show tabs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle class="tpr" cx="12" cy="13" r="8"/><path d="M10 3h4"/><path class="tph" d="M12 13V8.5"/><circle cx="12" cy="13" r="1.1" fill="currentColor" stroke="none"/></svg></button>
 <div class="mscrim" id="mScrim"></div><div class="mmenu" id="mMenu"></div>
 <div id="ytMini"><div id="ytm"></div><div class="cover"></div><button type="button" id="miniHide" aria-label="Hide video">›</button></div>
 <button type="button" id="miniTab" aria-label="Show video">‹</button>
@@ -1525,7 +1534,7 @@ function rMs(){if(UI.cdF&&UI.cdF!=='all'&&UI.cdF!=='none'&&!P(UI.cdF))UI.cdF='al
  el.addEventListener('touchcancel',()=>{sx=null;mv=null});
  el.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy,m=mv;sx=null;mv=null;if(m==='h'&&Math.abs(sc()-st)<4&&Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){calM+=dx<0?1:-1;rMs();const g=document.querySelector('.mgd');g.classList.add(dx<0?'sl':'sr');suppress=true;setTimeout(()=>suppress=false,60)}})}
 function pfSync(){const pl=$('pfPill'),bar=$('pfBar'),sp=document.documentElement.classList.contains('split'),vr=$('v-plan').getBoundingClientRect();if(sp){bar.style.top=vr.top+'px';bar.style.left=vr.left-16+'px';bar.style.width=vr.width+32+'px'}else bar.style.top=bar.style.left=bar.style.width='';const on=isPlan()&&!$('v-plan').classList.contains('hide')&&$('planF').getBoundingClientRect().bottom<(sp?vr.top:0)+bar.offsetHeight;bar.classList.toggle('on',on);$('planF').classList.toggle('away',on)}
-addEventListener('scroll',pfSync,{passive:true});{let ft=0;const fa=()=>{const f=$('fab');if(f.classList.contains('hide'))return;f.classList.add('away');clearTimeout(ft);ft=setTimeout(()=>f.classList.remove('away'),900)};addEventListener('scroll',fa,{passive:true});$('v-plan').addEventListener('scroll',fa,{passive:true})}$('v-plan').addEventListener('scroll',pfSync,{passive:true});for(const id of ['v-capture','v-plan'])$(id).addEventListener('scroll',e=>{const el=e.currentTarget;if(el.scrollLeft)el.scrollLeft=0},{passive:true});
+addEventListener('scroll',pfSync,{passive:true});$('v-plan').addEventListener('scroll',pfSync,{passive:true});for(const id of ['v-capture','v-plan'])$(id).addEventListener('scroll',e=>{const el=e.currentTarget;if(el.scrollLeft)el.scrollLeft=0},{passive:true});
 $('pfPill').onclick=()=>{scrollTo({top:0,behavior:'smooth'});$('v-plan').scrollTo({top:0,behavior:'smooth'})};
 /* capture gestures: left/right = project, up/down = day */
 {const cap=document.querySelector('.cap');let sx=null,sy=0;
