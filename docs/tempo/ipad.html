@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="08769ae138c3">
+<meta name="tempo-build" content="d0ccacc99558">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo iPad">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -550,6 +550,7 @@ html.caplock .cap{border-color:rgba(255,107,44,.35);box-shadow:0 0 0 1px rgba(25
 .day.hasms .rule{background:linear-gradient(90deg,var(--mc),transparent);height:2px;opacity:.8}
 .day.hasms .dm{color:var(--mc)}
 .dh2{font:500 22px var(--num);margin-bottom:6px}.dnote{font-size:13.5px;color:var(--ink2);line-height:1.5;margin:4px 0}#dMsg{color:var(--accent);min-height:20px;margin-top:10px}
+.bkh{font-size:17px;margin-top:18px}.bks{display:flex;flex-direction:column;gap:8px;margin-top:10px;max-height:42vh;overflow:auto}.bk{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:#12100e}.bk>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.bk b{font:500 15px var(--num)}.bk span{font-size:12.5px;color:var(--ink2)}.bk .dn{flex:none;padding:8px 14px}
 .sync{cursor:pointer}
 .hrf{display:none;align-items:center;justify-content:center;vertical-align:middle;height:22px;min-width:22px;margin:4px 6px 0 0;padding:0 5px;border-radius:999px;border:1px solid var(--line2);color:var(--ink3);font:500 12px/1 var(--num)}
 html.web .hrf{display:inline-flex}
@@ -1133,15 +1134,38 @@ UI.open=UI.open&&typeof UI.open==='object'?UI.open:{};
 const saveUI=()=>{try{localStorage.setItem(LSU,JSON.stringify(UI))}catch(e){}};
 let capPk=null,capP=null,capD=null,capK=false,capM={tag:'o',rep:''},calM=0,calSel=null,undoSnap=null;
 
+/* ---------- local backups + safe merge (Dec 2026: a stale iPad overwrote newer iPhone data) ---------- */
+const LSB='tempo.bak',LSBASE='tempo.base';
+const cnt=o=>(o&&o.tasks?o.tasks.length:0);
+function bakList(){try{const a=JSON.parse(localStorage.getItem(LSB)||'[]');return Array.isArray(a)?a:[]}catch(e){return[]}}
+function backup(why,o){o=o||S;if(!o||!cnt(o))return;const d=JSON.stringify(o);let a=bakList();if(a.length&&a[0].d===d)return;
+  a.unshift({at:Date.now(),why,n:cnt(o),d});a=a.slice(0,10);
+  for(;a.length;a.pop()){try{localStorage.setItem(LSB,JSON.stringify(a));return}catch(e){if(a.length<=1)return}}}
+let BASE=null;try{const b=localStorage.getItem(LSBASE);if(b)BASE=normalize(JSON.parse(b))}catch(e){}
+function setBase(o){BASE=normalize(JSON.parse(JSON.stringify(o)));try{localStorage.setItem(LSBASE,JSON.stringify(BASE))}catch(e){}}
+const js=v=>v===undefined?undefined:JSON.stringify(v);
+function pick(b,l,r,nb){if(nb)return r!==undefined?r:l;const B=js(b),L=js(l),R=js(r);if(L===B)return r;if(R===B)return l;return l}
+function mArr(b,l,r){const m=a=>new Map((a||[]).map(x=>[x.id,x])),mb=m(b),ml=m(l),mr=m(r),out=[],seen=new Set();
+  for(const x of [...(r||[]),...(l||[])]){if(seen.has(x.id))continue;seen.add(x.id);const v=pick(mb.get(x.id),ml.get(x.id),mr.get(x.id),!b);if(v!==undefined)out.push(v)}return out}
+function mObj(b,l,r){l=l||{};r=r||{};const nb=!b;b=b||{};const o={};for(const k of new Set([...Object.keys(l),...Object.keys(r)])){const v=pick(b[k],l[k],r[k],nb);if(v!==undefined)o[k]=v}return o}
+function merge3(b,l,r){b=b?normalize(b):null;b=b||null;const bb=b||{};l=normalize(l);r=normalize(r);
+  const o=normalize({...r,projects:mArr(b&&b.projects,l.projects,r.projects),tasks:mArr(b&&b.tasks,l.tasks,r.tasks),flog:mObj(b&&b.flog,l.flog,r.flog),wins:mObj(b&&b.wins,l.wins,r.wins),seeds:[...new Set([...(l.seeds||[]),...(r.seeds||[])])],focus:pick(bb.focus,l.focus,r.focus,!b)||l.focus});
+  o.updatedAt=Math.max(+l.updatedAt||0,+r.updatedAt||0);return o}
+const sameData=(a,b)=>{const f=o=>{const n=normalize(o);delete n.updatedAt;return JSON.stringify(n)};return f(a)===f(b)};
+function showState(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}const a=document.activeElement;if(drag||(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.id!=='capIn')||$('sheetHost').firstChild){pendingRemote=true}else render()}
+backup('Opened app');
 /* ---------- sync ---------- */
 let ref=null,writing=false,dirty=false,wt=null,syncS='local',pendingRemote=false;
 function setSync(){const el=$('sync');el.className='sync'+(syncS==='ok'?' ok':syncS==='err'?' err':'');el.lastChild.textContent=syncS==='ok'?'Synced':syncS==='saving'?'Saving…':syncS==='err'?'Not synced':syncS==='full'?'Storage full':'On this device'}
 function save(){S.updatedAt=Date.now();{const n=Date.now();for(const t of S.tasks){if(t.done){if(!t.da)t.da=n}else if(t.da)t.da=0}}try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}if(ref){syncS='saving';setSync();clearTimeout(wt);wt=setTimeout(flush,600)}}
-async function flush(){if(!ref)return;if(writing){dirty=true;return}writing=true;dirty=false;
-  try{await ref.set(JSON.parse(JSON.stringify(S)));syncS='ok'}
+let pulled=false;
+async function flush(){if(!ref)return;if(writing||(ref.get&&!pulled)){dirty=true;return}writing=true;dirty=false;
+  try{if(ref.get){const r=await ref.get();
+      if(r&&typeof r==='object'&&!sameData(r,BASE||{})&&!sameData(r,S)){backup('Before merge');S=merge3(BASE,S,r);S.updatedAt=Date.now();showState()}}
+    const out=JSON.parse(JSON.stringify(S));await ref.set(out);if(ref.get)setBase(out);syncS='ok'}
   catch(e){syncS=e&&e.code==='quota_exceeded'?'full':'err';if(e&&(e.code==='invalid_argument'||e.code==='revoked'||e.code==='not_granted'))ref=null}
   writing=false;setSync();if(dirty)flush()}
-function applyRemote(d){S=normalize(d);if(strip()){setTimeout(save,0)}try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}const a=document.activeElement;if(drag||(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.id!=='capIn')||$('sheetHost').firstChild){pendingRemote=true}else render()}
+function applyRemote(d){if(!sameData(d,S)){backup('Before sync');if(ref&&ref.get&&BASE&&!sameData(S,BASE)){S=merge3(BASE,S,d);setBase(d);showState();setTimeout(save,0);return}}if(ref&&ref.get)setBase(d);S=normalize(d);if(strip()){setTimeout(save,0)}try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}const a=document.activeElement;if(drag||(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.id!=='capIn')||$('sheetHost').firstChild){pendingRemote=true}else render()}
 document.addEventListener('focusout',()=>setTimeout(()=>{if(pendingRemote&&!drag&&!$('sheetHost').firstChild){const a=document.activeElement;if(!a||!/INPUT|TEXTAREA|SELECT/.test(a.tagName)){pendingRemote=false;render()}}},50));
 (async()=>{try{
   if(!window.claude||!claude.use)return webSync();
@@ -1391,10 +1415,11 @@ if(!(window.claude&&claude.use)){document.documentElement.classList.add('web');s
 /* ---------- web app sync: same Firebase store as the home dashboard ---------- */
 function syncCode(){const FBDEF='nhaminh-mrs7zgnr-4uh33v3t';try{const c=localStorage.getItem('learn.sync.code');if(localStorage.getItem('learn.sync.custom')==='1'&&/^[a-z0-9-]{6,64}$/i.test(c||''))return c}catch(e){}return FBDEF}
 async function webSync(){if(!window.fetch)return;const FB='https://tv-video-daily-default-rtdb.asia-southeast1.firebasedatabase.app',url=FB+'/sync/'+syncCode()+'/tempo.json';
-  ref={set:async o=>{const r=await fetch(url,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)});if(!r.ok)throw{code:'http'}}};
+  ref={set:async o=>{const r=await fetch(url,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(o)});if(!r.ok)throw{code:'http'}},
+    get:async()=>{const r=await fetch(url,{cache:'no-store'});if(!r.ok)throw{code:'http'};return r.json()}};
   syncS='saving';setSync();
-  const onDoc=d=>{if(!d||typeof d!=='object'){if(!seedGio.done){seedGio.done=1;seedGio();S.updatedAt=Date.now();render()}flush();return}
-    if((+d.updatedAt||0)>(S.updatedAt||0))applyRemote(d);else if((+d.updatedAt||0)<(S.updatedAt||0))flush();
+  const onDoc=d=>{const first=!pulled;pulled=true;if(first&&dirty)setTimeout(flush,0);if(!d||typeof d!=='object'){if(!seedGio.done){seedGio.done=1;seedGio();S.updatedAt=Date.now();render()}flush();return}
+    if((+d.updatedAt||0)>(S.updatedAt||0))applyRemote(d);else if((+d.updatedAt||0)<(S.updatedAt||0))flush();else if(sameData(d,S))setBase(d);
     if(!seedGio.done){seedGio.done=1;if(seedGio()){save();render()}}
     if(!writing){syncS='ok';setSync()}};
   const pull=()=>fetch(url,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(onDoc).catch(()=>{syncS='err';setSync()});
@@ -1405,8 +1430,11 @@ async function webSync(){if(!window.fetch)return;const FB='https://tv-video-dail
 /* ---------- move data between the Claude app and the web apps ---------- */
 function openData(){
   $('sheetHost').innerHTML=`<div class="scrim" id="scrim"><div class="sheet" role="dialog" aria-label="Data"><div class="dh2">Your data</div><p class="dnote">${window.claude&&claude.use?'Copy everything here, then paste it into the iPad or iPhone web app.':'Synced with your home dashboard store. Paste data copied from Tempo in Claude to bring it over. Nothing is deleted: tasks are merged by id.'}</p>
-  <div class="sbtns"><button class="dn" id="dCopy">Copy all data</button><button class="go" id="dPaste">Paste data</button></div><div class="dnote" id="dMsg"></div></div></div>`;
+  <div class="sbtns"><button class="dn" id="dCopy">Copy all data</button><button class="go" id="dPaste">Paste data</button></div><div class="dnote" id="dMsg"></div>${bakHTML()}</div></div>`;
   $('scrim').onclick=e=>{if(e.target.id==='scrim')closeSheet()};
+  $('sheetHost').querySelectorAll('[data-bak]').forEach(b=>b.onclick=()=>{const e=bakList()[+b.dataset.bak];if(!e)return;
+    if(b.dataset.armed!=='1'){$('sheetHost').querySelectorAll('[data-bak]').forEach(x=>{x.dataset.armed='';x.textContent='Restore'});b.dataset.armed='1';b.textContent='Tap again';return}
+    let d;try{d=normalize(JSON.parse(e.d))}catch(_){return}backup('Before restore');snap();S=d;save();render();closeSheet();toast('Restored '+cnt(d)+' items',true)});
   $('dCopy').onclick=async()=>{const t=JSON.stringify({tempo:1,projects:S.projects,tasks:S.tasks,seeds:S.seeds});try{await navigator.clipboard.writeText(t);$('dMsg').textContent='Copied '+S.tasks.length+' items.'}catch(e){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');$('dMsg').textContent='Copied '+S.tasks.length+' items.'}catch(_){$('dMsg').textContent='Copy failed'}ta.remove()}};
   $('dPaste').onclick=async()=>{let t='';try{t=await navigator.clipboard.readText()}catch(e){t=prompt('Paste the copied data here')||''}
     let d;try{d=JSON.parse(t)}catch(e){$('dMsg').textContent='That is not Tempo data.';return}if(!d||!d.tempo){$('dMsg').textContent='That is not Tempo data.';return}
@@ -1415,6 +1443,8 @@ function openData(){
     for(const t2 of n.tasks)if(!T(t2.id)){S.tasks.push(t2);a++}
     S.seeds=[...new Set([...(S.seeds||[]),...n.seeds])];save();render();$('dMsg').textContent='Added '+a+' items.';toast('Data merged',true)};
 }
+function bakHTML(){const a=bakList();if(!a.length)return'';const f=t=>{const d=new Date(t);return d.getDate()+' '+MON[d.getMonth()]+' '+String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+  return`<div class="dh2 bkh">Backups on this device</div><p class="dnote">Restore puts that copy back on every device. Your current data is backed up first.</p><div class="bks">${a.map((e,i)=>`<div class="bk"><div><b>${f(e.at)}</b><span>${e.n} items · ${esc(e.why||'')}</span></div><button class="dn" data-bak="${i}">Restore</button></div>`).join('')}</div>`}
 /* ---------- helpers ---------- */
 const P=id=>S.projects.find(p=>p.id===id);
 const T=id=>S.tasks.find(t=>t.id===id);
