@@ -1,0 +1,132 @@
+{
+ "id": "jAXPoYa_kPY",
+ "created": "2026-12-13",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ kinh nghiệm mua MacBook Pro đã qua sử dụng như một giải pháp tối ưu chi phí nhưng vẫn sở hữu hiệu năng cao cho công việc sáng tạo nội dung. Tác giả đánh giá cao sự cân bằng giữa sức mạnh phần cứng và tính cơ động của dòng máy này, đồng thời giới thiệu sản phẩm vệ sinh thiết bị công nghệ.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 27.7,
+   "d": 3.3,
+   "phrase": "fit the bill",
+   "ipa": "/fɪt ðə bɪl/",
+   "quote": "that won't fit [music] the bill. You",
+   "meaning_vi": "phù hợp với yêu cầu hoặc mục đích",
+   "usage_vi": "Dùng khi một thiết bị, con người hoặc giải pháp đáp ứng đúng chính xác những gì đang cần.",
+   "example_en": "If you need a lightweight laptop for traveling, this ultrabook fits the bill perfectly.",
+   "example_vi": "Nếu bạn cần một chiếc máy tính xách tay nhẹ để đi du lịch, chiếc ultrabook này hoàn toàn đáp ứng đúng yêu cầu."
+  },
+  {
+   "t": 65.5,
+   "d": 4.0,
+   "phrase": "nooks and crannies",
+   "ipa": "/ˈnʊks ənd ˈkræniːz/",
+   "quote": "then. Getting into the nooks and crannies of devices can be an absolute",
+   "meaning_vi": "mọi ngóc ngách, khe nhỏ",
+   "usage_vi": "Dùng để chỉ việc dọn dẹp, tìm kiếm hoặc lau chùi kỹ lưỡng từng vị trí hẹp nhất.",
+   "example_en": "She cleaned every nook and cranny of the apartment before the new tenants moved in.",
+   "example_vi": "Cô ấy đã dọn dẹp từng ngóc ngách của căn hộ trước khi người thuê mới chuyển vào."
+  },
+  {
+   "t": 71.9,
+   "d": 4.7,
+   "phrase": "take the headache out of",
+   "ipa": "/teɪk ðə ˈhedˌeɪk aʊt əv/",
+   "quote": "Flow 200 Pro Air Duster takes the headache out of cleaning your kit,",
+   "meaning_vi": "loại bỏ sự phiền phức hay rắc rối",
+   "usage_vi": "Dùng khi một công cụ, ứng dụng hoặc dịch vụ giúp công việc trở nên dễ dàng và bớt căng thẳng.",
+   "example_en": "Automated software takes the headache out of managing monthly invoices.",
+   "example_vi": "Phần mềm tự động giúp loại bỏ sự phiền phức trong việc quản lý hóa đơn hàng tháng."
+  },
+  {
+   "t": 183.99,
+   "d": 4.2,
+   "phrase": "long in the tooth",
+   "ipa": "/lɔːŋ ɪn ðə tuːθ/",
+   "quote": "since I bought it, is a bit long in the tooth [music] and it can't keep up with",
+   "meaning_vi": "đã cũ, lỗi thời",
+   "usage_vi": "Thường dùng để nói về thiết bị, máy móc hoặc hệ thống đã qua thời kỳ đỉnh cao và cần thay mới.",
+   "example_en": "Our company's main server is getting a bit long in the tooth and needs an upgrade.",
+   "example_vi": "Máy chủ chính của công ty chúng tôi đã hơi lỗi thời và cần được nâng cấp."
+  },
+  {
+   "t": 193.39,
+   "d": 4.3,
+   "phrase": "strike a balance",
+   "ipa": "/straɪk ə ˈbæləns/",
+   "quote": "Thank you very much. This laptop strikes a great balance between power [music]",
+   "meaning_vi": "đạt được sự cân bằng",
+   "usage_vi": "Rất hay dùng trong bài thi IELTS Speaking/Writing khi bàn về việc hài hòa giữa hai yếu tố đối lập.",
+   "example_en": "Working remotely helps many parents strike a healthy balance between career and family.",
+   "example_vi": "Làm việc từ xa giúp nhiều phụ huynh đạt được sự cân bằng lành mạnh giữa sự nghiệp và gia đình."
+  },
+  {
+   "t": 368.39,
+   "d": 4.4,
+   "phrase": "do the trick",
+   "ipa": "/duː ðə trɪk/",
+   "quote": "my setup it does the trick, particularly",
+   "meaning_vi": "giải quyết được vấn đề, đạt hiệu quả",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên khi một giải pháp đơn giản giúp giải quyết đúng khó khăn đang gặp.",
+   "example_en": "A quick reboot usually does the trick when the app freezes.",
+   "example_vi": "Khởi động lại nhanh thường sẽ giải quyết được vấn đề khi ứng dụng bị đóng băng."
+  },
+  {
+   "t": 392.6,
+   "d": 4.9,
+   "phrase": "on paper",
+   "ipa": "/ɑːn ˈpeɪpər/",
+   "quote": "power. I know on paper it sounds like",
+   "meaning_vi": "trên lý thuyết, trên giấy tờ",
+   "usage_vi": "Dùng để đối lập giữa thông số hay kế hoạch trên lý thuyết với trải nghiệm thực tế.",
+   "example_en": "On paper, the new strategy seemed flawless, but practical challenges arose immediately.",
+   "example_vi": "Trên lý thuyết, chiến lược mới có vẻ hoàn hảo, nhưng các thách thức thực tế đã nảy sinh ngay lập tức."
+  },
+  {
+   "t": 418.3,
+   "d": 4.1,
+   "phrase": "kick in",
+   "ipa": "/kɪk ɪn/",
+   "quote": "kick in on the machine. It's it's",
+   "meaning_vi": "bắt đầu phát huy tác dụng hoặc vận hành",
+   "usage_vi": "Dùng cho máy móc (quạt tản nhiệt), thuốc, hoặc chính sách bắt đầu hoạt động/có hiệu lực.",
+   "example_en": "The cooling fans kick in automatically whenever the CPU temperature rises.",
+   "example_vi": "Quạt tản nhiệt tự động bật lên bất cứ khi nào nhiệt độ CPU tăng cao."
+  },
+  {
+   "t": 494.1,
+   "d": 4.3,
+   "phrase": "a fraction of",
+   "ipa": "/ə ˈfrækʃən əv/",
+   "quote": "where they can be had for a fraction of",
+   "meaning_vi": "một phần nhỏ của",
+   "usage_vi": "Dùng để nhấn mạnh giá cả, chi phí hoặc thời gian thấp hơn rất nhiều so với con số gốc.",
+   "example_en": "Buying refurbished electronics allows you to get top-tier gear at a fraction of the original price.",
+   "example_vi": "Mua đồ điện tử tân trang cho phép bạn sở hữu thiết bị cao cấp với giá chỉ bằng một phần nhỏ giá ban đầu."
+  },
+  {
+   "t": 516.2,
+   "d": 4.0,
+   "phrase": "a fair whack",
+   "ipa": "/ə fer wæk/",
+   "quote": "still a fair whack of money.",
+   "meaning_vi": "một khoản tiền khá lớn",
+   "usage_vi": "Thành ngữ thân mật (phổ biến trong Anh-Anh) chỉ một số tiền không hề nhỏ.",
+   "example_en": "Renting an apartment in the city center costs a fair whack of money every month.",
+   "example_vi": "Thê một căn hộ ở trung tâm thành phố tốn một khoản tiền khá lớn mỗi tháng."
+  },
+  {
+   "t": 574.7,
+   "d": 2.6,
+   "phrase": "break the bank",
+   "ipa": "/breɪk ðə bæŋk/",
+   "quote": "bank.",
+   "meaning_vi": "tốn quá nhiều tiền",
+   "usage_vi": "Thường dùng ở dạng phủ định (won't break the bank) để miêu tả món đồ có giá cả vừa túi tiền.",
+   "example_en": "You can find high-quality wireless headphones that won't break the bank.",
+   "example_vi": "Bạn có thể tìm thấy những chiếc tai nghe không dây chất lượng cao mà không tốn quá nhiều tiền."
+  }
+ ]
+}

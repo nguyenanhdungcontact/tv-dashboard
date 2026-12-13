@@ -1,0 +1,143 @@
+{
+ "id": "eZSgZSwUAwE",
+ "created": "2026-12-13",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Chuyến đi khám phá Hà Nội và Vịnh Hạ Long mang đến cho du khách những trải nghiệm độc đáo từ văn hóa vỉa hè, ẩm thực đặc trưng đến cảnh quan thiên nhiên hùng vĩ. Dù phải đối mặt với giao thông đông đúc và đám đông du khách, chuyến đi vẫn để lại những kỷ niệm vô cùng đáng nhớ.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 23.64,
+   "d": 6.72,
+   "phrase": "compete for space",
+   "ipa": "/kəmˈpiːt fər speɪs/",
+   "quote": "and living rooms, all competing for space with motorbikes, street vendors, and pedestrians.",
+   "meaning_vi": "tranh giành không gian",
+   "usage_vi": "Dùng khi miêu tả các yếu tố cùng tồn tại trong một diện tích chật hẹp (giao thông, quy hoạch đô thị, nhà cửa).",
+   "example_en": "In many overcrowded cities, pedestrians often have to compete for space with street vendors.",
+   "example_vi": "Ở nhiều thành phố đông đúc, người đi bộ thường phải tranh giành không gian với những người bán hàng rong."
+  },
+  {
+   "t": 76.0,
+   "d": 3.56,
+   "phrase": "be on the hunt for",
+   "ipa": "/bi ɑːn ðə hʌnt fər/",
+   "quote": "We were on the hunt for authentic Vietnamese street food",
+   "meaning_vi": "ráo riết tìm kiếm",
+   "usage_vi": "Dùng khi bạn chủ động đi tìm kiếm thứ gì đó một cách hào hứng (món ăn ngon, căn hộ mới, công việc).",
+   "example_en": "During our weekend trip, we were on the hunt for the best local coffee shop.",
+   "example_vi": "Trong chuyến đi cuối tuần, chúng tôi ráo riết tìm kiếm quán cà phê địa phương ngon nhất."
+  },
+  {
+   "t": 213.35,
+   "d": 3.02,
+   "phrase": "capture memories",
+   "ipa": "/ˈkæptʃər ˈmeməriz/",
+   "quote": "capturing their own memories of the occasion.",
+   "meaning_vi": "lưu giữ kỷ niệm",
+   "usage_vi": "Cụm từ rất hay dùng trong chủ đề du lịch (Speaking Part 1/2) khi nói về việc chụp ảnh hay ghi chép nhật ký.",
+   "example_en": "Taking photos during family vacations is a great way to capture memories.",
+   "example_vi": "Chụp ảnh trong các kỳ nghỉ gia đình là một cách tuyệt vời để lưu giữ kỷ niệm."
+  },
+  {
+   "t": 270.84,
+   "d": 3.32,
+   "phrase": "an aha moment",
+   "ipa": "/æn ɑːˈhɑː ˈmoʊmənt/",
+   "quote": "Reading it wasn't exactly an \"Aha!\" moment,",
+   "meaning_vi": "khoảnh khắc vỡ lẽ",
+   "usage_vi": "Dùng để diễn tả giây phút đột ngột nhận ra giải pháp hoặc hiểu thấu một vấn đề hóc búa.",
+   "example_en": "After hours of struggling with the complex puzzle, she finally had an aha moment.",
+   "example_vi": "Sau nhiều giờ vật lộn với câu đố phức tạp, cuối cùng cô ấy cũng có một khoảnh khắc vỡ lẽ."
+  },
+  {
+   "t": 284.42,
+   "d": 4.26,
+   "phrase": "without hesitation",
+   "ipa": "/wɪˈðaʊt ˌhezəˈteɪʃn̩/",
+   "quote": "You walk steadily, without hesitation, in a straight line,",
+   "meaning_vi": "không chút do dự",
+   "usage_vi": "Dùng để diễn tả sự quyết đoán, tự tin khi thực hiện một hành động.",
+   "example_en": "When the child fell into the pool, the lifeguard jumped in without hesitation.",
+   "example_vi": "Khi đứa trẻ rơi xuống hồ bơi, nhân viên cứu hộ đã nhảy xuống không chút do dự."
+  },
+  {
+   "t": 343.8,
+   "d": 3.85,
+   "phrase": "at a slow pace",
+   "ipa": "/æt ə sloʊ peɪs/",
+   "quote": "where life carries on at a much slower pace.",
+   "meaning_vi": "với nhịp độ chậm rãi",
+   "usage_vi": "Thích hợp dùng khi mô tả lối sống yên bình, nhịp sống vùng quê hoặc tiến độ công việc.",
+   "example_en": "Elderly people often prefer living in countryside towns where life moves at a slow pace.",
+   "example_vi": "Người lớn tuổi thường thích sống ở các thị trấn nông thôn, nơi cuộc sống diễn ra với nhịp độ chậm rãi."
+  },
+  {
+   "t": 402.44,
+   "d": 5.68,
+   "phrase": "distinctive shape",
+   "ipa": "/dɪˈstɪŋktɪv ʃeɪp/",
+   "quote": "appear in every direction. Each one with its own distinctive shape and character.",
+   "meaning_vi": "hình dáng đặc trưng",
+   "usage_vi": "Dùng để mô tả ngoại hình, kiến trúc hoặc danh lam thắng cảnh dễ nhận biết.",
+   "example_en": "The mountain peak has a distinctive shape that makes it recognizable from miles away.",
+   "example_vi": "Đỉnh núi có một hình dáng đặc trưng giúp ta có thể nhận ra từ cách xa hàng dặm."
+  },
+  {
+   "t": 441.72,
+   "d": 6.4,
+   "phrase": "secluded",
+   "ipa": "/sɪˈkluːdɪd/",
+   "quote": "into what seemed a secluded lake surrounded on all sides by towering limestone cliffs.",
+   "meaning_vi": "biệt lập, hẻo lánh",
+   "usage_vi": "Tính từ nâng cao C1 dùng chỉ địa điểm riêng tư, yên tĩnh, xa rời sự xô xát của đô thị.",
+   "example_en": "They spent their honeymoon at a secluded resort on a quiet tropical island.",
+   "example_vi": "Họ đã trải qua kỳ nghỉ trăng mật tại một khu nghỉ dưỡng biệt lập trên một hòn đảo nhiệt đới yên tĩnh."
+  },
+  {
+   "t": 546.02,
+   "d": 4.45,
+   "phrase": "crown jewel",
+   "ipa": "/kraʊn ˈdʒuːəl/",
+   "quote": "and is considered the crown jewel of northern Vietnamese cuisine.",
+   "meaning_vi": "phần tinh túy nhất, niềm tự hào số một",
+   "usage_vi": "Ẩn dụ tốt cho bài thi Writing/Speaking khi nói về thành tựu hay món ăn/địa điểm nổi bật nhất.",
+   "example_en": "This museum is considered the crown jewel of the city's cultural attractions.",
+   "example_vi": "Bảo tàng này được coi là niềm tự hào số một trong số các điểm thu hút văn hóa của thành phố."
+  },
+  {
+   "t": 731.87,
+   "d": 5.43,
+   "phrase": "expectant vibe",
+   "ipa": "/ɪkˈspektənt vaɪb/",
+   "quote": "The street itself gets very busy with an expectant vibe like no other.",
+   "meaning_vi": "bầu không khí náo nức chờ đợi",
+   "usage_vi": "Dùng để miêu tả cảm giác hồi hộp, trông đợi của đám đông trước một sự kiện sắp diễn ra.",
+   "example_en": "There was an expectant vibe in the stadium as the players walked onto the pitch.",
+   "example_vi": "Có một bầu không khí náo nức chờ đợi trong sân vận động khi các cầu thủ bước ra sân."
+  },
+  {
+   "t": 811.36,
+   "d": 2.62,
+   "phrase": "no more dangerous than",
+   "ipa": "/noʊ mɔːr ˈdeɪndʒərəs ðæn/",
+   "quote": "And, no more dangerous than ...",
+   "meaning_vi": "chẳng nguy hiểm hơn... là mấy",
+   "usage_vi": "Cấu trúc so sánh làm nhẹ bớt mức độ rủi ro của một hoạt động.",
+   "example_en": "Travelling by plane is actually no more dangerous than driving a car.",
+   "example_vi": "Đi lại bằng máy bay trên thực tế chẳng nguy hiểm hơn lái xe ô tô là mấy."
+  },
+  {
+   "t": 857.43,
+   "d": 3.04,
+   "phrase": "pack a lot into",
+   "ipa": "/pæk ə lɑːt ˈɪntuː/",
+   "quote": "We've packed an awful lot into one trip.",
+   "meaning_vi": "dồn nén/thực hiện được nhiều hoạt động trong khoảng thời gian ngắn",
+   "usage_vi": "Rất tự nhiên khi nói về một chuyến đi bận rộn nhưng nhiều trải nghiệm thú vị.",
+   "example_en": "We managed to pack a lot into our three-day trip to Tokyo.",
+   "example_vi": "Chúng tôi đã dồn nén được rất nhiều hoạt động vào chuyến đi ba ngày tới Tokyo."
+  }
+ ]
+}

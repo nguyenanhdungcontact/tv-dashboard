@@ -1,0 +1,132 @@
+{
+ "id": "nGZ7n0wpQF8",
+ "created": "2026-12-13",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Diễn giả chia sẻ phương pháp giúp các chủ doanh nghiệp thoát khỏi bẫy vận hành hàng ngày bằng cách chủ động xin nghỉ phép định kỳ mỗi 90 ngày để kiểm tra khả năng tự hoạt động của hệ thống. Qua việc phát hiện các điểm nghẽn khi vắng mặt, người quản lý có thể làm rõ trách nhiệm, chuẩn hóa quy trình SOP và ủy quyền cho nhân viên để tự do hơn về thời gian.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 1.64,
+   "d": 3.28,
+   "phrase": "put out fires",
+   "ipa": "/pʊt aʊt faɪərz/",
+   "quote": "their business, constantly putting out fires, never knowing what to work on",
+   "meaning_vi": "giải quyết các vấn đề cấp bách phát sinh",
+   "usage_vi": "Dùng khi mô tả việc liên tục phải xử lý sự cố bất ngờ thay vì tập trung vào kế hoạch lâu dài.",
+   "example_en": "Instead of focusing on long-term strategy, the manager spent all week putting out fires.",
+   "example_vi": "Thay vì tập trung vào chiến lược dài hạn, người quản lý đã dành cả tuần để giải quyết các sự cố phát sinh."
+  },
+  {
+   "t": 40.64,
+   "d": 3.64,
+   "phrase": "step away from something",
+   "ipa": "/stɛp əˈweɪ frəm ˈsʌmθɪŋ/",
+   "quote": "need to step away from your business and",
+   "meaning_vi": "tạm rời xa / rút khỏi công việc",
+   "usage_vi": "Thường dùng khi muốn nghỉ ngơi, ngừng can thiệp trực tiếp để có cái nhìn tổng quan hơn.",
+   "example_en": "It is important for business leaders to step away from daily operations to clear their minds.",
+   "example_vi": "Việc các lãnh đạo doanh nghiệp tạm rời xa công việc điều hành hàng ngày để thư giãn đầu óc là rất quan trọng."
+  },
+  {
+   "t": 108.92,
+   "d": 3.56,
+   "phrase": "repercussion",
+   "ipa": "/ˌripərˈkʌʃən/",
+   "quote": "goes wrong, the repercussions are not",
+   "meaning_vi": "hậu quả, tác động xấu kéo theo",
+   "usage_vi": "Từ vựng trang trọng (C1) rất tốt cho IELTS Writing và Speaking khi nói về tác động tiêu cực của một hành động.",
+   "example_en": "Failing to address customer dissatisfaction can have severe economic repercussions.",
+   "example_vi": "Việc không giải quyết sự bất mãn của khách hàng có thể dẫn đến những hậu quả kinh tế nghiêm trọng."
+  },
+  {
+   "t": 143.4,
+   "d": 3.32,
+   "phrase": "handover",
+   "ipa": "/ˈhændˌoʊvər/",
+   "quote": "normal handover as in tell them what",
+   "meaning_vi": "sự bàn giao công việc",
+   "usage_vi": "Dùng trong môi trường công sở khi giao lại nhiệm vụ cho đồng nghiệp trước khi nghỉ phép hoặc chuyển công tác.",
+   "example_en": "Before going on vacation, she prepared a detailed handover for her colleagues.",
+   "example_vi": "Trước khi đi nghỉ mát, cô ấy đã chuẩn bị một bản bàn giao công việc chi tiết cho đồng nghiệp."
+  },
+  {
+   "t": 197.4,
+   "d": 3.24,
+   "phrase": "in the sticks",
+   "ipa": "/ɪn ðə stɪks/",
+   "quote": "in the sticks somewhere, I don't know.",
+   "meaning_vi": "ở vùng nông thôn hẻo lánh",
+   "usage_vi": "Thành ngữ thân mật (informal idiom) chỉ những nơi xa xôi hẻo lánh, ít dịch vụ hay dân cư.",
+   "example_en": "They decided to buy a quiet cottage out in the sticks away from the noisy city.",
+   "example_vi": "Họ quyết định mua một căn nhà nhỏ yên tĩnh ở vùng quê hẻo lánh, xa rời thành phố ồn ào."
+  },
+  {
+   "t": 243.2,
+   "d": 3.56,
+   "phrase": "take back control of something",
+   "ipa": "/teɪk bæk kənˈtroʊl əv ˈsʌmθɪŋ/",
+   "quote": "for you to take back control of your",
+   "meaning_vi": "giành lại quyền kiểm soát",
+   "usage_vi": "Dùng khi bạn muốn làm chủ lại thời gian, công việc hoặc cuộc sống sau một thời gian bị quá tải.",
+   "example_en": "Learning to say no helped him take back control of his work-life balance.",
+   "example_vi": "Học cách nói không đã giúp anh ấy giành lại quyền kiểm soát sự cân bằng giữa công việc và cuộc sống."
+  },
+  {
+   "t": 285.48,
+   "d": 3.48,
+   "phrase": "put off",
+   "ipa": "/pʊt ɒf/",
+   "quote": "stuck, what did [music] you put off,",
+   "meaning_vi": "trì hoãn",
+   "usage_vi": "Phrasal verb tự nhiên và phổ biến trong giao tiếp hàng ngày thay cho 'postpone' hay 'procrastinate'.",
+   "example_en": "Don't put off solving small issues until they turn into major crises.",
+   "example_vi": "Đừng trì hoãn việc giải quyết các vấn đề nhỏ cho đến khi chúng biến thành khủng hoảng lớn."
+  },
+  {
+   "t": 383.0,
+   "d": 4.8,
+   "phrase": "walk someone through something",
+   "ipa": "/wɔk ˈsʌmwʌn θru ˈsʌmθɪŋ/",
+   "quote": "responsibility. Then, walk them through",
+   "meaning_vi": "hướng dẫn chi tiết từng bước",
+   "usage_vi": "Dùng khi đào tạo hoặc giải thích một quy trình, tài liệu hay kế hoạch cho ai đó.",
+   "example_en": "The supervisor walked the new employee through the step-by-step reporting process.",
+   "example_vi": "Người giám sát đã hướng dẫn nhân viên mới từng bước trong quy trình báo cáo."
+  },
+  {
+   "t": 515.0,
+   "d": 3.52,
+   "phrase": "escalate something to someone",
+   "ipa": "/ˈɛskəˌleɪt ˈsʌmθɪŋ tu ˈsʌmwʌn/",
+   "quote": "So when they need to escalate it to you.",
+   "meaning_vi": "chuyển vấn đề lên cấp trên giải quyết",
+   "usage_vi": "Thuật ngữ doanh nghiệp dùng khi công việc vượt quá thẩm quyền giải quyết của nhân viên cấp dưới.",
+   "example_en": "If a client demands a full refund, escalate the matter to the department manager.",
+   "example_vi": "Nếu khách hàng yêu cầu hoàn tiền toàn bộ, hãy chuyển sự việc lên cho quản lý bộ phận giải quyết."
+  },
+  {
+   "t": 556.16,
+   "d": 3.4,
+   "phrase": "capacity is stretched",
+   "ipa": "/kəˈpæsəti ɪz strɛtʃt/",
+   "quote": "too much work and their capacity is stretched or maybe they don't have",
+   "meaning_vi": "năng lực/sức chứa bị quá tải",
+   "usage_vi": "Collocation hay dùng để mô tả tình trạng nhân sự hoặc hệ thống đang làm việc quá sức.",
+   "example_en": "During peak sales season, the customer service team's capacity is fully stretched.",
+   "example_vi": "Trong mùa cao điểm bán hàng, khả năng làm việc của đội ngũ chăm sóc khách hàng bị quá tải hoàn toàn."
+  },
+  {
+   "t": 690.96,
+   "d": 2.72,
+   "phrase": "detach from something",
+   "ipa": "/dɪˈtætʃ frəm ˈsʌmθɪŋ/",
+   "quote": "of detach from the [music] business, get",
+   "meaning_vi": "tách khỏi, không bị cuốn vào",
+   "usage_vi": "Dùng trong bối cảnh quản lý hoặc tâm lý khi cần đứng ngoài quan sát vấn đề một cách khách quan.",
+   "example_en": "Taking short breaks allows entrepreneurs to detach from daily tasks and think strategically.",
+   "example_vi": "Nghỉ ngơi ngắn ngày cho phép các nhà khởi nghiệp tách khỏi công việc hàng ngày và tư duy chiến lược."
+  }
+ ]
+}

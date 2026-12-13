@@ -1,0 +1,143 @@
+{
+ "id": "BgMEmkt44NU",
+ "created": "2026-12-13",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ trải nghiệm thực tế về khả năng lập trình và tái tạo giao diện ấn tượng của mô hình AI Fable chỉ qua một câu lệnh duy nhất. Thông qua các bài kiểm tra từ ứng dụng máy tính đơn giản cho đến giao diện phức tạp như Stripe và YouTube, người tạo video cho thấy AI đang làm thay đổi hoàn toàn tốc độ phát triển phần mềm.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 22.37,
+   "d": 2.83,
+   "phrase": "tone down",
+   "ipa": "/toʊn daʊn/",
+   "quote": "Now, it's back, but it is a bit toned down.",
+   "meaning_vi": "tiết chế, làm giảm bớt mức độ/tính chất",
+   "usage_vi": "Dùng khi muốn điều chỉnh một hành vi, tính năng hoặc phát ngôn bớt gay gắt hay quá đà.",
+   "example_en": "The developers had to tone down the AI's capabilities to prevent potential misuse.",
+   "example_vi": "Các nhà phát triển đã phải tiết chế bớt các khả năng của AI để ngăn chặn nguy cơ lạm dụng."
+  },
+  {
+   "t": 54.2,
+   "d": 0.84,
+   "phrase": "give something a go",
+   "ipa": "/ɡɪv ˈsʌmθɪŋ ə ɡoʊ/",
+   "quote": "So let's give it a go.",
+   "meaning_vi": "thử làm điều gì đó",
+   "usage_vi": "Cụm từ giao tiếp tự nhiên rất phổ biến, cực kỳ thích hợp dùng trong IELTS Speaking Part 1 và Part 2 khi nói về trải nghiệm mới.",
+   "example_en": "I wasn't sure if I would like coding, but I decided to give it a go anyway.",
+   "example_vi": "Tôi không chắc liệu mình có thích lập trình không, nhưng tôi vẫn quyết định thử xem sao."
+  },
+  {
+   "t": 110.73,
+   "d": 1.43,
+   "phrase": "ramp something up",
+   "ipa": "/ræmp ˈsʌmθɪŋ ʌp/",
+   "quote": "We're going to start ramping it up",
+   "meaning_vi": "tăng cường, đẩy mạnh cấp độ hoặc quy mô",
+   "usage_vi": "Thường dùng trong bối cảnh công việc, kinh doanh hoặc công nghệ khi tăng quy mô hay độ khó của công việc.",
+   "example_en": "The tech firm plans to ramp up production ahead of the new product launch.",
+   "example_vi": "Công ty công nghệ có kế hoạch tăng cường sản xuất trước đợt ra mắt sản phẩm mới."
+  },
+  {
+   "t": 163.8,
+   "d": 2.03,
+   "phrase": "take something a step further",
+   "ipa": "/teɪk ˈsʌmθɪŋ ə stɛp ˈfɜːrðər/",
+   "quote": "And I guess we could take this a step further, right?",
+   "meaning_vi": "đẩy mạnh/phát triển thêm một bước nữa",
+   "usage_vi": "Dùng trong cả giao tiếp lẫn bài viết IELTS Writing Task 2 để diễn đạt việc mở rộng ý tưởng hoặc cải tiến giải pháp.",
+   "example_en": "Instead of just designing the layout, we took it a step further by adding interactive animations.",
+   "example_vi": "Thay vì chỉ thiết kế bố cục, chúng tôi đã tiến thêm một bước bằng cách thêm các hiệu ứng chuyển động tương tác."
+  },
+  {
+   "t": 251.19,
+   "d": 1.39,
+   "phrase": "if worse comes to worst",
+   "ipa": "/ɪf wɜːrs kʌmz tə wɜːrst/",
+   "quote": "If worse comes to worse,",
+   "meaning_vi": "trong trường hợp tồi tệ nhất",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi bàn về phương án dự phòng cho tình huống xấu nhất.",
+   "example_en": "If worse comes to worst, we can always roll back to the previous version of the software.",
+   "example_vi": "Trong trường hợp xấu nhất, chúng ta luôn có thể quay trở lại phiên bản phần mềm trước đó."
+  },
+  {
+   "t": 318.85,
+   "d": 3.85,
+   "phrase": "hook something up to",
+   "ipa": "/hʊk ˈsʌmθɪŋ ʌp tuː/",
+   "quote": "Something like this you can actually hook up to a payment processor",
+   "meaning_vi": "kết nối thiết bị/hệ thống với cái gì",
+   "usage_vi": "Phù hợp khi thảo luận về công nghệ, máy móc hoặc tích hợp phần mềm với các dịch vụ khác.",
+   "example_en": "You can easily hook this application up to a secure payment gateway.",
+   "example_vi": "Bạn có thể dễ dàng kết nối ứng dụng này với một cổng thanh toán an toàn."
+  },
+  {
+   "t": 349.31,
+   "d": 2.18,
+   "phrase": "faithful",
+   "ipa": "/ˈfeɪθfəl/",
+   "quote": "So it built a faithful Linear style homepage,",
+   "meaning_vi": "trung thực, tái hiện chính xác bản gốc",
+   "usage_vi": "Dùng như một tính từ miêu tả sự trung thực của một bản dịch, bản thiết kế hay tác phẩm làm lại so với nguyên bản.",
+   "example_en": "The AI produced a surprisingly faithful recreation of the original website design.",
+   "example_vi": "Trí tuệ nhân tạo đã tạo ra một bản tái lập chính xác đến ngạc nhiên so với thiết kế trang web gốc."
+  },
+  {
+   "t": 371.73,
+   "d": 1.43,
+   "phrase": "an easy fix",
+   "ipa": "/ən ˈiːzi fɪks/",
+   "quote": "but that's an easy fix",
+   "meaning_vi": "giải pháp đơn giản, việc khắc phục dễ dàng",
+   "usage_vi": "Cụm danh từ dùng để chỉ vấn đề có thể giải quyết nhanh chóng mà không tốn nhiều sức lực.",
+   "example_en": "The alignment issue on the webpage is actually an easy fix for any developer.",
+   "example_vi": "Vấn đề căn chỉnh trên trang web thực chất là một lỗi rất dễ khắc phục đối với bất kỳ lập trình viên nào."
+  },
+  {
+   "t": 412.76,
+   "d": 2.17,
+   "phrase": "blow someone away",
+   "ipa": "/bloʊ ˈsʌmbədi əˈweɪ/",
+   "quote": "Again, this has blown me away",
+   "meaning_vi": "làm ai đó cực kỳ kinh ngạc hoặc ấn tượng",
+   "usage_vi": "Cụm động từ vô cùng tự nhiên trong giao tiếp để miêu tả cảm xúc thán phục trước một thành tựu hay công nghệ đột phá.",
+   "example_en": "The speed and accuracy of the new AI model completely blew me away.",
+   "example_vi": "Tốc độ và độ chính xác của mô hình AI mới hoàn toàn làm tôi kinh ngạc."
+  },
+  {
+   "t": 432.62,
+   "d": 2.6,
+   "phrase": "kill time",
+   "ipa": "/kɪl taɪm/",
+   "quote": "just to kill some time whenever I'm just waiting for something,",
+   "meaning_vi": "giết thời gian",
+   "usage_vi": "Rất hữu ích cho IELTS Speaking Part 1 khi nói về thói quen cá nhân trong lúc chờ đợi.",
+   "example_en": "I usually play simple puzzle games on my phone to kill time while waiting for the bus.",
+   "example_vi": "Tôi thường chơi các trò chơi giải đố đơn giản trên điện thoại để giết thời gian trong khi chờ xe buýt."
+  },
+  {
+   "t": 560.6,
+   "d": 1.5,
+   "phrase": "bypass",
+   "ipa": "/ˈbaɪpæs/",
+   "quote": "I had it bypass all permissions",
+   "meaning_vi": "bỏ qua, đi tắt qua (quy trình hoặc rào cản)",
+   "usage_vi": "Thường dùng trong lĩnh vực công nghệ, quy trình làm việc hoặc giao thông khi không đi qua bước thông thường.",
+   "example_en": "Modern automation tools allow developers to bypass traditional coding routines.",
+   "example_vi": "Các công cụ tự động hóa hiện đại cho phép các lập trình viên bỏ qua các quy trình viết mã truyền thống."
+  },
+  {
+   "t": 630.37,
+   "d": 2.5,
+   "phrase": "open someone's mind up to",
+   "ipa": "/ˈoʊpən ˈsʌmbədiz maɪnd ʌp tuː/",
+   "quote": "It's kind of just opened my mind up on what's possible",
+   "meaning_vi": "mở rộng tầm mắt/tư duy của ai về điều gì",
+   "usage_vi": "Cụm từ ăn điểm cao trong IELTS Speaking Part 3 khi thảo luận về giáo dục, công nghệ hoặc trải nghiệm sống.",
+   "example_en": "Working with advanced AI tools has really opened my mind up to new possibilities in software design.",
+   "example_vi": "Làm việc với các công cụ AI tiên tiến thực sự đã mở rộng tư duy của tôi về những khả năng mới trong thiết kế phần mềm."
+  }
+ ]
+}

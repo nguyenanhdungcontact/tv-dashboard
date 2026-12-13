@@ -1,0 +1,143 @@
+{
+ "id": "e3tXybpViHY",
+ "created": "2026-12-13",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video ghi lại thử thách 30 ngày chạy bộ của YouTuber Matt D'Avella nhằm nâng cao thể lực và chinh phục mục tiêu chạy 1 dặm dưới 7 phút. Qua hành trình gặp gỡ chuyên gia, xử lý chấn thương và lắng nghe cơ thể, anh rút ra nhiều bài học ý nghĩa về tính kiên trì và tư duy bền bỉ.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 29.56,
+   "d": 3.56,
+   "phrase": "go all in",
+   "ipa": "/ɡoʊ ɑːl ɪn/",
+   "quote": "How's it going? I'm going all in, buying",
+   "meaning_vi": "dốc toàn lực, đầu tư hết sức",
+   "usage_vi": "Dùng khi bạn dồn toàn bộ công sức, thời gian hoặc tiền bạc vào một mục tiêu hay dự án nào đó.",
+   "example_en": "If you want to get an 8.0 on IELTS, you really need to go all in with your daily practice.",
+   "example_vi": "Nếu bạn muốn đạt 8.0 IELTS, bạn thực sự cần phải dốc toàn lực cho việc luyện tập hàng ngày."
+  },
+  {
+   "t": 121.96,
+   "d": 4.72,
+   "phrase": "pace oneself",
+   "ipa": "/peɪs wʌnˈself/",
+   "quote": "pacing myself, something that I can",
+   "meaning_vi": "phân bổ sức lực hợp lý",
+   "usage_vi": "Dùng trong thể thao hoặc công việc để nhắc nhở duy trì tiến độ đều đặn, tránh làm quá sức dẫn đến kiệt sức sớm.",
+   "example_en": "When writing your IELTS Task 2 essay, pace yourself so you have enough time to proofread.",
+   "example_vi": "Khi viết bài luận IELTS Task 2, hãy phân bổ thời gian hợp lý để có đủ thời gian đọc lại bài."
+  },
+  {
+   "t": 367.52,
+   "d": 4.24,
+   "phrase": "throw in the towel",
+   "ipa": "/θroʊ ɪn ðə ˈtaʊəl/",
+   "quote": "you to to stop, to throw in the towel?",
+   "meaning_vi": "từ bỏ, đầu hàng",
+   "usage_vi": "Thành ngữ thông dụng miêu tả việc bỏ cuộc trước một khó khăn hay thử thách lớn.",
+   "example_en": "Even when the project got extremely difficult, the team refused to throw in the towel.",
+   "example_vi": "Ngay cả khi dự án trở nên cực kỳ khó khăn, nhóm vẫn quyết không bỏ cuộc."
+  },
+  {
+   "t": 473.0,
+   "d": 3.96,
+   "phrase": "scale sustainably",
+   "ipa": "/skeɪl səˈsteɪnəbli/",
+   "quote": "tricky it can get to scale and grow sustainably. One of the platforms that",
+   "meaning_vi": "mở rộng quy mô bền vững",
+   "usage_vi": "Cụm từ kết hợp (collocation) hay trong chủ đề Business/Work, dùng cho IELTS Speaking Part 3 và Writing Task 2.",
+   "example_en": "Startups should focus on product quality first if they want to scale sustainably.",
+   "example_vi": "Các công ty khởi nghiệp nên tập trung vào chất lượng sản phẩm trước nếu muốn mở rộng quy mô một cách bền vững."
+  },
+  {
+   "t": 520.16,
+   "d": 3.56,
+   "phrase": "go separate ways",
+   "ipa": "/ɡoʊ ˈseprət weɪz/",
+   "quote": "our separate ways now. How am I going to",
+   "meaning_vi": "đường ai nấy đi, ngừng hợp tác",
+   "usage_vi": "Dùng khi hai đối tác kinh doanh hoặc hai cá nhân chấm dứt mối quan hệ để theo đuổi hướng đi riêng.",
+   "example_en": "After years of successful collaboration, the two business partners decided to go their separate ways.",
+   "example_vi": "Sau nhiều năm hợp tác thành công, hai đối tác kinh doanh đã quyết định đường ai nấy đi."
+  },
+  {
+   "t": 598.04,
+   "d": 3.96,
+   "phrase": "dial in",
+   "ipa": "/ˈdaɪəl ɪn/",
+   "quote": "analyzing and dialing in their form. As",
+   "meaning_vi": "tinh chỉnh chuẩn xác, hoàn thiện chi tiết",
+   "usage_vi": "Dùng khi bạn muốn điều chỉnh từng chi tiết nhỏ của một kỹ năng hay quy trình để đạt kết quả tối ưu.",
+   "example_en": "Athletes spend months dialing in their nutrition plan before a big competition.",
+   "example_vi": "Các vận động viên dành nhiều tháng tinh chỉnh kế hoạch dinh dưỡng của mình trước cuộc thi lớn."
+  },
+  {
+   "t": 681.36,
+   "d": 4.4,
+   "phrase": "mind-body connection",
+   "ipa": "/maɪnd ˈbɑːdi kəˈnekʃn/",
+   "quote": "build that mind-body connection. It",
+   "meaning_vi": "sự kết nối giữa tâm trí và cơ thể",
+   "usage_vi": "Thường dùng trong lĩnh vực thể thao, yoga, thiền hoặc sức khỏe tâm thần để chỉ khả năng cảm nhận và điều khiển cơ thể.",
+   "example_en": "Yoga helps practitioners build a stronger mind-body connection.",
+   "example_vi": "Yoga giúp người tập xây dựng sự kết nối mạnh mẽ hơn giữa tâm trí và cơ thể."
+  },
+  {
+   "t": 776.24,
+   "d": 2.8,
+   "phrase": "pump the brakes",
+   "ipa": "/pʌmp ðə breɪks/",
+   "quote": "kind of pump the brakes a little bit.",
+   "meaning_vi": "hãm phanh, làm chậm lại tiến độ",
+   "usage_vi": "Ẩn dụ dùng trong công việc hoặc cuộc sống khi muốn tạm dừng hoặc làm chậm một quyết định/kế hoạch để xem xét lại.",
+   "example_en": "We need to pump the brakes on this marketing campaign until we resolve the budget issues.",
+   "example_vi": "Chúng ta cần hoãn chiến dịch tiếp thị này lại cho đến khi giải quyết xong các vấn đề về ngân sách."
+  },
+  {
+   "t": 816.52,
+   "d": 5.72,
+   "phrase": "get back on track",
+   "ipa": "/ɡet bæk ɑːn træk/",
+   "quote": "what I needed to get back on track,",
+   "meaning_vi": "trở lại đúng tiến độ, phục hồi phong độ",
+   "usage_vi": "Rất hữu ích khi nói về thói quen sinh hoạt, học tập hoặc công việc sau một khoảng thời gian bị gián đoạn.",
+   "example_en": "After taking a three-day break, I felt ready to get back on track with my daily study routine.",
+   "example_vi": "Sau khi nghỉ ngơi ba ngày, tôi cảm thấy sẵn sàng quay trở lại đúng tiến độ học tập hàng ngày."
+  },
+  {
+   "t": 855.56,
+   "d": 2.76,
+   "phrase": "get caught up in",
+   "ipa": "/ɡet kɔːt ʌp ɪn/",
+   "quote": ">> There's a lot of people who just get caught up too much in go do the ice",
+   "meaning_vi": "bị cuốn vào, quá sa đà vào",
+   "usage_vi": "Dùng khi ai đó quá chú ý đến những chi tiết nhỏ không quan trọng mà quên đi mục tiêu cốt lõi.",
+   "example_en": "Don't get so caught up in choosing the perfect study tools that you forget to actually practice.",
+   "example_vi": "Đừng quá sa đà vào việc chọn công cụ học tập hoàn hảo đến mức quên mất việc thực hành."
+  },
+  {
+   "t": 865.36,
+   "d": 4.08,
+   "phrase": "give it a red-hot crack",
+   "ipa": "/ɡɪv ɪt ə red hɑːt kræk/",
+   "quote": "got to get in there and and give it a red hot crack and sort of learn on the",
+   "meaning_vi": "nỗ lực hết sức thử làm điều gì đó",
+   "usage_vi": "Thành ngữ tiếng Anh kiểu Úc (Australian English) rất tự nhiên, đồng nghĩa với 'give it your best shot'.",
+   "example_en": "I've never cooked Italian food before, but I'm going to give it a red-hot crack tonight.",
+   "example_vi": "Tôi chưa từng nấu đồ ăn Ý trước đây, nhưng tối nay tôi sẽ thử hết sức xem sao."
+  },
+  {
+   "t": 867.44,
+   "d": 2.56,
+   "phrase": "learn on the fly",
+   "ipa": "/lɜːrn ɑːn ðə flaɪ/",
+   "quote": "red hot crack and sort of learn on the fly.",
+   "meaning_vi": "vừa làm vừa học, học hỏi qua trải nghiệm thực tế",
+   "usage_vi": "Dùng khi bạn phải học một kỹ năng mới ngay trong lúc đang thực hiện nó chứ không qua đào tạo bài bản trước.",
+   "example_en": "As a new entrepreneur, you often have to learn complex business skills on the fly.",
+   "example_vi": "Là một doanh nhân mới, bạn thường phải vừa làm vừa học các kỹ năng kinh doanh phức tạp."
+  }
+ ]
+}

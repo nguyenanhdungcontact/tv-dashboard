@@ -1,0 +1,143 @@
+{
+ "id": "nFrtSNfUVog",
+ "created": "2026-12-13",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đưa người xem du ngoạn qua nhiều quốc gia châu Á để khám phá sự đa dạng văn hóa độc đáo từ Đông Á, Nam Á, Đông Nam Á đến Trung Á và Tây Á. Mỗi nền văn hóa đều được định hình bởi lịch sử, địa lý, tôn giáo và các truyền thống lâu đời tiếp tục ảnh hưởng đến đời sống hiện đại.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 6.8,
+   "d": 4.16,
+   "phrase": "be home to",
+   "ipa": "/biː hoʊm tuː/",
+   "quote": "China is home to one of the world's oldest continuous civilizations.",
+   "meaning_vi": "là nơi lưu giữ/quê hương của",
+   "usage_vi": "Dùng khi nói về một quốc gia hoặc khu vực sở hữu nhiều loài động thực vật, danh lam thắng cảnh hoặc di sản.",
+   "example_en": "Vietnam is home to some of the most breathtaking cave systems in the world.",
+   "example_vi": "Việt Nam là nơi sở hữu một số hệ thống hang động ngoạn mục nhất thế giới."
+  },
+  {
+   "t": 17.6,
+   "d": 4.56,
+   "phrase": "cultural heritage",
+   "ipa": "/ˈkʌltʃərəl ˈhɛrətɪdʒ/",
+   "quote": "and regional cuisines form just a small part of its enormous cultural heritage.",
+   "meaning_vi": "di sản văn hóa",
+   "usage_vi": "Rất phù hợp dùng trong IELTS Writing Task 2 hoặc Speaking Part 3 khi thảo luận về truyền thống, di tích và lịch sử.",
+   "example_en": "Preserving cultural heritage is essential for maintaining a nation's identity.",
+   "example_vi": "Bảo tồn di sản văn hóa là điều thiết yếu để giữ gìn bản sắc của một dân tộc."
+  },
+  {
+   "t": 28.08,
+   "d": 5.28,
+   "phrase": "vary dramatically",
+   "ipa": "/ˈvɛri drəˈmætɪkli/",
+   "quote": "And because China is so vast, traditions can vary dramatically from one region to another.",
+   "meaning_vi": "khác biệt một cách rõ rệt",
+   "usage_vi": "Cụm từ nâng cao dùng trong miêu tả biểu đồ (Writing Task 1) hoặc diễn tả sự khác biệt lớn giữa các vùng miền.",
+   "example_en": "Housing prices vary dramatically depending on the neighborhood.",
+   "example_vi": "Giá nhà đất khác biệt rất lớn tùy thuộc vào từng khu vực."
+  },
+  {
+   "t": 41.92,
+   "d": 5.36,
+   "phrase": "global influence",
+   "ipa": "/ˈgloʊbəl ˈɪnfluəns/",
+   "quote": "Korean culture combines ancient traditions with an extraordinary modern global influence.",
+   "meaning_vi": "tầm ảnh hưởng toàn cầu",
+   "usage_vi": "Dùng khi nói về mức độ lan tỏa của văn hóa, kinh tế hoặc công nghệ ra toàn thế giới.",
+   "example_en": "The rise of tech giants has expanded their global influence immensely.",
+   "example_vi": "Sự gia tăng của các gã khổng lồ công nghệ đã mở rộng tầm ảnh hưởng toàn cầu của họ một cách mạnh mẽ."
+  },
+  {
+   "t": 85.92,
+   "d": 3.84,
+   "phrase": "distinctive characteristic",
+   "ipa": "/dɪˈstɪŋktɪv ˌkærəktəˈrɪstɪk/",
+   "quote": "But perhaps one of its most distinctive characteristics is the importance placed",
+   "meaning_vi": "nét đặc trưng riêng biệt",
+   "usage_vi": "Dùng để mô tả tính chất độc đáo giúp phân biệt một đối tượng, con người hoặc văn hóa với những thứ khác.",
+   "example_en": "Attention to customer service is a distinctive characteristic of Japanese businesses.",
+   "example_vi": "Chú trọng dịch vụ khách hàng là một nét đặc trưng riêng biệt của các doanh nghiệp Nhật Bản."
+  },
+  {
+   "t": 107.04,
+   "d": 6.64,
+   "phrase": "extraordinary diversity",
+   "ipa": "/ɪkˈstrɔːrdəˌnɛri dɪˈvɜːrsəti/",
+   "quote": "music, dance, religions, and festivals create extraordinary diversity.",
+   "meaning_vi": "sự đa dạng phong phú vượt trội",
+   "usage_vi": "Từ vựng trang trọng dùng để miêu tả sự đa dạng về sinh học, văn hóa hoặc sắc tộc.",
+   "example_en": "The Amazon rainforest is famous for its extraordinary diversity of wildlife.",
+   "example_vi": "Rừng mưa Amazon nổi tiếng với sự đa dạng sinh học vượt trội của động thực vật hoang dã."
+  },
+  {
+   "t": 168.24,
+   "d": 4.08,
+   "phrase": "be shaped by",
+   "ipa": "/biː ʃeɪpt baɪ/",
+   "quote": "Vietnam's culture has been shaped by Indigenous traditions and centuries of",
+   "meaning_vi": "được định hình bởi",
+   "usage_vi": "Dùng để giải thích các yếu tố môi trường, lịch sử hoặc giáo dục ảnh hưởng đến nhân cách hay văn hóa.",
+   "example_en": "Our values and perspectives are heavily shaped by our upbringing.",
+   "example_vi": "Giá trị và góc nhìn của chúng ta được định hình mạnh mẽ bởi sự giáo dục từ nhỏ."
+  },
+  {
+   "t": 190.16,
+   "d": 7.36,
+   "phrase": "come alive with",
+   "ipa": "/kʌm əˈlaɪv wɪð/",
+   "quote": "And during Tết, the Vietnamese New Year, homes, streets, and families come alive with celebration.",
+   "meaning_vi": "bừng tỉnh/trở nên sôi động với",
+   "usage_vi": "Dùng trong miêu tả không khí lễ hội, thành phố hoặc không gian tràn ngập sức sống.",
+   "example_en": "The coastal town comes alive with tourists every summer.",
+   "example_vi": "Thị trấn vùng duyên hải trở nên nhộn nhịp khách du lịch mỗi khi hè về."
+  },
+  {
+   "t": 262.0,
+   "d": 5.68,
+   "phrase": "cultural contrast",
+   "ipa": "/ˈkʌltʃərəl ˈkɑːntræst/",
+   "quote": "one of Asia's greatest cultural contrasts — the endless grasslands of Central Asia.",
+   "meaning_vi": "sự tương phản văn hóa",
+   "usage_vi": "Dùng để nhấn mạnh sự khác biệt rõ rệt khi so sánh hai nền văn hóa hoặc lối sống.",
+   "example_en": "Moving from a quiet village to London was a huge cultural contrast for him.",
+   "example_vi": "Chuyển từ một ngôi làng yên tĩnh ra London là một sự tương phản văn hóa lớn đối với anh ấy."
+  },
+  {
+   "t": 292.56,
+   "d": 5.68,
+   "phrase": "be deeply connected to",
+   "ipa": "/biː ˈdiːpli kəˈnɛktəd tuː/",
+   "quote": "country where horses and nomadic traditions remain deeply connected to cultural identity.",
+   "meaning_vi": "gắn bó sâu sắc với",
+   "usage_vi": "Diễn tả mối quan hệ chặt chẽ về mặt tinh thần, cảm xúc hoặc lịch sử.",
+   "example_en": "Indigenous tribes are deeply connected to their ancestral lands.",
+   "example_vi": "Các bộ tộc bản địa gắn bó sâu sắc với đất đai của tổ tiên mình."
+  },
+  {
+   "t": 352.96,
+   "d": 3.68,
+   "phrase": "at the crossroads of",
+   "ipa": "/æt ðə ˈkrɔsˌroʊdz ʌv/",
+   "quote": "toward a country sitting at the crossroads of two continents.",
+   "meaning_vi": "ở ngã tư/giao điểm của",
+   "usage_vi": "Dùng theo nghĩa địa lý (nơi giao thoa các châu lục) hoặc nghĩa bóng (bước ngoặt lựa chọn).",
+   "example_en": "After graduating from university, she found herself at the crossroads of her career.",
+   "example_vi": "Sau khi tốt nghiệp đại học, cô ấy thấy mình đang ở ngã tư đường sự nghiệp."
+  },
+  {
+   "t": 475.04,
+   "d": 6.24,
+   "phrase": "survive centuries of change",
+   "ipa": "/sərˈvaɪv ˈsɛntʃəriz ʌv tʃeɪndʒ/",
+   "quote": "But Angkor is more than an ancient monument. It's a reminder that cultures can survive centuries of change while continuing to influence the present. That's…",
+   "meaning_vi": "tồn tại qua hàng thế kỷ biến động",
+   "usage_vi": "Mô tả sự bền vững của các công trình, truyền thống hoặc tư tưởng trường tồn cùng thời gian.",
+   "example_en": "The ancient temple has managed to survive centuries of change and turmoil.",
+   "example_vi": "Ngôi đền cổ kính đã tồn tại qua hàng thế kỷ biến động và bất ổn."
+  }
+ ]
+}

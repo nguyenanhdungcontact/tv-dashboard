@@ -1,0 +1,143 @@
+{
+ "id": "opF3MMpNW7U",
+ "created": "2026-12-13",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ trải nghiệm thực tế sau 5 năm sử dụng một chiếc laptop chơi game tầm trung, phân tích những ưu điểm vượt trội về tính di động cùng các nhược điểm phải đánh đổi như tiếng quạt lớn và dung lượng pin hạn chế. Tác giả khẳng định laptop chơi game tuy không hoàn hảo cho tất cả mọi người nhưng vẫn là giải pháp cực kỳ hiệu quả cho những ai ưu tiên sự linh hoạt.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 5.24,
+   "d": 4.38,
+   "phrase": "cost a fortune",
+   "ipa": "/kɔst ə ˈfɔrtʃən/",
+   "quote": "[music] and they cost a fortune. The",
+   "meaning_vi": "tốn cả gia tài, rất đắt đỏ",
+   "usage_vi": "Dùng để nhấn mạnh giá tiền rất đắt của một sản phẩm, dịch vụ hoặc chuyến đi.",
+   "example_en": "Upgrading to the latest flagship phone can cost a fortune without adding much real value.",
+   "example_vi": "Nâng cấp lên chiếc điện thoại đầu bảng mới nhất có thể tốn cả gia tài mà không mang lại thêm nhiều giá trị thực tế."
+  },
+  {
+   "t": 19.94,
+   "d": 4.72,
+   "phrase": "ditch something",
+   "ipa": "/dɪtʃ ˈsʌmθɪŋ/",
+   "quote": "don't see myself ditching gaming laptops",
+   "meaning_vi": "từ bỏ, bỏ bớt cái gì",
+   "usage_vi": "Dùng trong văn nói tự nhiên khi quyết định không tiếp tục dùng một vật, thói quen hoặc phương pháp cũ.",
+   "example_en": "Many remote workers have decided to ditch their heavy laptops in favor of lightweight tablets.",
+   "example_vi": "Nhiều người làm việc từ xa đã quyết định bỏ chiếc laptop nặng nề của mình để chuyển sang dùng máy tính bảng nhẹ nhàng."
+  },
+  {
+   "t": 37.58,
+   "d": 4.72,
+   "phrase": "have a trick up one's sleeve",
+   "ipa": "/hæv ə trɪk ʌp wʌnz sliv/",
+   "quote": "camera with some serious tricks up its sleeve. At only 73 grams, it is light",
+   "meaning_vi": "có sẵn một bí quyết/tính năng bất ngờ",
+   "usage_vi": "Dùng khi nói về một lợi thế hoặc tính năng đặc biệt được giữ kín và chỉ tung ra khi cần thiết.",
+   "example_en": "Although the software looks simple, it has a few clever tricks up its sleeve for advanced users.",
+   "example_vi": "Mặc dù phần mềm trông có vẻ đơn giản, nó vẫn sở hữu một vài tính năng thông minh ẩn giấu dành cho người dùng nâng cao."
+  },
+  {
+   "t": 141.69,
+   "d": 4.8,
+   "phrase": "scratch the surface",
+   "ipa": "/skrætʃ ðə ˈsɜrfəs/",
+   "quote": "gaming laptops isn't really scratching the surface. It's an Acer Nitro 5 that",
+   "meaning_vi": "mới chỉ chạm tới bề nổi",
+   "usage_vi": "Thường dùng ở dạng phủ định để chỉ việc một ngân sách hoặc nghiên cứu mới chỉ giải quyết được một phần rất nhỏ của vấn đề lớn.",
+   "example_en": "A one-hour workshop can barely scratch the surface of artificial intelligence.",
+   "example_vi": "Một buổi hội thảo kéo dài một giờ đồng hồ khó có thể chạm tới bề nổi của trí tuệ nhân tạo."
+  },
+  {
+   "t": 166.89,
+   "d": 4.8,
+   "phrase": "go halvesies on something",
+   "ipa": "/ɡoʊ ˈhævziz ɑn ˈsʌmθɪŋ/",
+   "quote": "So we went halvesies on this thing and",
+   "meaning_vi": "chia đôi tiền mua cái gì",
+   "usage_vi": "Khẩu ngữ thân mật dùng khi hai người góp tiền đều nhau để mua một món đồ dùng chung.",
+   "example_en": "My roommate and I decided to go halvesies on a high-speed Wi-Fi router.",
+   "example_vi": "Tôi và bạn cùng phòng quyết định chia đôi tiền mua một bộ phát Wi-Fi tốc độ cao."
+  },
+  {
+   "t": 169.05,
+   "d": 4.2,
+   "phrase": "nothing short of something",
+   "ipa": "/ˈnʌθɪŋ ʃɔrt ʌv ˈsʌmθɪŋ/",
+   "quote": "it's been nothing short of perfect.",
+   "meaning_vi": "chẳng khác nào, không gì khác ngoài",
+   "usage_vi": "Cấu trúc nhấn mạnh rất ăn điểm trong IELTS Speaking/Writing dùng để khẳng định mức độ tuyệt đối của một kết quả.",
+   "example_en": "The sudden improvement in her speaking band score was nothing short of impressive.",
+   "example_vi": "Sự tiến bộ đột ngột trong điểm thi Speaking của cô ấy chẳng khác nào một điều cực kỳ ấn tượng."
+  },
+  {
+   "t": 238.51,
+   "d": 4.56,
+   "phrase": "wipe the floor with someone/something",
+   "ipa": "/waɪp ðə flɔr wɪð ˈsʌmwʌn/ˈsʌmθɪŋ/",
+   "quote": "a Veyron to an S2000. The Bugatti wipes the floor with the Honda when it comes",
+   "meaning_vi": "áp đảo, đánh bại hoàn toàn",
+   "usage_vi": "Thành ngữ biểu cảm dùng khi so sánh hai đối tượng mà một bên vượt trội hơn hẳn về sức mạnh hoặc hiệu năng.",
+   "example_en": "In heavy video rendering tasks, modern desktop graphics cards completely wipe the floor with laptop equivalents.",
+   "example_vi": "Trong các tác vụ dựng video nặng, card đồ họa máy tính bàn hiện đại hoàn toàn áp đảo các phiên bản tương tự trên laptop."
+  },
+  {
+   "t": 413.75,
+   "d": 3.88,
+   "phrase": "chip away at something",
+   "ipa": "/tʃɪp əˈweɪ æt ˈsʌmθɪŋ/",
+   "quote": "chip away at a project that I was",
+   "meaning_vi": "làm từng chút một, kiên trì giải quyết từng phần",
+   "usage_vi": "Dùng khi mô tả quá trình hoàn thành một mục tiêu lớn hoặc công việc dài hơi bằng cách nỗ lực từng chút một hàng ngày.",
+   "example_en": "If you chip away at your IELTS vocabulary every day, you will see massive improvement over time.",
+   "example_vi": "Nếu bạn kiên trì học từng chút từ vựng IELTS mỗi ngày, bạn sẽ thấy sự cải thiện rõ rệt theo thời gian."
+  },
+  {
+   "t": 505.46,
+   "d": 4.92,
+   "phrase": "one-size-fits-all",
+   "ipa": "/wʌn saɪz fɪts ɔl/",
+   "quote": "or that they're the one size fits all",
+   "meaning_vi": "áp dụng chung cho tất cả, vạn năng",
+   "usage_vi": "Thường mang nghĩa tiêu cực/cảnh báo rằng một giải pháp không thể hoàn hảo cho mọi nhu cầu khác nhau.",
+   "example_en": "There is no one-size-fits-all study plan for language learning since everyone learns at a different pace.",
+   "example_vi": "Không có kế hoạch học ngôn ngữ nào áp dụng chung cho tất cả mọi người vì mỗi người đều có tốc độ học khác nhau."
+  },
+  {
+   "t": 522.22,
+   "d": 4.96,
+   "phrase": "put up with something",
+   "ipa": "/pʊt ʌp wɪð ˈsʌmθɪŋ/",
+   "quote": "It makes putting up with the negatives",
+   "meaning_vi": "chịu đựng, chấp nhận nhược điểm của cái gì",
+   "usage_vi": "Cụm động từ rất tự nhiên dùng khi bạn chấp nhận một sự phiền phức nhỏ để đạt được lợi ích lớn hơn.",
+   "example_en": "I am willing to put up with the loud fan noise as long as the device handles heavy workloads.",
+   "example_vi": "Tôi sẵn sàng chịu đựng tiếng quạt kêu to miễn là thiết bị xử lý được các tác vụ nặng."
+  },
+  {
+   "t": 556.54,
+   "d": 4.24,
+   "phrase": "your mileage may vary",
+   "ipa": "/jʊr ˈmaɪlɪdʒ meɪ ˈvɛri/",
+   "quote": "Sure, your mileage is going to vary",
+   "meaning_vi": "kết quả thực tế tùy thuộc vào từng người",
+   "usage_vi": "Dùng để đưa ra lời khuyên hoặc nhận xét rằng trải nghiệm của người nghe có thể khác với người nói.",
+   "example_en": "The battery life lasts about eight hours for me, but your mileage may vary depending on your usage.",
+   "example_vi": "Thời lượng pin kéo dài khoảng 8 tiếng đối với tôi, nhưng trải nghiệm thực tế của bạn có thể khác tùy thuộc vào cách sử dụng."
+  },
+  {
+   "t": 648.78,
+   "d": 3.6,
+   "phrase": "get a lot of stick",
+   "ipa": "/ɡɛt ə lɑt ʌv stɪk/",
+   "quote": "Gaming laptops get a lot of stick, and",
+   "meaning_vi": "hứng chịu nhiều sự chê bai/chỉ trích",
+   "usage_vi": "Thành ngữ tự nhiên (gốc Anh-Anh) dùng khi một sản phẩm, thiết kế hoặc ý kiến phải chịu nhiều lời phê bình từ công chúng.",
+   "example_en": "Budget tech products often get a lot of stick, but many of them deliver great value for money.",
+   "example_vi": "Các sản phẩm công nghệ giá rẻ thường hứng chịu nhiều lời chê bai, nhưng nhiều sản phẩm trong số đó lại mang lại giá trị rất tốt so với giá tiền."
+  }
+ ]
+}
