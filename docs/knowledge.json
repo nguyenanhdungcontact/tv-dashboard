@@ -1,36 +1,36 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Địa lý",
-   "title": "TP.HCM đang từ từ trôi về đâu?",
-   "body": "Ít ai biết mảng kiến tạo chứa Đông Nam Á đang dịch chuyển chậm. TP.HCM đang di chuyển vài centimet mỗi năm hướng về phía Đông Nam do sự va chạm giữa các mảng lục địa lớn."
+   "topic": "Vũ trụ",
+   "title": "Bạn có biết âm thanh thực sự tồn tại trong không gian?",
+   "body": "Trái với suy nghĩ phổ biến rằng không gian hoàn toàn tĩnh lặng, các cụm thiên hà thực chất phát ra âm thanh tần số thấp. Sóng áp suất từ các lỗ đen tại tâm cụm thiên hà Perseus tạo ra nốt nhạc trầm nhất vũ trụ, thấp hơn khả năng nghe của con người tới 57 quãng tám."
   },
   {
-   "topic": "Lịch sử thế giới",
-   "title": "Nữ hoàng Cleopatra sống gần thời đại nào hơn?",
-   "body": "Nữ hoàng Cleopatra của Ai Cập cổ đại sống gần với thời kỳ phát minh ra iPhone hơn là thời điểm xây dựng Đại kim tự tháp Giza. Lịch sử cổ đại thực ra không xa xôi như chúng ta vẫn tưởng."
+   "topic": "Cơ thể người",
+   "title": "Bộ não con người tự tiêu thụ năng lượng khủng khiếp thế nào?",
+   "body": "Dù chỉ chiếm khoảng 2% trọng lượng cơ thể, bộ não lại tiêu thụ đến 20% năng lượng của toàn bộ cơ thể khi bạn nghỉ ngơi. Năng lượng này chủ yếu dùng để duy trì hoạt động của hàng tỷ tế bào thần kinh ngay cả khi bạn đang ngủ."
   },
   {
-   "topic": "Công nghệ",
-   "title": "Mật khẩu an toàn nhất thế giới do ai tạo ra?",
-   "body": "Chính nhà toán học Alan Turing, cha đẻ của ngành khoa học máy tính hiện đại, từng đề xuất hệ thống mật khẩu sử dụng cả chữ cái viết hoa, viết thường và ký tự đặc biệt từ thế kỷ trước."
+   "topic": "Lịch sử Việt Nam",
+   "title": "Bức thư đặc biệt mở đường cho nền ngoại giao Đại Việt",
+   "body": "Trong lịch sử phong kiến, triều đình nhà Lý từng sử dụng hình thức ngoại giao thơ văn đầy tinh tế để đối phó với các thế lực phương Bắc. Thay vì chỉ dùng vũ lực, các bậc vua chúa đã dùng chữ nghĩa sắc sảo để giữ vững bờ cõi và khẳng định vị thế quốc gia."
   },
   {
-   "topic": "Tài chính cá nhân",
-   "title": "Nguồn gốc bất ngờ của thuật ngữ Phố Wall",
-   "body": "Cái tên Wall Street (Phố Wall) tại New York bắt nguồn từ một bức tường gỗ thật sự được người Hà Lan dựng lên vào thế kỷ 17 để phòng thủ trước các cuộc tấn công và thú dữ."
+   "topic": "Động vật",
+   "title": "Loài sinh vật nào bất tử thật sự trên Trái Đất?",
+   "body": "Loài sứa Turritopsis dohrnii có khả năng đặc biệt là đảo ngược vòng đời của mình khi đối mặt với căng thẳng hoặc tuổi già. Chúng quay trở lại giai đoạn polyp ban đầu và bắt đầu lại cuộc đời mới, nhờ đó chúng có tiềm năng sống sót vĩnh cửu trong tự nhiên."
   },
   {
-   "topic": "Khoa học",
-   "title": "Nước đá có thể cháy ở nhiệt độ thường?",
-   "body": "Dưới áp suất cực lớn sâu trong lòng các hành tinh băng như Hải Vương Tinh, nước tồn tại ở dạng tinh thể đặc biệt có màu đen và nhiệt độ cực cao, khiến nó trông giống như than đang cháy."
+   "topic": "Ẩm thực",
+   "title": "Nguồn gốc bất ngờ của chiếc nĩa ăn uống hiện đại",
+   "body": "Vào thế kỷ XI, chiếc nĩa hai chùm đầu tiên khi xuất hiện ở châu Âu từng bị coi là sự xúc phạm đến Chúa trời và bị Giáo hội cấm sử dụng vì cho rằng con người phải dùng tay không để nhận thức ăn thánh thiện từ thiên nhiên."
   },
   {
-   "topic": "Ngôn ngữ",
-   "title": "Nguồn gốc thú vị của từ 'OK'",
-   "body": "Từ OK phổ biến toàn cầu thực ra xuất phát từ một trò đùa chính tả cố ý vào thập niên 1830 tại Mỹ, viết tắt của cụm từ 'oll korrect' thay cho 'all correct'."
+   "topic": "Tâm lý học",
+   "title": "Hiện tượng lạ khiến bạn nhận ra mình đang bị theo dõi",
+   "body": "Cảm giác có ai đó đang nhìn chằm chằm vào lưng bạn dù không quay đầu lại thực chất là một cơ chế sinh tồn nguyên thủy của não bộ. Tiền tuyến giác của chúng ta liên tục quét môi trường xung quanh để cảnh giác với kẻ săn mồi ngay cả trong tiềm thức."
   }
  ]
 }
