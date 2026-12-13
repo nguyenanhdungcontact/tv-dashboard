@@ -4258,5 +4258,135 @@
       "let bygones be bygones at last"
     ],
     "added": "2026-12-12"
+  },
+  {
+    "w": "auction",
+    "ipa": "/ˈɔːkʃn/",
+    "pos": "noun",
+    "vi": "phiên đấu giá (quảng cáo: đấu giá từng lượt hiển thị)",
+    "ex": "Every search query triggers a real-time auction for the ad slot.",
+    "col": [
+      "ad auction",
+      "second-price auction",
+      "run an auction"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "proxy",
+    "ipa": "/ˈprɒksi/",
+    "pos": "noun",
+    "vi": "chỉ số đại diện, thước đo gián tiếp",
+    "ex": "Click volume is a rough proxy for genuine purchase intent.",
+    "col": [
+      "a proxy metric",
+      "serve as a proxy",
+      "use something as a proxy for"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "skew",
+    "ipa": "/skjuː/",
+    "pos": "verb",
+    "vi": "làm lệch, làm sai lệch (kết quả, số liệu)",
+    "ex": "A few viral campaigns can skew the average conversion rate.",
+    "col": [
+      "skew the results",
+      "heavily skewed toward",
+      "skewed distribution"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "prerequisite",
+    "ipa": "/ˌpriːˈrekwəzɪt/",
+    "pos": "noun",
+    "vi": "điều kiện tiên quyết",
+    "ex": "Clean tracking is a prerequisite for any meaningful attribution analysis.",
+    "col": [
+      "a prerequisite for",
+      "a basic prerequisite",
+      "prerequisite knowledge"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "mandate",
+    "ipa": "/ˈmændeɪt/",
+    "pos": "verb",
+    "vi": "yêu cầu bắt buộc, ủy nhiệm thực hiện",
+    "ex": "Leadership mandated a 20% cut in the display budget.",
+    "col": [
+      "a clear mandate",
+      "carry a mandate",
+      "mandate from leadership"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "inventory",
+    "ipa": "/ˈɪnvəntri/",
+    "pos": "noun",
+    "vi": "quỹ vị trí quảng cáo có sẵn để bán",
+    "ex": "Premium placements sell out fast, so inventory is limited.",
+    "col": [
+      "ad inventory",
+      "premium inventory",
+      "available inventory"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "daunting",
+    "ipa": "/ˈdɔːntɪŋ/",
+    "pos": "adjective",
+    "vi": "đáng sợ, khiến người ta nản lòng",
+    "ex": "Starting over with a new client feels daunting, but it’s manageable.",
+    "col": [
+      "a daunting task",
+      "a daunting prospect",
+      "look daunting"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "brace oneself",
+    "ipa": "/breɪs wʌnˈself/",
+    "pos": "verb phrase",
+    "vi": "chuẩn bị tinh thần để đón nhận điều khó khăn",
+    "ex": "Brace yourself, the quarterly review is going to be brutal.",
+    "col": [
+      "brace yourself for",
+      "brace for the worst",
+      "brace oneself for impact"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "tread carefully",
+    "ipa": "/tred ˈkeəfəli/",
+    "pos": "verb phrase",
+    "vi": "hành xử cẩn trọng, tế nhị",
+    "ex": "I’d tread carefully with Anna; she took the last feedback personally.",
+    "col": [
+      "tread carefully around",
+      "tread carefully with",
+      "tread carefully when"
+    ],
+    "added": "2026-12-13"
+  },
+  {
+    "w": "grow distant",
+    "ipa": "/ɡrəʊ ˈdɪstənt/",
+    "pos": "verb phrase",
+    "vi": "dần xa cách, ít gần gũi hơn",
+    "ex": "We’ve grown distant since she moved to another team.",
+    "col": [
+      "grow distant from",
+      "grew distant over time",
+      "gradually grow distant"
+    ],
+    "added": "2026-12-13"
   }
 ]
