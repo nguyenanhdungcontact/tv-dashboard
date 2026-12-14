@@ -4388,5 +4388,135 @@
       "gradually grow distant"
     ],
     "added": "2026-12-13"
+  },
+  {
+    "w": "deduplicate",
+    "ipa": "/ˌdiːˈdjuːplɪkeɪt/",
+    "pos": "verb",
+    "vi": "loại bỏ dữ liệu trùng lặp",
+    "ex": "We need to deduplicate the conversion data before reporting.",
+    "col": [
+      "deduplicate records",
+      "deduplicate leads",
+      "deduplicate customer data"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "upsell",
+    "ipa": "/ˈʌpsel/",
+    "pos": "verb",
+    "vi": "bán thêm gói dịch vụ cao cấp hơn",
+    "ex": "Our sales team upsold premium packages to existing clients last quarter.",
+    "col": [
+      "upsell to existing customers",
+      "upsell opportunity",
+      "upsell premium plans"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "ad hoc",
+    "ipa": "/ˌæd ˈhɒk/",
+    "pos": "adjective",
+    "vi": "đột xuất, không theo kế hoạch",
+    "ex": "Let’s keep ad hoc requests separate from the weekly reporting schedule.",
+    "col": [
+      "ad hoc request",
+      "ad hoc analysis",
+      "on an ad hoc basis"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "return on investment",
+    "ipa": "/rɪˌtɜːn ɒn ɪnˈvestmənt/",
+    "pos": "noun",
+    "vi": "tỷ suất hoàn vốn đầu tư",
+    "ex": "The new campaign delivered a strong return on investment within two weeks.",
+    "col": [
+      "calculate return on investment",
+      "high return on investment",
+      "measure return on investment"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "stagnate",
+    "ipa": "/stæɡˈneɪt/",
+    "pos": "verb",
+    "vi": "đình trệ, không tăng trưởng",
+    "ex": "Our click-through rates stagnated after the holiday season ended.",
+    "col": [
+      "stagnate for months",
+      "growth stagnates",
+      "sales stagnate"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "outsource",
+    "ipa": "/ˈaʊtsɔːs/",
+    "pos": "verb",
+    "vi": "thuê bên ngoài thực hiện",
+    "ex": "We decided to outsource creative production to a specialist agency.",
+    "col": [
+      "outsource to a vendor",
+      "outsource creative work",
+      "outsource customer support"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "heartache",
+    "ipa": "/ˈhɑːteɪk/",
+    "pos": "noun",
+    "vi": "nỗi đau lòng, nỗi buồn sâu sắc",
+    "ex": "Watching her friendship fall apart caused him real heartache.",
+    "col": [
+      "cause heartache",
+      "years of heartache",
+      "heartache and regret"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "console",
+    "ipa": "/kənˈsəʊl/",
+    "pos": "verb",
+    "vi": "an ủi, xoa dịu nỗi buồn của ai",
+    "ex": "She tried to console her brother after he failed the exam.",
+    "col": [
+      "console a grieving friend",
+      "console someone after",
+      "take consolation in"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "distraught",
+    "ipa": "/dɪˈstrɔːt/",
+    "pos": "adjective",
+    "vi": "rất đau khổ, quẫn trí",
+    "ex": "She was distraught when she lost her wallet on the train.",
+    "col": [
+      "absolutely distraught",
+      "distraught parents",
+      "visibly distraught"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "w": "nag",
+    "ipa": "/næɡ/",
+    "pos": "verb",
+    "vi": "cằn nhằn, nhắc đi nhắc lại khó chịu",
+    "ex": "My mother keeps nagging me to call my grandparents more often.",
+    "col": [
+      "nag at someone",
+      "nag about something",
+      "constant nagging"
+    ],
+    "added": "2026-12-14"
   }
 ]
