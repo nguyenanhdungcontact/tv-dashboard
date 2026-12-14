@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
- "updated": "Cập nhật 08:34 thứ Hai, 14/12/2026",
- "generated_at": "2026-12-14T08:34+07:00",
+ "updated": "Cập nhật 17:30 thứ Hai, 14/12/2026",
+ "generated_at": "2026-12-14T17:30+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,24 +10,54 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Hà Nội xén vỉa hè bảy tuyến phố để giảm ùn tắc giao thông cuối năm",
-     "summary": "Thủ đô đang triển khai xén vỉa hè và mở rộng lòng đường trên bảy tuyến phố nhằm tăng năng lực lưu thông, giảm ùn tắc dịp cuối năm.",
+     "title": "Việt Nam ký hợp đồng quốc phòng hơn một tỷ USD tại triển lãm 2026",
+     "summary": "Các đơn vị Việt Nam ký kết 23 hợp đồng thương mại và nhiều thỏa thuận hợp tác trị giá hơn 1 tỷ USD tại Triển lãm Quốc phòng quốc tế 2026.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "14/12",
-     "time": "00:00",
-     "link": "https://vnexpress.net/bay-tuyen-pho-ha-noi-duoc-xen-via-he-de-giam-un-tac-5155230.html"
+     "time": "11:12",
+     "link": "https://vnexpress.net/viet-nam-ky-hon-1-ty-usd-hop-dong-tai-trien-lam-quoc-phong-5155867.html"
     },
     {
-     "title": "VN-Index chờ dòng tiền tiếp sức để hướng đến mốc 1.700 điểm",
-     "summary": "Thị trường chứng khoán ghi nhận tuần tăng điểm thứ hai liên tiếp nhưng dòng tiền vẫn dè dặt và được dự báo tiếp tục phân hóa.",
+     "title": "Mỹ siết chặt an ninh hạt Miami-Dade chuẩn bị cho hội nghị G20",
+     "summary": "Mỹ triển khai tiêm kích và drone cùng các biện pháp bảo vệ chưa từng có để đảm bảo an ninh tuyệt đối cho hội nghị thượng đỉnh G20.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "14/12",
+     "time": "07:37",
+     "link": "https://vnexpress.net/my-dieu-tiem-kich-drone-dam-bao-an-ninh-cho-hoi-nghi-g20-5155725.html"
+    },
+    {
+     "title": "Chính phủ triển khai giải pháp giúp người trẻ yên tâm kết hôn",
+     "summary": "Thủ tướng cho biết Chính phủ đang đồng bộ các giải pháp về việc làm, thu nhập và nhà ở để hỗ trợ người trẻ xây dựng gia đình.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "14/12",
+     "time": "16:00",
+     "link": "https://vnexpress.net/thu-tuong-chinh-phu-se-giup-nguoi-tre-yen-tam-ket-hon-sinh-con-5155965.html"
+    },
+    {
+     "title": "Bộ Nội vụ đề xuất chuyển xếp lương công chức theo vị trí việc làm",
+     "summary": "Đề xuất mới hướng tới việc bỏ cách xếp lương theo ngạch bậc truyền thống, thay bằng hệ thống lương phản ánh đúng mức độ phức tạp công việc.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/chung-khoan-tuan-moi-vn-index-cho-dong-tien-tiep-suc-ky-vong-tro-lai-moc-1700-diem-10026121407050225.htm"
+     "time": "17:30",
+     "link": "https://tuoitre.vn/bo-noi-vu-de-xuat-moi-ve-tinh-luong-cong-chuc-theo-vi-tri-viec-lam-100261214164317427.htm"
+    },
+    {
+     "title": "TP.HCM đề xuất nghiên cứu mở đường bay thẳng đến thành phố Darwin",
+     "summary": "Lãnh đạo TP.HCM định hướng tăng cường kết nối hàng không, vận tải biển và phát triển logistics với thành phố Darwin của Úc.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "14/12",
+     "time": "17:30",
+     "link": "https://tuoitre.vn/tphcm-de-xuat-nghien-cuu-mo-duong-bay-thang-den-thanh-pho-darwin-cua-uc-100261214161725112.htm"
     }
    ]
   },
@@ -37,34 +67,54 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Giá vàng thế giới hồi phục trong khi giá vàng trong nước giảm hai triệu đồng",
-     "summary": "Giá vàng thế giới mở đầu tuần mới trên mốc 3.730 USD mỗi ounce, còn vàng miếng và vàng nhẫn SJC cùng giảm hai triệu đồng sau một tuần.",
+     "title": "Tập đoàn AEON dự kiến đầu tư thêm hai tỷ USD vào Việt Nam",
+     "summary": "AEON công bố kế hoạch rót thêm nguồn vốn lớn đến năm 2030 để mở rộng hệ thống bán lẻ hiện đại và chuỗi cung ứng trên cả nước.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "Thanh Niên",
      "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/gia-vang-hom-nay-14-12-vang-the-gioi-hoi-phuc-sjc-giam-2-trieu-dong-luong-sau-mot-tuan-100261214063947326.htm"
+     "time": "15:48",
+     "link": "https://thanhnien.vn/tap-doan-aeon-se-dau-tu-them-khoang-2-ti-usd-vao-viet-nam-185261214150051473.htm"
     },
     {
-     "title": "Một khách hàng trúng giải thưởng Jackpot hơn 52 tỷ đồng của Vietlott",
-     "summary": "Kỳ quay số mở thưởng tối 13 tháng 12 đã xác định một vé trúng giải cao nhất của sản phẩm Mega 6/45 trị giá hơn 52 tỷ đồng.",
+     "title": "Tập đoàn Trump thúc đẩy dự án Tháp Trump và khu đô thị tại Việt Nam",
+     "summary": "Tập đoàn Trump phối hợp cùng các đối tác trong nước để đẩy nhanh tiến độ triển khai dự án bất động sản lớn tại Hưng Yên và Hà Nội.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "13/12",
-     "time": "20:07",
-     "link": "https://vnexpress.net/mot-khach-hang-trung-jackpot-hon-52-ty-dong-5155681.html"
+     "date": "14/12",
+     "time": "16:40",
+     "link": "https://vnexpress.net/tap-doan-trump-muon-thuc-day-du-an-thap-trump-tai-ha-noi-5156057.html"
     },
     {
-     "title": "Doanh nghiệp một tháng tuổi trúng đấu giá hơn 18.300 tỷ đồng tại Thủ Thiêm",
-     "summary": "Công ty cổ phần Đầu tư và Phát triển bất động sản Solistia có năm cổ đông sáng lập đến từ Hà Nội và Hải Phòng.",
+     "title": "Vietnam Airlines và Sun PhuQuoc Airways ký thỏa thuận mua máy bay Mỹ",
+     "summary": "Các hãng hàng không Việt Nam ký hợp đồng thuê máy bay Boeing trị giá hàng tỷ USD và thỏa thuận hợp tác chiến lược về động cơ.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "14/12",
+     "time": "12:52",
+     "link": "https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html"
+    },
+    {
+     "title": "Thương hiệu bánh ngọt và cà phê Thái Lan sắp khai trương tại Việt Nam",
+     "summary": "Chuỗi cửa hàng nổi tiếng After You của Thái Lan chuẩn bị ra mắt chi nhánh đầu tiên tại thị trường Việt Nam vào tháng tới.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "14/12",
+     "time": "03:45",
+     "link": "https://vnexpress.net/chuoi-banh-ngot-va-ca-phe-noi-tieng-thai-lan-sap-ve-viet-nam-5155712.html"
+    },
+    {
+     "title": "Thông báo trên VNeID có giá trị pháp lý như văn bản giấy từ tháng 7 năm sau",
+     "summary": "Quy định mới chính thức có hiệu lực từ giữa năm 2027, đánh dấu bước tiến quan trọng trong việc số hóa các thủ tục hành chính.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/doanh-nghiep-1-thang-tuoi-trung-dau-gia-hon-18300-ti-dong-tai-thu-thiem-dai-gia-nao-dung-sau-10026121314424751.htm"
+     "time": "17:30",
+     "link": "https://tuoitre.vn/tin-tuc-sang-13-12-tu-1-7-2027-thong-bao-tren-vneid-co-gia-tri-phap-ly-nhu-thong-bao-bang-van-ban-giay-100261213210700984.htm"
     }
    ]
   },
@@ -74,108 +124,64 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "CEO Telegram cảnh báo iPhone chạy hệ điều hành iOS cũ có nguy cơ bị xâm nhập",
-     "summary": "Người dùng iPhone phiên bản cũ đối mặt nguy cơ bị tin tặc tấn công ngay cả khi chỉ truy cập vào một trang web thông thường.",
+     "title": "Trung Quốc hạ thủy tàu thu hồi tên lửa tự hành nặng gần 26.000 tấn",
+     "summary": "Tàu vận hành từ xa Thiên Cử được ra mắt nhằm hỗ trợ thu hồi tên lửa tái sử dụng, tăng năng lực cạnh tranh trong ngành hàng không vũ trụ.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
+     "time": "14:11",
+     "link": "https://vnexpress.net/trung-quoc-ha-thuy-tau-thu-hoi-ten-lua-tu-hanh-25-900-tan-5155924.html"
     },
     {
-     "title": "Sân bay Changi bị tấn công mạng làm lộ dữ liệu của 1,7 triệu hành khách",
-     "summary": "Hệ thống của sân bay xác nhận thông tin cá nhân và hộ chiếu của khoảng 1,7 triệu hành khách đã bị truy cập trái phép.",
+     "title": "Giáo sư Terence Tao nhận định trí tuệ nhân tạo thay đổi vị thế con người",
+     "summary": "Giới chuyên gia cho rằng sự trỗi mạnh mẽ của AI đang khiến quan niệm nhân loại là trung tâm của vũ trụ trí tuệ không còn chính xác.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "14/12",
+     "time": "11:21",
+     "link": "https://vnexpress.net/than-dong-terence-tao-tri-tue-con-nguoi-khong-con-la-trung-tam-5155872.html"
+    },
+    {
+     "title": "Apple có thể dừng dòng iPhone siêu mỏng sau thế hệ Air 2",
+     "summary": "Các nguồn tin công nghệ cho biết Apple chưa có kế hoạch phát triển phiên bản tiếp theo, khép lại chuỗi smartphone siêu mỏng sau hai đời.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "14/12",
+     "time": "10:19",
+     "link": "https://vnexpress.net/air-2-co-the-la-the-he-cuoi-cua-dong-iphone-sieu-mong-5155694.html"
+    },
+    {
+     "title": "Huawei cung cấp hệ sinh thái đám mây AI với hàng nghìn tài nguyên",
+     "summary": "Huawei Cloud tung ra hàng nghìn tài sản chung và chuyên ngành thông qua các nền tảng mã nguồn mở để hỗ trợ nhà phát triển.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "14/12",
+     "time": "15:31",
+     "link": "https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html"
+    },
+    {
+     "title": "Sân bay Changi xác nhận lộ dữ liệu cá nhân của 1,7 triệu hành khách",
+     "summary": "Hệ thống an ninh của sân bay bị xâm phạm trái phép, khiến thông tin hộ chiếu và dữ liệu cá nhân của lượng lớn hành khách bị rò rỉ.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "14/12",
-     "time": "08:34",
+     "time": "17:30",
      "link": "https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm"
     },
     {
-     "title": "Hãng sản xuất pin LG Energy Solution tạm dừng nhà máy vì bị tấn công mạng",
-     "summary": "Doanh nghiệp Hàn Quốc buộc phải kích hoạt quy trình ứng phó khẩn cấp và tạm dừng hoạt động nhà máy sau sự cố bảo mật.",
+     "title": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
+     "summary": "Doanh nghiệp Việt Nam chính thức giới thiệu giải pháp internet vệ tinh tốc độ cao của Starlink đến thị trường khách hàng doanh nghiệp.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/ong-lon-pin-lg-bi-tan-cong-mang-nha-may-phai-dung-hoat-dong-100261207175308969.htm"
-    },
-    {
-     "title": "Meta xóa hơn 1,5 triệu tài khoản mạng xã hội của trẻ em tại Úc",
-     "summary": "Hành động này được thực hiện sau một năm quốc gia này áp dụng quy định cấm trẻ em dưới 16 tuổi sử dụng mạng xã hội.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/meta-xoa-hon-15-trieu-tai-khoan-facebook-instagram-cua-tre-duoi-16-tuoi-o-uc-100261207112943555.htm"
-    }
-   ]
-  },
-  {
-   "id": "work",
-   "name": "Quảng cáo & AI",
-   "color": "--c-work",
-   "items": [
-    {
-     "title": "Google ra mắt công cụ AI giúp người làm marketing tự tạo video quảng cáo",
-     "summary": "Từ ảnh sản phẩm có sẵn, người làm quảng cáo có thể dùng công cụ AI Google Flow để tạo từng cảnh ngắn và ghép thành video hoàn chỉnh.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
-    },
-    {
-     "title": "Doanh nghiệp năm 2027 sẽ tập trung tối ưu chi phí thay vì chạy theo trào lưu AI",
-     "summary": "Các đơn vị sẽ chú trọng quản trị các tác nhân AI và tối ưu chi phí vận hành thay vì chỉ thử nghiệm khả năng của công nghệ.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "08:34",
-     "link": "https://tuoitre.vn/nam-2027-doanh-nghiep-ung-dung-ai-se-soi-ky-bai-toan-chi-phi-thay-vi-chay-theo-trao-luu-100261213152257086.htm"
-    }
-   ]
-  },
-  {
-   "id": "life",
-   "name": "Cuộc sống",
-   "color": "--c-life",
-   "items": [
-    {
-     "title": "Chuyên gia y tế hướng dẫn cách chọn tay chính xác để đo huyết áp",
-     "summary": "Huyết áp hai tay thường có sự chênh lệch nên người bệnh cần đo cả hai bên ở lần đầu tiên và lấy bên cao hơn để theo dõi.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "14/12",
-     "time": "07:00",
-     "link": "https://vnexpress.net/nen-do-huyet-ap-tay-trai-hay-phai-5155417.html"
-    },
-    {
-     "title": "Điện thoại phát nổ khi đang sạc khiến một trẻ em bị tổn thương nghiêm trọng",
-     "summary": "Thói quen vừa dùng vừa sạc thiết bị di động đã gây ra vụ nổ khiến nạn nhân phải phẫu thuật múc bỏ một bên nhãn cầu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "16:53",
-     "link": "https://vnexpress.net/dien-thoai-phat-no-khi-dang-sac-be-trai-12-tuoi-mat-mot-mat-5155649.html"
-    },
-    {
-     "title": "Sáu món ăn quen thuộc hàng ngày có thể gây hại trực tiếp cho thận",
-     "summary": "Các thực phẩm chứa lượng muối, đường và dầu mỡ cao âm thầm gây áp lực lên cầu thận và dẫn đến suy giảm chức năng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "16:00",
-     "link": "https://vnexpress.net/6-mon-an-quen-thuoc-nguy-co-la-khac-tinh-cua-than-5155355.html"
+     "time": "17:30",
+     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
     }
    ]
   }
