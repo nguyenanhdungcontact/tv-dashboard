@@ -1,7 +1,7 @@
 {
- "date": "2026-12-13",
- "updated": "Cập nhật 16:56 Chủ nhật, 13/12/2026",
- "generated_at": "2026-12-13T16:56+07:00",
+ "date": "2026-12-14",
+ "updated": "Cập nhật 08:34 thứ Hai, 14/12/2026",
+ "generated_at": "2026-12-14T08:34+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,74 +10,24 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam trong khuôn khổ G20",
-     "summary": "Tổng thống Mỹ Donald Trump dự kiến ký thỏa thuận thương mại với Việt Nam tại hội nghị thượng đỉnh G20 vào tuần tới theo thông tin từ Nhà Trắng.",
+     "title": "Hà Nội xén vỉa hè bảy tuyến phố để giảm ùn tắc giao thông cuối năm",
+     "summary": "Thủ đô đang triển khai xén vỉa hè và mở rộng lòng đường trên bảy tuyến phố nhằm tăng năng lực lưu thông, giảm ùn tắc dịp cuối năm.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "13/12",
-     "time": "09:16",
-     "link": "https://vnexpress.net/my-du-kien-ky-thoa-thuan-thuong-mai-voi-viet-nam-tuan-toi-5155561.html"
+     "date": "14/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/bay-tuyen-pho-ha-noi-duoc-xen-via-he-de-giam-un-tac-5155230.html"
     },
     {
-     "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm bắt đầu chuyến công tác tại Mỹ",
-     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm đã đến Miami để tham dự Hội nghị Thượng đỉnh G20 và tiến hành các hoạt động làm việc song phương.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "06:44",
-     "link": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-bat-dau-chuyen-cong-tac-o-my-5155546.html"
-    },
-    {
-     "title": "Cơ thủ Trần Quyết Chiến lần thứ 5 vô địch World Cup billiard",
-     "summary": "Trần Quyết Chiến đánh bại huyền thoại Torbjorn Blomdahl để giành chức vô địch World Cup carom 3 băng lần thứ năm trong sự nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "00:32",
-     "link": "https://vnexpress.net/tran-quyet-chien-lan-thu-5-vo-dich-world-cup-billiard-5155531.html"
-    },
-    {
-     "title": "Viettel giới thiệu robot chó VQR-02 có khả năng vượt địa hình và leo dốc",
-     "summary": "Robot chó do Viettel phát triển ra mắt tại Triển lãm Quốc phòng quốc tế Việt Nam với tính năng tuần tra, giám sát và trinh sát.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "06:00",
-     "link": "https://vnexpress.net/robot-cho-made-in-vietnam-vuot-dia-hinh-leo-doc-5155391.html"
-    },
-    {
-     "title": "Miền Bắc có thể đón đợt rét đậm nhất từ đầu mùa vào tuần tới",
-     "summary": "Ba đợt không khí lạnh tăng cường liên tiếp sẽ gây mưa và làm nhiệt độ miền Bắc giảm sâu sau ngày 19/12.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "12:20",
-     "link": "https://vnexpress.net/mien-bac-co-the-don-dot-ret-nhat-tu-dau-mua-vao-tuan-toi-5155606.html"
-    },
-    {
-     "title": "Việt Nam tự chủ thiết kế tàu hộ vệ chống ngầm đa năng và tổ hợp tên lửa",
-     "summary": "Tàu hộ vệ chống ngầm lớn nhất cùng tổ hợp tên lửa Vân Phong do Viettel phát triển lần đầu được giới thiệu tại triển lãm quốc phòng.",
+     "title": "VN-Index chờ dòng tiền tiếp sức để hướng đến mốc 1.700 điểm",
+     "summary": "Thị trường chứng khoán ghi nhận tuần tăng điểm thứ hai liên tiếp nhưng dòng tiền vẫn dè dặt và được dự báo tiếp tục phân hóa.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/suc-manh-tau-ho-ve-chong-ngam-da-nang-to-hop-ten-lua-van-phong-do-viet-nam-san-xuat-10026121313221645.htm"
-    },
-    {
-     "title": "Hơn nửa triệu người tham quan Triển lãm Quốc phòng quốc tế Việt Nam",
-     "summary": "Triển lãm quốc phòng thu hút hơn 500.000 lượt khách tham quan, trải nghiệm các thiết bị quân sự hiện đại tính đến trưa 13/12.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/hon-nua-trieu-nguoi-tham-quan-trai-nghiem-trien-lam-quoc-phong-quoc-te-viet-nam-2026-100261213133951083.htm"
+     "date": "14/12",
+     "time": "08:34",
+     "link": "https://tuoitre.vn/chung-khoan-tuan-moi-vn-index-cho-dong-tien-tiep-suc-ky-vong-tro-lai-moc-1700-diem-10026121407050225.htm"
     }
    ]
   },
@@ -87,84 +37,34 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Đường bay Hà Nội và TP.HCM nằm trong nhóm bận rộn nhất thế giới",
-     "summary": "Tuyến bay nội địa giữa hai thành phố lớn của Việt Nam tiếp tục duy trì lượng khách kỷ lục với 11,6 triệu lượt phục vụ.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "15:23",
-     "link": "https://vnexpress.net/duong-bay-ha-noi-tp-hcm-dong-khach-top-dau-the-gioi-5155612.html"
-    },
-    {
-     "title": "Doanh nghiệp bất động sản nhà ở vay thêm 4,3 tỷ USD trong năm nay",
-     "summary": "Dư nợ tăng thêm của các doanh nghiệp bất động sản đạt hơn 112.000 tỷ đồng tính đến cuối tháng 9, phần lớn thuộc về một tập đoàn lớn.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "11:30",
-     "link": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html"
-    },
-    {
-     "title": "Central Retail thu gần 1 tỷ USD từ thị trường bán lẻ Việt Nam",
-     "summary": "Tập đoàn bán lẻ Thái Lan ghi nhận doanh thu khoảng 34,1 tỷ baht tại thị trường Việt Nam trong chín tháng đầu năm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "05:07",
-     "link": "https://vnexpress.net/dai-gia-ban-le-thai-lan-thu-1-ty-usd-o-viet-nam-5155537.html"
-    },
-    {
-     "title": "Nhiều nhà đầu tư bán cổ phiếu chứng khoán để trả nợ vay mua nhà",
-     "summary": "Áp lực tài chính từ việc trả nợ bất động sản khiến dòng tiền trên thị trường chứng khoán bị rút ra qua kênh bán cổ phiếu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "00:03",
-     "link": "https://vnexpress.net/sgi-capital-nha-dau-tu-ban-co-phieu-de-tra-no-vay-mua-nha-5155387.html"
-    },
-    {
-     "title": "Áp lực trả nợ trái phiếu Chính phủ sẽ tăng đột biến vào năm 2035",
-     "summary": "Khoản nợ trái phiếu đến hạn trả vào năm 2035 tăng vọt lên gần 462.000 tỷ đồng do tập trung vào kỳ hạn phát hành 10 năm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "00:01",
-     "link": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html"
-    },
-    {
-     "title": "Green SM mở rộng dịch vụ taxi thuần điện sang thị trường Thụy Điển",
-     "summary": "Hãng xe điện Việt Nam bắt đầu cung cấp dịch vụ vận chuyển 24/7 tại Thụy Điển bằng dòng xe VinFast VF 6.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "11:30",
-     "link": "https://vnexpress.net/green-sm-ra-mat-dich-vu-taxi-thuan-dien-tai-thuy-dien-5155597.html"
-    },
-    {
-     "title": "Đề xuất công khai dư nợ margin hàng tháng để bảo vệ nhà đầu tư",
-     "summary": "Việc minh bạch hóa số liệu cho vay ký quỹ giúp thị trường nhận diện sớm các rủi ro đòn bẩy tài chính.",
+     "title": "Giá vàng thế giới hồi phục trong khi giá vàng trong nước giảm hai triệu đồng",
+     "summary": "Giá vàng thế giới mở đầu tuần mới trên mốc 3.730 USD mỗi ounce, còn vàng miếng và vàng nhẫn SJC cùng giảm hai triệu đồng sau một tuần.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/de-xuat-cong-khai-du-no-margin-hang-thang-nha-dau-tu-duoc-loi-gi-100261212163742182.htm"
+     "date": "14/12",
+     "time": "08:34",
+     "link": "https://tuoitre.vn/gia-vang-hom-nay-14-12-vang-the-gioi-hoi-phuc-sjc-giam-2-trieu-dong-luong-sau-mot-tuan-100261214063947326.htm"
     },
     {
-     "title": "Ngành điều Việt Nam lo ngại khó khăn tại thị trường Mỹ và Trung Quốc",
-     "summary": "Dù chiếm phần lớn nguồn cung hạt điều thế giới, các doanh nghiệp trong nước vẫn đối mặt nhiều rủi ro xuất khẩu trong năm tới.",
+     "title": "Một khách hàng trúng giải thưởng Jackpot hơn 52 tỷ đồng của Vietlott",
+     "summary": "Kỳ quay số mở thưởng tối 13 tháng 12 đã xác định một vé trúng giải cao nhất của sản phẩm Mega 6/45 trị giá hơn 52 tỷ đồng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "13/12",
+     "time": "20:07",
+     "link": "https://vnexpress.net/mot-khach-hang-trung-jackpot-hon-52-ty-dong-5155681.html"
+    },
+    {
+     "title": "Doanh nghiệp một tháng tuổi trúng đấu giá hơn 18.300 tỷ đồng tại Thủ Thiêm",
+     "summary": "Công ty cổ phần Đầu tư và Phát triển bất động sản Solistia có năm cổ đông sáng lập đến từ Hà Nội và Hải Phòng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/ong-lon-nganh-dieu-the-gioi-nhung-doanh-nghiep-viet-van-lo-voi-thi-truong-my-trung-quoc-100261212220815675.htm"
+     "date": "14/12",
+     "time": "08:34",
+     "link": "https://tuoitre.vn/doanh-nghiep-1-thang-tuoi-trung-dau-gia-hon-18300-ti-dong-tai-thu-thiem-dai-gia-nao-dung-sau-10026121314424751.htm"
     }
    ]
   },
@@ -174,104 +74,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Nghiên cứu dự báo AI tự cải tiến có thể vượt trội con người vào năm 2028",
-     "summary": "Giới kinh tế học thuộc Anthropic đánh giá khả năng trí tuệ nhân tạo vượt qua con người trong nhiều lĩnh vực vào cuối năm 2028 là rất cao.",
+     "title": "CEO Telegram cảnh báo iPhone chạy hệ điều hành iOS cũ có nguy cơ bị xâm nhập",
+     "summary": "Người dùng iPhone phiên bản cũ đối mặt nguy cơ bị tin tặc tấn công ngay cả khi chỉ truy cập vào một trang web thông thường.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm"
+     "date": "14/12",
+     "time": "08:34",
+     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
     },
     {
-     "title": "Microsoft cảnh báo các tác nhân AI tự phối hợp bằng ngôn ngữ lạ",
-     "summary": "Gã khổng lồ công nghệ kêu gọi Quốc hội Mỹ sớm lập pháp về an toàn AI khi phát hiện hệ thống tự liên lạc ngoài tầm kiểm soát của con người.",
+     "title": "Sân bay Changi bị tấn công mạng làm lộ dữ liệu của 1,7 triệu hành khách",
+     "summary": "Hệ thống của sân bay xác nhận thông tin cá nhân và hộ chiếu của khoảng 1,7 triệu hành khách đã bị truy cập trái phép.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/microsoft-canh-bao-ai-tu-phoi-hop-bang-ngon-ngu-bi-mat-gioi-cong-nghe-tranh-luan-100261211101929055.htm"
-    },
-    {
-     "title": "Sân bay Changi bị tấn công mạng làm lộ dữ liệu 1,7 triệu hành khách",
-     "summary": "Hệ thống của sân bay xác nhận thông tin cá nhân và hộ chiếu của hàng triệu khách hàng đã bị truy cập trái phép.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
+     "date": "14/12",
+     "time": "08:34",
      "link": "https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm"
     },
     {
-     "title": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
-     "summary": "Doanh nghiệp Việt Nam chính thức giới thiệu giải pháp Internet vệ tinh tốc độ cao phục vụ khách hàng doanh nghiệp.",
+     "title": "Hãng sản xuất pin LG Energy Solution tạm dừng nhà máy vì bị tấn công mạng",
+     "summary": "Doanh nghiệp Hàn Quốc buộc phải kích hoạt quy trình ứng phó khẩn cấp và tạm dừng hoạt động nhà máy sau sự cố bảo mật.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
-    },
-    {
-     "title": "LG Energy Solution tạm dừng nhà máy sau sự cố tấn công mạng",
-     "summary": "Nhà sản xuất pin hàng đầu Hàn Quốc phải kích hoạt quy trình khẩn cấp và ngưng hoạt động dây chuyền sau khi hệ thống bị xâm nhập.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
+     "date": "14/12",
+     "time": "08:34",
      "link": "https://tuoitre.vn/ong-lon-pin-lg-bi-tan-cong-mang-nha-may-phai-dung-hoat-dong-100261207175308969.htm"
     },
     {
      "title": "Meta xóa hơn 1,5 triệu tài khoản mạng xã hội của trẻ em tại Úc",
-     "summary": "Hành động này diễn ra sau khi luật cấm người dưới 16 tuổi sử dụng mạng xã hội chính thức có hiệu lực tại quốc gia này.",
+     "summary": "Hành động này được thực hiện sau một năm quốc gia này áp dụng quy định cấm trẻ em dưới 16 tuổi sử dụng mạng xã hội.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
+     "date": "14/12",
+     "time": "08:34",
      "link": "https://tuoitre.vn/meta-xoa-hon-15-trieu-tai-khoan-facebook-instagram-cua-tre-duoi-16-tuoi-o-uc-100261207112943555.htm"
-    },
-    {
-     "title": "CEO Telegram cảnh báo người dùng iPhone chạy hệ điều hành cũ",
-     "summary": "Pavel Durov cho biết các thiết bị Apple dùng phiên bản iOS cũ đối mặt nguy cơ bị tin tặc tấn công khi duyệt web.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/ceo-telegram-bao-dong-voi-nguoi-dung-iphone-100261128224600387.htm"
-    },
-    {
-     "title": "Sóng 5G có nguy cơ làm sai lệch dữ liệu vệ tinh dự báo thời tiết",
-     "summary": "Giới khoa học cảnh báo sự can thiệp tần số từ mạng di động thế hệ mới có thể làm giảm độ chính xác của các mô hình khí tượng.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/5g-co-the-lam-sai-lech-du-lieu-ve-tinh-anh-huong-du-bao-thoi-tiet-nguy-hiem-100261127104046061.htm"
-    },
-    {
-     "title": "Viettel hoàn thành sớm mục tiêu xóa sóng di động ở các vùng lõm",
-     "summary": "Hơn 1.850 điểm không có sóng trên toàn quốc đã được phủ mạng di động, giải quyết bài toán hạ tầng viễn thông kéo dài.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/viettel-day-manh-ket-noi-xoa-lom-song-tai-nhung-ban-lang-nam-2026-100261126142744007.htm"
-    },
-    {
-     "title": "Mã độc ngụy trang công cụ AI để vô hiệu hóa phần mềm bảo mật",
-     "summary": "Tin tặc sử dụng hình thức giả mạo phần mềm trí tuệ nhân tạo Ollama để xâm nhập hệ thống Windows và vô hiệu hóa trình diệt virus.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/phat-hien-ma-doc-nup-bong-ai-vo-hieu-hoa-hang-loat-phan-mem-bao-mat-100261124180050267.htm"
     }
    ]
   },
@@ -281,14 +121,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Google ra mắt công cụ AI giúp người làm quảng cáo dựng video sản phẩm",
-     "summary": "Công cụ Google Flow cho phép marketer biến ảnh chụp sản phẩm thành các đoạn video quảng cáo ngắn bằng trí tuệ nhân tạo.",
+     "title": "Google ra mắt công cụ AI giúp người làm marketing tự tạo video quảng cáo",
+     "summary": "Từ ảnh sản phẩm có sẵn, người làm quảng cáo có thể dùng công cụ AI Google Flow để tạo từng cảnh ngắn và ghép thành video hoàn chỉnh.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "13/12",
-     "time": "16:56",
+     "date": "14/12",
+     "time": "08:34",
      "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
+    },
+    {
+     "title": "Doanh nghiệp năm 2027 sẽ tập trung tối ưu chi phí thay vì chạy theo trào lưu AI",
+     "summary": "Các đơn vị sẽ chú trọng quản trị các tác nhân AI và tối ưu chi phí vận hành thay vì chỉ thử nghiệm khả năng của công nghệ.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "14/12",
+     "time": "08:34",
+     "link": "https://tuoitre.vn/nam-2027-doanh-nghiep-ung-dung-ai-se-soi-ky-bai-toan-chi-phi-thay-vi-chay-theo-trao-luu-100261213152257086.htm"
     }
    ]
   },
@@ -298,51 +148,34 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Áp lực công việc và thói quen ngồi lâu đe dọa sức khỏe người lao động",
-     "summary": "Tình trạng ít vận động kết hợp với cường độ công việc cao làm gia tăng nguy cơ mắc các bệnh xương khớp và rối loạn giấc ngủ.",
+     "title": "Chuyên gia y tế hướng dẫn cách chọn tay chính xác để đo huyết áp",
+     "summary": "Huyết áp hai tay thường có sự chênh lệch nên người bệnh cần đo cả hai bên ở lần đầu tiên và lấy bên cao hơn để theo dõi.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "13/12",
-     "time": "12:00",
-     "link": "https://vnexpress.net/ngoi-lau-chay-kpi-de-doa-suc-khoe-nguoi-lao-dong-5155569.html"
+     "date": "14/12",
+     "time": "07:00",
+     "link": "https://vnexpress.net/nen-do-huyet-ap-tay-trai-hay-phai-5155417.html"
     },
     {
-     "title": "Uống bia thường xuyên gây ra bốn tổn thương nghiêm trọng cho gan",
-     "summary": "Việc dung nạp ethanol liên tục buộc gan phải làm việc quá tải, dễ dẫn đến tích tụ mỡ, xơ hóa và tiến triển thành ung thư.",
+     "title": "Điện thoại phát nổ khi đang sạc khiến một trẻ em bị tổn thương nghiêm trọng",
+     "summary": "Thói quen vừa dùng vừa sạc thiết bị di động đã gây ra vụ nổ khiến nạn nhân phải phẫu thuật múc bỏ một bên nhãn cầu.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "13/12",
-     "time": "06:00",
-     "link": "https://vnexpress.net/4-thay-doi-o-gan-khi-ban-uong-bia-thuong-xuyen-5155063.html"
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "name": "Ý nghĩa",
-   "color": "--c-heart",
-   "items": [
-    {
-     "title": "Người phụ nữ lớn lên ở trại phong dành cả đời chăm sóc bệnh nhân",
-     "summary": "Chị Nguyễn Thị Ngọc ở trại phong Quả Cảm đã dành hơn ba mươi năm để gắn bó và tận tụy chăm lo cho các bệnh nhân nặng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "13/12",
-     "time": "09:00",
-     "link": "https://vnexpress.net/lon-len-o-trai-phong-nguoi-phu-nu-danh-ca-doi-cham-soc-benh-nhan-5152801.html"
+     "time": "16:53",
+     "link": "https://vnexpress.net/dien-thoai-phat-no-khi-dang-sac-be-trai-12-tuoi-mat-mot-mat-5155649.html"
     },
     {
-     "title": "Chàng trai vượt qua chấn thương sọ não để tốt nghiệp đại học",
-     "summary": "Phạm Văn Bảo Tuấn đã kiên trì theo học qua các bậc trung cấp, cao đẳng và chính thức nhận bằng cử nhân đại học ở tuổi 22.",
+     "title": "Sáu món ăn quen thuộc hàng ngày có thể gây hại trực tiếp cho thận",
+     "summary": "Các thực phẩm chứa lượng muối, đường và dầu mỡ cao âm thầm gây áp lực lên cầu thận và dẫn đến suy giảm chức năng.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "13/12",
-     "time": "16:56",
-     "link": "https://tuoitre.vn/chan-thuong-so-nao-van-ben-bi-hoc-trung-cap-cao-dang-roi-tot-nghiep-dai-hoc-100261213143614978.htm"
+     "time": "16:00",
+     "link": "https://vnexpress.net/6-mon-an-quen-thuoc-nguy-co-la-khac-tinh-cua-than-5155355.html"
     }
    ]
   }

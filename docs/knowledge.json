@@ -1,36 +1,36 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Vũ trụ",
-   "title": "Bạn có biết âm thanh thực sự tồn tại trong không gian?",
-   "body": "Trái với suy nghĩ phổ biến rằng không gian hoàn toàn tĩnh lặng, các cụm thiên hà thực chất phát ra âm thanh tần số thấp. Sóng áp suất từ các lỗ đen tại tâm cụm thiên hà Perseus tạo ra nốt nhạc trầm nhất vũ trụ, thấp hơn khả năng nghe của con người tới 57 quãng tám."
+   "topic": "Địa lý",
+   "title": "TP.HCM có một hòn đảo hoang sơ tuyệt đẹp mà ít ai ngờ tới",
+   "body": "Nhiều người quên mất rằng huyện Cần Giờ của TP.HCM sở hữu một đảo khỉ và vùng ngập mặn rộng lớn, được UNESCO công nhận là khu dự trữ sinh quyển thế giới ngay sát đô thị sầm uất."
   },
   {
-   "topic": "Cơ thể người",
-   "title": "Bộ não con người tự tiêu thụ năng lượng khủng khiếp thế nào?",
-   "body": "Dù chỉ chiếm khoảng 2% trọng lượng cơ thể, bộ não lại tiêu thụ đến 20% năng lượng của toàn bộ cơ thể khi bạn nghỉ ngơi. Năng lượng này chủ yếu dùng để duy trì hoạt động của hàng tỷ tế bào thần kinh ngay cả khi bạn đang ngủ."
-  },
-  {
-   "topic": "Lịch sử Việt Nam",
-   "title": "Bức thư đặc biệt mở đường cho nền ngoại giao Đại Việt",
-   "body": "Trong lịch sử phong kiến, triều đình nhà Lý từng sử dụng hình thức ngoại giao thơ văn đầy tinh tế để đối phó với các thế lực phương Bắc. Thay vì chỉ dùng vũ lực, các bậc vua chúa đã dùng chữ nghĩa sắc sảo để giữ vững bờ cõi và khẳng định vị thế quốc gia."
-  },
-  {
-   "topic": "Động vật",
-   "title": "Loài sinh vật nào bất tử thật sự trên Trái Đất?",
-   "body": "Loài sứa Turritopsis dohrnii có khả năng đặc biệt là đảo ngược vòng đời của mình khi đối mặt với căng thẳng hoặc tuổi già. Chúng quay trở lại giai đoạn polyp ban đầu và bắt đầu lại cuộc đời mới, nhờ đó chúng có tiềm năng sống sót vĩnh cửu trong tự nhiên."
+   "topic": "Khoa học",
+   "title": "Loài cây nào có thể 'nói chuyện' và cảnh báo hiểm nguy cho nhau?",
+   "body": "Thông qua mạng lưới nấm ngầm dưới lòng đất, cây cối có thể truyền tin hiệu hóa học cho nhau để tăng cường đề kháng khi có sâu bệnh tấn công, giống như internet của tự nhiên."
   },
   {
    "topic": "Ẩm thực",
-   "title": "Nguồn gốc bất ngờ của chiếc nĩa ăn uống hiện đại",
-   "body": "Vào thế kỷ XI, chiếc nĩa hai chùm đầu tiên khi xuất hiện ở châu Âu từng bị coi là sự xúc phạm đến Chúa trời và bị Giáo hội cấm sử dụng vì cho rằng con người phải dùng tay không để nhận thức ăn thánh thiện từ thiên nhiên."
+   "title": "Nguồn gốc bất ngờ của chiếc phở gắn liền với người Việt",
+   "body": "Món phở quen thuộc của người Sài Gòn thực ra chịu ảnh hưởng sâu sắc từ ẩm thực Pháp và Trung Hoa thời kỳ thuộc địa, trước khi được biến tấu thành hương vị độc bản như hiện nay."
   },
   {
-   "topic": "Tâm lý học",
-   "title": "Hiện tượng lạ khiến bạn nhận ra mình đang bị theo dõi",
-   "body": "Cảm giác có ai đó đang nhìn chằm chằm vào lưng bạn dù không quay đầu lại thực chất là một cơ chế sinh tồn nguyên thủy của não bộ. Tiền tuyến giác của chúng ta liên tục quét môi trường xung quanh để cảnh giác với kẻ săn mồi ngay cả trong tiềm thức."
+   "topic": "Cơ thể người",
+   "title": "Mũi của bạn có khả năng kỳ diệu lưu giữ hơn một nghìn tỷ mùi hương",
+   "body": "Khứu giác con người nhạy bén hơn chúng ta tưởng rất nhiều. Não bộ có thể phân biệt và ghi nhớ hơn một nghìn tỷ mùi khác nhau, giúp kích hoạt những ký ức sâu thẳm nhất."
+  },
+  {
+   "topic": "Lịch sử thế giới",
+   "title": "Món đồ chơi trẻ em ban đầu được tạo ra để làm chất tẩy giấy",
+   "body": "Viên đất nặn Play-Doh nổi tiếng toàn cầu thực chất ban đầu được sản xuất để làm sạch bồ hóng bám trên giấy dán tường trong các hộ gia đình trước thời kỳ dùng lò sưởi điện."
+  },
+  {
+   "topic": "Tài chính cá nhân",
+   "title": "Thói quen nhỏ giúp bạn tiết kiệm tài chính mà không hề hay biết",
+   "body": "Hiệu ứng latte trong tài chính chỉ ra rằng việc cắt giảm những khoản chi tiêu nhỏ lẻ mỗi ngày sẽ tích lũy thành một số tiền khổng lồ sau vài năm nhờ sức mạnh của lãi kép."
   }
  ]
 }
