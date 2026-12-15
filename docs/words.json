@@ -4518,5 +4518,135 @@
       "constant nagging"
     ],
     "added": "2026-12-14"
+  },
+  {
+    "w": "attrition",
+    "ipa": "/əˈtrɪʃn/",
+    "pos": "noun",
+    "vi": "sự hao hụt (khách hàng, nhân sự)",
+    "ex": "Customer attrition rose sharply after the pricing change last quarter.",
+    "col": [
+      "customer attrition",
+      "employee attrition",
+      "reduce attrition"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "expedite",
+    "ipa": "/ˈekspədaɪt/",
+    "pos": "verb",
+    "vi": "đẩy nhanh, xúc tiến",
+    "ex": "We’ll expedite the creative approval so the campaign launches on time.",
+    "col": [
+      "expedite approval",
+      "expedite delivery",
+      "expedite the process"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "diagnose",
+    "ipa": "/ˈdaɪəɡnəʊz/",
+    "pos": "verb",
+    "vi": "chẩn đoán, tìm ra nguyên nhân",
+    "ex": "Let’s diagnose why conversions dropped after we changed the landing page.",
+    "col": [
+      "diagnose the root cause",
+      "diagnose a problem",
+      "diagnose performance issues"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "plummet",
+    "ipa": "/ˈplʌmɪt/",
+    "pos": "verb",
+    "vi": "giảm mạnh, lao dốc",
+    "ex": "Our click-through rate plummeted overnight after the new ad went live.",
+    "col": [
+      "plummet sharply",
+      "plummet overnight",
+      "prices plummeted"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "compliance",
+    "ipa": "/kəmˈplaɪəns/",
+    "pos": "noun",
+    "vi": "sự tuân thủ (quy định, chính sách)",
+    "ex": "Every ad must meet platform policy and data privacy compliance requirements.",
+    "col": [
+      "regulatory compliance",
+      "ensure compliance",
+      "compliance team"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "reinvest",
+    "ipa": "/ˌriːɪnˈvest/",
+    "pos": "verb",
+    "vi": "tái đầu tư",
+    "ex": "We should reinvest the savings into the channels that perform best.",
+    "col": [
+      "reinvest profits",
+      "reinvest in growth",
+      "reinvest the budget"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "apologetic",
+    "ipa": "/əˌpɒləˈdʒetɪk/",
+    "pos": "adjective",
+    "vi": "áy náy, đầy vẻ xin lỗi",
+    "ex": "She sounded apologetic when she admitted she’d forgotten the meeting.",
+    "col": [
+      "apologetic tone",
+      "look apologetic",
+      "an apologetic smile"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "cling to",
+    "ipa": "/klɪŋ tuː/",
+    "pos": "phrasal verb",
+    "vi": "bám víu, níu giữ",
+    "ex": "Some people cling to old memories long after they’ve moved on.",
+    "col": [
+      "cling to hope",
+      "cling to the past",
+      "cling to a belief"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "jealous",
+    "ipa": "/ˈdʒeləs/",
+    "pos": "adjective",
+    "vi": "ghen tị",
+    "ex": "I felt a bit jealous when my friend got the promotion I wanted.",
+    "col": [
+      "jealous of someone",
+      "a jealous streak",
+      "make someone jealous"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "w": "hesitant",
+    "ipa": "/ˈhezɪtənt/",
+    "pos": "adjective",
+    "vi": "do dự, ngập ngừng",
+    "ex": "He was hesitant to share his honest opinion in front of the executives.",
+    "col": [
+      "hesitant to commit",
+      "hesitant about something",
+      "a hesitant smile"
+    ],
+    "added": "2026-12-15"
   }
 ]
