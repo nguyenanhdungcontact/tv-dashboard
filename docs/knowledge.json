@@ -1,36 +1,36 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
+   "topic": "Động vật",
+   "title": "Loài chim có khả năng bay lùi độc nhất vô nhị",
+   "body": "Chim ruồi là loài chim duy nhất trên thế giới có cấu trúc xương cánh cho phép chúng bay tiến, bay lùi, bay sang hai bên và thậm chí lơ lửng tại chỗ như trực thăng khi đang hút mật hoa."
+  },
+  {
    "topic": "Địa lý",
-   "title": "TP.HCM có một hòn đảo hoang sơ tuyệt đẹp mà ít ai ngờ tới",
-   "body": "Nhiều người quên mất rằng huyện Cần Giờ của TP.HCM sở hữu một đảo khỉ và vùng ngập mặn rộng lớn, được UNESCO công nhận là khu dự trữ sinh quyển thế giới ngay sát đô thị sầm uất."
+   "title": "Quốc gia duy nhất tiếp giáp với biển và sông lớn",
+   "body": "Bangladesh là nơi hội tụ của ba con sông lớn gồm sông Hằng, Brahmaputra và Meghna trước khi đổ ra vịnh Bengal. Điều này tạo ra một hệ thống đồng bằng ngập nước khổng lồ và vô cùng độc đáo."
+  },
+  {
+   "topic": "Công nghệ",
+   "title": "Bức ảnh đầu tiên được đăng lên internet có gì đặc biệt?",
+   "body": "Bức ảnh đầu tiên xuất hiện trên World Wide Web vào năm 1992 không phải phong cảnh hay con người, mà là hình ảnh chỉnh sửa kỹ thuật số của một ban nhạc hài kịch nghiệp dư gồm bốn nhân viên CERN."
   },
   {
    "topic": "Khoa học",
-   "title": "Loài cây nào có thể 'nói chuyện' và cảnh báo hiểm nguy cho nhau?",
-   "body": "Thông qua mạng lưới nấm ngầm dưới lòng đất, cây cối có thể truyền tin hiệu hóa học cho nhau để tăng cường đề kháng khi có sâu bệnh tấn công, giống như internet của tự nhiên."
+   "title": "Nước có thể tồn tại ở ba trạng thái cùng một lúc",
+   "body": "Trong vật lý học, điểm ba của nước là điều kiện nhiệt độ và áp suất độc đáo nơi nước đá, nước lỏng và hơi nước có thể cùng tồn tại cân bằng tuyệt đối trong cùng một không gian."
   },
   {
-   "topic": "Ẩm thực",
-   "title": "Nguồn gốc bất ngờ của chiếc phở gắn liền với người Việt",
-   "body": "Món phở quen thuộc của người Sài Gòn thực ra chịu ảnh hưởng sâu sắc từ ẩm thực Pháp và Trung Hoa thời kỳ thuộc địa, trước khi được biến tấu thành hương vị độc bản như hiện nay."
-  },
-  {
-   "topic": "Cơ thể người",
-   "title": "Mũi của bạn có khả năng kỳ diệu lưu giữ hơn một nghìn tỷ mùi hương",
-   "body": "Khứu giác con người nhạy bén hơn chúng ta tưởng rất nhiều. Não bộ có thể phân biệt và ghi nhớ hơn một nghìn tỷ mùi khác nhau, giúp kích hoạt những ký ức sâu thẳm nhất."
+   "topic": "Ngôn ngữ",
+   "title": "Nguồn gốc bất ngờ của từ 'Sandwich'",
+   "body": "Tên gọi món ăn nhanh quen thuộc này xuất phát từ John Montagu, Bá tước thứ 4 xứ Sandwich ở Anh. Ông là người đã kẹp thịt vào giữa hai lát bánh mì để vừa có thể ăn vừa chơi bài mà không cần rời bàn."
   },
   {
    "topic": "Lịch sử thế giới",
-   "title": "Món đồ chơi trẻ em ban đầu được tạo ra để làm chất tẩy giấy",
-   "body": "Viên đất nặn Play-Doh nổi tiếng toàn cầu thực chất ban đầu được sản xuất để làm sạch bồ hóng bám trên giấy dán tường trong các hộ gia đình trước thời kỳ dùng lò sưởi điện."
-  },
-  {
-   "topic": "Tài chính cá nhân",
-   "title": "Thói quen nhỏ giúp bạn tiết kiệm tài chính mà không hề hay biết",
-   "body": "Hiệu ứng latte trong tài chính chỉ ra rằng việc cắt giảm những khoản chi tiêu nhỏ lẻ mỗi ngày sẽ tích lũy thành một số tiền khổng lồ sau vài năm nhờ sức mạnh của lãi kép."
+   "title": "Món nĩa ăn uống từng bị coi là tội lỗi ở châu Âu",
+   "body": "Vào thế kỷ XI, khi chiếc nĩa đầu tiên được giới thiệu vào châu Âu qua các buổi tiệc hoàng gia, giới tu sĩ đã kịch liệt lên án vì cho rằng việc dùng công cụ bằng kim loại để gắp thức ăn là hành vi xúc phạm Chúa."
   }
  ]
 }

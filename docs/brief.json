@@ -1,7 +1,7 @@
 {
- "date": "2026-12-14",
- "updated": "Cập nhật 17:30 thứ Hai, 14/12/2026",
- "generated_at": "2026-12-14T17:30+07:00",
+ "date": "2026-12-15",
+ "updated": "Cập nhật 14:21 thứ Ba, 15/12/2026",
+ "generated_at": "2026-12-15T14:21+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,54 +10,44 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Việt Nam ký hợp đồng quốc phòng hơn một tỷ USD tại triển lãm 2026",
-     "summary": "Các đơn vị Việt Nam ký kết 23 hợp đồng thương mại và nhiều thỏa thuận hợp tác trị giá hơn 1 tỷ USD tại Triển lãm Quốc phòng quốc tế 2026.",
+     "title": "Việt Nam và Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại",
+     "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Trump chính thức ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng bên lề Hội nghị G20.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "14/12",
-     "time": "11:12",
-     "link": "https://vnexpress.net/viet-nam-ky-hon-1-ty-usd-hop-dong-tai-trien-lam-quoc-phong-5155867.html"
+     "date": "15/12",
+     "time": "10:16",
+     "link": "https://vnexpress.net/khoanh-khac-viet-my-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-5156231.html"
     },
     {
-     "title": "Mỹ siết chặt an ninh hạt Miami-Dade chuẩn bị cho hội nghị G20",
-     "summary": "Mỹ triển khai tiêm kích và drone cùng các biện pháp bảo vệ chưa từng có để đảm bảo an ninh tuyệt đối cho hội nghị thượng đỉnh G20.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "14/12",
-     "time": "07:37",
-     "link": "https://vnexpress.net/my-dieu-tiem-kich-drone-dam-bao-an-ninh-cho-hoi-nghi-g20-5155725.html"
-    },
-    {
-     "title": "Chính phủ triển khai giải pháp giúp người trẻ yên tâm kết hôn",
-     "summary": "Thủ tướng cho biết Chính phủ đang đồng bộ các giải pháp về việc làm, thu nhập và nhà ở để hỗ trợ người trẻ xây dựng gia đình.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "14/12",
-     "time": "16:00",
-     "link": "https://vnexpress.net/thu-tuong-chinh-phu-se-giup-nguoi-tre-yen-tam-ket-hon-sinh-con-5155965.html"
-    },
-    {
-     "title": "Bộ Nội vụ đề xuất chuyển xếp lương công chức theo vị trí việc làm",
-     "summary": "Đề xuất mới hướng tới việc bỏ cách xếp lương theo ngạch bậc truyền thống, thay bằng hệ thống lương phản ánh đúng mức độ phức tạp công việc.",
+     "title": "Thủ tướng đánh giá mức thuế dành cho Việt Nam sẽ thấp hơn công bố của Mỹ",
+     "summary": "Thủ tướng Lê Minh Hưng cho biết việc hoàn tất đàm phán Hiệp định thương mại với Mỹ sẽ mang lại mức thuế ưu đãi, thấp hơn rất nhiều so với mức vừa qua Mỹ công bố.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "17:30",
-     "link": "https://tuoitre.vn/bo-noi-vu-de-xuat-moi-ve-tinh-luong-cong-chuc-theo-vi-tri-viec-lam-100261214164317427.htm"
+     "date": "15/12",
+     "time": "14:21",
+     "link": "https://tuoitre.vn/thu-tuong-le-minh-hung-muc-thue-danh-cho-viet-nam-se-thap-hon-rat-nhieu-so-voi-muc-vua-qua-my-cong-bo-100261215120912393.htm"
     },
     {
-     "title": "TP.HCM đề xuất nghiên cứu mở đường bay thẳng đến thành phố Darwin",
-     "summary": "Lãnh đạo TP.HCM định hướng tăng cường kết nối hàng không, vận tải biển và phát triển logistics với thành phố Darwin của Úc.",
+     "title": "Thủ tướng yêu cầu nghiên cứu giảm phạt tiền với lỗi giao thông nhẹ",
+     "summary": "Chính phủ yêu cầu nghiên cứu áp dụng cảnh cáo hoặc trừ điểm giấy phép lái xe thay cho phạt tiền với lỗi giao thông vô ý, ít nghiêm trọng và lần đầu chưa gây hậu quả.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "17:30",
-     "link": "https://tuoitre.vn/tphcm-de-xuat-nghien-cuu-mo-duong-bay-thang-den-thanh-pho-darwin-cua-uc-100261214161725112.htm"
+     "source": "VnExpress",
+     "date": "15/12",
+     "time": "12:28",
+     "link": "https://vnexpress.net/thu-tuong-yeu-cau-nghien-cuu-giam-phat-tien-voi-loi-giao-thong-nhe-5156298.html"
+    },
+    {
+     "title": "Cục Cảnh sát giao thông gửi dữ liệu vi phạm giao thông về xã và phường",
+     "summary": "Dữ liệu vi phạm giao thông của người dân trong năm 2026 sẽ được gửi về lãnh đạo xã và phường để giúp các địa phương chủ động phòng ngừa tai nạn hiệu quả hơn.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "15/12",
+     "time": "12:43",
+     "link": "https://vnexpress.net/cuc-csgt-gui-du-lieu-vi-pham-giao-thong-ve-xa-phuong-5156269.html"
     }
    ]
   },
@@ -67,54 +57,64 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Tập đoàn AEON dự kiến đầu tư thêm hai tỷ USD vào Việt Nam",
-     "summary": "AEON công bố kế hoạch rót thêm nguồn vốn lớn đến năm 2030 để mở rộng hệ thống bán lẻ hiện đại và chuỗi cung ứng trên cả nước.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "14/12",
-     "time": "15:48",
-     "link": "https://thanhnien.vn/tap-doan-aeon-se-dau-tu-them-khoang-2-ti-usd-vao-viet-nam-185261214150051473.htm"
-    },
-    {
-     "title": "Tập đoàn Trump thúc đẩy dự án Tháp Trump và khu đô thị tại Việt Nam",
-     "summary": "Tập đoàn Trump phối hợp cùng các đối tác trong nước để đẩy nhanh tiến độ triển khai dự án bất động sản lớn tại Hưng Yên và Hà Nội.",
+     "title": "Techcombank chi hơn 300 tỷ đồng hợp tác với công ty AI của tiến sĩ Phạm Hy Hiếu",
+     "summary": "Techcombank dự kiến đầu tư hơn 306 tỷ đồng trong 5 năm tới để triển khai các nền tảng dữ liệu và trí tuệ nhân tạo với doanh nghiệp do tiến sĩ Phạm Hy Hiếu lãnh đạo.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "14/12",
-     "time": "16:40",
-     "link": "https://vnexpress.net/tap-doan-trump-muon-thuc-day-du-an-thap-trump-tai-ha-noi-5156057.html"
+     "date": "15/12",
+     "time": "13:37",
+     "link": "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html"
     },
     {
-     "title": "Vietnam Airlines và Sun PhuQuoc Airways ký thỏa thuận mua máy bay Mỹ",
-     "summary": "Các hãng hàng không Việt Nam ký hợp đồng thuê máy bay Boeing trị giá hàng tỷ USD và thỏa thuận hợp tác chiến lược về động cơ.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "14/12",
-     "time": "12:52",
-     "link": "https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html"
-    },
-    {
-     "title": "Thương hiệu bánh ngọt và cà phê Thái Lan sắp khai trương tại Việt Nam",
-     "summary": "Chuỗi cửa hàng nổi tiếng After You của Thái Lan chuẩn bị ra mắt chi nhánh đầu tiên tại thị trường Việt Nam vào tháng tới.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "14/12",
-     "time": "03:45",
-     "link": "https://vnexpress.net/chuoi-banh-ngot-va-ca-phe-noi-tieng-thai-lan-sap-ve-viet-nam-5155712.html"
-    },
-    {
-     "title": "Thông báo trên VNeID có giá trị pháp lý như văn bản giấy từ tháng 7 năm sau",
-     "summary": "Quy định mới chính thức có hiệu lực từ giữa năm 2027, đánh dấu bước tiến quan trọng trong việc số hóa các thủ tục hành chính.",
+     "title": "Giá vàng thế giới giảm sâu và kéo giá vàng miếng SJC hạ nhiệt",
+     "summary": "Giá vàng thế giới lùi sát mốc 3.650 USD/ounce, kéo giá bán vàng miếng SJC trong nước xuống mức 135,5 triệu đồng/lượng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "17:30",
-     "link": "https://tuoitre.vn/tin-tuc-sang-13-12-tu-1-7-2027-thong-bao-tren-vneid-co-gia-tri-phap-ly-nhu-thong-bao-bang-van-ban-giay-100261213210700984.htm"
+     "date": "15/12",
+     "time": "14:21",
+     "link": "https://tuoitre.vn/gia-vang-hom-nay-15-12-vang-the-gioi-dao-chieu-giam-sau-sjc-giam-500000-dong-luong-100261215065404672.htm"
+    },
+    {
+     "title": "Chính sách thuế mới áp dụng với đất bỏ hoang từ giữa năm 2027",
+     "summary": "Từ ngày 1/7/2027, chính sách thuế đối với đất bỏ hoang và cơ chế tăng nghĩa vụ tài chính sẽ tạo thêm sức ép lên các dự án chậm triển khai.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "15/12",
+     "time": "14:21",
+     "link": "https://tuoitre.vn/lam-sao-de-danh-thue-dat-bo-hoang-trung-doi-tuong-100261214200704811.htm"
+    },
+    {
+     "title": "Bộ Tài chính đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
+     "summary": "Bộ Tài chính làm việc với Citigroup để chuẩn bị cho nhu cầu huy động vốn đầu tư công giai đoạn 2026-2030 ước tính khoảng 1.480 tỷ USD.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "15/12",
+     "time": "13:40",
+     "link": "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html"
+    },
+    {
+     "title": "Việt Nam vươn lên vị trí thứ tám thế giới về kim lượng xuất khẩu chip",
+     "summary": "Sự phát triển mạnh mẽ của ngành bán dẫn giúp Việt Nam leo lên top đầu thế giới về xuất khẩu chip, đặt ra bài toán nâng cao giá trị nội địa.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "15/12",
+     "time": "14:21",
+     "link": "https://tuoitre.vn/xuat-khau-chip-dung-thu-tam-the-gioi-viet-nam-dang-o-dau-va-co-duoc-nhung-gi-100261212181309323.htm"
+    },
+    {
+     "title": "Nutifood công bố ba trọng tâm chiến lược phát triển dinh dưỡng năm 2027",
+     "summary": "Doanh nghiệp tập trung mở rộng danh mục giải pháp dinh dưỡng theo thể trạng, phát triển sản phẩm cho người trưởng thành và đẩy mạnh nghiên cứu lâm sàng.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "15/12",
+     "time": "14:00",
+     "link": "https://thanhnien.vn/ba-trong-tam-phat-trien-dinh-duong-cua-nutifood-trong-nam-2027-185261215131852889.htm"
     }
    ]
   },
@@ -124,64 +124,118 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Trung Quốc hạ thủy tàu thu hồi tên lửa tự hành nặng gần 26.000 tấn",
-     "summary": "Tàu vận hành từ xa Thiên Cử được ra mắt nhằm hỗ trợ thu hồi tên lửa tái sử dụng, tăng năng lực cạnh tranh trong ngành hàng không vũ trụ.",
+     "title": "Apple phát hành iOS 27.3 chính thức tích hợp Siri AI tiếng Việt",
+     "summary": "Bản cập nhật mới của Apple mang đến khả năng hỗ trợ tiếng Việt cho Siri AI cùng ứng dụng Sức khỏe được làm mới hoàn toàn dựa trên Apple Intelligence.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "14/12",
-     "time": "14:11",
-     "link": "https://vnexpress.net/trung-quoc-ha-thuy-tau-thu-hoi-ten-lua-tu-hanh-25-900-tan-5155924.html"
+     "date": "15/12",
+     "time": "01:20",
+     "link": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html"
     },
     {
-     "title": "Giáo sư Terence Tao nhận định trí tuệ nhân tạo thay đổi vị thế con người",
-     "summary": "Giới chuyên gia cho rằng sự trỗi mạnh mẽ của AI đang khiến quan niệm nhân loại là trung tâm của vũ trụ trí tuệ không còn chính xác.",
+     "title": "Apple lý giải nguyên nhân Siri AI hỗ trợ tiếng Việt chỉ sau hai tháng",
+     "summary": "Kiến trúc hệ thống mới cùng chiến lược ưu tiên thị trường Việt Nam giúp Apple đưa tiếng Việt lên trợ lý ảo Siri trong thời gian ngắn.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "14/12",
-     "time": "11:21",
-     "link": "https://vnexpress.net/than-dong-terence-tao-tri-tue-con-nguoi-khong-con-la-trung-tam-5155872.html"
+     "date": "15/12",
+     "time": "08:00",
+     "link": "https://vnexpress.net/pho-chu-tich-apple-chia-se-ly-do-siri-ai-co-tieng-viet-sau-hai-thang-5155954.html"
     },
     {
-     "title": "Apple có thể dừng dòng iPhone siêu mỏng sau thế hệ Air 2",
-     "summary": "Các nguồn tin công nghệ cho biết Apple chưa có kế hoạch phát triển phiên bản tiếp theo, khép lại chuỗi smartphone siêu mỏng sau hai đời.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "14/12",
-     "time": "10:19",
-     "link": "https://vnexpress.net/air-2-co-the-la-the-he-cuoi-cua-dong-iphone-sieu-mong-5155694.html"
-    },
-    {
-     "title": "Huawei cung cấp hệ sinh thái đám mây AI với hàng nghìn tài nguyên",
-     "summary": "Huawei Cloud tung ra hàng nghìn tài sản chung và chuyên ngành thông qua các nền tảng mã nguồn mở để hỗ trợ nhà phát triển.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "14/12",
-     "time": "15:31",
-     "link": "https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html"
-    },
-    {
-     "title": "Sân bay Changi xác nhận lộ dữ liệu cá nhân của 1,7 triệu hành khách",
-     "summary": "Hệ thống an ninh của sân bay bị xâm phạm trái phép, khiến thông tin hộ chiếu và dữ liệu cá nhân của lượng lớn hành khách bị rò rỉ.",
+     "title": "Tin tặc sử dụng AI tấn công gần 80 cơ quan chính quyền và NASA",
+     "summary": "Một chiến dịch tấn công mạng quy mô lớn khai thác lỗ hổng phần mềm Microsoft đã nhắm vào NASA, Bộ Năng lượng và nhiều cơ quan chính phủ Mỹ.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "17:30",
-     "link": "https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm"
+     "date": "15/12",
+     "time": "14:21",
+     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm"
     },
     {
-     "title": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
-     "summary": "Doanh nghiệp Việt Nam chính thức giới thiệu giải pháp internet vệ tinh tốc độ cao của Starlink đến thị trường khách hàng doanh nghiệp.",
+     "title": "Phòng thí nghiệm đóng gói vi mạch tiên tiến đầu tiên đi vào vận hành",
+     "summary": "Dự án VSAP Lab giai đoạn 1 chính thức hoạt động, giúp các nhóm thiết kế chip tại Việt Nam có thể chế tạo mẫu và kiểm thử trong nước.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "15/12",
+     "time": "11:58",
+     "link": "https://vnexpress.net/phong-thi-nghiem-dong-goi-vi-mach-tien-tien-bat-dau-van-hanh-5156325.html"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "name": "Quảng cáo & AI",
+   "color": "--c-work",
+   "items": [
+    {
+     "title": "Mạng lưới 2.500 xe buýt tại TP.HCM vận hành nhờ hệ thống bộ não số",
+     "summary": "Hệ thống giao thông công cộng với 182 tuyến xe buýt tại TP.HCM đang được điều phối liên tục thông qua nền tảng công nghệ số tự động.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "14/12",
-     "time": "17:30",
-     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
+     "date": "15/12",
+     "time": "14:21",
+     "link": "https://tuoitre.vn/mang-luoi-2500-xe-buyt-tai-tphcm-duoc-van-hanh-voi-chi-7-nguoi-va-bo-nao-so-thong-minh-100261215000505763.htm"
+    },
+    {
+     "title": "Bộ Công Thương định hướng doanh nghiệp chuyển từ gia công sang làm thương hiệu",
+     "summary": "Cơ quan quản lý khuyến nghị các doanh nghiệp lớn cần tăng tỷ lệ nội địa hóa và chuyển dịch trọng tâm sang xuất khẩu bằng thương hiệu riêng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "15/12",
+     "time": "03:12",
+     "link": "https://vnexpress.net/bo-cong-thuong-doanh-nghiep-can-chuyen-tu-gia-cong-sang-ban-bang-thuong-hieu-viet-5156147.html"
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "name": "Cuộc sống",
+   "color": "--c-life",
+   "items": [
+    {
+     "title": "Bốn đoạn đường quanh vòng xoay Dân Chủ chuyển thành đường một chiều",
+     "summary": "Một số đoạn trên đường Cách Mạng Tháng Tám, Võ Thị Sáu, Nguyễn Thông và Lý Chính Thắng chuyển thành một chiều từ ngày 19/12 để thi công metro.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "15/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/bon-doan-duong-quanh-vong-xoay-dan-chu-chuyen-thanh-mot-chieu-5156122.html"
+    },
+    {
+     "title": "TP.HCM hoàn tất giải phóng mặt bằng để mở rộng đường Lương Định Của",
+     "summary": "100% hộ dân đã bàn giao mặt bằng giúp dự án mở rộng đường Lương Định Của lên 30 mét tại TP.HCM đi đến giai đoạn triển khai thuận lợi.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "15/12",
+     "time": "13:22",
+     "link": "https://thanhnien.vn/tphcm-mo-rong-duong-luong-dinh-cua-len-30-met-100-ho-dan-da-giao-mat-bang-185261215130219169.htm"
+    },
+    {
+     "title": "TP.HCM xuất hiện mưa dông trái mùa vào chiều tối dù đã bước vào mùa khô",
+     "summary": "Dù đang trong mùa khô, TP.HCM vẫn ghi nhận những cơn mưa dông và sấm sét vào chiều tối do ảnh hưởng của các hình thế thời tiết đặc thù.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "15/12",
+     "time": "14:21",
+     "link": "https://tuoitre.vn/cuoi-nam-ma-tphcm-con-mua-dong-sam-set-sap-toi-co-lanh-khong-100261215105811345.htm"
+    },
+    {
+     "title": "Học sinh giành học bổng 9,5 tỷ đồng du học Mỹ nhờ bài luận về bát canh rau đay",
+     "summary": "Trần Lương Huy giành vé vào Đại học Colgate với học bổng 91.000 USD mỗi năm nhờ bài luận cảm động về bà ngoại kết hợp hồ sơ học thuật dày dặn.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "15/12",
+     "time": "05:06",
+     "link": "https://vnexpress.net/gianh-hoc-bong-9-5-ty-dong-du-hoc-my-voi-bai-luan-ve-bat-canh-rau-day-cua-ba-5155846.html"
     }
    ]
   }
