@@ -1,36 +1,36 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Địa lý",
-   "title": "Điểm cực Tây của Việt Nam nằm ở đâu?",
-   "body": "Nhiều người nghĩ điểm cực Tây nằm ở Điện Biên, nhưng thực tế A Pa Chải mới là ngã ba biên giới Việt Nam - Lào - Trung Quốc. Nơi đây nổi tiếng với câu râm ran 'một con gà gáy cả ba nước đều nghe'."
+   "topic": "Vũ trụ",
+   "title": "Mặt Trăng thực chất đang dần rời xa Trái Đất mỗi năm",
+   "body": "Do lực thủy triều, Mặt Trăng đang dịch chuyển ra xa Trái Đất khoảng 3,8 cm mỗi năm. Điều này làm cho các ngày trong lịch sử Trái Đất ngắn hơn và hiện tượng này sẽ tiếp tục kéo dài trong hàng tỷ năm tới."
   },
   {
-   "topic": "Vũ trụ",
-   "title": "Mưa kim cương không chỉ có trên sao Mộc?",
-   "body": "Các nhà khoa học phát hiện ra rằng trên sao Hải Vương và sao Thiên Vương, áp suất cực lớn biến metan thành những trận mưa kim cương nguyên chất rơi xuống lõi hành tinh."
+   "topic": "Cơ thể người",
+   "title": "Xương của con người thực ra cứng hơn cả bê tông nguyên chất",
+   "body": "Về mặt lý thuyết chịu lực, một khối xương người có khả năng chịu đựng trọng lượng lớn hơn cả khối bê tông có cùng kích thước. Sự kết hợp giữa collagen mềm dẻo và khoáng chất cứng giúp xương vừa chắc chắn lại vừa đàn hồi."
   },
   {
    "topic": "Lịch sử Việt Nam",
-   "title": "Bức thư mang tính bước ngoặt của vua Quang Trung",
-   "body": "Trong chiến dịch đại phá quân Thanh, vua Quang Trung đã gửi một bức thư ngoại giao khéo léo cho Tôn Sĩ Nghị để hoãn binh, thể hiện tài thao lược xuất chúng của người anh hùng áo vải."
-  },
-  {
-   "topic": "Động vật",
-   "title": "Loài cá có thể đổi giới tính theo ý muốn",
-   "body": "Cá hề, loài nổi tiếng trong phim hoạt hình, có khả năng chuyển đổi giới tính từ đực sang cái nếu con cái đầu đàn qua đời, giúp duy trì nòi giống trong các rạn san hô."
-  },
-  {
-   "topic": "Công nghệ",
-   "title": "Mật khẩu đầu tiên trong lịch sử loài người",
-   "body": "Mật khẩu máy tính đầu tiên trên thế giới được tạo ra vào năm 1961 tại Viện Công nghệ Massachusetts (MIT) nhằm cho phép nhiều người dùng chia sẻ một máy tính duy nhất."
+   "title": "Bí mật đằng sau những đồng tiền xu cổ thời Đinh - Lê",
+   "body": "Đồng tiền Thái Bình Hưng Bảo do triều Đinh phát hành là đồng tiền kim loại đầu tiên của lịch sử Việt Nam. Dù nhỏ bé, chúng đánh dấu bước ngoặt tự chủ hoàn toàn về tài chính và thương mại của nước ta với các quốc gia khác."
   },
   {
    "topic": "Ẩm thực",
-   "title": "Nguồn gốc bất ngờ của chiếc bánh sừng bò",
-   "body": "Bánh croissant nổi tiếng của Pháp thực chất bắt nguồn từ Áo. Nó được làm hình chiếc lưỡi liềm để kỷ niệm chiến thắng của người Vienna trước Đế quốc Ottoman vào thế kỷ 17."
+   "title": "Cà phê luwak đắt đỏ từng có nguồn gốc từ sự cấm đoán",
+   "body": "Loại cà phê chồn nổi tiếng thế giới ra đời do nông dân dưới thời thuộc địa Pháp bị cấm hái cà phê để uống. Họ buộc phải nhặt những hạt cà phê chưa tiêu hóa từ phân chồn hương, vô tình tạo ra hương vị độc đáo và đắt đỏ nhất."
+  },
+  {
+   "topic": "Động vật",
+   "title": "Loài bạch tuộc sở hữu đến ba trái tim và máu màu xanh lam",
+   "body": "Bạch tuộc có tới ba trái tim để bơm máu đi nuôi cơ thể, trong đó có hai tim dành riêng cho việc đưa máu qua mang. Máu của chúng có màu xanh lam vì chứa chất hemocyanin giàu đồng giúp vận chuyển oxy hiệu quả dưới đáy biển."
+  },
+  {
+   "topic": "Khoa học",
+   "title": "Nước ấm thực sự có thể đóng băng nhanh hơn nước lạnh",
+   "body": "Hiện tượng này được gọi là hiệu ứng Mpemba, nơi nước ấm ở nhiệt độ thích hợp sẽ chuyển sang trạng thái đóng băng nhanh hơn nước lạnh ban đầu. Các nhà khoa học vẫn đang tranh cãi về cơ chế vật lý phức tạp đằng sau hiện tượng kỳ lạ này."
   }
  ]
 }
