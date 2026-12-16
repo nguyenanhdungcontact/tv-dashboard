@@ -1,36 +1,36 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Động vật",
-   "title": "Loài chim có khả năng bay lùi độc nhất vô nhị",
-   "body": "Chim ruồi là loài chim duy nhất trên thế giới có cấu trúc xương cánh cho phép chúng bay tiến, bay lùi, bay sang hai bên và thậm chí lơ lửng tại chỗ như trực thăng khi đang hút mật hoa."
+   "topic": "Địa lý",
+   "title": "Điểm cực Tây của Việt Nam nằm ở đâu?",
+   "body": "Nhiều người nghĩ điểm cực Tây nằm ở Điện Biên, nhưng thực tế A Pa Chải mới là ngã ba biên giới Việt Nam - Lào - Trung Quốc. Nơi đây nổi tiếng với câu râm ran 'một con gà gáy cả ba nước đều nghe'."
   },
   {
-   "topic": "Địa lý",
-   "title": "Quốc gia duy nhất tiếp giáp với biển và sông lớn",
-   "body": "Bangladesh là nơi hội tụ của ba con sông lớn gồm sông Hằng, Brahmaputra và Meghna trước khi đổ ra vịnh Bengal. Điều này tạo ra một hệ thống đồng bằng ngập nước khổng lồ và vô cùng độc đáo."
+   "topic": "Vũ trụ",
+   "title": "Mưa kim cương không chỉ có trên sao Mộc?",
+   "body": "Các nhà khoa học phát hiện ra rằng trên sao Hải Vương và sao Thiên Vương, áp suất cực lớn biến metan thành những trận mưa kim cương nguyên chất rơi xuống lõi hành tinh."
+  },
+  {
+   "topic": "Lịch sử Việt Nam",
+   "title": "Bức thư mang tính bước ngoặt của vua Quang Trung",
+   "body": "Trong chiến dịch đại phá quân Thanh, vua Quang Trung đã gửi một bức thư ngoại giao khéo léo cho Tôn Sĩ Nghị để hoãn binh, thể hiện tài thao lược xuất chúng của người anh hùng áo vải."
+  },
+  {
+   "topic": "Động vật",
+   "title": "Loài cá có thể đổi giới tính theo ý muốn",
+   "body": "Cá hề, loài nổi tiếng trong phim hoạt hình, có khả năng chuyển đổi giới tính từ đực sang cái nếu con cái đầu đàn qua đời, giúp duy trì nòi giống trong các rạn san hô."
   },
   {
    "topic": "Công nghệ",
-   "title": "Bức ảnh đầu tiên được đăng lên internet có gì đặc biệt?",
-   "body": "Bức ảnh đầu tiên xuất hiện trên World Wide Web vào năm 1992 không phải phong cảnh hay con người, mà là hình ảnh chỉnh sửa kỹ thuật số của một ban nhạc hài kịch nghiệp dư gồm bốn nhân viên CERN."
+   "title": "Mật khẩu đầu tiên trong lịch sử loài người",
+   "body": "Mật khẩu máy tính đầu tiên trên thế giới được tạo ra vào năm 1961 tại Viện Công nghệ Massachusetts (MIT) nhằm cho phép nhiều người dùng chia sẻ một máy tính duy nhất."
   },
   {
-   "topic": "Khoa học",
-   "title": "Nước có thể tồn tại ở ba trạng thái cùng một lúc",
-   "body": "Trong vật lý học, điểm ba của nước là điều kiện nhiệt độ và áp suất độc đáo nơi nước đá, nước lỏng và hơi nước có thể cùng tồn tại cân bằng tuyệt đối trong cùng một không gian."
-  },
-  {
-   "topic": "Ngôn ngữ",
-   "title": "Nguồn gốc bất ngờ của từ 'Sandwich'",
-   "body": "Tên gọi món ăn nhanh quen thuộc này xuất phát từ John Montagu, Bá tước thứ 4 xứ Sandwich ở Anh. Ông là người đã kẹp thịt vào giữa hai lát bánh mì để vừa có thể ăn vừa chơi bài mà không cần rời bàn."
-  },
-  {
-   "topic": "Lịch sử thế giới",
-   "title": "Món nĩa ăn uống từng bị coi là tội lỗi ở châu Âu",
-   "body": "Vào thế kỷ XI, khi chiếc nĩa đầu tiên được giới thiệu vào châu Âu qua các buổi tiệc hoàng gia, giới tu sĩ đã kịch liệt lên án vì cho rằng việc dùng công cụ bằng kim loại để gắp thức ăn là hành vi xúc phạm Chúa."
+   "topic": "Ẩm thực",
+   "title": "Nguồn gốc bất ngờ của chiếc bánh sừng bò",
+   "body": "Bánh croissant nổi tiếng của Pháp thực chất bắt nguồn từ Áo. Nó được làm hình chiếc lưỡi liềm để kỷ niệm chiến thắng của người Vienna trước Đế quốc Ottoman vào thế kỷ 17."
   }
  ]
 }
