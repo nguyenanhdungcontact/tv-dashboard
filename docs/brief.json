@@ -1,8 +1,8 @@
 {
  "date": "2026-12-16",
- "updated": "Cập nhật 11:40 thứ Tư, 16/12/2026",
- "generated_at": "2026-12-16T11:40+07:00",
- "model": "gemini-flash-lite-latest",
+ "updated": "Cập nhật 17:07 thứ Tư, 16/12/2026",
+ "generated_at": "2026-12-16T17:07+07:00",
+ "model": "rss",
  "sections": [
   {
    "id": "hot",
@@ -10,28 +10,38 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Nhiều lãnh đạo tại hội nghị G20 cảnh báo rủi ro kinh tế do trí tuệ nhân tạo gây ra",
-     "summary": "Nhiều lãnh đạo tại hội nghị G20 đã thúc giục xây dựng cơ chế quản lý rủi ro kinh tế từ AI, trong khi phía Mỹ muốn doanh nghiệp tự giám sát.",
+     "title": "Xác minh người quảng cáo dịch vụ tham quan 'chui' cây thông cô đơn ở Đà Lạt",
+     "summary": "Một người đàn ông ở Đà Lạt đăng thông tin nhận bán vé, đưa khách tham quan cây thông cô đơn và ba cây thông ven hồ Đankia - Suối Vàng, dù chưa được Vườn quốc gia Bidoup - Núi Bà hợp tác.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "16/12",
+     "time": "17:04",
+     "link": "https://thanhnien.vn/xac-minh-nguoi-quang-cao-dich-vu-tham-quan-chui-cay-thong-co-don-o-da-lat-185261216161434266.htm"
+    },
+    {
+     "title": "Tàu hộ vệ tên lửa chống ngầm đa năng hiện đại nhất Việt Nam",
+     "summary": "Được khởi công đóng mới tại Đà Nẵng hồi đầu tháng 8, tàu hộ vệ tên lửa chống ngầm đa năng được giới thiệu dưới dạng mô hình tại Triển lãm Quốc phòng quốc tế Việt Nam 2026.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "16/12",
-     "time": "00:02",
-     "link": "https://vnexpress.net/rui-ro-kinh-te-tu-ai-lam-nong-g20-5156485.html"
+     "time": "00:00",
+     "link": "https://vnexpress.net/tau-ho-ve-ten-lua-chong-ngam-da-nang-hien-dai-nhat-viet-nam-5156056.html"
     },
     {
-     "title": "Phó thủ tướng yêu cầu cắt giảm tối đa các khâu trung gian kinh doanh xăng dầu",
-     "summary": "Chính phủ yêu cầu khắc phục tình trạng mua bán lòng vòng nhưng đảm bảo không để quá trình sắp xếp lại thị trường gây đứt gãy nguồn cung.",
+     "title": "Ngoại trưởng Mỹ lên tiếng về bức ảnh 'ngồi riêng' với Ngoại trưởng Nga",
+     "summary": "Ngoại trưởng Mỹ không tiết lộ nội dung trao đổi khi ngồi riêng với người đồng cấp Nga trong bữa tiệc ở Mar-a-Lago, nhưng khẳng định đó là điều \"cần thiết\".",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "16/12",
-     "time": "06:30",
-     "link": "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html"
+     "time": "10:56",
+     "link": "https://vnexpress.net/ngoai-truong-my-len-tieng-ve-buc-anh-ngoi-rieng-voi-ngoai-truong-nga-5156659.html"
     },
     {
-     "title": "Bộ Nội vụ đề xuất sắp xếp công chức theo vị trí việc làm từ ngày 1 tháng 1 năm 2027",
-     "summary": "Việc tuyển dụng, bố trí và quản lý công chức sẽ căn cứ vào vị trí việc làm và mức độ phức tạp thay cho cơ chế quản lý theo ngạch hiện nay.",
+     "title": "Công chức dự kiến được sắp xếp theo vị trí việc làm từ 1/1/2027",
+     "summary": "Bộ Nội vụ đề xuất từ 1/1/2027, việc tuyển dụng, bố trí, sử dụng và quản lý công chức căn cứ vào vị trí việc làm và mức độ phức tạp của công việc, thay cho cơ chế quản lý theo ngạch hiện nay.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -40,34 +50,44 @@
      "link": "https://vnexpress.net/cong-chuc-du-kien-duoc-sap-xep-theo-vi-tri-viec-lam-tu-1-1-2027-5156235.html"
     },
     {
-     "title": "Ba tuyến cao tốc lùi kế hoạch tăng phí giao thông qua dịp Tết Nguyên đán 2027",
-     "summary": "Cao tốc Hà Nội - Hải Phòng và Cam Lâm - Vĩnh Hảo lùi lịch tăng phí đến sau Tết, riêng tuyến Pháp Vân - Cầu Giẽ giữ nguyên mức phí cả năm.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "15/12",
-     "time": "18:05",
-     "link": "https://vnexpress.net/ba-tuyen-cao-toc-chua-tang-phi-truoc-tet-5156438.html"
-    },
-    {
-     "title": "Cục Cảnh sát giao thông nghiên cứu giảm mức phạt với một số lỗi vi phạm nhẹ",
-     "summary": "Cơ quan chức năng xem xét giảm tiền phạt lỗi đi quá vạch dừng khi đèn đỏ và áp dụng hình thức cảnh cáo người không đội mũ bảo hiểm lần đầu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "15/12",
-     "time": "16:43",
-     "link": "https://vnexpress.net/cuc-csgt-neu-cac-loi-giao-thong-co-the-duoc-giam-phat-5156361.html"
-    },
-    {
-     "title": "Thủ tướng yêu cầu xử lý nghiêm các vi phạm giao thông trực tiếp gây tai nạn dịp Tết",
-     "summary": "Các lực lượng chức năng được yêu cầu tổ chức kiểm soát và xử lý thường xuyên vi phạm nồng độ cồn trong đợt cao điểm đầu năm 2027.",
+     "title": "Khen thưởng hai chiến sĩ công an dũng cảm cứu nữ sinh đuối nước ở hồ Tàu Voi",
+     "summary": "Phát hiện một học sinh bị đuối nước, Thượng úy Bính nhanh chóng lao xuống hồ để tiếp cận nạn nhân, còn Thiếu tá Sáng chuẩn bị dây để cùng xuống nước tiếp ứng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/nhung-vi-pham-giao-thong-duoc-thu-tuong-yeu-cau-xu-ly-nghiem-trong-dip-tet-2027-100261216084329466.htm"
+     "time": "17:07",
+     "link": "https://tuoitre.vn/khen-thuong-hai-chien-si-cong-an-dung-cam-cuu-nu-sinh-duoi-nuoc-o-ho-tau-voi-100261216142801248.htm"
+    },
+    {
+     "title": "Sức hút bền bỉ của váy, áo tay ngắn trong tủ đồ hiện đại",
+     "summary": "Một chiếc áo tay ngắn có thể trẻ trung khi phối cùng denim hay nữ tính với chân váy ngắn. Những chiếc váy ngắn tay cũng là gợi ý đáng cân nhắc cho các cô gái muốn tiết kiệm thời gian mà vẫn giữ được nét năng động.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "16/12",
+     "time": "16:00",
+     "link": "https://thanhnien.vn/thoi-trang-tre/suc-hut-ben-bi-cua-vay-ao-tay-ngan-trong-tu-do-hien-dai-185261215091341274.htm"
+    },
+    {
+     "title": "Tái diễn cuộc gọi nháy máy, người dân cần đối phó thế nào?",
+     "summary": "Thời gian gần đây, tình trạng người dân liên tục nhận được các cuộc gọi từ số điện thoại lạ, chỉ đổ chuông trong vài giây rồi ngắt kết nối, hoặc khi vừa bắt máy thì đầu dây bên kia hoàn toàn im lặng.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "16/12",
+     "time": "16:15",
+     "link": "https://thanhnien.vn/tai-dien-cuoc-goi-nhay-may-nguoi-dan-can-doi-pho-the-nao-185261216154553835.htm"
+    },
+    {
+     "title": "Miền Bắc đón thêm không khí lạnh, có nơi dưới 11 độ",
+     "summary": "Không khí lạnh tăng cường khiến miền Bắc có mưa, trời rét, vùng núi có nơi rét đậm, rét hại; nhiệt độ thấp nhất ở đồng bằng phổ biến 14-17 độ C.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "10:28",
+     "link": "https://vnexpress.net/mien-bac-don-them-khong-khi-lanh-co-noi-duoi-11-do-5156694.html"
     }
    ]
   },
@@ -77,104 +97,84 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Nhiều chặng bay Tết hai chiều ghi nhận tình trạng hết vé sớm trước kỳ nghỉ",
-     "summary": "Nhiều chuyến bay từ Thành phố Hồ Chí Minh đi miền Bắc và miền Trung đã kín chỗ vào những ngày cao điểm dù còn gần hai tháng nữa.",
+     "title": "Brazil, Canada, Mexico bắt tay trước sức ép thuế quan Mỹ",
+     "summary": "Brazil, Canada và Mexico công bố khuôn khổ hợp tác mới về thương mại, đầu tư, nhưng khẳng định \"không nhằm chống lại\" Mỹ.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "16/12",
-     "time": "06:03",
-     "link": "https://vnexpress.net/nhieu-chang-bay-tet-hai-chieu-het-ve-som-5156250.html"
+     "time": "14:17",
+     "link": "https://vnexpress.net/brazil-canada-mexico-bat-tay-truoc-suc-ep-thue-quan-my-5156617.html"
     },
     {
-     "title": "Nhân viên văn phòng đối mặt vòng lặp càng dùng trí tuệ nhân tạo càng bận rộn",
-     "summary": "Tốc độ xử lý công việc nhanh hơn nhờ AI khiến người lao động phát sinh thêm nhiệm vụ và phải chịu kỳ vọng cao hơn về năng suất.",
+     "title": "Cuộc đua giao đồ ăn tại Việt Nam: Phí cao, khách thà tự đi mua",
+     "summary": "Các ứng dụng giao đồ ăn đang cạnh tranh khốc liệt tại thị trường Việt Nam, nơi người tiêu dùng rất nhạy cảm về giá, sẵn sàng đổi ứng dụng hoặc tự ra hàng quán mua nếu thấy phí quá cao.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "16/12",
+     "time": "17:07",
+     "link": "https://tuoitre.vn/cuoc-dua-giao-do-an-tai-viet-nam-phi-cao-khach-tha-tu-di-mua-100261216132819471.htm"
+    },
+    {
+     "title": "Agribank hỗ trợ 30 tỷ đồng xây nhà văn hóa cho đồng bào Cơ Tu",
+     "summary": "Agribank trao 30 tỷ đồng, hỗ trợ xây dựng nhà văn hóa xã Sông Vàng (Đà Nẵng), góp phần cải thiện điều kiện sinh hoạt cộng đồng và bảo tồn bản sắc văn hóa của đồng bào Cơ Tu.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "16/12",
-     "time": "00:00",
-     "link": "https://vnexpress.net/vong-lap-cang-dung-ai-cang-ban-ron-cua-dan-van-phong-5155014.html"
+     "time": "15:00",
+     "link": "https://vnexpress.net/agribank-ho-tro-30-ty-dong-xay-nha-van-hoa-cho-dong-bao-co-tu-5156825.html"
     },
     {
-     "title": "Bộ Công Thương yêu cầu các nhà máy thủy điện tích nước tối đa cho mùa khô",
-     "summary": "Động thái này diễn ra trong bối cảnh sản lượng điện từ nguồn thủy điện năm tới dự kiến thấp hơn nhiều so với kịch bản cơ sở.",
+     "title": "Giá vàng hôm nay 16-12: Vàng thế giới tăng trở lại; Vàng nhẫn SJC và PNJ chênh 4,3 triệu đồng",
+     "summary": "Giá vàng thế giới hồi phục về vùng 3.700 USD/ounce nhờ lực mua bắt đáy. Trong nước, chênh lệch giá bán vàng nhẫn SJC và PNJ nới rộng lên 4,3 triệu đồng/lượng.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "16/12",
+     "time": "17:07",
+     "link": "https://tuoitre.vn/gia-vang-hom-nay-16-12-vang-the-gioi-tang-tro-lai-vang-nhan-sjc-va-pnj-chenh-43-trieu-dong-100261216070127438.htm"
+    },
+    {
+     "title": "Sân bay Phú Quốc đón 7,6 triệu lượt khách từ khi Sun Group vận hành",
+     "summary": "Cảng HKQT Phú Quốc phục vụ hơn 7,6 triệu lượt khách, tăng 38% so với cùng kỳ, đạt hơn 48.000 lượt cất, hạ cánh, sau gần một năm được Sun Group vận hành.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "15/12",
-     "time": "21:01",
-     "link": "https://vnexpress.net/nha-may-thuy-dien-giam-phat-de-danh-nuoc-cho-mua-kho-2027-5156546.html"
+     "date": "16/12",
+     "time": "16:00",
+     "link": "https://vnexpress.net/san-bay-phu-quoc-don-7-6-trieu-luot-khach-tu-khi-sun-group-van-hanh-5156856.html"
     },
     {
-     "title": "Thu nhập bình quân lao động ngành đồ uống gấp đôi mức trung bình cả nước",
-     "summary": "Giai đoạn 2021-2025, người lao động làm việc tại các doanh nghiệp ngành đồ uống đạt mức thu nhập 16 triệu đồng mỗi tháng.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "15/12",
-     "time": "19:11",
-     "link": "https://vnexpress.net/thu-nhap-lao-dong-nganh-do-uong-cao-gap-doi-binh-quan-ca-nuoc-5156481.html"
-    },
-    {
-     "title": "Việt Nam và Mỹ hoàn tất đàm phán hiệp định thương mại đối ứng",
-     "summary": "Thỏa thuận này mở ra thêm nhiều cơ hội hợp tác kinh tế và củng cố niềm tin của nhà đầu tư vào triển vọng thị trường chứng khoán.",
+     "title": "Lùi thời gian tăng phí loạt tuyến cao tốc: Quyết định kịp thời, hợp lòng dân",
+     "summary": "Việc lùi thời điểm tăng phí ở 3 tuyến cao tốc nhận được sự đồng tình từ người dân, hiệp hội vận tải và các nhà xe, tạo thêm dư địa ổn định giá vé và nhịp đi lại cuối năm.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/viet-nam-my-hoan-tat-dam-phan-thuong-mai-chung-khoan-nam-2027-co-them-co-hoi-gi-100261215113708627.htm"
+     "time": "17:07",
+     "link": "https://tuoitre.vn/lui-thoi-gian-tang-phi-loat-tuyen-cao-toc-quyet-dinh-kip-thoi-hop-long-dan-100261216115043677.htm"
     },
     {
-     "title": "Nông sản Việt Nam chuẩn bị áp dụng hệ thống định danh căn cước số",
-     "summary": "Mỗi lô hàng xuất khẩu sẽ được gắn mã định danh trên nền tảng quốc gia để lưu vết toàn bộ quá trình từ nhà vườn đến doanh nghiệp.",
+     "title": "Đọc nhanh 16-12: PNJ bổ nhiệm lãnh đạo là người Hà Lan, khối ngoại mua ròng FPT 10 phiên liên tiếp",
+     "summary": "Chứng khoán Mỹ giảm điểm phiên 15-12. Trong nước, nhiều thông tin cập nhật về PNJ, FPT, VPS, SGT, quỹ VEIL của Dragon Capital.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/nong-san-phai-co-can-cuoc-so-nha-vuon-doanh-nghiep-can-chuan-bi-gi-100261215144218672.htm"
+     "time": "17:07",
+     "link": "https://tuoitre.vn/doc-nhanh-16-12-pnj-bo-nhiem-lanh-dao-la-nguoi-ha-lan-khoi-ngoai-mua-rong-fpt-10-phien-lien-tiep-100261216063121232.htm"
     },
     {
-     "title": "Kim ngạch xuất khẩu thủy sản vượt mốc 12 tỷ rưỡi đô la Mỹ trong năm nay",
-     "summary": "Ngành thủy sản đạt mức cao nhất từ trước đến nay dù phải đối mặt với nhiều thách thức từ các rào cản thuế quan quốc tế.",
+     "title": "Công an Quảng Ninh vào cuộc gỡ vướng thủ tục giao biển cho người dân",
+     "summary": "Công an thành phố Quảng Ninh phối hợp các sở, ngành làm rõ điều kiện cư trú, hướng dẫn xác minh dữ liệu dân cư, góp phần tháo gỡ vướng mắc trong giao biển nuôi trồng thủy sản.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/thuy-san-vuot-kho-xuat-khau-dat-125-ti-usd-cao-nhat-tu-truoc-den-nay-100261215204504299.htm"
-    },
-    {
-     "title": "Bộ Tài chính rà soát chính sách bảo hiểm bắt buộc trách nhiệm dân sự xe máy",
-     "summary": "Cơ quan quản lý ghi nhận tỷ lệ xe máy tham gia loại hình bảo hiểm này còn thấp trong tổng số hàng chục triệu phương tiện đang lưu hành.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/chi-17-xe-may-co-bao-hiem-bat-buoc-bo-tai-chinh-noi-gi-100261215203842809.htm"
-    },
-    {
-     "title": "Doanh nghiệp xuất khẩu tìm giải pháp giảm chi phí logistics đường biển",
-     "summary": "Chi phí vận chuyển chiếm tỷ trọng lớn trong giá thành khiến các hiệp hội phải tính chuyện gom hàng để đàm phán trực tiếp với hãng tàu.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/doanh-nghiep-viet-xuat-khau-lon-vi-sao-van-o-the-hang-can-tau-10026121518001361.htm"
-    },
-    {
-     "title": "Chuyên gia đề xuất giải pháp tăng cường năng lực vốn cho hệ thống ngân hàng",
-     "summary": "Tổng tài sản của hệ thống ngân hàng đạt mức rất cao nhưng vốn tự có chiếm tỷ trọng nhỏ, đòi hỏi các cơ chế mạnh mẽ hơn để phát triển.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/von-tu-co-chi-chiem-10-tong-tai-san-ngan-hang-viet-kho-vuon-ra-bien-lon-100261215164412263.htm"
+     "time": "17:07",
+     "link": "https://tuoitre.vn/cong-an-quang-ninh-vao-cuoc-go-vuong-thu-tuc-giao-bien-cho-nguoi-dan-100261216104715066.htm"
     }
    ]
   },
@@ -184,18 +184,38 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Nhiều ứng dụng nhắn tin phổ biến triển khai tính năng mã hóa đầu cuối mặc định",
-     "summary": "Các nền tảng liên lạc lớn hiện nay đều bật mặc định chuẩn bảo mật E2EE nhằm bảo vệ nội dung trao đổi của người dùng tốt hơn.",
+     "title": "OpenAI tuyên bố AI giải bài toán trăm năm: Con người sắp mất khả năng kiểm chứng?",
+     "summary": "OpenAI dùng AI bác bỏ giả thuyết Poincaré trơn 4 chiều, nhưng giới chuyên gia cảnh báo lập luận này vượt ngoài khả năng kiểm chứng của con người.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "16/12",
+     "time": "17:07",
+     "link": "https://tuoitre.vn/openai-tuyen-bo-ai-giai-bai-toan-tram-nam-con-nguoi-sap-mat-kha-nang-kiem-chung-100261211003401878.htm"
+    },
+    {
+     "title": "Phát hiện rùa đầu to non cực kỳ quý hiếm ở Vườn quốc gia Bạch Mã",
+     "summary": "Một cá thể rùa đầu to non, loài bò sát được xếp hạng Cực kỳ nguy cấp trong Danh lục Đỏ IUCN, vừa được phát hiện trong môi trường tự nhiên tại Vườn quốc gia Bạch Mã.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "16/12",
-     "time": "10:00",
-     "link": "https://vnexpress.net/ma-hoa-dau-cuoi-tin-nhan-quan-trong-the-nao-5156078.html"
+     "time": "14:34",
+     "link": "https://vnexpress.net/phat-hien-rua-dau-to-non-cuc-ky-quy-hiem-o-vuon-quoc-gia-bach-ma-5156787.html"
     },
     {
-     "title": "Đại diện Viber khẳng định nền tảng không đọc tin nhắn riêng tư của người dùng",
-     "summary": "Hãng công nghệ này cam kết không khai thác dữ liệu hội thoại cá nhân để phục vụ cho việc phát triển các mô hình trí tuệ nhân tạo.",
+     "title": "Tin tặc dùng AI tấn công NASA và gần 80 cơ quan chính quyền Mỹ",
+     "summary": "Một chiến dịch tấn công mạng khai thác lỗ hổng phần mềm Microsoft vừa nhắm vào NASA, Bộ Năng lượng và hàng chục cơ quan chính quyền Mỹ.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "16/12",
+     "time": "17:07",
+     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm"
+    },
+    {
+     "title": "Giám đốc Viber: 'Chúng tôi không đọc tin nhắn người dùng'",
+     "summary": "David Tse, Giám đốc cấp cao của Rakuten Viber, cho biết nền tảng không đọc nội dung tin nhắn của người dùng và không khai thác dữ liệu hội thoại để phát triển AI.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -204,74 +224,44 @@
      "link": "https://vnexpress.net/giam-doc-viber-chung-toi-khong-doc-tin-nhan-nguoi-dung-5156050.html"
     },
     {
-     "title": "Apple hoãn vô thời hạn tính năng trí tuệ nhân tạo ghi âm trên đồng hồ thông minh",
-     "summary": "Hãng công nghệ quyết định dừng phát hành tính năng tóm tắt hội thoại xung quanh người dùng do vướng các lo ngại về quyền riêng tư.",
+     "title": "'Ông lớn' pin LG bị tấn công mạng, nhà máy phải dừng hoạt động",
+     "summary": "LG Energy Solution (Hàn Quốc) xác nhận hệ thống mạng bị tấn công, buộc doanh nghiệp phải tạm dừng hoạt động tại các nhà máy và kích hoạt quy trình ứng phó khẩn cấp.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/apple-hoan-vo-thoi-han-tinh-nang-ai-lang-nghe-hoi-thoai-tren-apple-watch-100261216080502261.htm"
-    },
-    {
-     "title": "Tin tặc khai thác lỗ hổng phần mềm Microsoft để tấn công nhiều cơ quan chính phủ Mỹ",
-     "summary": "Một chiến dịch tấn công mạng quy mô lớn vừa nhắm vào cơ quan hàng không vũ trụ NASA và hàng chục tổ chức chính quyền liên bang.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm"
-    },
-    {
-     "title": "Nhiều nền tảng mạng xã hội lớn gặp sự cố gián đoạn dịch vụ trên diện rộng",
-     "summary": "Người dùng tại nhiều nơi không thể gửi tin nhắn hình ảnh hoặc làm mới bảng tin trên các ứng dụng nhắn tin và mạng xã hội phổ biến.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/facebook-messenger-gap-loi-nguoi-dung-khong-gui-duoc-tin-nhan-hinh-anh-100261214115906791.htm"
-    },
-    {
-     "title": "Nghiên cứu dự báo trí tuệ nhân tạo có thể vượt trội con người trong vài năm tới",
-     "summary": "Báo cáo chuyên sâu cho thấy khả năng AI vượt qua năng lực con người ở nhiều lĩnh vực như lập trình và y học vào cuối thập kỷ này.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm"
-    },
-    {
-     "title": "Sân bay Changi xác nhận sự cố rò rỉ dữ liệu cá nhân của hàng triệu hành khách",
-     "summary": "Hệ thống của cảng hàng không này bị truy cập trái phép, khiến thông tin hộ chiếu và dữ liệu cá nhân của hành khách bịộ lọt.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm"
-    },
-    {
-     "title": "Viễn thông Quốc tế FPT trở thành đại lý ủy quyền cung cấp Internet vệ tinh Starlink",
-     "summary": "Doanh nghiệp trong nước bắt đầu phân phối giải pháp kết nối internet vệ tinh tốc độ cao phục vụ nhu cầu của khách hàng doanh nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
-    },
-    {
-     "title": "Hãng sản xuất pin lớn của Hàn Quốc tạm dừng nhà máy vì sự cố tấn công mạng",
-     "summary": "Doanh nghiệp phải kích hoạt quy trình ứng phó khẩn cấp và ngắt kết nối hệ thống mạng sau khi phát hiện các dấu hiệu xâm nhập trái phép.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
+     "time": "17:07",
      "link": "https://tuoitre.vn/ong-lon-pin-lg-bi-tan-cong-mang-nha-may-phai-dung-hoat-dong-100261207175308969.htm"
+    },
+    {
+     "title": "Từ thiết kế đến chế tạo,Viettel đầu tư dài hạn vào ngành bán dẫn Việt Nam",
+     "summary": "Tại SEMIEXPO Việt Nam 2026, ngoài trưng bày các sản phẩm chip, Trung tâm Bán dẫn Viettel cũng giới thiệu với các chuyên gia trong ngành về dự án đầu tư vào lắp ráp, đóng gói và chế tạo chip.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "16/12",
+     "time": "17:07",
+     "link": "https://tuoitre.vn/tu-thiet-ke-den-che-taoviettel-dau-tu-dai-han-vao-nganh-ban-dan-viet-nam-100261204104632962.htm"
+    },
+    {
+     "title": "Viettel làm mô hình AI hiểu sâu tiếng Việt",
+     "summary": "Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3, được huấn luyện với hơn 80 tỷ token tiếng Việt và có một số điểm làm tốt hơn DeepSeek.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "14:09",
+     "link": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html"
+    },
+    {
+     "title": "41 link cờ bạc bất ngờ xuất hiện trong website cơ quan tài chính New Zealand",
+     "summary": "41 đường dẫn đến các trang casino và cờ bạc trực tuyến bất ngờ được phát hiện trong mã nguồn website một cơ quan tài chính hạ tầng của New Zealand.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "16/12",
+     "time": "17:07",
+     "link": "https://tuoitre.vn/41-link-co-bac-bat-ngo-xuat-hien-trong-website-co-quan-tai-chinh-new-zealand-100261203144822844.htm"
     }
    ]
   },
@@ -281,14 +271,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Câu lạc bộ kết nối phụ nữ vóc dáng nhỏ bé giúp thành viên tự tin trong cuộc sống",
-     "summary": "Nhiều phụ nữ từng tự ti về chiều cao nay tìm thấy không gian chia sẻ kinh nghiệm ăn mặc và phát triển bản thân.",
+     "title": "Insights For Google Search Profiles Now Live Globally",
+     "summary": "Google promised to roll out insights or analytics for your Google Search profiles earlier this month, and today is the day - insights are now live globally for those who have Google Search profiles.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
+     "source": "Search Engine Roundtable",
      "date": "16/12",
-     "time": "06:29",
-     "link": "https://vnexpress.net/cau-lac-bo-cua-4-000-phu-nu-cao-duoi-1-5-m-5155750.html"
+     "time": "00:25",
+     "link": "https://www.seroundtable.com/insights-for-google-search-profiles-42772.html"
+    },
+    {
+     "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+     "summary": "Microsoft Bing is rolling out Temporary AI preferences in Bing Webmaster Tools. This is the first step in the new AI controls that Bing, Google, and others announced back in October.",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "16/12",
+     "time": "03:48",
+     "link": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html"
+    },
+    {
+     "title": "Daily Search Forum Recap: December 15, 2026",
+     "summary": "Here is a recap of what happened in the search forums today...",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "15/12",
+     "time": "22:00",
+     "link": "https://www.seroundtable.com/recap-12-15-2026-42763.html"
+    },
+    {
+     "title": "Google Ads Rolls Out Four AI Max Updates This Week",
+     "summary": "Ginny Marvin, the Google Ads Liaison, announced four new AI Max features aimed to \"make managing AI Max campaigns easier.\" These are rolling out this week and they include:",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "16/12",
+     "time": "00:35",
+     "link": "https://www.seroundtable.com/google-ads-rolls-out-four-ai-max-updates-42773.html"
     }
    ]
   },
@@ -298,91 +318,84 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Nhân viên văn phòng ít tiếp xúc ánh nắng mặt trời có nguy cơ thiếu hụt vitamin D",
-     "summary": "Thói quen ngồi phòng kín cả ngày làm giảm khả năng hấp thu canxi của cơ thể và ảnh hưởng trực tiếp đến sức khỏe của hệ xương.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "16/12",
-     "time": "11:40",
-     "link": "https://tuoitre.vn/ngoi-van-phong-ca-ngay-it-ra-nang-co-the-co-bi-thieu-vitamin-d-giam-hap-thu-canxi-100261215092246354.htm"
-    },
-    {
-     "title": "Chính phủ một số nước khuyến nghị người dân chuẩn bị vật dụng phòng ngừa sự cố mạng",
-     "summary": "Giới chức Canada và New Zealand đưa ra hướng dẫn dự trữ thực phẩm cùng tiền mặt để đề phòng các tình huống tấn công mạng bất ngờ.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "16/12",
-     "time": "11:00",
-     "link": "https://thanhnien.vn/canada-new-zealand-keu-goi-chuan-bi-thuc-pham-tien-mat-truoc-nguy-co-tan-cong-mang-185261216105418636.htm"
-    },
-    {
-     "title": "Giải pháp chăm sóc tinh tế giúp người lớn tuổi thoải mái hơn trong sinh hoạt",
-     "summary": "Sự quan tâm đúng cách và các sản phẩm hỗ trợ phù hợp có thể giúp người cao tuổi tự tin tham gia các hoạt động xã hội hàng ngày.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "16/12",
-     "time": "11:00",
-     "link": "https://thanhnien.vn/cham-soc-ba-me-tinh-te-tu-nhung-nhu-cau-ngai-chia-se-voi-con-cai-185261216094057751.htm"
-    },
-    {
-     "title": "Trạm dừng chân không đồng tại Thành phố Hồ Chí Minh hỗ trợ người lao động nghèo",
-     "summary": "Địa điểm này phục vụ những bữa ăn nhanh miễn phí và tạo không gian ấm áp cho những người có hoàn cảnh khó khăn giữa thành phố.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "16/12",
-     "time": "11:00",
-     "link": "https://thanhnien.vn/ghe-tram-dung-chan-0-dong-tu-nau-mi-tu-rua-to-185261215214516078.htm"
-    },
-    {
-     "title": "Người dùng điện thoại thông minh không nên bỏ qua các bản cập nhật phần mềm nhỏ",
-     "summary": "Những gói vá lỗi thường xuyên giúp thiết bị vá các lỗ hổng bảo mật quan trọng và đảm bảo tính tương thích tốt nhất với ứng dụng.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "16/12",
-     "time": "10:57",
-     "link": "https://thanhnien.vn/dung-xem-nhe-nhung-ban-cap-nhat-nho-tren-iphone-185261216100919738.htm"
-    },
-    {
-     "title": "Chuyên gia công nghệ hướng dẫn cách khắc phục lỗi quá nhiệt trên điện thoại",
-     "summary": "Việc tắt bớt một số tính năng nền ít sử dụng có thể giúp thiết bị di động giảm tình trạng tiêu tốn tài nguyên và bị nóng máy.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "16/12",
-     "time": "10:42",
-     "link": "https://thanhnien.vn/mot-cai-dat-nen-tat-de-giup-galaxy-s26-ultra-giam-loi-qua-nhiet-185261216094409381.htm"
-    },
-    {
-     "title": "Tài xế công nghệ tại Đà Nẵng hỗ trợ du khách nước ngoài làm quen tiền Việt",
-     "summary": "Tài xế đã dùng ứng dụng dịch ngôn ngữ trên điện thoại để giải thích và hướng dẫn tận tình khi khách trả nhầm số tiền lớn.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "16/12",
-     "time": "10:03",
-     "link": "https://thanhnien.vn/khach-tay-dua-1-trieu-dong-cho-cuoc-xe-90000-dong-tai-xe-viet-phan-ung-sao-185261215192135667.htm"
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "name": "Ý nghĩa",
-   "color": "--c-heart",
-   "items": [
-    {
-     "title": "Người đàn ông vượt quãng đường xa để nhận lại tài sản bỏ quên tại quán ăn",
-     "summary": "Du khách đã bật khóc vì xúc động khi quay lại tìm được chiếc ba lô chứa số tiền lớn để quên tại một quán ăn ven đường.",
+     "title": "Bác sĩ Việt Nam vận hành robot phẫu thuật 'Phượng Hoàng'",
+     "summary": "TS.BS Nguyễn Tế Kha cùng êkíp Bệnh viện Bình Dân điều khiển robot Hinotori bóc nhân tuyến tiền liệt cho cụ ông 70 tuổi.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "15/12",
-     "time": "16:31",
-     "link": "https://vnexpress.net/nguoi-dan-ong-bat-khoc-khi-nhan-lai-balo-chua-50-trieu-dong-5156447.html"
+     "date": "16/12",
+     "time": "08:28",
+     "link": "https://vnexpress.net/bac-si-viet-nam-van-hanh-robot-phuong-hoang-5156539.html"
+    },
+    {
+     "title": "Trợ lý giữ điện thoại được thừa kế 3 triệu USD của Warren Buffett",
+     "summary": "Sau hơn nửa thế kỷ làm việc tại Berkshire Hathaway và giữ điện thoại cho tỷ phú Warren Buffett, nữ trợ lý Debbie Bosanek được ông để lại 3 triệu USD trong di chúc.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "09:02",
+     "link": "https://vnexpress.net/tro-ly-giu-dien-thoai-duoc-thua-ke-3-trieu-usd-cua-warren-buffett-5156452.html"
+    },
+    {
+     "title": "Cụ bà 103 tuổi vẫn đánh golf, uống vang trắng mỗi ngày",
+     "summary": "Dù ăn thực phẩm tươi sống, chơi golf cùng bạn bè mỗi tuần nhưng cụ Wanda Forman cho rằng lối sống chừng mực, duy trì tình bạn bền chặt cùng khiếu hài hước chính là nền tảng nuôi dưỡng tuổi thọ.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "06:54",
+     "link": "https://vnexpress.net/cu-ba-103-tuoi-van-danh-golf-uong-vang-trang-moi-ngay-5156366.html"
+    },
+    {
+     "title": "Cụ ông 98 tuổi lập kỷ lục thế giới nhờ chống đẩy 40 cái mỗi ngày",
+     "summary": "Duy trì thói quen chống đẩy 40 cái mỗi ngày, cụ ông người Anh 98 tuổi vừa lập kỷ lục Guinness khi thực hiện 25 lần chống đẩy liên tiếp.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "13:52",
+     "link": "https://vnexpress.net/cu-ong-98-tuoi-lap-ky-luc-the-gioi-nho-chong-day-40-cai-moi-ngay-5156755.html"
+    },
+    {
+     "title": "Đau vùng xương cụt sau ngã có cần khám?",
+     "summary": "Tôi bị trượt chân ở cầu thang, ngã dập mông, hiện đau vùng xương cụt thì có cần đi khám không? (Hải Triều, 30 tuổi)",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "15:00",
+     "link": "https://vnexpress.net/dau-vung-xuong-cut-sau-nga-co-can-kham-5156801.html"
+    },
+    {
+     "title": "Chuyên gia dinh dưỡng gợi ý 9 cách ăn uống giúp sống thọ thêm 10 năm",
+     "summary": "Chuyên gia dinh dưỡng Đài Loan dẫn dữ liệu theo dõi suốt 30 năm của Đại học Harvard chỉ ra 9 thói quen ăn uống đơn giản giúp ngăn ngừa bệnh mạn tính, duy trì trí não minh mẫn.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "05:00",
+     "link": "https://vnexpress.net/chuyen-gia-dinh-duong-goi-y-9-cach-an-uong-giup-song-tho-them-10-nam-5156077.html"
+    },
+    {
+     "title": "Mãn kinh sớm có khiến phụ nữ nhanh già?",
+     "summary": "Tôi 43 tuổi, gần 6 tháng không có kinh nguyệt. Mãn kinh sớm có khiến cơ thể nhanh lão hóa, ảnh hưởng đến đời sống vợ chồng? (Thùy Ngân, Đồng Nai)",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "16:00",
+     "link": "https://vnexpress.net/man-kinh-som-co-khien-phu-nu-nhanh-gia-5156799.html"
+    },
+    {
+     "title": "Giáo sư 11 năm từ chối ngôi vua để dạy học",
+     "summary": "Sau 11 năm từ chối ngôi vua để giữ nghề giáo, giáo sư Sunday Amuseghan, 66 tuổi, nhận lời kế vị với điều kiện vẫn được làm học thuật.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "16/12",
+     "time": "07:29",
+     "link": "https://vnexpress.net/giao-su-11-nam-tu-choi-ngoi-vua-de-day-hoc-5156473.html"
     }
    ]
   }
