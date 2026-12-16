@@ -4648,5 +4648,135 @@
       "a hesitant smile"
     ],
     "added": "2026-12-15"
+  },
+  {
+    "w": "gauge",
+    "ipa": "/ɡeɪdʒ/",
+    "pos": "verb",
+    "vi": "đo lường, đánh giá mức độ",
+    "ex": "We need to gauge audience interest before scaling.",
+    "col": [
+      "gauge interest",
+      "gauge the response",
+      "gauge public reaction"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "accelerate",
+    "ipa": "/əkˈseləreɪt/",
+    "pos": "verb",
+    "vi": "tăng tốc, đẩy nhanh",
+    "ex": "Shorter test cycles will accelerate our learning curve.",
+    "col": [
+      "accelerate growth",
+      "accelerate the timeline",
+      "accelerate decision-making"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "mismatch",
+    "ipa": "/ˌmɪsˈmætʃ/",
+    "pos": "noun",
+    "vi": "sự không khớp, lệch pha",
+    "ex": "There’s a mismatch between the ad copy and landing page.",
+    "col": [
+      "a clear mismatch",
+      "mismatch between X and Y",
+      "expectation mismatch"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "stall",
+    "ipa": "/stɔːl/",
+    "pos": "verb",
+    "vi": "đình trệ, chững lại",
+    "ex": "Campaign performance stalled after the budget was cut.",
+    "col": [
+      "stall progress",
+      "stall out",
+      "sales stalled"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "dispute",
+    "ipa": "/dɪˈspjuːt/",
+    "pos": "noun",
+    "vi": "tranh chấp, bất đồng",
+    "ex": "The client disputed the charges on last month’s invoice.",
+    "col": [
+      "settle a dispute",
+      "billing dispute",
+      "resolve a dispute"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "tailored",
+    "ipa": "/ˈteɪləd/",
+    "pos": "adjective",
+    "vi": "được điều chỉnh riêng, phù hợp đặc thù",
+    "ex": "Tailored messaging usually beats generic ads with our audiences.",
+    "col": [
+      "tailored approach",
+      "tailored to suit",
+      "tailored recommendations"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "rekindle",
+    "ipa": "/riːˈkɪndl/",
+    "pos": "verb",
+    "vi": "nhen nhóm lại, khơi lại",
+    "ex": "We finally rekindled our friendship after years apart.",
+    "col": [
+      "rekindle a friendship",
+      "rekindle interest",
+      "rekindle the spark"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "unfazed",
+    "ipa": "/ʌnˈfeɪzd/",
+    "pos": "adjective",
+    "vi": "không hề nao núng, bình thản",
+    "ex": "She stayed unfazed when the client criticized her proposal.",
+    "col": [
+      "remain unfazed",
+      "seemingly unfazed",
+      "unfazed by criticism"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "snub",
+    "ipa": "/snʌb/",
+    "pos": "verb",
+    "vi": "phớt lờ cố ý, hắt hủi",
+    "ex": "He snubbed me at the party after our argument.",
+    "col": [
+      "snub someone",
+      "publicly snub",
+      "feel snubbed"
+    ],
+    "added": "2026-12-16"
+  },
+  {
+    "w": "rattled",
+    "ipa": "/ˈrætld/",
+    "pos": "adjective",
+    "vi": "bối rối, mất bình tĩnh",
+    "ex": "I was rattled after the call, but I recovered quickly.",
+    "col": [
+      "get rattled",
+      "clearly rattled",
+      "rattled by the news"
+    ],
+    "added": "2026-12-16"
   }
 ]
