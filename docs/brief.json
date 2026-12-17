@@ -1,7 +1,7 @@
 {
  "date": "2026-12-17",
- "updated": "Cập nhật 10:02 thứ Năm, 17/12/2026",
- "generated_at": "2026-12-17T10:02+07:00",
+ "updated": "Cập nhật 23:18 thứ Năm, 17/12/2026",
+ "generated_at": "2026-12-17T23:18+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,44 +10,34 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Quy hoạch 7 tuyến cao tốc kết nối sân bay quốc tế Gia Bình",
-     "summary": "Sân bay Gia Bình sẽ liên kết giao thông với Hà Nội và các tỉnh lân cận qua các tuyến cao tốc quy mô lớn từ 6 đến 10 làn xe.",
+     "title": "Việt Nam ghi nhận tổng tỷ suất sinh năm 2026 giảm còn 1,9 con mỗi phụ nữ",
+     "summary": "Mức sinh thấp nhất lịch sử này làm gia tăng nguy cơ già hóa dân số và thu hẹp quy mô lao động trong tương lai.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "17/12",
-     "time": "00:00",
-     "link": "https://vnexpress.net/7-tuyen-cao-toc-ket-noi-san-bay-gia-binh-5156640.html"
+     "time": "11:43",
+     "link": "https://vnexpress.net/viet-nam-ghi-nhan-muc-sinh-thap-nhat-lich-su-5157144.html"
     },
     {
-     "title": "Đà Nẵng đầu tư gần 2.900 tỷ đồng mở rộng đường ven biển đi Hội An",
-     "summary": "Tuyến đường dài hơn 28 km kết nối trung tâm thành phố với Hội An sẽ được nâng cấp từ 4 lên 6 làn xe.",
+     "title": "Bộ Xây dựng đề xuất phân chia dự án đường sắt tốc độ cao thành các đoạn thành phần",
+     "summary": "Cơ quan chức năng nghiên cứu ưu tiên khởi công sớm hai đoạn tuyến Hà Nội - Vinh và TP HCM - Nha Trang vào cuối năm 2027.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "16/12",
-     "time": "19:00",
-     "link": "https://vnexpress.net/da-nang-se-mo-rong-duong-ven-bien-noi-hoi-an-len-6-lan-xe-5156892.html"
+     "date": "17/12",
+     "time": "21:10",
+     "link": "https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html"
     },
     {
-     "title": "Đề xuất đầu tư tuyến metro số 4 dài 45 km tại TP.HCM",
-     "summary": "Tập đoàn Sovico đề xuất triển khai dự án gồm 31 nhà ga với 15 ga ngầm và 16 ga trên cao theo hình thức cấp bách.",
+     "title": "Việt Nam đặt mục tiêu lọt vào nhóm 40 quốc gia có năng lực du lịch hàng đầu",
+     "summary": "Thủ tướng Chính phủ vừa ban hành Chương trình xúc tiến du lịch quốc gia giai đoạn 2026-2035 để định hình lại chiến lược phát triển.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "17/12",
-     "time": "10:02",
-     "link": "https://tuoitre.vn/31-nha-ga-cua-metro-so-4-tphcm-duoc-tap-doan-sovico-de-xuat-dat-o-dau-100261216145232727.htm"
-    },
-    {
-     "title": "Bóng đá Việt Nam nhận gói tài trợ 25 triệu USD từ chương trình FIFA Forward",
-     "summary": "Hội đồng FIFA phê duyệt ngân sách mới có hiệu lực từ đầu năm 2027 dành cho các liên đoàn thành viên phát triển bộ môn.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "17/12",
-     "time": "10:01",
-     "link": "https://thanhnien.vn/fifa-thong-qua-chuong-trinh-forward-40-bong-da-viet-nam-nhan-khoan-tien-khung-25-trieu-usd-185261217094811978.htm"
+     "time": "23:18",
+     "link": "https://tuoitre.vn/dua-viet-nam-vao-nhom-40-quoc-gia-co-chi-so-nang-luc-phat-trien-du-lich-hang-dau-100261217183950713.htm"
     }
    ]
   },
@@ -57,64 +47,74 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ",
-     "summary": "Thỏa thuận chiến lược với Micron giúp Apple đảm bảo nguồn cung linh kiện ổn định trong bối cảnh thị trường thiếu hụt bộ nhớ.",
+     "title": "Giá xăng dầu trong nước đồng loạt giảm mạnh từ chiều nay",
+     "summary": "Mức giảm dao động từ 580 đến 1.620 đồng mỗi lít hoặc kg tùy loại theo diễn biến mới của thị trường năng lượng thế giới.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "17/12",
-     "time": "08:58",
-     "link": "https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html"
+     "time": "14:40",
+     "link": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-17-12-5157238.html"
     },
     {
-     "title": "TP.HCM ban hành quy định mới về quản lý và thu tiền rác từ năm 2027",
-     "summary": "Quy định mới làm rõ thời hạn nộp tiền, hình thức chứng từ thanh toán và cơ chế kiểm soát nguồn thu trên địa bàn thành phố.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "17/12",
-     "time": "08:39",
-     "link": "https://thanhnien.vn/tphcm-siet-quan-ly-viec-thu-tien-rac-tu-ngay-112027-185261216221508713.htm"
-    },
-    {
-     "title": "Tỷ giá trung tâm lập kỷ lục mới đạt 25.707 đồng đổi một USD",
-     "summary": "Ngân hàng Nhà nước điều chỉnh tỷ giá trung tâm tăng cao, đồng thời giá USD tại các ngân hàng thương mại cũng đồng loạt đi lên.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "10:02",
-     "link": "https://tuoitre.vn/ti-gia-trung-tam-lap-ky-luc-25707-dong-usd-10026121622412505.htm"
-    },
-    {
-     "title": "Tập đoàn Công nghiệp Cao su Việt Nam ước đạt doanh thu gần 44.700 tỷ đồng",
-     "summary": "Bên cạnh mủ cao su, doanh nghiệp đang đẩy mạnh đầu tư vào các khu công nghiệp, năng lượng tái tạo và nông nghiệp công nghệ cao.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "10:02",
-     "link": "https://tuoitre.vn/vrg-lai-hon-13300-ti-dong-mo-rong-cac-tru-cot-tang-truong-100261216165109227.htm"
-    },
-    {
-     "title": "Năng suất lao động Việt Nam tăng gấp đôi nhưng thu nhập chậm cải thiện",
-     "summary": "Giai đoạn 2010-2024 ghi nhận năng suất lao động tăng mạnh nhưng thu nhập thực tế của người lao động chỉ tăng trưởng 74%.",
+     "title": "Ngân hàng Nhà nước nâng tỷ giá trung tâm lên mức cao kỷ lục mới",
+     "summary": "Tỷ giá trung tâm tăng thêm 10 đồng lên 25.717 đồng, kéo theo đà tăng của giá USD tại các ngân hàng thương mại và thị trường tự do.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "16/12",
-     "time": "16:33",
-     "link": "https://vnexpress.net/nang-suat-lao-dong-nguoi-viet-tang-gap-doi-nhung-thu-nhap-khong-theo-kip-5156879.html"
+     "date": "17/12",
+     "time": "12:17",
+     "link": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html"
     },
     {
-     "title": "Ô tô điện lần đầu vượt doanh số xe máy xăng tại thị trường Trung Quốc",
-     "summary": "Sự chuyển dịch tiêu dùng này đánh dấu cột mốc quan trọng trong việc xe chạy điện chiếm lĩnh thị phần tại quốc gia tỷ dân.",
+     "title": "Nhà máy sản xuất pin xe điện vốn đầu tư 130 triệu USD đi vào hoạt động tại Huế",
+     "summary": "Dự án hoàn thành sau 11 tháng thi công với công suất giai đoạn đầu đạt 3 GWh mỗi năm, cung cấp nguồn linh kiện cho thị trường.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "VnExpress",
      "date": "17/12",
-     "time": "09:15",
-     "link": "https://thanhnien.vn/o-to-may-xang-bi-xe-dien-vuot-mat-tai-thi-truong-ti-dan-18526121600312865.htm"
+     "time": "16:12",
+     "link": "https://vnexpress.net/hue-co-nha-may-pin-xe-dien-130-trieu-usd-5157282.html"
+    },
+    {
+     "title": "Hệ thống xe buýt TP.HCM đạt hơn 60 triệu lượt khách sau 5 tháng miễn phí vé",
+     "summary": "Chính sách ưu đãi giúp lượng hành khách tăng 44% so với cùng kỳ năm trước, riêng tháng 10 ghi nhận hơn 13 triệu lượt sử dụng.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "17/12",
+     "time": "23:18",
+     "link": "https://tuoitre.vn/xe-buyt-tphcm-vuot-moc-60-trieu-luot-hanh-khach-sau-hon-5-thang-mien-phi-ve-100261217175042234.htm"
+    },
+    {
+     "title": "Giải pháp thanh toán biến điện thoại thành máy POS giúp hộ kinh doanh tiết kiệm",
+     "summary": "Công nghệ tích hợp tính năng bán hàng và thanh toán trên một thiết bị vừa được vinh danh trong nhóm sản phẩm kiến tạo tăng trưởng.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "17/12",
+     "time": "23:18",
+     "link": "https://tuoitre.vn/vnpay-duoc-vinh-danh-voi-giai-phap-thanh-toan-giup-ho-kinh-doanh-tiet-kiem-chi-phi-100261217182854606.htm"
+    },
+    {
+     "title": "Mô hình xã thương mại điện tử tại Chợ Lách tạo ra hơn 106.000 đơn hàng",
+     "summary": "Sau gần bốn tháng triển khai, toàn bộ chủ thể tham gia đều có đơn hàng thực tế nhờ đưa hơn 2.000 sản phẩm lên nền tảng số.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "17/12",
+     "time": "23:18",
+     "link": "https://tuoitre.vn/cho-lach-co-hon-106000-don-hang-tu-mo-hinh-xa-thuong-mai-dien-tu-100261217112758023.htm"
+    },
+    {
+     "title": "Mức thưởng Tết Nguyên đán Bính Ngọ bình quân đạt 8,69 triệu đồng mỗi người",
+     "summary": "Thống kê từ Tổng liên đoàn Lao động Việt Nam cho thấy mức thưởng năm nay tăng 13% so với kỳ nghỉ Tết năm trước.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "17/12",
+     "time": "23:18",
+     "link": "https://tuoitre.vn/thuong-tet-nguyen-dan-binh-ngo-cua-nguoi-lao-dong-binh-quan-869-trieu-dong-nguoi-100261217145602958.htm"
     }
    ]
   },
@@ -124,34 +124,34 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3 hiểu sâu tiếng Việt",
-     "summary": "Mô hình VAI-1.3 của Viettel được huấn luyện với hơn 80 tỷ token tiếng Việt và đạt hiệu quả vượt trội ở một số tiêu chí so với DeepSeek.",
+     "title": "Liên minh châu Âu xử phạt TikTok hơn 2 tỷ USD vì thiết kế gây nghiện",
+     "summary": "Cơ quan hành pháp EU áp dụng mức phạt kỷ lục theo Đạo luật Dịch vụ kỹ thuật số vì cho rằng nền tảng này có hại cho người dùng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "16/12",
-     "time": "14:09",
-     "link": "https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html"
+     "date": "17/12",
+     "time": "19:35",
+     "link": "https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html"
     },
     {
-     "title": "Google đồng ý trả 1 tỷ USD và cho phép trường học tắt tính năng AI",
-     "summary": "Thỏa thuận với Ủy ban Thương mại liên bang Mỹ cho phép các cơ sở giáo dục loại bỏ tính năng tìm kiếm tích hợp trí tuệ nhân tạo.",
+     "title": "Apple chi 8,5 tỷ USD ký hợp đồng mua chip nhớ sản xuất tại Mỹ",
+     "summary": "Thỏa thuận với Micron giúp hãng công nghệ Mỹ đảm bảo nguồn cung linh kiện ổn định trong bối cảnh thị trường bộ nhớ toàn cầu biến động.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "VnExpress",
      "date": "17/12",
-     "time": "09:10",
-     "link": "https://thanhnien.vn/google-se-nop-phat-1-ti-usd-cho-phep-cac-truong-hoc-tat-tinh-nang-tim-kiem-ai-185261217080412856.htm"
+     "time": "08:58",
+     "link": "https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html"
     },
     {
-     "title": "Nghiên cứu dự báo AI có thể vượt trội con người vào cuối năm 2028",
-     "summary": "Các chuyên gia kinh tế học của Anthropic nhận định khả năng AI tự cải tiến và vượt mặt con người trong nhiều lĩnh vực là rất cao.",
+     "title": "Bộ Khoa học và Công nghệ nhận bàn giao 4.000 thiết bị Internet vệ tinh Starlink",
+     "summary": "Số thiết bị do Trump International Việt Nam và đối tác trao tặng nhằm hỗ trợ kết nối viễn thông tại các khu vực khó triển khai hạ tầng.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "17/12",
-     "time": "10:02",
-     "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm"
+     "time": "16:12",
+     "link": "https://vnexpress.net/trump-international-tang-4-000-thiet-bi-starlink-cho-viet-nam-5157258.html"
     }
    ]
   },
@@ -161,34 +161,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Google ra mắt công cụ AI giúp nhà quảng cáo dựng video sản phẩm nhanh chóng",
-     "summary": "Công cụ Google Flow cho phép người làm marketing biến ảnh sản phẩm tĩnh thành các cảnh quay ngắn và ghép thành video quảng cáo hoàn chỉnh.",
+     "title": "Grab Việt Nam đồng hành cùng TP.HCM tổ chức ngày hội chuyển đổi xe điện",
+     "summary": "Hoạt động nằm trong chương trình kích cầu kinh tế thành phố, hỗ trợ tài xế tiếp cận phương tiện xanh và các chính sách tài chính.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "17/12",
+     "time": "20:00",
+     "link": "https://thanhnien.vn/tphcm-va-grab-dong-hanh-to-chuc-ngay-hoi-chuyen-doi-xe-dien-185261217180921104.htm"
+    },
+    {
+     "title": "Hơn 11.600 máy chủ chưa vá lỗi tại Việt Nam nằm trong tầm ngắm của tin tặc",
+     "summary": "Nền tảng giám sát Internet Mỹ ghi nhận Việt Nam xếp thứ bảy toàn cầu về số lượng máy chủ tồn tại lỗ hổng bảo mật có nguy cơ cài mã độc.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "17/12",
-     "time": "10:02",
-     "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
-    },
-    {
-     "title": "Google thông báo bản cập nhật cốt lõi tháng 1 năm 2027",
-     "summary": "Bản cập nhật sắp tới tập trung cải tiến cách hệ thống đánh giá nội dung, ưu tiên tính cập nhật và các truy vấn phức tạp dài.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "17/12",
-     "time": "06:10",
-     "link": "https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html"
-    },
-    {
-     "title": "Google Search yêu cầu đăng nhập tài khoản sau khi hiển thị 30 kết quả",
-     "summary": "Thay đổi này ảnh hưởng trực tiếp đến các công cụ SEO chuyên theo dõi từ khóa và thứ hạng từ trang ba trở đi.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "17/12",
-     "time": "03:48",
-     "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+     "time": "23:18",
+     "link": "https://tuoitre.vn/tin-tac-nham-vao-hon-11600-may-chu-chua-va-loi-tai-viet-nam-de-cai-ma-doc-danh-cap-du-lieu-10026121717350456.htm"
     }
    ]
   },
@@ -198,34 +188,34 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Cẩm nang Michelin vinh danh 14 điểm đến ẩm thực đặc sắc trên thế giới",
-     "summary": "Danh sách mới công bố gợi ý những tọa độ ẩm thực hấp dẫn mà du khách nên thêm vào hành trình khám phá trong năm tới.",
+     "title": "Điểm trường vùng cao Sơn La khánh thành phòng thư viện đầu tiên cho học sinh",
+     "summary": "Hơn 150 học sinh tiểu học tại đây từ nay có không gian đọc sách khang trang thay vì phải trải chiếu ngồi học ngoài sân trường.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "17/12",
+     "time": "14:38",
+     "link": "https://vnexpress.net/thu-vien-dau-tien-cho-154-hoc-sinh-o-diem-truong-vung-cao-son-la-5156953.html"
+    },
+    {
+     "title": "Văn hóa ăn hàng một mình ngày càng trở nên phổ biến tại Nhật Bản",
+     "summary": "Nhiều người tìm thấy sự thoải mái và niềm vui cá nhân khi trải nghiệm các dịch vụ ẩm thực dành riêng cho một người.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "17/12",
+     "time": "08:00",
+     "link": "https://vnexpress.net/nguoi-nhat-ngay-cang-chuong-an-hang-mot-minh-5156810.html"
+    },
+    {
+     "title": "Trẻ mầm non tại TP.HCM được giáo dục lòng biết ơn từ những năm tháng đầu đời",
+     "summary": "Thầy cô giáo hướng dẫn trẻ biết trân trọng những điều tốt đẹp xung quanh và thể hiện sự tri ân qua các hành động thiết thực.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "17/12",
-     "time": "08:42",
-     "link": "https://thanhnien.vn/michelin-goi-y-14-diem-den-am-thuc-dac-sac-the-gioi-dai-dien-viet-nam-gop-mat-18526121613514738.htm"
-    },
-    {
-     "title": "Nghe nhạc yêu thích giúp tăng sự bền bỉ khi tập luyện thể thao",
-     "summary": "Nghiên cứu khoa học chỉ ra rằng âm nhạc giúp con người kéo dài thời gian tập luyện và nâng cao thể 3 lực lên gần 20%.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "10:02",
-     "link": "https://tuoitre.vn/cach-thuc-don-gian-ai-cung-thich-lai-giup-tap-ben-bi-hon-20-100261216224735903.htm"
-    },
-    {
-     "title": "Giới trẻ đối mặt với tình trạng rối loạn lo âu do so sánh hình ảnh trên mạng",
-     "summary": "Việc liên tục tiếp xúc với lối sống hào nhoáng trực tuyến khiến nhiều người trẻ rơi vào trạng thái tự ti và lệ thuộc sự công nhận.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "10:02",
-     "link": "https://tuoitre.vn/canh-bao-suc-khoe-tam-than-thoi-hien-dai-ky-2-roi-loan-lo-au-vi-nghi-minh-xau-va-tu-gay-thuong-tich-de-giai-toa-cam-xuc-100261215134545893.htm"
+     "time": "19:55",
+     "link": "https://thanhnien.vn/thay-co-tphcm-day-tre-ve-long-biet-on-tu-nhung-nam-thang-dau-doi-185261217135433719.htm"
     }
    ]
   },
@@ -235,14 +225,24 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Nhân viên ngân hàng 25 tuổi từ bỏ phố thị về quê làm trưởng thôn",
-     "summary": "Trần Anh Lan Như cùng em gái song sinh quyết định về quê gánh vác việc làng và quản lý hơn 1.000 hộ dân tại địa phương.",
+     "title": "Tác giả bài viết về gương sáng được vinh danh tại cuộc thi Sống đẹp",
+     "summary": "Chia sẻ niềm hạnh phúc khi nhân vật truyền cảm hứng của mình lan tỏa những giá trị nhân văn sâu sắc đến cộng đồng.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
+     "source": "Thanh Niên",
      "date": "17/12",
-     "time": "00:23",
-     "link": "https://vnexpress.net/nhan-vien-ngan-hang-25-tuoi-bo-viec-ve-lam-truong-thon-5156959.html"
+     "time": "22:58",
+     "link": "https://thanhnien.vn/co-gai-3-lan-tham-gia-song-dep-dieu-hanh-phuc-phia-sau-mot-giai-thuong-185261217220155819.htm"
+    },
+    {
+     "title": "Chàng trai Đắk Lắk tự học nghề mộc để tạc tượng voi gỗ sống động",
+     "summary": "Anh tự nghiên cứu chế tác hàng chục tác phẩm nghệ thuật nhằm lưu giữ hình ảnh loài vật gắn bó mật thiết với văn hóa Tây Nguyên.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "17/12",
+     "time": "20:09",
+     "link": "https://thanhnien.vn/chang-trai-dak-lak-tu-hoc-tac-tuong-voi-go-song-dong-nhu-that-185261217184226238.htm"
     }
    ]
   }
