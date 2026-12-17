@@ -4778,5 +4778,135 @@
       "rattled by the news"
     ],
     "added": "2026-12-16"
+  },
+  {
+    "w": "keyword",
+    "ipa": "/ˈkiːwɜːd/",
+    "pos": "noun",
+    "vi": "từ khóa (trong quảng cáo tìm kiếm)",
+    "ex": "Let’s add long-tail keywords to the ad group this week.",
+    "col": [
+      "keyword research",
+      "target keywords",
+      "match keyword type"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "underdeliver",
+    "ipa": "/ˌʌndədɪˈlɪvə/",
+    "pos": "verb",
+    "vi": "không đạt kết quả hoặc mức chi tiêu kỳ vọng",
+    "ex": "The campaign underdelivered, spending only half its daily budget.",
+    "col": [
+      "underdeliver on promises",
+      "underdeliver against forecast",
+      "consistently underdeliver"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "on track",
+    "ipa": "/ɒn ˈtræk/",
+    "pos": "adjective phrase",
+    "vi": "đúng tiến độ",
+    "ex": "Despite the delays, the launch is still on track for Friday.",
+    "col": [
+      "stay on track",
+      "get back on track",
+      "keep the project on track"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "bring someone on board",
+    "ipa": "/brɪŋ ˈsʌmwʌn ɒn bɔːd/",
+    "pos": "phrasal verb",
+    "vi": "kéo ai đó vào cuộc, thuyết phục họ đồng ý tham gia",
+    "ex": "We need to bring the sales team on board before launching.",
+    "col": [
+      "bring stakeholders on board",
+      "bring everyone on board",
+      "get someone on board"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "pull the plug",
+    "ipa": "/pʊl ðə plʌɡ/",
+    "pos": "idiom",
+    "vi": "dừng hẳn một dự án hoặc chiến dịch",
+    "ex": "If the numbers don’t improve by Friday, we’ll pull the plug.",
+    "col": [
+      "pull the plug on",
+      "pull the plug early",
+      "finally pull the plug"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "signal",
+    "ipa": "/ˈsɪɡnəl/",
+    "pos": "noun",
+    "vi": "tín hiệu, dấu hiệu cho thấy điều gì đó",
+    "ex": "The drop in clicks is a strong signal of ad fatigue.",
+    "col": [
+      "send a signal",
+      "early signal",
+      "mixed signals"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "fall through",
+    "ipa": "/fɔːl θruː/",
+    "pos": "phrasal verb",
+    "vi": "thất bại, không thành (kế hoạch, thỏa thuận)",
+    "ex": "Our weekend trip fell through because of a last-minute deadline.",
+    "col": [
+      "plans fall through",
+      "the deal fell through",
+      "fall through at the last minute"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "hit the roof",
+    "ipa": "/hɪt ðə ruːf/",
+    "pos": "idiom",
+    "vi": "nổi giận đùng đùng",
+    "ex": "My manager hit the roof when she saw the overspending report.",
+    "col": [
+      "hit the roof when",
+      "hit the roof over",
+      "would hit the roof"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "miffed",
+    "ipa": "/mɪft/",
+    "pos": "adjective",
+    "vi": "hơi bực, khó chịu vì bị coi nhẹ",
+    "ex": "He’s a bit miffed that nobody invited him to the meeting.",
+    "col": [
+      "a bit miffed",
+      "left feeling miffed",
+      "miffed about something"
+    ],
+    "added": "2026-12-17"
+  },
+  {
+    "w": "soothe",
+    "ipa": "/suːð/",
+    "pos": "verb",
+    "vi": "xoa dịu, làm dịu cảm xúc",
+    "ex": "She tried to soothe her friend’s nerves before the big presentation.",
+    "col": [
+      "soothe nerves",
+      "soothe someone’s anger",
+      "a soothing voice"
+    ],
+    "added": "2026-12-17"
   }
 ]
