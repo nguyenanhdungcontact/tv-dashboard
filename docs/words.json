@@ -4908,5 +4908,135 @@
       "a soothing voice"
     ],
     "added": "2026-12-17"
+  },
+  {
+    "w": "contingency",
+    "ipa": "/kənˈtɪndʒənsi/",
+    "pos": "noun",
+    "vi": "dự phòng, phương án dự phòng",
+    "ex": "We’ve got a contingency budget in case the campaign underperforms.",
+    "col": [
+      "contingency plan",
+      "contingency budget",
+      "as a contingency"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "shortlist",
+    "ipa": "/ˈʃɔːtlɪst/",
+    "pos": "verb",
+    "vi": "lọc xuống danh sách ngắn",
+    "ex": "We’ll shortlist three agencies before the final pitch next week.",
+    "col": [
+      "shortlist candidates",
+      "on the shortlist",
+      "shortlist three options"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "tentative",
+    "ipa": "/ˈtentətɪv/",
+    "pos": "adjective",
+    "vi": "tạm thời, chưa chắc chắn",
+    "ex": "Let’s pencil in a tentative date for the review meeting.",
+    "col": [
+      "tentative agreement",
+      "tentative plan",
+      "tentatively scheduled"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "turnover",
+    "ipa": "/ˈtɜːnəʊvə/",
+    "pos": "noun",
+    "vi": "tỷ lệ nghỉ việc; doanh thu luân chuyển",
+    "ex": "High staff turnover is slowing down our campaign optimization work.",
+    "col": [
+      "staff turnover",
+      "high turnover",
+      "customer turnover"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "oversight",
+    "ipa": "/ˈəʊvəsaɪt/",
+    "pos": "noun",
+    "vi": "sai sót do bỏ sót; sự giám sát",
+    "ex": "The budget error was an oversight, not a deliberate decision.",
+    "col": [
+      "an oversight on my part",
+      "human oversight",
+      "under someone’s oversight"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "trim",
+    "ipa": "/trɪm/",
+    "pos": "verb",
+    "vi": "cắt giảm, tinh giản",
+    "ex": "Finance wants us to trim the budget by fifteen percent.",
+    "col": [
+      "trim costs",
+      "trim the fat",
+      "trim down"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "forgive",
+    "ipa": "/fəˈɡɪv/",
+    "pos": "verb",
+    "vi": "tha thứ",
+    "ex": "I hope you can forgive me for missing the call.",
+    "col": [
+      "forgive and forget",
+      "forgive someone for something",
+      "hard to forgive"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "blunt",
+    "ipa": "/blʌnt/",
+    "pos": "adjective",
+    "vi": "thẳng thắn, cộc lốc",
+    "ex": "I appreciate your blunt feedback, even though it stung a bit.",
+    "col": [
+      "blunt honesty",
+      "to be blunt",
+      "blunt truth"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "patronizing",
+    "ipa": "/ˈpætrənaɪzɪŋ/",
+    "pos": "adjective",
+    "vi": "trịch thượng, покровительственный",
+    "ex": "Her tone sounded patronizing, as if I didn’t understand the data.",
+    "col": [
+      "patronizing tone",
+      "patronizing comments",
+      "sound patronizing"
+    ],
+    "added": "2026-12-18"
+  },
+  {
+    "w": "tiptoe around someone",
+    "ipa": "/ˈtɪptəʊ əˈraʊnd ˈsʌmwʌn/",
+    "pos": "phrasal verb",
+    "vi": "nhẹ nhàng e dè, né tránh nói thẳng với ai",
+    "ex": "Stop tiptoeing around me; just tell me what went wrong.",
+    "col": [
+      "tiptoe around the issue",
+      "stop tiptoeing around",
+      "tiptoe around sensitive topics"
+    ],
+    "added": "2026-12-18"
   }
 ]
