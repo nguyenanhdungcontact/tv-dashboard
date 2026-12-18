@@ -1,7 +1,7 @@
 {
- "date": "2026-12-17",
- "updated": "Cập nhật 23:18 thứ Năm, 17/12/2026",
- "generated_at": "2026-12-17T23:18+07:00",
+ "date": "2026-12-18",
+ "updated": "Cập nhật 08:58 thứ Sáu, 18/12/2026",
+ "generated_at": "2026-12-18T08:58+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,18 +10,8 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Việt Nam ghi nhận tổng tỷ suất sinh năm 2026 giảm còn 1,9 con mỗi phụ nữ",
-     "summary": "Mức sinh thấp nhất lịch sử này làm gia tăng nguy cơ già hóa dân số và thu hẹp quy mô lao động trong tương lai.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "17/12",
-     "time": "11:43",
-     "link": "https://vnexpress.net/viet-nam-ghi-nhan-muc-sinh-thap-nhat-lich-su-5157144.html"
-    },
-    {
-     "title": "Bộ Xây dựng đề xuất phân chia dự án đường sắt tốc độ cao thành các đoạn thành phần",
-     "summary": "Cơ quan chức năng nghiên cứu ưu tiên khởi công sớm hai đoạn tuyến Hà Nội - Vinh và TP HCM - Nha Trang vào cuối năm 2027.",
+     "title": "Bộ Xây dựng đề xuất khởi công đường sắt tốc độ cao cuối năm 2027",
+     "summary": "Dự án đường sắt tốc độ cao Bắc Nam có thể được chia thành các đoạn thành phần để ưu tiên khởi công sớm đoạn Hà Nội - Vinh và TP HCM - Nha Trang.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -30,14 +20,24 @@
      "link": "https://vnexpress.net/phan-dau-khoi-cong-duong-sat-toc-do-cao-cuoi-nam-2027-5157381.html"
     },
     {
-     "title": "Việt Nam đặt mục tiêu lọt vào nhóm 40 quốc gia có năng lực du lịch hàng đầu",
-     "summary": "Thủ tướng Chính phủ vừa ban hành Chương trình xúc tiến du lịch quốc gia giai đoạn 2026-2035 để định hình lại chiến lược phát triển.",
+     "title": "Chuyên gia đề xuất xây cống ngăn triều trên dòng chính sông Sài Gòn",
+     "summary": "Công trình nhằm kiểm soát mực nước vòng ngoài, giúp nội đô TP HCM thoát nước hiệu quả và giảm nhu cầu nâng cấp đê điều.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "17/12",
-     "time": "23:18",
-     "link": "https://tuoitre.vn/dua-viet-nam-vao-nhom-40-quoc-gia-co-chi-so-nang-luc-phat-trien-du-lich-hang-dau-100261217183950713.htm"
+     "time": "14:32",
+     "link": "https://vnexpress.net/de-xuat-xay-cong-ngan-trieu-tren-song-sai-gon-5157229.html"
+    },
+    {
+     "title": "Đề xuất mức tiền ăn ca tối đa 35.000 đồng theo vùng lương tối thiểu",
+     "summary": "Công đoàn Việt Nam đề xuất cơ sở thương lượng giá trị bữa ăn ca năm 2027, với mức cao nhất tại vùng I đạt 35.000 đồng mỗi suất.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "17/12",
+     "time": "14:25",
+     "link": "https://vnexpress.net/de-xuat-tien-an-ca-cao-nhat-35-000-dong-theo-vung-luong-toi-thieu-5157185.html"
     }
    ]
   },
@@ -47,28 +47,28 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Giá xăng dầu trong nước đồng loạt giảm mạnh từ chiều nay",
-     "summary": "Mức giảm dao động từ 580 đến 1.620 đồng mỗi lít hoặc kg tùy loại theo diễn biến mới của thị trường năng lượng thế giới.",
+     "title": "Giá vàng thế giới bật tăng mạnh trong khi vàng miếng SJC đứng giá",
+     "summary": "Giá vàng quốc tế phục hồi từ đáy hai tuần để tiến sát mốc 3.700 USD mỗi ounce, trong khi giá trong nước vẫn duy trì ở mức cũ.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "17/12",
-     "time": "14:40",
-     "link": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-17-12-5157238.html"
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/gia-vang-hom-nay-18-12-vang-the-gioi-tang-hon-70-usd-vang-mieng-sjc-van-dung-gia-100261218065632112.htm"
     },
     {
-     "title": "Ngân hàng Nhà nước nâng tỷ giá trung tâm lên mức cao kỷ lục mới",
-     "summary": "Tỷ giá trung tâm tăng thêm 10 đồng lên 25.717 đồng, kéo theo đà tăng của giá USD tại các ngân hàng thương mại và thị trường tự do.",
+     "title": "Giá xăng dầu trong nước đồng loạt giảm mạnh theo thị trường",
+     "summary": "Liên Bộ Công Thương - Tài chính vừa điều chỉnh giảm giá các mặt hàng xăng dầu, trong đó dầu diesel ghi nhận mức giảm hơn 1.600 đồng một lít.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "17/12",
-     "time": "12:17",
-     "link": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html"
+     "source": "Thanh Niên",
+     "date": "18/12",
+     "time": "08:49",
+     "link": "https://thanhnien.vn/gia-xang-dau-hom-nay-18122026-dau-diesel-lao-doc-ve-moc-22000-dong-lit-185261218083621894.htm"
     },
     {
-     "title": "Nhà máy sản xuất pin xe điện vốn đầu tư 130 triệu USD đi vào hoạt động tại Huế",
-     "summary": "Dự án hoàn thành sau 11 tháng thi công với công suất giai đoạn đầu đạt 3 GWh mỗi năm, cung cấp nguồn linh kiện cho thị trường.",
+     "title": "Nhà máy pin xe điện 130 triệu USD chính thức vận hành tại Thừa Thiên Huế",
+     "summary": "Dự án hoàn thành sau 11 tháng thi công với công suất giai đoạn đầu đạt 3 GWh mỗi năm, phục vụ nhu cầu thị trường xe điện.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -77,44 +77,94 @@
      "link": "https://vnexpress.net/hue-co-nha-may-pin-xe-dien-130-trieu-usd-5157282.html"
     },
     {
-     "title": "Hệ thống xe buýt TP.HCM đạt hơn 60 triệu lượt khách sau 5 tháng miễn phí vé",
-     "summary": "Chính sách ưu đãi giúp lượng hành khách tăng 44% so với cùng kỳ năm trước, riêng tháng 10 ghi nhận hơn 13 triệu lượt sử dụng.",
+     "title": "Phúc Sinh đầu tư 1.200 tỷ đồng xây nhà máy cà phê tinh chất",
+     "summary": "Doanh nghiệp kỳ vọng dự án quy mô lớn này sẽ mang lại doanh thu 50 triệu USD vào năm 2028 sau khi đi vào hoạt động.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "17/12",
+     "time": "13:59",
+     "link": "https://vnexpress.net/vua-tieu-phuc-sinh-chi-1-200-ty-dong-xay-nha-may-ca-phe-tinh-chat-5157145.html"
+    },
+    {
+     "title": "Nhiều siêu thị tung giỏ quà Tết bình dân tích hợp sản phẩm OCOP",
+     "summary": "Thị trường quà Tết năm nay ghi nhận xu hướng đa dạng hóa sản phẩm với nhiều mức giá hợp lý cùng các đặc sản địa phương.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "23:18",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/sieu-thi-dua-show-gio-qua-tet-gia-tot-cac-chuong-trinh-khuyen-mai-ra-sao-100261217181126204.htm"
+    },
+    {
+     "title": "Vé máy bay Tết tuyến miền Trung cạn nhanh dù các hãng tăng chuyến",
+     "summary": "Dù lượng ghế cung ứng tăng mạnh so với năm trước, vé máy bay phổ thông về Thanh Hóa và Vinh trong những ngày cao điểm vẫn hết sớm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/vi-sao-hang-tang-chuyen-nhung-ve-may-bay-tet-tuyen-thanh-hoa-vinh-van-can-som-100261217204100563.htm"
+    },
+    {
+     "title": "Liên minh Châu Âu phạt TikTok 2 tỷ USD vì vi phạm quy định dịch vụ",
+     "summary": "Cơ quan quản lý EU đưa ra mức xử phạt kỷ lục và cáo buộc nền tảng này vận hành có cơ chế gây nghiện tương tự máy đánh bạc.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/eu-phat-tiktok-2-ti-usd-noi-nen-tang-nay-nhu-may-danh-bac-100261217202138349.htm"
+    },
+    {
+     "title": "Xe buýt TP HCM đạt hơn 60 triệu lượt khách sau năm tháng miễn phí",
+     "summary": "Chính sách miễn phí vé giúp hệ thống giao thông công cộng thành phố tăng trưởng mạnh mẽ với lượng hành khách tăng 44% so với cùng kỳ.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
      "link": "https://tuoitre.vn/xe-buyt-tphcm-vuot-moc-60-trieu-luot-hanh-khach-sau-hon-5-thang-mien-phi-ve-100261217175042234.htm"
     },
     {
-     "title": "Giải pháp thanh toán biến điện thoại thành máy POS giúp hộ kinh doanh tiết kiệm",
-     "summary": "Công nghệ tích hợp tính năng bán hàng và thanh toán trên một thiết bị vừa được vinh danh trong nhóm sản phẩm kiến tạo tăng trưởng.",
+     "title": "VNPAY ra mắt giải pháp thanh toán tối ưu chi phí cho hộ kinh doanh",
+     "summary": "Sản phẩm tích hợp tính năng bán hàng và máy POS trên cùng một thiết bị di động vừa được vinh danh trong chương trình Tin dùng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "23:18",
+     "date": "18/12",
+     "time": "08:58",
      "link": "https://tuoitre.vn/vnpay-duoc-vinh-danh-voi-giai-phap-thanh-toan-giup-ho-kinh-doanh-tiet-kiem-chi-phi-100261217182854606.htm"
     },
     {
-     "title": "Mô hình xã thương mại điện tử tại Chợ Lách tạo ra hơn 106.000 đơn hàng",
-     "summary": "Sau gần bốn tháng triển khai, toàn bộ chủ thể tham gia đều có đơn hàng thực tế nhờ đưa hơn 2.000 sản phẩm lên nền tảng số.",
+     "title": "Trump International trao tặng Việt Nam 4.000 thiết bị Internet vệ tinh",
+     "summary": "Số thiết bị Starlink này được bàn giao qua Bộ Khoa học và Công nghệ để hỗ trợ kết nối tại những khu vực hạ tầng viễn thông khó tiếp cận.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "23:18",
-     "link": "https://tuoitre.vn/cho-lach-co-hon-106000-don-hang-tu-mo-hinh-xa-thuong-mai-dien-tu-100261217112758023.htm"
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/trump-international-tang-viet-nam-4000-thiet-bi-internet-ve-tinh-starlink-100261217165955714.htm"
     },
     {
-     "title": "Mức thưởng Tết Nguyên đán Bính Ngọ bình quân đạt 8,69 triệu đồng mỗi người",
-     "summary": "Thống kê từ Tổng liên đoàn Lao động Việt Nam cho thấy mức thưởng năm nay tăng 13% so với kỳ nghỉ Tết năm trước.",
+     "title": "Bất động sản công nghiệp Việt Nam kỳ vọng hút vốn ngoại từ hiệp định mới",
+     "summary": "Thỏa thuận thương mại đối ứng vừa hoàn tất đàm phán được xem là động lực lớn thúc đẩy dòng vốn sản xuất quốc tế đổ vào trong nước.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "17/12",
-     "time": "23:18",
-     "link": "https://tuoitre.vn/thuong-tet-nguyen-dan-binh-ngo-cua-nguoi-lao-dong-binh-quan-869-trieu-dong-nguoi-100261217145602958.htm"
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/bat-dong-san-cong-nghiep-se-huong-loi-tu-hiep-dinh-thuong-mai-viet-my-100261217132009771.htm"
+    },
+    {
+     "title": "Mô hình xã thương mại điện tử tại Chách Lách đạt hơn 100.000 đơn hàng",
+     "summary": "Sau vài tháng triển khai, hàng nghìn sản phẩm địa phương đã lên sàn số và 100% chủ thể tham gia đều ghi nhận đơn hàng thực tế.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/cho-lach-co-hon-106000-don-hang-tu-mo-hinh-xa-thuong-mai-dien-tu-100261217112758023.htm"
     }
    ]
   },
@@ -124,34 +174,104 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Liên minh châu Âu xử phạt TikTok hơn 2 tỷ USD vì thiết kế gây nghiện",
-     "summary": "Cơ quan hành pháp EU áp dụng mức phạt kỷ lục theo Đạo luật Dịch vụ kỹ thuật số vì cho rằng nền tảng này có hại cho người dùng.",
+     "title": "Zalo AI Summit 2026 tập trung thảo luận làn sóng công nghệ tác nhân",
+     "summary": "Sự kiện quy tụ hàng trăm chuyên gia công nghệ để cùng trao đổi về các xu hướng phát triển và ứng dụng AI mới nhất tại Việt Nam.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "17/12",
-     "time": "19:35",
-     "link": "https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html"
-    },
-    {
-     "title": "Apple chi 8,5 tỷ USD ký hợp đồng mua chip nhớ sản xuất tại Mỹ",
-     "summary": "Thỏa thuận với Micron giúp hãng công nghệ Mỹ đảm bảo nguồn cung linh kiện ổn định trong bối cảnh thị trường bộ nhớ toàn cầu biến động.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "17/12",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
      "time": "08:58",
-     "link": "https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html"
+     "link": "https://tuoitre.vn/zalo-ai-summit-2026-voi-chu-de-viet-nam-trong-lan-song-ai-tac-nhan-100261215184307508.htm"
     },
     {
-     "title": "Bộ Khoa học và Công nghệ nhận bàn giao 4.000 thiết bị Internet vệ tinh Starlink",
-     "summary": "Số thiết bị do Trump International Việt Nam và đối tác trao tặng nhằm hỗ trợ kết nối viễn thông tại các khu vực khó triển khai hạ tầng.",
+     "title": "Apple hoãn tính năng AI ghi âm hội thoại trên Apple Watch",
+     "summary": "Hãng công nghệ quyết định lùi thời điểm phát hành các công cụ tóm tắt âm thanh vì những cân nhắc liên quan đến quyền riêng tư người dùng.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "17/12",
-     "time": "16:12",
-     "link": "https://vnexpress.net/trump-international-tang-4-000-thiet-bi-starlink-cho-viet-nam-5157258.html"
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/apple-hoan-vo-thoi-han-tinh-nang-ai-lang-nghe-hoi-thoai-tren-apple-watch-100261216080502261.htm"
+    },
+    {
+     "title": "Nhiều cơ quan chính quyền Mỹ đối mặt chiến dịch tấn công mạng",
+     "summary": "Tin tặc đã khai thác lỗ hổng phần mềm Microsoft để xâm nhập vào hệ thống của NASA, Bộ Năng lượng cùng nhiều đơn vị khác.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm"
+    },
+    {
+     "title": "Nghiên cứu dự báo trí tuệ nhân tạo có thể vượt trội con người vào 2028",
+     "summary": "Báo cáo từ các chuyên gia kinh tế cho thấy xác suất AI vượt qua nhân loại trong nhiều lĩnh vực chuyên môn đang tăng lên rõ rệt.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm"
+    },
+    {
+     "title": "Sân bay Changi xác nhận lộ dữ liệu của 1,7 triệu hành khách",
+     "summary": "Thông tin cá nhân và số hộ chiếu của hàng triệu hành khách đã bị bên thứ ba truy cập trái phép trong sự cố an ninh mạng mới đây.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm"
+    },
+    {
+     "title": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
+     "summary": "Doanh nghiệp chính thức phân phối các giải pháp kết nối Internet vệ tinh tốc độ cao phục vụ nhu cầu của các tổ chức và doanh nghiệp.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
+    },
+    {
+     "title": "LG Energy Solution tạm dừng nhà máy sau sự cố tấn công mạng",
+     "summary": "Hệ thống mạng của nhà sản xuất pin Hàn Quốc bị xâm nhập khiến công ty phải kích hoạt quy trình khẩn cấp và ngưng dây chuyền sản xuất.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/ong-lon-pin-lg-bi-tan-cong-mang-nha-may-phai-dung-hoat-dong-100261207175308969.htm"
+    },
+    {
+     "title": "Meta xóa hàng loạt tài khoản mạng xã hội của trẻ em tại Úc",
+     "summary": "Hơn 1,5 triệu tài khoản Facebook và Instagram thuộc nhóm tuổi dưới 16 đã bị gỡ bỏ để tuân thủ quy định mới của chính quyền nước này.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/meta-xoa-hon-15-trieu-tai-khoan-facebook-instagram-cua-tre-duoi-16-tuoi-o-uc-100261207112943555.htm"
+    },
+    {
+     "title": "Google hướng dẫn cách tạo video quảng cáo tự động bằng công cụ AI",
+     "summary": "Các nhà quảng cáo có thể tận dụng hình ảnh sản phẩm có sẵn để dựng cảnh ngắn và ghép nối thành video thông qua nền tảng Google Flow.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
+    },
+    {
+     "title": "Viettel đẩy mạnh đầu tư dài hạn vào công nghệ thiết kế và chế tạo chip",
+     "summary": "Trung tâm Bán dẫn Viettel giới thiệu các dự án lắp ráp, đóng gói và phát triển vi mạch tại triển lãm công nghệ chuyên ngành.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "18/12",
+     "time": "08:58",
+     "link": "https://tuoitre.vn/tu-thiet-ke-den-che-taoviettel-dau-tu-dai-han-vao-nganh-ban-dan-viet-nam-100261204104632962.htm"
     }
    ]
   },
@@ -161,24 +281,54 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Grab Việt Nam đồng hành cùng TP.HCM tổ chức ngày hội chuyển đổi xe điện",
-     "summary": "Hoạt động nằm trong chương trình kích cầu kinh tế thành phố, hỗ trợ tài xế tiếp cận phương tiện xanh và các chính sách tài chính.",
+     "title": "Google khuyên các nhà sáng tạo nội dung tối ưu lại chiến lược traffic",
+     "summary": "Đại diện Google cho biết các nhà xuất bản cần thích ứng với những thay đổi về hành vi người dùng trên nền tảng tìm kiếm và khám phá.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
+     "source": "Search Engine Roundtable",
      "date": "17/12",
-     "time": "20:00",
-     "link": "https://thanhnien.vn/tphcm-va-grab-dong-hanh-to-chuc-ngay-hoi-chuyen-doi-xe-dien-185261217180921104.htm"
+     "time": "19:51",
+     "link": "https://www.seroundtable.com/google-to-publishers-adapt-42782.html"
     },
     {
-     "title": "Hơn 11.600 máy chủ chưa vá lỗi tại Việt Nam nằm trong tầm ngắm của tin tặc",
-     "summary": "Nền tảng giám sát Internet Mỹ ghi nhận Việt Nam xếp thứ bảy toàn cầu về số lượng máy chủ tồn tại lỗ hổng bảo mật có nguy cơ cài mã độc.",
+     "title": "Google đạt thỏa thuận pháp lý liên quan đến tính năng tìm kiếm AI",
+     "summary": "Công ty đồng ý với các điều khoản giải quyết tranh chấp và cho phép một số trường học chọn không sử dụng tính năng tìm kiếm tích hợp AI.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "Search Engine Roundtable",
      "date": "17/12",
-     "time": "23:18",
-     "link": "https://tuoitre.vn/tin-tac-nham-vao-hon-11600-may-chu-chua-va-loi-tai-viet-nam-de-cai-ma-doc-danh-cap-du-lieu-10026121717350456.htm"
+     "time": "19:41",
+     "link": "https://www.seroundtable.com/google-ai-search-schools-42785.html"
+    },
+    {
+     "title": "Google Merchant Center mở rộng giới hạn bảng tính phí vận chuyển",
+     "summary": "Nền tảng nâng cấp bảng chi phí nâng cao từ 25 lên 50 hàng giúp nhà bán lẻ tối ưu hóa việc tính phí dựa trên nhiều tiêu chí.",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "17/12",
+     "time": "19:31",
+     "link": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html"
+    },
+    {
+     "title": "Google lưu ý thời gian hiển thị hồ sơ doanh nghiệp mới được xác minh",
+     "summary": "Hồ sơ doanh nghiệp trên nền tảng bản đồ và tìm kiếm có thể mất đến một tháng để xuất hiện ổn định sau khi hoàn tất xác thực.",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "17/12",
+     "time": "19:21",
+     "link": "https://www.seroundtable.com/google-maps-listings-30-days-42780.html"
+    },
+    {
+     "title": "Google làm rõ quy trình gỡ bỏ thông tin doanh nghiệp trên bản đồ",
+     "summary": "Tài liệu hỗ trợ cập nhật cho thấy hệ thống có thể không lập tức xóa bỏ hoàn toàn dữ liệu ngay sau khi chủ sở hữu yêu cầu đóng cửa.",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "17/12",
+     "time": "19:11",
+     "link": "https://www.seroundtable.com/google-business-profile-removal-42778.html"
     }
    ]
   },
@@ -188,61 +338,24 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Điểm trường vùng cao Sơn La khánh thành phòng thư viện đầu tiên cho học sinh",
-     "summary": "Hơn 150 học sinh tiểu học tại đây từ nay có không gian đọc sách khang trang thay vì phải trải chiếu ngồi học ngoài sân trường.",
+     "title": "Nhiều người áp dụng cách nhịn đói và gây nôn để ép cân dịp cận Tết",
+     "summary": "Thói quen ăn uống cực đoan nhằm giảm cân nhanh chóng khiến nhiều người gặp nguy cơ rối loạn điện giải và suy kiệt sức khỏe.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "17/12",
-     "time": "14:38",
-     "link": "https://vnexpress.net/thu-vien-dau-tien-cho-154-hoc-sinh-o-diem-truong-vung-cao-son-la-5156953.html"
+     "date": "18/12",
+     "time": "06:00",
+     "link": "https://vnexpress.net/nhin-doi-ca-ngay-moc-hong-gay-non-de-ep-can-don-tet-5156625.html"
     },
     {
-     "title": "Văn hóa ăn hàng một mình ngày càng trở nên phổ biến tại Nhật Bản",
-     "summary": "Nhiều người tìm thấy sự thoải mái và niềm vui cá nhân khi trải nghiệm các dịch vụ ẩm thực dành riêng cho một người.",
+     "title": "Chuyên gia dinh dưỡng chỉ ra các thói quen ăn uống gây hại sức khỏe",
+     "summary": "Việc thường xuyên tiêu thụ thực phẩm chế biến sẵn hoặc các loại đồ ăn để lâu ngày làm gia tăng đáng kể nguy cơ mắc bệnh ung thư.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "17/12",
-     "time": "08:00",
-     "link": "https://vnexpress.net/nguoi-nhat-ngay-cang-chuong-an-hang-mot-minh-5156810.html"
-    },
-    {
-     "title": "Trẻ mầm non tại TP.HCM được giáo dục lòng biết ơn từ những năm tháng đầu đời",
-     "summary": "Thầy cô giáo hướng dẫn trẻ biết trân trọng những điều tốt đẹp xung quanh và thể hiện sự tri ân qua các hành động thiết thực.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "17/12",
-     "time": "19:55",
-     "link": "https://thanhnien.vn/thay-co-tphcm-day-tre-ve-long-biet-on-tu-nhung-nam-thang-dau-doi-185261217135433719.htm"
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "name": "Ý nghĩa",
-   "color": "--c-heart",
-   "items": [
-    {
-     "title": "Tác giả bài viết về gương sáng được vinh danh tại cuộc thi Sống đẹp",
-     "summary": "Chia sẻ niềm hạnh phúc khi nhân vật truyền cảm hứng của mình lan tỏa những giá trị nhân văn sâu sắc đến cộng đồng.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "17/12",
-     "time": "22:58",
-     "link": "https://thanhnien.vn/co-gai-3-lan-tham-gia-song-dep-dieu-hanh-phuc-phia-sau-mot-giai-thuong-185261217220155819.htm"
-    },
-    {
-     "title": "Chàng trai Đắk Lắk tự học nghề mộc để tạc tượng voi gỗ sống động",
-     "summary": "Anh tự nghiên cứu chế tác hàng chục tác phẩm nghệ thuật nhằm lưu giữ hình ảnh loài vật gắn bó mật thiết với văn hóa Tây Nguyên.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "17/12",
-     "time": "20:09",
-     "link": "https://thanhnien.vn/chang-trai-dak-lak-tu-hoc-tac-tuong-voi-go-song-dong-nhu-that-185261217184226238.htm"
+     "date": "18/12",
+     "time": "05:00",
+     "link": "https://vnexpress.net/chuyen-gia-neu-8-thoi-quen-an-uong-lam-tang-nguy-co-ung-thu-5156835.html"
     }
    ]
   }
