@@ -1,36 +1,36 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Vũ trụ",
-   "title": "Mặt trời thực ra phát ra ánh sáng màu xanh lá cây?",
-   "body": "Dù chúng ta nhìn thấy ánh sáng mặt trời có màu trắng hoặc vàng, nhưng đỉnh điểm bức xạ của nó lại nằm ở phổ màu xanh lá cây. Tuy nhiên, do mắt người và bầu khí quyển tán xạ, ta chỉ nhìn thấy nó dưới dạng ánh sáng trắng."
-  },
-  {
-   "topic": "Lịch sử Việt Nam",
-   "title": "Bức thư mang tính bước ngoặt của vua Quang Trung",
-   "body": "Trong chiến dịch thần tốc đại phá quân Thanh, vua Quang Trung đã dự đoán chính xác từng ngày quân ta sẽ tiến vào Thăng Long. Ông còn gửi thư thách đấu hẹn ngày ăn Tết ở kinh thành với tướng giặc Tôn Sĩ Nghị."
-  },
-  {
    "topic": "Động vật",
-   "title": "Loài bò có bạn thân và sẽ rất buồn khi bị tách rời",
-   "body": "Các nhà khoa học đã phát hiện ra rằng loài bò có xu hướng kết bạn thân thiết. Khi phải tách khỏi người bạn gắn bó, chúng sẽ thể hiện rõ sự căng thẳng và buồn bã thông qua nhịp tim tăng cao."
+   "title": "Loài rái cá biển có thói quen cực kỳ đáng yêu khi ngủ",
+   "body": "Để không bị trôi đi trong lúc ngủ say, những con rái cá biển thường nắm chặt tay nhau tạo thành từng nhóm lớn gọi là bè. Thậm chí, chúng còn có những hòn đá yêu thích được cất giữ trong một chiếc túi da dưới nách để dùng làm dụng cụ đập vỏ ốc."
   },
   {
-   "topic": "Ẩm thực",
-   "title": "Nguồn gốc bất ngờ của chiếc bánh sừng bò croissant",
-   "body": "Dù gắn liền với ẩm thực Pháp, bánh sừng bò thực chất có nguyên mẫu từ Áo mang tên Kipferl. Món bánh này được tạo ra để kỷ niệm chiến thắng của người Vienna trước Đế quốc Ottoman."
+   "topic": "Địa lý",
+   "title": "Nơi duy nhất trên Trái Đất có múi giờ thay đổi chỉ trong vài bước chân",
+   "body": "Tại quần đảo Diomede nằm giữa eo biển Bering, hai hòn đảo chỉ cách nhau chưa đầy bốn km nhưng thuộc về hai quốc gia và hai ngày khác nhau. Đảo lớn thuộc Nga đi trước đảo nhỏ của Mỹ tới 21 hoặc 23 tiếng, khiến bạn như đang bước đi xuyên thời gian."
+  },
+  {
+   "topic": "Lịch sử thế giới",
+   "title": "Nguồn gốc bất ngờ của chiếc nơ cài áo và cà vạt hiện đại",
+   "body": "Cà vạt và nơ cổ ngày nay thực chất bắt nguồn từ dải vải quấn cổ của những lính đánh thuê Croatia phục vụ trong quân đội Pháp thế kỷ XVII. Người Pháp thấy lạ mắt nên đã gọi chúng là cravat, từ biến đổi từ chính tên gọi của người Croatia."
   },
   {
    "topic": "Công nghệ",
-   "title": "Trang web đầu tiên trong lịch sử vẫn còn hoạt động",
-   "body": "Trang web đầu tiên trên thế giới được Tim Berners-Lee ra mắt vào năm 1991 tại CERN. Điều thú vị là trang web này vẫn tồn tại và người dùng hiện nay vẫn có thể truy cập để xem nguyên bản."
+   "title": "Bàn phím QWERTY ban đầu được sinh ra để làm chậm gõ",
+   "body": "Sắp xếp phím QWERTY không phải để tối ưu tốc độ gõ mà ngược lại nhằm ngăn các thanh gõ trên máy đánh chữ đời đầu bị kẹt vào nhau khi người dùng gõ quá nhanh. Thói quen đó được giữ nguyên đến tận thời đại máy tính và điện thoại thông minh ngày nay."
   },
   {
    "topic": "Tâm lý học",
-   "title": "Hiệu ứng tâm lý khiến bạn không nhận ra lỗi sai rõ mười mươi",
-   "body": "Não bộ có xu hướng tự động lấp đầy những thông tin thiếu sót dựa trên kỳ vọng quen thuộc. Đây là lý do bạn thường bỏ qua các lỗi chính tả ngớ ngẩn trong chính văn bản do mình vừa soạn thảo."
+   "title": "Hiện tượng lạ khiến bạn nghe thấy âm thanh từ hình ảnh không tiếng",
+   "body": "Nhiều người khi xem đoạn gif một cột điện khổng lồ nhảy dây sẽ vô thức nghe thấy tiếng thịch trầm dù tệp hình ảnh hoàn toàn câm lặng. Não bộ con người tự động tạo ra âm thanh dự đoán dựa trên thị giác để lấp đầy trải nghiệm thực tế."
+  },
+  {
+   "topic": "Khoa học",
+   "title": "Loài sinh vật duy nhất có khả năng sản xuất kính hiển vi sinh học",
+   "body": "Động vật phù du mang tên Radiolaria có khả năng tự tổng hợp các khung xương phức tạp bằng silica với hình dáng đối xứng tuyệt đẹp giống hệt như các khối hình học nhân tạo. Cấu trúc tinh xảo này từng là nguồn cảm hứng lớn cho nghệ thuật kiến trúc thế kỷ XIX."
   }
  ]
 }
