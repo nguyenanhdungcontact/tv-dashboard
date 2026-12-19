@@ -5038,5 +5038,135 @@
       "tiptoe around sensitive topics"
     ],
     "added": "2026-12-18"
+  },
+  {
+    "w": "troubleshoot",
+    "ipa": "/ˈtrʌbəlˌʃuːt/",
+    "pos": "verb",
+    "vi": "tìm và khắc phục sự cố",
+    "ex": "Can you troubleshoot why the conversions dropped yesterday?",
+    "col": [
+      "troubleshoot the issue",
+      "troubleshoot a tracking problem",
+      "troubleshoot with the engineering team"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "cross-sell",
+    "ipa": "/ˈkrɒsˌsel/",
+    "pos": "verb",
+    "vi": "bán thêm sản phẩm liên quan cho khách hàng hiện tại",
+    "ex": "We’ll cross-sell the loyalty program to existing customers next quarter.",
+    "col": [
+      "cross-sell to existing customers",
+      "cross-sell opportunities",
+      "cross-sell strategy"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "sync up",
+    "ipa": "/ˈsɪŋk ʌp/",
+    "pos": "phrasal verb",
+    "vi": "trao đổi nhanh để đồng bộ thông tin",
+    "ex": "Let’s sync up after the stand-up to align on budgets.",
+    "col": [
+      "sync up with the team",
+      "sync up on priorities",
+      "sync up before launch"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "drive traffic",
+    "ipa": "/ˈdraɪv ˈtræfɪk/",
+    "pos": "verb phrase",
+    "vi": "đưa lượng truy cập về website hoặc trang đích",
+    "ex": "This video campaign should drive traffic to the landing page.",
+    "col": [
+      "drive traffic to a website",
+      "drive traffic organically",
+      "drive qualified traffic"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "persuasive",
+    "ipa": "/pəˈsweɪsɪv/",
+    "pos": "adjective",
+    "vi": "có sức thuyết phục",
+    "ex": "Your case study is persuasive, but the data needs more context.",
+    "col": [
+      "persuasive argument",
+      "highly persuasive",
+      "persuasive ad copy"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "shortfall",
+    "ipa": "/ˈʃɔːtfɔːl/",
+    "pos": "noun",
+    "vi": "sự thiếu hụt so với mục tiêu",
+    "ex": "We have a shortfall of about fifteen percent in qualified leads.",
+    "col": [
+      "revenue shortfall",
+      "budget shortfall",
+      "cover a shortfall"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "disheartened",
+    "ipa": "/dɪsˈhɑːtənd/",
+    "pos": "adjective",
+    "vi": "chán nản, nản lòng",
+    "ex": "She felt disheartened after the client rejected her third proposal.",
+    "col": [
+      "feel disheartened",
+      "become disheartened by",
+      "look disheartened"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "exhilarated",
+    "ipa": "/ɪɡˈzɪləreɪtɪd/",
+    "pos": "adjective",
+    "vi": "phấn khích, hân hoan",
+    "ex": "We were exhilarated when the campaign beat every target.",
+    "col": [
+      "feel exhilarated",
+      "exhilarated by the results",
+      "absolutely exhilarated"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "bail on someone",
+    "ipa": "/ˈbeɪl ɒn ˈsʌmwʌn/",
+    "pos": "phrasal verb",
+    "vi": "bỏ rơi, thất hứa với ai đó",
+    "ex": "Don’t bail on me again; I’ve already booked the restaurant.",
+    "col": [
+      "bail on plans",
+      "bail on a friend",
+      "bail at the last minute"
+    ],
+    "added": "2026-12-19"
+  },
+  {
+    "w": "fall apart",
+    "ipa": "/ˈfɔːl əˈpɑːt/",
+    "pos": "phrasal verb",
+    "vi": "sụp đổ, tan vỡ",
+    "ex": "Our friendship started to fall apart after the failed partnership.",
+    "col": [
+      "fall apart completely",
+      "fall apart under pressure",
+      "watch something fall apart"
+    ],
+    "added": "2026-12-19"
   }
 ]
