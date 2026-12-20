@@ -5168,5 +5168,135 @@
       "watch something fall apart"
     ],
     "added": "2026-12-19"
+  },
+  {
+    "w": "solicit",
+    "ipa": "/səˈlɪsɪt/",
+    "pos": "verb",
+    "vi": "yêu cầu, tìm kiếm (ý kiến, phản hồi)",
+    "ex": "We should solicit feedback from clients before launching the new campaign.",
+    "col": [
+      "solicit feedback",
+      "solicit input",
+      "solicit proposals"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "cross-check",
+    "ipa": "/ˌkrɒs ˈtʃek/",
+    "pos": "verb",
+    "vi": "đối chiếu, kiểm tra chéo",
+    "ex": "Let’s cross-check the conversion numbers against the CRM before reporting.",
+    "col": [
+      "cross-check the data",
+      "cross-check figures",
+      "cross-check with the team"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "dimension",
+    "ipa": "/daɪˈmenʃn/",
+    "pos": "noun",
+    "vi": "chiều dữ liệu, khía cạnh",
+    "ex": "Add device type as a dimension to see where mobile users drop off.",
+    "col": [
+      "key dimension",
+      "dimension table",
+      "add a dimension"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "anecdotal",
+    "ipa": "/ˌænɪkˈdəʊtl/",
+    "pos": "adjective",
+    "vi": "mang tính giai thoại, thiếu bằng chứng số liệu",
+    "ex": "Sales reps say leads improved, but the evidence is purely anecdotal.",
+    "col": [
+      "anecdotal evidence",
+      "anecdotal reports",
+      "largely anecdotal"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "deadlock",
+    "ipa": "/ˈdedlɒk/",
+    "pos": "noun",
+    "vi": "bế tắc, thế bí",
+    "ex": "Talks with the agency reached a deadlock over the budget increase.",
+    "col": [
+      "reach a deadlock",
+      "break the deadlock",
+      "political deadlock"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "quota",
+    "ipa": "/ˈkwəʊtə/",
+    "pos": "noun",
+    "vi": "chỉ tiêu, hạn mức",
+    "ex": "The sales team missed its quarterly quota by fifteen percent.",
+    "col": [
+      "meet the quota",
+      "sales quota",
+      "exceed the quota"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "betrayed",
+    "ipa": "/bɪˈtreɪd/",
+    "pos": "adjective",
+    "vi": "cảm thấy bị phản bội",
+    "ex": "She felt betrayed when her closest friend shared her secrets.",
+    "col": [
+      "feel betrayed",
+      "deeply betrayed",
+      "betrayed by someone"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "count on someone",
+    "ipa": "/kaʊnt ɒn ˈsʌmwʌn/",
+    "pos": "phrasal verb",
+    "vi": "tin cậy, trông cậy vào ai",
+    "ex": "You can always count on Minh when the deadline gets tight.",
+    "col": [
+      "count on someone",
+      "can count on you",
+      "count on support"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "fall for someone",
+    "ipa": "/fɔːl fɔː ˈsʌmwʌn/",
+    "pos": "phrasal verb",
+    "vi": "phải lòng ai",
+    "ex": "I didn’t expect to fall for him so quickly, but I did.",
+    "col": [
+      "fall for someone",
+      "fall for each other",
+      "fall head over heels for"
+    ],
+    "added": "2026-12-20"
+  },
+  {
+    "w": "bewildered",
+    "ipa": "/bɪˈwɪldəd/",
+    "pos": "adjective",
+    "vi": "bối rối, hoang mang",
+    "ex": "The client looked bewildered by the sudden change in the report.",
+    "col": [
+      "bewildered expression",
+      "look bewildered",
+      "utterly bewildered"
+    ],
+    "added": "2026-12-20"
   }
 ]
