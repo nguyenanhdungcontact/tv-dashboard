@@ -1,36 +1,36 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
+   "topic": "Vũ trụ",
+   "title": "Mưa thủy tinh trên hành tinh xanh thẳm",
+   "body": "Ngoại hành tinh HD 189733 b có màu xanh giống Trái Đất nhưng thời tiết lại vô cùng khắc nghiệt. Những cơn gió thổi với tốc độ siêu thanh mang theo mưa thủy tinh thổi ngang thay vì rơi thẳng xuống."
+  },
+  {
+   "topic": "Lịch sử Việt Nam",
+   "title": "Bức thư chiến thắng viết bằng máu chiến sĩ",
+   "body": "Trong cuộc kháng chiến chống Pháp, có những chiến sĩ đã dùng chính máu của mình để viết thư quyết tâm thư gửi lên cấp trên. Đây là minh chứng hùng hồn cho lòng yêu nước vô bờ bến của thế hệ cha ông."
+  },
+  {
    "topic": "Động vật",
-   "title": "Loài rái cá biển có thói quen cực kỳ đáng yêu khi ngủ",
-   "body": "Để không bị trôi đi trong lúc ngủ say, những con rái cá biển thường nắm chặt tay nhau tạo thành từng nhóm lớn gọi là bè. Thậm chí, chúng còn có những hòn đá yêu thích được cất giữ trong một chiếc túi da dưới nách để dùng làm dụng cụ đập vỏ ốc."
-  },
-  {
-   "topic": "Địa lý",
-   "title": "Nơi duy nhất trên Trái Đất có múi giờ thay đổi chỉ trong vài bước chân",
-   "body": "Tại quần đảo Diomede nằm giữa eo biển Bering, hai hòn đảo chỉ cách nhau chưa đầy bốn km nhưng thuộc về hai quốc gia và hai ngày khác nhau. Đảo lớn thuộc Nga đi trước đảo nhỏ của Mỹ tới 21 hoặc 23 tiếng, khiến bạn như đang bước đi xuyên thời gian."
-  },
-  {
-   "topic": "Lịch sử thế giới",
-   "title": "Nguồn gốc bất ngờ của chiếc nơ cài áo và cà vạt hiện đại",
-   "body": "Cà vạt và nơ cổ ngày nay thực chất bắt nguồn từ dải vải quấn cổ của những lính đánh thuê Croatia phục vụ trong quân đội Pháp thế kỷ XVII. Người Pháp thấy lạ mắt nên đã gọi chúng là cravat, từ biến đổi từ chính tên gọi của người Croatia."
+   "title": "Loài chim có khả năng bay lùi độc nhất",
+   "body": "Chim ruồi là loài chim duy nhất trên thế giới có khả năng bay lùi, bay sang hai bên và đứng yên giữa không trung như trực thăng. Nhờ cấu trúc cánh đặc biệt, chúng đập cánh hàng chục lần mỗi giây."
   },
   {
    "topic": "Công nghệ",
-   "title": "Bàn phím QWERTY ban đầu được sinh ra để làm chậm gõ",
-   "body": "Sắp xếp phím QWERTY không phải để tối ưu tốc độ gõ mà ngược lại nhằm ngăn các thanh gõ trên máy đánh chữ đời đầu bị kẹt vào nhau khi người dùng gõ quá nhanh. Thói quen đó được giữ nguyên đến tận thời đại máy tính và điện thoại thông minh ngày nay."
+   "title": "Điều gì ẩn giấu trong mã nguồn của trang web đầu tiên?",
+   "body": "Trang web đầu tiên trên thế giới do Tim Berners-Lee tạo ra vào năm 1991 vẫn còn hoạt động đến ngày nay. Nó chỉ chứa các văn bản thuần túy và siêu liên kết hướng dẫn cách sử dụng mạng World Wide Web."
   },
   {
-   "topic": "Tâm lý học",
-   "title": "Hiện tượng lạ khiến bạn nghe thấy âm thanh từ hình ảnh không tiếng",
-   "body": "Nhiều người khi xem đoạn gif một cột điện khổng lồ nhảy dây sẽ vô thức nghe thấy tiếng thịch trầm dù tệp hình ảnh hoàn toàn câm lặng. Não bộ con người tự động tạo ra âm thanh dự đoán dựa trên thị giác để lấp đầy trải nghiệm thực tế."
+   "topic": "Ẩm thực",
+   "title": "Nguồn gốc bất ngờ của viên đường cục",
+   "body": "Trước thế kỷ 19, đường thường được bán thành những khối nón lớn rất khó đập nhỏ để sử dụng. Một người quản lý nhà máy tại Cộng hòa Séc đã phát minh ra viên đường cục sau khi vợ ông bị thương nặng khi đang cố đập đường."
   },
   {
-   "topic": "Khoa học",
-   "title": "Loài sinh vật duy nhất có khả năng sản xuất kính hiển vi sinh học",
-   "body": "Động vật phù du mang tên Radiolaria có khả năng tự tổng hợp các khung xương phức tạp bằng silica với hình dáng đối xứng tuyệt đẹp giống hệt như các khối hình học nhân tạo. Cấu trúc tinh xảo này từng là nguồn cảm hứng lớn cho nghệ thuật kiến trúc thế kỷ XIX."
+   "topic": "Địa lý",
+   "title": "Ngọn núi cao nhất thế giới tính từ chân đến đỉnh",
+   "body": "Nếu tính từ chân núi ngập dưới đáy biển lên đến đỉnh, Mauna Kea ở Hawaii mới là ngọn núi cao nhất thế giới chứ không phải Everest. Chiều cao tổng cộng của nó vượt qua cả độ cao của đỉnh Everest."
   }
  ]
 }

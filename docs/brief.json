@@ -1,27 +1,27 @@
 {
- "date": "2026-12-19",
- "updated": "Cập nhật 22:23 thứ Bảy, 19/12/2026",
- "generated_at": "2026-12-19T22:23+07:00",
+ "date": "2026-12-20",
+ "updated": "Cập nhật 08:42 Chủ nhật, 20/12/2026",
+ "generated_at": "2026-12-20T08:42+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
-   "id": "hot",
-   "name": "Nổi bật",
-   "color": "--c-hot",
+   "id": "money",
+   "name": "Kinh tế",
+   "color": "--c-work",
    "items": [
     {
-     "title": "TP.HCM thiết kế hai nút giao 4 tầng ở phía nam thành phố",
-     "summary": "Hai nút giao trên trục Nguyễn Hữu Thọ được thiết kế với nhiều nhánh cầu uốn lượn quanh tháp biểu tượng, kỳ vọng tạo điểm nhấn kiến trúc khu Nam thành phố.",
+     "title": "Lãi vay mua nhà tăng gấp đôi khiến nhiều hộ gia đình áp lực",
+     "summary": "Khoản trả ngân hàng hàng tháng đội thêm chục triệu đồng khi hết ưu đãi, buộc nhiều gia đình tính chuyện bán nhà.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "19/12",
-     "time": "09:40",
-     "link": "https://vnexpress.net/thiet-ke-hai-nut-giao-4-tang-phia-nam-tp-hcm-5157661.html"
+     "date": "20/12",
+     "time": "07:00",
+     "link": "https://vnexpress.net/nguoi-mua-nha-chat-vat-khi-het-uu-dai-lai-suat-5156784.html"
     },
     {
-     "title": "TP.HCM đề xuất chi hơn 3.800 tỷ đồng hỗ trợ người thuê nhà và chủ trọ",
-     "summary": "Thành phố dự kiến chi 3.810 tỷ đồng trong 5 năm để hỗ trợ tiền thuê nhà cho một số nhóm khó khăn, giúp chủ trọ cải tạo phòng ở đạt chuẩn an toàn.",
+     "title": "TP.HCM đề xuất chi 3.810 tỷ đồng hỗ trợ tiền thuê nhà",
+     "summary": "Thành phố dự kiến triển khai gói an sinh trong 5 năm để trợ giá thuê nhà cho người khó khăn và giúp chủ trọ nâng cấp phòng ở.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -30,111 +30,34 @@
      "link": "https://vnexpress.net/tp-hcm-de-xuat-chi-hon-3-800-ty-dong-ho-tro-nguoi-thue-nha-chu-tro-5157994.html"
     },
     {
-     "title": "Đề xuất học bù để học sinh TP.HCM nghỉ Tết trọn vẹn 2 tuần",
-     "summary": "Nhiều phụ huynh TP.HCM đề xuất dạy học online 3 ngày sau Tết nhằm giúp học sinh có kỳ nghỉ Tết Nguyên đán trọn vẹn 2 tuần.",
+     "title": "Nhiều hàng quán giữ nguyên giá dù xăng dầu giảm sâu",
+     "summary": "Dù chi phí nhiên liệu đã hạ nhiệt so với mức đỉnh, nhiều tiểu thương bán cơm, hủ tiếu vẫn chưa chịu giảm giá bán.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/de-xuat-hoc-bu-de-hoc-sinh-tphcm-nghi-tet-tron-ven-2-tuan-100261219200750403.htm"
+     "date": "20/12",
+     "time": "08:42",
+     "link": "https://tuoitre.vn/gia-xang-dau-giam-gan-phan-nua-lam-sao-de-nguoi-ban-com-hu-tieu-chiu-giam-gia-ban-100261219211636523.htm"
     },
     {
-     "title": "TP.HCM cuối năm nắng nóng kéo dài có thể đến tháng 5 năm sau",
-     "summary": "Thời tiết TP.HCM cuối năm vẫn duy trì cảm giác hầm hập và tình trạng nắng nóng gay gắt có khả năng kéo dài đến tháng 5 năm sau.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "19/12",
-     "time": "20:00",
-     "link": "https://thanhnien.vn/xem-nhanh-20h-ngay-1912-tphcm-co-the-nang-nong-toi-thang-52027-toan-canh-vu-tranh-chap-gia-tai-co-nsut-vu-linh-185261219190048831.htm"
-    }
-   ]
-  },
-  {
-   "id": "money",
-   "name": "Kinh tế",
-   "color": "--c-work",
-   "items": [
-    {
-     "title": "Vốn hóa Anthropic lần đầu vượt mốc 2.000 tỷ USD",
-     "summary": "Sau một tháng niêm yết, cổ phiếu công ty mẹ Claude tăng gần gấp đôi, kéo vốn hóa hãng này lên trên 2.000 tỷ USD.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "19/12",
-     "time": "10:23",
-     "link": "https://vnexpress.net/von-hoa-anthropic-lan-dau-vuot-2-000-ty-usd-5157855.html"
-    },
-    {
-     "title": "Viet Phoenix Air đặt mục tiêu tăng quy mô đội bay lên 30 chiếc",
-     "summary": "Hãng hàng không thuộc hệ sinh thái T&T Group đổi tên và đặt mục tiêu nâng quy mô đội bay lên khoảng 30 chiếc vào năm sau.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "19/12",
-     "time": "09:52",
-     "link": "https://vnexpress.net/hang-hang-khong-cua-bau-hien-muon-tang-len-30-tau-bay-nam-sau-5157844.html"
-    },
-    {
-     "title": "Ngân hàng Quân đội khai trương văn phòng đại diện tại Singapore",
-     "summary": "MB mở văn phòng tại Singapore nhằm mở rộng mạng lưới đối tác và tăng cường kết nối dòng vốn quốc tế vào Việt Nam.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "19/12",
-     "time": "15:00",
-     "link": "https://vnexpress.net/mb-mo-van-phong-dai-dien-tai-singapore-5157957.html"
-    },
-    {
-     "title": "FPT Telecom nhận giải thưởng tại các cuộc thi Marketing năm 2026",
-     "summary": "Doanh nghiệp được vinh danh tại Vietnam Marketing Awards và Vạn Xuân Awards nhờ những dấu ấn trong hoạt động tiếp thị và xây dựng thương hiệu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "19/12",
-     "time": "10:00",
-     "link": "https://vnexpress.net/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-nam-2026-5157850.html"
-    },
-    {
-     "title": "TP.HCM cần xây dựng bộ chỉ báo giá trị tăng trưởng để đo lường hiệu quả",
-     "summary": "Mục tiêu tăng trưởng GRDP hai con số đặt ra yêu cầu cho TP.HCM không chỉ mở rộng quy mô mà còn phải nâng cao chất lượng phát triển.",
+     "title": "Giải thưởng Quảng cáo Sáng tạo Việt Nam tôn vinh ý tưởng mới",
+     "summary": "Sự kiện góp phần kết nối ngành quảng cáo với nghệ thuật, văn hóa và thúc đẩy nguồn lực sáng tạo tại TP.HCM.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-xay-dung-bo-chi-bao-gia-tri-tang-truong-cu-the-hoa-tu-duy-do-luong-hieu-qua-100261219114013929.htm"
+     "date": "20/12",
+     "time": "08:42",
+     "link": "https://tuoitre.vn/quang-cao-sang-tao-gop-suc-phat-trien-cong-nghiep-van-hoa-tphcm-100261219192452512.htm"
     },
     {
-     "title": "Người mua nhà TP.HCM xu hướng tìm căn hộ xa trung tâm",
-     "summary": "Giá căn hộ trung tâm ở mức cao khiến người mua mở rộng tìm kiếm sang Bình Dương, đòi hỏi hạ tầng và tiện ích phải đồng bộ.",
+     "title": "Người mua nhà TP.HCM dịch chuyển sang khu vực vùng ven",
+     "summary": "Giá căn hộ trung tâm ở mức cao khiến người mua nhà mở rộng tìm kiếm sang các khu vực lân cận như Dĩ An và Thuận An.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
+     "date": "20/12",
+     "time": "08:42",
      "link": "https://tuoitre.vn/nguoi-mua-nha-tphcm-san-sang-tim-can-ho-ngay-cang-xa-trung-tam-100261219131049902.htm"
-    },
-    {
-     "title": "Tour Tết 2027 đa dạng phân khúc và Đông Bắc Á hút khách Việt",
-     "summary": "Thị trường tour Tết ghi nhận sự chênh lệch lớn về giá giữa các phân khúc, trong đó các hành trình đi Đông Bắc Á tiếp tục thu hút khách.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/tour-tet-2027-gia-tu-990000-dong-dong-bac-a-tiep-tuc-hut-khach-viet-100261218174624619.htm"
-    },
-    {
-     "title": "Vạn Xuân Award 2026 vinh danh các ý tưởng quảng cáo sáng tạo",
-     "summary": "Sự kiện đặt ra hướng đi mới cho các thương hiệu khi khai thác giá trị văn hóa để tạo dấu ấn riêng trong ngành quảng cáo.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/chien-dich-quang-ba-du-lich-tai-15-thanh-pho-cua-grab-nhan-giai-ai-marketing-xuat-sac-nhat-100261218222737712.htm"
     }
    ]
   },
@@ -144,111 +67,54 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Apple dự kiến ra mắt loạt thiết bị mới trong nửa đầu năm tới",
-     "summary": "Tập đoàn công nghệ Mỹ chuẩn bị giới thiệu 8 sản phẩm mới, bao gồm các dòng iPhone thế hệ tiếp theo, MacBook và iPad.",
+     "title": "Anthropic tài trợ 100 triệu USD kiểm chứng giả thuyết của AI",
+     "summary": "Hãng công nghệ này chiêu mộ nhà khoa học kiểm chứng hàng trăm giả thuyết sinh học do mô hình AI Claude đề xuất.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "19/12",
-     "time": "10:00",
-     "link": "https://vnexpress.net/loat-thiet-bi-apple-ra-mat-nua-dau-2027-5155122.html"
+     "date": "20/12",
+     "time": "05:00",
+     "link": "https://vnexpress.net/anthropic-chi-100-trieu-usd-kiem-chung-gia-thuyet-sinh-hoc-tu-ai-5157933.html"
     },
     {
-     "title": "Nhà nghiên cứu cấp cao của Google DeepMind bất ngờ từ chức",
-     "summary": "Chuyên gia này đưa ra cảnh báo rằng trí tuệ nhân tạo đang phát triển quá nhanh và có nguy cơ gây ra sự cố nghiêm trọng.",
+     "title": "Nhà nghiên cứu Google DeepMind từ chức và cảnh báo rủi ro AI",
+     "summary": "Chuyên gia này lo ngại tốc độ phát triển quá nhanh của trí tuệ nhân tạo có thể dẫn đến những sự cố nghiêm trọng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
+     "date": "20/12",
+     "time": "08:42",
      "link": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm"
     },
     {
-     "title": "Zalo AI Summit 2026 thu hút đông đảo kỹ sư công nghệ tham dự",
-     "summary": "Sự kiện diễn ra với chủ đề tập trung vào làn sóng AI tác nhân, quy tụ hàng trăm chuyên gia và kỹ sư công nghệ trong nước.",
+     "title": "Hơn 450 kỹ sư tham dự diễn đàn Zalo AI Summit 2026",
+     "summary": "Sự kiện tập trung thảo luận về xu hướng phát triển công nghệ AI tác nhân và ứng dụng thực tế tại thị trường Việt Nam.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
+     "date": "20/12",
+     "time": "08:42",
      "link": "https://tuoitre.vn/zalo-ai-summit-2026-voi-chu-de-viet-nam-trong-lan-song-ai-tac-nhan-100261215184307508.htm"
     },
     {
-     "title": "Apple hoãn vô thời hạn tính năng AI lắng nghe hội thoại",
-     "summary": "Hãng quyết định dừng phát hành các tính năng AI có khả năng ghi nhận và tóm tắt hội thoại xung quanh người dùng do lo ngại quyền riêng tư.",
+     "title": "OpenAI tuyên bố mô hình AI giải thành công giả thuyết Beal",
+     "summary": "Đây là lần thứ ba trong vòng vài tháng các công ty AI lớn công bố giải quyết các bài toán triệu đô.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/apple-hoan-vo-thoi-han-tinh-nang-ai-lang-nghe-hoi-thoai-tren-apple-watch-100261216080502261.htm"
+     "date": "20/12",
+     "time": "08:42",
+     "link": "https://tuoitre.vn/ai-giai-thanh-cong-bai-toan-trieu-usd-thu-3-trong-3-thang-100261216183342608.htm"
     },
     {
-     "title": "Nhiều nền tảng mạng xã hội gặp sự cố gián đoạn tin nhắn",
-     "summary": "Nhiều người dùng phản ánh tình trạng không thể gửi tin nhắn hay hình ảnh và bảng tin không cập nhật trên các ứng dụng phổ biến.",
+     "title": "Google ra mắt công cụ AI giúp dựng video quảng cáo sản phẩm",
+     "summary": "Công cụ mới cho phép người làm marketing biến ảnh chụp sản phẩm thành các video ngắn với nhiều kịch bản mở đầu khác nhau.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/facebook-messenger-gap-loi-nguoi-dung-khong-gui-duoc-tin-nhan-hinh-anh-100261214115906791.htm"
-    },
-    {
-     "title": "Nghiên cứu dự báo AI có thể vượt trội con người vào cuối năm 2028",
-     "summary": "Các chuyên gia kinh tế đánh giá có khả năng cao AI vượt qua con người trong nhiều lĩnh vực như lập trình, y học và toán học.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm"
-    }
-   ]
-  },
-  {
-   "id": "work",
-   "name": "Quảng cáo & AI",
-   "color": "--c-work",
-   "items": [
-    {
-     "title": "Quảng cáo sáng tạo góp phần phát triển công nghiệp văn hóa TP.HCM",
-     "summary": "Giải thưởng Quảng cáo Sáng tạo Việt Nam tôn vinh các ý tưởng xuất sắc, kết nối quảng cáo với nghệ thuật để phát huy nguồn lực địa phương.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/quang-cao-sang-tao-gop-suc-phat-trien-cong-nghiep-van-hoa-tphcm-100261219192452512.htm"
-    },
-    {
-     "title": "Vietjet bốn năm liên tiếp nhận giải thưởng nơi làm việc tốt nhất",
-     "summary": "Hãng hàng không tiếp tục được vinh danh trong lĩnh vực logistics và vận tải hành khách nhờ môi trường làm việc chuyên nghiệp.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/vietjet-bon-nam-lien-tiep-duoc-vinh-danh-noi-lam-viec-tot-nhat-viet-nam-10026121918551835.htm"
-    },
-    {
-     "title": "Doanh nghiệp còn thời hạn ngắn để làm sạch dữ liệu khai hải quan",
-     "summary": "Cơ quan hải quan sẽ áp dụng các biện pháp kiểm soát chặt chẽ đối với đơn vị chưa hoàn tất việc đồng bộ dữ liệu tài khoản điện tử.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/con-chua-day-hai-tuan-de-lam-sach-du-lieu-tai-khoan-khai-hai-quan-dien-tu-100261219143141315.htm"
-    },
-    {
-     "title": "Hải quan và cơ quan thuế phối hợp giảm bớt thủ tục giấy tờ",
-     "summary": "Chi cục Hải quan đề nghị xử lý việc xác nhận nghĩa vụ nộp thuế bằng phương thức điện tử nhằm đẩy nhanh tiến độ xử lý hồ sơ.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/hon-70-nguoi-nop-thue-phai-xin-xac-nhan-hai-quan-du-khong-xuat-nhap-khau-100261219113522069.htm"
+     "date": "20/12",
+     "time": "08:42",
+     "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
     }
    ]
   },
@@ -258,81 +124,34 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Vợ chồng bỏ phố về biển sinh sống để đổi lấy sức khỏe cho con",
-     "summary": "Gia đình quyết định rời thủ đô để giảm áp lực cuộc sống, chấp nhận thu nhập thấp hơn nhằm tạo môi trường tốt hơn cho các con.",
+     "title": "Đa số người bệnh tăng huyết áp chưa kiểm soát được bệnh",
+     "summary": "Chỉ một phần nhỏ bệnh nhân tuân thủ điều trị hiệu quả, phần lớn còn lại vẫn đối mặt với nguy cơ biến chứng tim mạch.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "19/12",
-     "time": "06:30",
-     "link": "https://vnexpress.net/vo-chong-ha-noi-ban-dat-trong-ngay-ve-bien-nuoi-con-5156061.html"
+     "date": "20/12",
+     "time": "05:00",
+     "link": "https://vnexpress.net/cu-8-nguoi-tang-huyet-ap-chi-mot-kiem-soat-duoc-5158000.html"
     },
     {
-     "title": "Bà mẹ 32 tuổi xuất sắc đỗ thủ khoa kép trường y khoa",
-     "summary": "Sau khi lập gia đình và sinh con, người mẹ tiếp tục quay lại giảng đường và đạt danh hiệu thủ khoa cả đầu vào lẫn đầu ra.",
+     "title": "Cắt bỏ phần dập nát của trái cây không loại bỏ được độc tố",
+     "summary": "Sợi nấm mốc đã ăn sâu vào phần thịt quả lành lặn, mang theo chất độc có thể gây hại cho gan thận và tăng nguy cơ ung thư.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "19/12",
-     "time": "08:30",
-     "link": "https://vnexpress.net/co-bang-dai-hoc-van-thi-lai-truong-y-ba-me-32-tuoi-do-thu-khoa-kep-5157692.html"
+     "date": "20/12",
+     "time": "03:00",
+     "link": "https://vnexpress.net/sai-lam-khi-an-trai-cay-de-gay-ung-thu-suy-than-5156823.html"
     },
     {
-     "title": "Ngôi nhà tại TP.HCM trang trí các mô hình cử động mùa Giáng sinh",
-     "summary": "Chủ nhân ngôi nhà tự tay thiết kế và chế tạo những bức tượng chuyển động độc đáo để phục vụ khách tham quan dịp lễ cuối năm.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "19/12",
-     "time": "19:45",
-     "link": "https://thanhnien.vn/ngoi-nha-o-tphcm-co-tuong-thien-than-cu-dong-ong-gia-noel-dap-xe-185261218234642804.htm"
-    },
-    {
-     "title": "Nhà thờ Đức Bà Sài Gòn rực rỡ ánh đèn trong mùa Giáng sinh",
-     "summary": "Không gian quanh công trình kiến trúc nổi tiếng tại trung tâm thành phố khoác lên diện mạo mới với hệ thống chiếu sáng dịp cuối năm.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "19/12",
-     "time": "19:30",
-     "link": "https://thanhnien.vn/nha-tho-duc-ba-sai-gon-len-den-cung-mot-goc-may-khac-biet-sau-mot-nam-185261219142529949.htm"
-    }
-   ]
-  },
-  {
-   "id": "heart",
-   "name": "Ý nghĩa",
-   "color": "--c-heart",
-   "items": [
-    {
-     "title": "Thủ môn Kim Thanh tiếp tục là điểm tựa vững chắc của bóng đá nữ",
-     "summary": "Dù trải qua nhiều năm thi đấu đỉnh cao, thủ thành này vẫn duy trì phong độ xuất sắc và góp công lớn vào thành tích của đội bóng.",
+     "title": "Đi bộ đúng cách giúp cải thiện và kiểm soát huyết áp hiệu quả",
+     "summary": "Việc duy trì thói quen đi bộ đều đặn với cường độ vừa phải hỗ trợ rất tích cực cho hệ tuần hoàn của cơ thể.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "19/12",
-     "time": "08:17",
-     "link": "https://vnexpress.net/kim-thanh-va-doi-tay-vang-lam-nen-ky-tich-cua-bong-da-nu-viet-nam-5157674.html"
-    },
-    {
-     "title": "Bệnh viện Hùng Vương duy trì chương trình hỗ trợ tâm lý thai phụ",
-     "summary": "Chương trình đồng hành và giúp giảm bớt nỗi lo lắng cho các sản phụ trước mỗi ca vượt cạn trong suốt gần một thập kỷ qua.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/hanh-trinh-vuot-can-gan-mot-thap-ky-tien-phong-tu-su-thau-hieu-100261219140051446.htm"
-    },
-    {
-     "title": "Viettel nhận giải thưởng quốc tế về các hoạt động đóng góp xã hội",
-     "summary": "Những nỗ lực mang công nghệ đến các vùng sâu vùng xa trên thế giới đã giúp doanh nghiệp ghi dấu ấn tại các giải thưởng lớn.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "19/12",
-     "time": "22:23",
-     "link": "https://tuoitre.vn/viettel-thang-lon-voi-hai-giai-thuong-ve-tang-truong-va-dong-gop-xa-hoi-tai-wca-2026-100261214165325246.htm"
+     "date": "20/12",
+     "time": "00:04",
+     "link": "https://vnexpress.net/di-bo-the-nao-ho-tro-kiem-soat-huyet-ap-5157239.html"
     }
    ]
   }
