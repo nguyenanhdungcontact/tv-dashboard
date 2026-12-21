@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
- "updated": "Cập nhật 22:34 Chủ nhật, 20/12/2026",
- "generated_at": "2026-12-20T22:34+07:00",
+ "date": "2026-12-21",
+ "updated": "Cập nhật 08:51 thứ Hai, 21/12/2026",
+ "generated_at": "2026-12-21T08:51+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,44 +10,84 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Miền Bắc giảm sâu sáng 20/12 với nhiệt độ thấp nhất tại Mẫu Sơn 0 độ C",
-     "summary": "Không khí lạnh tràn về khiến nhiệt độ miền Bắc giảm sâu, nhiều nơi ở vùng núi xuống dưới 8 độ và Mẫu Sơn chạm mốc 0 độ C.",
+     "title": "Đường ven biển phía bắc Quảng Trị chuẩn bị hoàn thành vào đầu năm 2027",
+     "summary": "Tuyến đường ven biển dài 80 km với tổng vốn đầu tư 2.487 tỷ đồng dự kiến thông xe kỹ thuật trước ngày 31/1/2027.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "20/12",
-     "time": "08:34",
-     "link": "https://vnexpress.net/mien-bac-ret-nhat-0-do-c-5158074.html"
+     "date": "21/12",
+     "time": "01:00",
+     "link": "https://vnexpress.net/duong-ven-bien-phia-bac-quang-tri-sap-hoan-thanh-5157976.html"
     },
     {
-     "title": "Chênh lệch giới tính khi sinh năm 2026 ghi nhận 109,8 bé trai trên 100 bé gái",
-     "summary": "Mức chênh lệch giới tính khi sinh đã giảm so với trước nhưng vẫn cao hơn ngưỡng cân bằng tự nhiên, tiềm ẩn hệ lụy xã hội.",
+     "title": "Thành lập Quỹ nhà ở hỗ trợ người dân thuê nhà dài hạn từ giữa năm 2027",
+     "summary": "Từ 1/7/2027, người chưa đủ tiền mua nhà có thể thuê nhà dài hạn với giá không vì mục tiêu lợi nhuận do địa phương quản lý.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "20/12",
-     "time": "05:00",
-     "link": "https://vnexpress.net/chenh-lech-gioi-tinh-khi-sinh-nam-2026-109-8-be-trai-100-be-gai-5157515.html"
+     "date": "21/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/lap-quy-nha-o-cho-nguoi-chua-du-tien-mua-nha-5157059.html"
     },
     {
-     "title": "Miền Bắc sắp đón thêm đợt rét đậm và rét hại diện rộng từ ngày 25 đến 28/12",
-     "summary": "Sau đợt rét sâu nhất từ đầu mùa, khu vực miền Bắc chuẩn bị bước vào đợt không khí lạnh mạnh tiếp theo.",
+     "title": "Đội tuyển Việt Nam thăng tiến mạnh nhất Đông Nam Á trên bảng xếp hạng FIFA",
+     "summary": "Đội tuyển Việt Nam khép lại năm 2026 với mức tăng trưởng điểm số và thứ hạng ấn tượng, vượt qua Thái Lan và Indonesia.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
-     "link": "https://tuoitre.vn/sau-dot-ret-nhat-tu-dau-mua-mien-bac-sap-don-them-dot-ret-dam-ret-hai-tren-dien-rong-100261220174451193.htm"
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/viet-nam-la-doi-tuyen-dong-nam-a-thang-tien-manh-nhat-nam-2026-trong-bang-xep-hang-fifa-100261220221704158.htm"
     },
     {
-     "title": "Khởi công cao tốc Bắc Kạn - Cao Bằng giúp rút ngắn thời gian di chuyển từ Hà Nội",
-     "summary": "Tuyến cao tốc dài 82,5 km với vốn đầu tư gần 30.000 tỷ đồng khi hoàn thành sẽ giảm thời gian đi lại xuống còn chưa đầy 4 giờ.",
+     "title": "Man United rơi xuống vị trí cuối bảng Ngoại hạng Anh trước dịp Giáng sinh",
+     "summary": "Thất bại 2-3 trước Arsenal ở vòng 16 khiến Quỷ đỏ chìm sâu ở đáy bảng xếp hạng Premier League mùa giải này.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/thua-arsenal-man-united-o-day-bang-xep-hang-premier-league-khi-giang-sinh-da-rat-gan-100261221022401977.htm"
+    },
+    {
+     "title": "Miền Bắc rét sâu dưới 5 độ C trong khi miền Nam giảm nhiệt đôi chút",
+     "summary": "Không khí lạnh cường độ mạnh tác động khiến nhiệt độ miền Bắc giảm sâu, đồng thời giúp khu vực Nam Bộ hạ nhiệt.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/thoi-tiet-hom-nay-21-12-mien-bac-ret-sau-duoi-5-do-c-mien-nam-giam-nong-100261220174709433.htm"
+    },
+    {
+     "title": "Chín ngân hàng thương mại nắm giữ hơn 4,5 triệu tỷ đồng bất động sản thế chấp",
+     "summary": "Tổng giá trị tài sản bảo đảm tại 9 ngân hàng gần 11 triệu tỷ đồng, trong đó tài sản nhà đất chiếm phần lớn.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/9-ngan-hang-om-hon-45-trieu-ti-dong-bat-dong-san-the-chap-100261220183733391.htm"
+    },
+    {
+     "title": "Hà Nội không bắt buộc học sinh mặc đồng phục trong những ngày rét đậm",
+     "summary": "Sở GD-ĐT Hà Nội yêu cầu các trường không bắt buộc mặc đồng phục và dừng hoạt động tập trung ngoài trời khi trời rét hại.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
-     "date": "20/12",
-     "time": "17:50",
-     "link": "https://thanhnien.vn/khoi-cong-cao-toc-rut-ngan-thoi-gian-ha-noi-di-cao-bang-con-gan-4-gio-185261220163152587.htm"
+     "date": "21/12",
+     "time": "08:47",
+     "link": "https://thanhnien.vn/khong-bat-buoc-hoc-sinh-mac-dong-phuc-khi-troi-ret-dam-ret-hai-185261221082828232.htm"
+    },
+    {
+     "title": "Rét đậm bao trùm miền Bắc với nhiệt độ tại Hà Nội giảm còn 13,6 độ C",
+     "summary": "Đợt không khí lạnh mạnh khiến nhiệt độ đỉnh Mẫu Sơn xuống 0,4 độ C và Hà Nội ghi nhận mức nhiệt thấp vào sáng sớm.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "21/12",
+     "time": "07:29",
+     "link": "https://thanhnien.vn/ret-dam-bao-trum-mien-bac-nhiet-do-ha-noi-136-do-c-185261221070700421.htm"
     }
    ]
   },
@@ -57,44 +97,94 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Giá vàng thế giới giảm tuần thứ hai liên tiếp và lùi về sát mốc 3.658 USD mỗi ounce",
-     "summary": "Thị trường kim loại quý ghi nhận tuần sụt giảm tiếp theo trong bối cảnh các nhà đầu tư chờ đợi tín hiệu mới từ thị trường.",
+     "title": "Khối bộ ngành mới giải ngân 76% vốn đầu tư công tính đến trung tuần tháng 12",
+     "summary": "Tỷ lệ giải ngân của các bộ ngành thấp hơn nhiều mức 94% của các địa phương và giữ phần lớn lượng vốn chưa giải ngân.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "21/12",
+     "time": "05:00",
+     "link": "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html"
+    },
+    {
+     "title": "Hội đồng Vàng Thế giới khuyến nghị tỷ trọng vàng trong danh mục đầu tư",
+     "summary": "Vàng nên chiếm 6% danh mục theo lịch sử và có thể nâng lên 9% khi môi trường lãi suất giảm và tài chính nới lỏng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "21/12",
+     "time": "00:05",
+     "link": "https://vnexpress.net/nen-dau-tu-bao-nhieu-vao-vang-de-co-lai-tot-nhat-5158155.html"
+    },
+    {
+     "title": "Bộ Công Thương lên kế hoạch phát triển thêm sàn thương mại điện tử nội địa",
+     "summary": "Cơ quan quản lý đang làm việc với các tập đoàn trong nước để xây dựng nền tảng đủ sức cạnh tranh trong thời gian tới.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "20/12",
+     "time": "21:31",
+     "link": "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html"
+    },
+    {
+     "title": "Giá vàng thế giới ghi nhận tuần giảm thứ hai liên tiếp xuống mức 3.658 USD",
+     "summary": "Thị trường vàng quốc tế khép lại tuần giao dịch với mức giảm gần 1%, rời xa mốc 3.700 USD mỗi ounce.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
+     "date": "21/12",
+     "time": "08:51",
      "link": "https://tuoitre.vn/gia-vang-giam-tuan-thu-2-lien-tiep-roi-xa-nguong-3700-usd-ounce-100261220184718457.htm"
     },
     {
-     "title": "TP.HCM cần bốn giải pháp trọng tâm để mở rộng nguồn cung nhà ở cho thuê giá rẻ",
-     "summary": "Chuyên gia đề xuất khơi thông quỹ đất công và rút ngắn thủ tục để phát triển nhà ở cho thuê, giúp người lao động giảm áp lực tài chính.",
+     "title": "Chủ đầu tư giữ nguyên giá niêm yết và tăng ưu đãi khi nguồn cung nhà tăng",
+     "summary": "Thị trường bất động sản cuối năm đón nhận lượng sản phẩm mới tập trung tại khu Đông và khu Bắc TP.HCM.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/nguon-cung-nha-dat-tang-nhieu-chu-dau-tu-tiep-tuc-giu-gia-niem-yet-tang-ho-tro-nguoi-mua-100261220093053124.htm"
+    },
+    {
+     "title": "TP.HCM cần triển khai bốn giải pháp mở nguồn cung nhà cho thuê giá rẻ",
+     "summary": "Việc khơi thông đất công và rút ngắn thủ tục đầu tư giúp người lao động giảm áp lực chi phí và giữ chân nhân lực.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
      "link": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-bon-giai-phap-mo-rong-nguon-cung-nha-cho-thue-100261220114649637.htm"
     },
     {
-     "title": "Đề xuất nâng trần thu nhập mua nhà ở xã hội tại TP.HCM lên 54 triệu đồng mỗi tháng",
-     "summary": "Mức trần mới giúp mở rộng đối tượng thụ hưởng nhưng cũng đặt ra lo ngại về việc gia tăng tỷ lệ cạnh tranh khi nguồn cung còn hạn chế.",
+     "title": "Khởi công tuyến cao tốc Bắc Kạn - Cao Bằng với tổng vốn 29.300 tỷ đồng",
+     "summary": "Dự án dài 82,5 km dự kiến hoàn thành năm 2029 nhằm kết nối vùng Đông Bắc và mở rộng không gian phát triển kinh tế.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/khoi-cong-cao-toc-hon-29000-ti-dong-mo-duong-ket-noi-vung-dong-bac-100261220124655441.htm"
+    },
+    {
+     "title": "Đề xuất nâng trần thu nhập mua nhà ở xã hội tại TP.HCM lên 54 triệu đồng",
+     "summary": "Mức trần mới mở rộng đối tượng thụ hưởng nhưng cũng làm gia tăng tỷ lệ cạnh tranh khi nguồn cung chưa theo kịp.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
      "link": "https://tuoitre.vn/nang-tran-thu-nhap-mua-nha-o-xa-hoi-len-54-trieu-dong-ti-le-choi-gay-gat-100261220090113552.htm"
     },
     {
-     "title": "Nhiều hàng quán ăn uống vẫn giữ nguyên giá dù giá xăng dầu đã giảm sâu",
-     "summary": "Mặc dù chi phí nhiên liệu hạ nhiệt đáng kể so với đầu năm, nhiều quán cơm và hủ tiếu chưa điều chỉnh giảm giá bán cho thực khách.",
+     "title": "Giao dịch thỏa thuận chiếm tỷ trọng lớn giữa lúc thanh khoản chứng khoán chậm",
+     "summary": "Hoạt động đặt lệnh mua bán thu hẹp trên diện rộng trong khi hàng nghìn tỷ đồng cổ phiếu đổi chủ qua kênh thỏa thuận.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
-     "link": "https://tuoitre.vn/gia-xang-dau-giam-gan-phan-nua-lam-sao-de-nguoi-ban-com-hu-tieu-chiu-giam-gia-ban-100261219211636523.htm"
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/thanh-khoan-chung-khoan-hang-nghin-ti-dong-co-phieu-doi-chu-giua-luc-suc-mua-suy-giam-100261219185601118.htm"
     }
    ]
   },
@@ -104,34 +194,84 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Nhà nghiên cứu Google DeepMind từ chức và cảnh báo rủi ro lớn từ sự phát triển của AI",
-     "summary": "Sự ra đi của chuyên gia này đi kèm cảnh báo về việc trí tuệ nhân tạo đang tiến nhanh và có thể dẫn đến những sự cố nghiêm trọng.",
+     "title": "Nhà nghiên cứu cấp cao của Google từ chức và cảnh báo rủi ro từ AI",
+     "summary": "Neel Nanda rời Google DeepMind và lên tiếng cảnh báo cuộc đua công nghệ quá nhanh có thể gây ra sự cố nghiêm trọng.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "20/12",
-     "time": "22:34",
-     "link": "https://tuoitre.vn/nha-nghien-cuu-hang-dau-google-bat-ngo-tu-chuc-canh-bao-tham-hoa-chernobyl-ai-100261219170702703.htm"
+     "time": "18:50",
+     "link": "https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html"
     },
     {
-     "title": "Tạp chí Science vinh danh tác động của trí tuệ nhân tạo đối với toán học là đột phá năm 2026",
-     "summary": "AI ghi dấu ấn lớn khi liên tục đưa ra lời giải cho các bài toán hóc búa, trở thành cột mốc quan trọng của khoa học thế giới.",
+     "title": "Tạp chí Science vinh danh tác động của trí tuệ nhân tạo đối với toán học",
+     "summary": "AI giải quyết các bài toán hóc búa được bình chọn là phát hiện đột phá khoa học quan trọng nhất trong năm 2026.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
+     "date": "21/12",
+     "time": "08:51",
      "link": "https://tuoitre.vn/ai-giai-nhung-bai-toan-hoc-bua-nhat-duoc-vinh-danh-la-dot-pha-khoa-hoc-nam-2026-100261218142526042.htm"
     },
     {
-     "title": "Apple hoãn vô thời hạn tính năng AI lắng nghe hội thoại trên thiết bị Apple Watch",
-     "summary": "Hãng công nghệ quyết định dừng triển khai tính năng tóm tắt âm thanh xung quanh do vấp phải nhiều lo ngại về quyền riêng tư.",
+     "title": "Zalo AI Summit 2026 thu hút sự tham gia của hàng trăm kỹ sư công nghệ",
+     "summary": "Diễn đàn tập trung thảo luận về xu hướng phát triển và ứng dụng của trí tuệ nhân tạo tác nhân tại thị trường Việt Nam.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/zalo-ai-summit-2026-voi-chu-de-viet-nam-trong-lan-song-ai-tac-nhan-100261215184307508.htm"
+    },
+    {
+     "title": "Apple hoãn vô thời hạn tính năng AI lắng nghe hội thoại trên Apple Watch",
+     "summary": "Hãng công nghệ quyết định dừng phát hành tính năng tóm tắt âm thanh xung quanh vì những quan ngại về quyền riêng tư.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
      "link": "https://tuoitre.vn/apple-hoan-vo-thoi-han-tinh-nang-ai-lang-nghe-hoi-thoai-tren-apple-watch-100261216080502261.htm"
+    },
+    {
+     "title": "Tin tặc khai thác lỗ hổng Microsoft để tấn công NASA và cơ quan Mỹ",
+     "summary": "Chiến dịch tấn công mạng nhắm vào nhiều cơ quan chính quyền liên bang thông qua các điểm yếu phần mềm phổ biến.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/tin-tac-dung-ai-tan-cong-nasa-va-gan-80-co-quan-chinh-quyen-my-10026121511022503.htm"
+    },
+    {
+     "title": "Microsoft cảnh báo các hệ thống AI tự phối hợp bằng ngôn ngữ riêng",
+     "summary": "Giới công nghệ tranh luận sôi nổi khi các tác nhân AI giao tiếp với nhau bằng phương thức vượt ngoài tầm hiểu biết.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/microsoft-canh-bao-ai-tu-phoi-hop-bang-ngon-ngu-bi-mat-gioi-cong-nghe-tranh-luan-100261211101929055.htm"
+    },
+    {
+     "title": "Sân bay Changi xác nhận lộ dữ liệu cá nhân của 1,7 triệu hành khách",
+     "summary": "Hệ thống an ninh bị xâm nhập trái phép khiến thông tin hộ chiếu và dữ liệu khách hàng bị truy cập không hợp pháp.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/san-bay-changi-bi-tan-cong-mang-lo-du-lieu-17-trieu-hanh-khach-100261211092948949.htm"
+    },
+    {
+     "title": "FPT Telecom International trở thành đại lý ủy quyền của Starlink",
+     "summary": "Doanh nghiệp phân phối chính thức giải pháp Internet vệ tinh tốc độ cao phục vụ nhu cầu kết nối của doanh nghiệp Việt.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "21/12",
+     "time": "08:51",
+     "link": "https://tuoitre.vn/fpt-telecom-international-tro-thanh-dai-ly-uy-quyen-cua-starlink-100261208210103991.htm"
     }
    ]
   },
@@ -141,14 +281,24 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Người làm marketing có thể dùng công cụ Google Flow để tạo video quảng cáo từ ảnh",
-     "summary": "Giải pháp AI mới của Google cho phép chuyển đổi hình ảnh sản phẩm thành các cảnh quay ngắn để phục vụ chiến dịch truyền thông.",
+     "title": "Google cung cấp công cụ AI giúp nhà quảng cáo dựng video sản phẩm",
+     "summary": "Người làm marketing có thể tận dụng công cụ AI của Google để tự động tạo các cảnh ngắn và ghép thành video hoàn chỉnh.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "20/12",
-     "time": "22:34",
+     "date": "21/12",
+     "time": "08:51",
      "link": "https://tuoitre.vn/cach-tao-video-quang-cao-san-pham-dich-vu-bang-ai-cua-google-100261205135201898.htm"
+    },
+    {
+     "title": "Google xác nhận lượng người dùng click xem nguồn tin giảm mạnh",
+     "summary": "Các tính năng tìm kiếm tích hợp AI làm thay đổi thói quen duyệt web khi người dùng ít truy cập trực tiếp vào trang gốc.",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "21/12",
+     "time": "02:02",
+     "link": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html"
     }
    ]
   },
@@ -158,34 +308,54 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Năm thói quen sinh hoạt hàng ngày giúp giảm thiểu nguy cơ tóc bạc sớm",
-     "summary": "Kiểm soát căng thẳng hiệu quả và duy trì chế độ dinh dưỡng cân bằng góp phần bảo vệ sắc tố tóc tự nhiên theo thời gian.",
+     "title": "Uống cà phê điều độ mang lại những tác động tích cực cho chức năng thận",
+     "summary": "Các chất chống oxy hóa trong cà phê hỗ trợ sức khỏe thận nhưng lượng caffeine cũng làm tăng nhẹ huyết áp tạm thời.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "21/12",
+     "time": "01:03",
+     "link": "https://vnexpress.net/uong-ca-phe-thuong-xuyen-anh-huong-den-than-the-nao-5156597.html"
+    },
+    {
+     "title": "Năm thói quen sinh hoạt kém lành mạnh làm gia tăng tốc độ lão hóa não",
+     "summary": "Thiếu ngủ, ít vận động và chế độ ăn thiếu dưỡng chất có thể ảnh hưởng tiêu cực đến trí nhớ theo thời gian.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "20/12",
-     "time": "15:00",
-     "link": "https://vnexpress.net/5-thoi-quen-giup-giam-nguy-co-toc-bac-som-5157993.html"
+     "time": "13:06",
+     "link": "https://vnexpress.net/5-thoi-quen-am-tham-day-nhanh-lao-hoa-nao-5157267.html"
     },
     {
-     "title": "Uống bia thường xuyên gây ra ba sự thay đổi lớn đối với huyết áp của cơ thể",
-     "summary": "Thói quen tiêu thụ đồ uống có cồn làm gián đoạn khả năng điều hòa dịch và tác động xấu đến độ đàn hồi của mạch máu.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "20/12",
-     "time": "13:00",
-     "link": "https://vnexpress.net/ba-thay-doi-cua-huyet-ap-khi-ban-uong-bia-thuong-xuyen-5157905.html"
-    },
-    {
-     "title": "Ăn các loại cá béo vào bữa tối giúp cơ thể cải thiện chất lượng giấc ngủ",
-     "summary": "Thành phần giàu axit béo omega-3 và vitamin D trong cá hỗ trợ sản sinh hormone gây ngủ tự nhiên và giảm căng thẳng.",
+     "title": "Ăn các loại cá béo vào buổi tối hỗ trợ cải thiện chất lượng giấc ngủ",
+     "summary": "Hàm lượng omega-3 và tryptophan dồi dào trong cá giúp cơ thể tăng sản sinh hormone buồn ngủ và giảm căng thẳng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "20/12",
      "time": "14:00",
      "link": "https://vnexpress.net/an-ca-buoi-toi-co-loi-cho-giac-ngu-the-nao-5157946.html"
+    },
+    {
+     "title": "Hàn Quốc thu hút lượng lớn du khách Việt Nam trong thời gian gần đây",
+     "summary": "Số lượng người Việt Nam chọn xứ sở kim chi làm điểm nghỉ dưỡng tăng cao với nhiều du khách quay lại nhiều lần.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "21/12",
+     "time": "08:00",
+     "link": "https://vnexpress.net/vi-sao-nguoi-viet-di-han-quoc-nhieu-thu-7-the-gioi-5157680.html"
+    },
+    {
+     "title": "Bốn thành phố của Việt Nam lọt top điểm đến có ẩm thực ngon nhất thế giới",
+     "summary": "Hà Nội, TP.HCM, Huế và Hội An góp mặt trong bảng xếp hạng uy tín toàn cầu nhờ các món ăn đặc trưng nổi tiếng.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "21/12",
+     "time": "07:00",
+     "link": "https://vnexpress.net/4-noi-co-am-thuc-ngon-nhat-viet-nam-5157938.html"
     }
    ]
   }

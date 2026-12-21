@@ -1,36 +1,36 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Vũ trụ",
-   "title": "Mưa thủy tinh trên hành tinh xanh thẳm",
-   "body": "Ngoại hành tinh HD 189733 b có màu xanh giống Trái Đất nhưng thời tiết lại vô cùng khắc nghiệt. Những cơn gió thổi với tốc độ siêu thanh mang theo mưa thủy tinh thổi ngang thay vì rơi thẳng xuống."
-  },
-  {
-   "topic": "Lịch sử Việt Nam",
-   "title": "Bức thư chiến thắng viết bằng máu chiến sĩ",
-   "body": "Trong cuộc kháng chiến chống Pháp, có những chiến sĩ đã dùng chính máu của mình để viết thư quyết tâm thư gửi lên cấp trên. Đây là minh chứng hùng hồn cho lòng yêu nước vô bờ bến của thế hệ cha ông."
-  },
-  {
    "topic": "Động vật",
-   "title": "Loài chim có khả năng bay lùi độc nhất",
-   "body": "Chim ruồi là loài chim duy nhất trên thế giới có khả năng bay lùi, bay sang hai bên và đứng yên giữa không trung như trực thăng. Nhờ cấu trúc cánh đặc biệt, chúng đập cánh hàng chục lần mỗi giây."
-  },
-  {
-   "topic": "Công nghệ",
-   "title": "Điều gì ẩn giấu trong mã nguồn của trang web đầu tiên?",
-   "body": "Trang web đầu tiên trên thế giới do Tim Berners-Lee tạo ra vào năm 1991 vẫn còn hoạt động đến ngày nay. Nó chỉ chứa các văn bản thuần túy và siêu liên kết hướng dẫn cách sử dụng mạng World Wide Web."
-  },
-  {
-   "topic": "Ẩm thực",
-   "title": "Nguồn gốc bất ngờ của viên đường cục",
-   "body": "Trước thế kỷ 19, đường thường được bán thành những khối nón lớn rất khó đập nhỏ để sử dụng. Một người quản lý nhà máy tại Cộng hòa Séc đã phát minh ra viên đường cục sau khi vợ ông bị thương nặng khi đang cố đập đường."
+   "title": "Loài tôm sở hữu cú đấm nhanh như đạn bắn",
+   "body": "Tôm bọ ngựa có đôi càng vung ra với tốc độ ngang một viên đạn cỡ 22, tạo ra lực mạnh đến mức làm sôi nước xung quanh và phát ra tia chớp ánh sáng cực mạnh."
   },
   {
    "topic": "Địa lý",
-   "title": "Ngọn núi cao nhất thế giới tính từ chân đến đỉnh",
-   "body": "Nếu tính từ chân núi ngập dưới đáy biển lên đến đỉnh, Mauna Kea ở Hawaii mới là ngọn núi cao nhất thế giới chứ không phải Everest. Chiều cao tổng cộng của nó vượt qua cả độ cao của đỉnh Everest."
+   "title": "Thành phố có nhiều kênh rạch hơn cả Venice",
+   "body": "Ít ai biết rằng thủ đô Hamburg của Đức mới là nơi sở hữu nhiều cầu và kênh rạch nhất châu Âu, vượt qua cả thành phố nổi tiếng Venice của Ý."
+  },
+  {
+   "topic": "Công nghệ",
+   "title": "Chuột máy tính đầu tiên được làm bằng gỗ",
+   "body": "Chiếc chuột máy tính đầu tiên trên thế giới do Douglas Engelbart sáng chế vào năm 1964 chỉ là một khối gỗ nhỏ chứa hai bánh xe kim loại bên trong."
+  },
+  {
+   "topic": "Lịch sử thế giới",
+   "title": "Nữ hoàng Victoria là người đầu tiên mặc váy cưới trắng",
+   "body": "Trước năm 1840, các cô dâu hoàng gia thường mặc váy thêu chỉ vàng hoặc màu đỏ rực rỡ. Nữ hoàng Victoria đã tạo ra xu hướng váy cưới trắng như hiện nay để khoe ren thủ công."
+  },
+  {
+   "topic": "Ẩm thực",
+   "title": "Khoai tây chiên kiểu Pháp thực ra không xuất xứ từ Pháp",
+   "body": "Món ăn này có nguồn gốc từ Bỉ, khi những người dân làng nghèo tại đây cắt khoai tây thành hình con cá nhỏ để chiên thay thế cho cá khi sông bị đóng băng."
+  },
+  {
+   "topic": "Khoa học",
+   "title": "Nước tinh khiết vẫn có thể lỏng dưới âm độ C",
+   "body": "Nếu nước hoàn toàn không có tạp chất và được làm lạnh trong bình nhẵn mịn, nó có thể duy trì trạng thái lỏng ở nhiệt độ dưới 0 độ C cho đến khi bị tác động nhẹ."
   }
  ]
 }
