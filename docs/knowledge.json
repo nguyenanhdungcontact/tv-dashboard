@@ -1,36 +1,36 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Động vật",
-   "title": "Loài tôm sở hữu cú đấm nhanh như đạn bắn",
-   "body": "Tôm bọ ngựa có đôi càng vung ra với tốc độ ngang một viên đạn cỡ 22, tạo ra lực mạnh đến mức làm sôi nước xung quanh và phát ra tia chớp ánh sáng cực mạnh."
+   "topic": "Địa lý",
+   "title": "Nơi nào trên Trái Đất có thời gian một ngày ngắn nhất?",
+   "body": "Trên bề mặt sao Mộc, một ngày chỉ kéo dài khoảng 10 giờ đồng hồ do tốc độ tự quay cực nhanh của hành tinh này. Điều này khiến bầu khí quyển của nó bị bóp méo và tạo ra những trận bão khổng lồ."
   },
   {
-   "topic": "Địa lý",
-   "title": "Thành phố có nhiều kênh rạch hơn cả Venice",
-   "body": "Ít ai biết rằng thủ đô Hamburg của Đức mới là nơi sở hữu nhiều cầu và kênh rạch nhất châu Âu, vượt qua cả thành phố nổi tiếng Venice của Ý."
+   "topic": "Động vật",
+   "title": "Loài chim nào có khả năng nhớ mặt từng con người?",
+   "body": "Chim quạ có trí nhớ siêu phàm và có thể nhận diện, ghi nhớ khuôn mặt con người trong nhiều năm. Thậm chí, chúng còn truyền đạt lại ấn tượng tốt hoặc xấu về bạn cho thế hệ sau biết."
   },
   {
    "topic": "Công nghệ",
-   "title": "Chuột máy tính đầu tiên được làm bằng gỗ",
-   "body": "Chiếc chuột máy tính đầu tiên trên thế giới do Douglas Engelbart sáng chế vào năm 1964 chỉ là một khối gỗ nhỏ chứa hai bánh xe kim loại bên trong."
-  },
-  {
-   "topic": "Lịch sử thế giới",
-   "title": "Nữ hoàng Victoria là người đầu tiên mặc váy cưới trắng",
-   "body": "Trước năm 1840, các cô dâu hoàng gia thường mặc váy thêu chỉ vàng hoặc màu đỏ rực rỡ. Nữ hoàng Victoria đã tạo ra xu hướng váy cưới trắng như hiện nay để khoe ren thủ công."
-  },
-  {
-   "topic": "Ẩm thực",
-   "title": "Khoai tây chiên kiểu Pháp thực ra không xuất xứ từ Pháp",
-   "body": "Món ăn này có nguồn gốc từ Bỉ, khi những người dân làng nghèo tại đây cắt khoai tây thành hình con cá nhỏ để chiên thay thế cho cá khi sông bị đóng băng."
+   "title": "Tin nhắn SMS đầu tiên trong lịch sử có nội dung gì?",
+   "body": "Tin nhắn văn bản đầu tiên được gửi vào năm 1992 bởi một kỹ sư trẻ ở Anh qua mạng của Vodafone. Nội dung của nó chỉ đơn giản là 'Chúc mừng Giáng sinh', được gửi từ máy tính đến điện thoại di động."
   },
   {
    "topic": "Khoa học",
-   "title": "Nước tinh khiết vẫn có thể lỏng dưới âm độ C",
-   "body": "Nếu nước hoàn toàn không có tạp chất và được làm lạnh trong bình nhẵn mịn, nó có thể duy trì trạng thái lỏng ở nhiệt độ dưới 0 độ C cho đến khi bị tác động nhẹ."
+   "title": "Kim loại nào có thể tan chảy ngay trong lòng bàn tay?",
+   "body": "Gallium là một kim loại đặc biệt có nhiệt độ nóng chảy cực kỳ thấp, chỉ khoảng 29,8 độ C. Nếu bạn cầm một mẩu Gallium trên tay, nhiệt độ cơ thể người sẽ làm nó chuyển từ thể rắn sang thể lỏng ngay lập tức."
+  },
+  {
+   "topic": "Lịch sử thế giới",
+   "title": "Vua nào từng dùng nĩa ăn uống và bị người đời chê cười?",
+   "body": "Vào thế kỷ 11, một vị công chúa Byzantine đã mang chiếc nĩa hai chải đến châu Âu và bị giới tu sĩ kịch liệt phản đối. Họ cho rằng việc dùng công cụ bằng kim loại để gắp thức ăn là một sự xúc phạm đối với bàn tay do Chúa ban tặng."
+  },
+  {
+   "topic": "Tâm lý học",
+   "title": "Bộ não của bạn thực sự đã quên đi điều gì ngay lúc này?",
+   "body": "Hiện tượng 'hiệu ứng cửa' khiến bạn quên mất mình vừa định làm gì khi bước sang phòng khác. Bộ não coi mỗi ô cửa là một vạch ngăn cách thông tin, tự động xóa bớt dữ liệu cũ để chuẩn bị tiếp nhận không gian mới."
   }
  ]
 }
