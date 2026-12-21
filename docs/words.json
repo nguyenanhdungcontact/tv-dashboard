@@ -5298,5 +5298,135 @@
       "utterly bewildered"
     ],
     "added": "2026-12-20"
+  },
+  {
+    "w": "hit the ground running",
+    "ipa": "/hɪt ðə ɡraʊnd ˈrʌnɪŋ/",
+    "pos": "phrasal verb (idiom)",
+    "vi": "bắt đầu làm việc hiệu quả ngay lập tức",
+    "ex": "The new hire’s hitting the ground running on our Q3 campaigns.",
+    "col": [
+      "hit the ground running",
+      "start hitting the ground running",
+      "ready to hit the ground running"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "go live",
+    "ipa": "/ɡəʊ laɪv/",
+    "pos": "verb phrase",
+    "vi": "được triển khai, bắt đầu hoạt động chính thức",
+    "ex": "The new landing pages will go live Monday morning, pending approval.",
+    "col": [
+      "go live on",
+      "go live with",
+      "officially go live"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "stretch goal",
+    "ipa": "/stretʃ ɡəʊl/",
+    "pos": "noun phrase",
+    "vi": "mục tiêu đầy thách thức, vượt khả năng hiện tại một chút",
+    "ex": "Hitting 20% conversion is a stretch goal, but it’s achievable.",
+    "col": [
+      "set a stretch goal",
+      "ambitious stretch goal",
+      "stretch goal for Q4"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "scrap",
+    "ipa": "/skræp/",
+    "pos": "verb",
+    "vi": "hủy bỏ, loại bỏ (kế hoạch, ý tưởng)",
+    "ex": "We’ve scrapped the carousel ad format after its poor performance.",
+    "col": [
+      "scrap the plan",
+      "scrap the idea",
+      "scrap and rebuild"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "credible",
+    "ipa": "/ˈkredəbl/",
+    "pos": "adjective",
+    "vi": "đáng tin cậy, có sức thuyết phục",
+    "ex": "We need credible data before we can justify doubling the budget.",
+    "col": [
+      "credible source",
+      "credible evidence",
+      "highly credible"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "data point",
+    "ipa": "/ˈdeɪtə pɔɪnt/",
+    "pos": "noun",
+    "vi": "một điểm dữ liệu, một số liệu cụ thể",
+    "ex": "One weak data point doesn’t mean the whole campaign failed.",
+    "col": [
+      "single data point",
+      "key data point",
+      "collect more data points"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "flustered",
+    "ipa": "/ˈflʌstəd/",
+    "pos": "adjective",
+    "vi": "bối rối, luống cuống",
+    "ex": "She got flustered when the client questioned our attribution model.",
+    "col": [
+      "get flustered",
+      "look flustered",
+      "flustered by criticism"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "clear the air",
+    "ipa": "/klɪə ðə eə/",
+    "pos": "verb phrase (idiom)",
+    "vi": "giải tỏa hiểu lầm, nói chuyện thẳng thắn để hóa giải căng thẳng",
+    "ex": "We should sit down and clear the air before this affects the project.",
+    "col": [
+      "clear the air between",
+      "need to clear the air",
+      "clear the air over"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "catch up with someone",
+    "ipa": "/kætʃ ʌp wɪð ˈsʌmwʌn/",
+    "pos": "phrasal verb",
+    "vi": "gặp gỡ, trò chuyện để cập nhật tình hình sau một thời gian",
+    "ex": "I’d love to catch up with you over coffee next week.",
+    "col": [
+      "catch up with an old friend",
+      "catch up with someone later",
+      "catch up with colleagues"
+    ],
+    "added": "2026-12-21"
+  },
+  {
+    "w": "take someone under one’s wing",
+    "ipa": "/teɪk ˈsʌmwʌn ˈʌndə wʌnz wɪŋ/",
+    "pos": "verb phrase (idiom)",
+    "vi": "nhận ai đó làm đệ tử, kèm cặp và che chở họ",
+    "ex": "A senior strategist took me under her wing during my first year.",
+    "col": [
+      "take someone under your wing",
+      "under her wing",
+      "under someone’s wing"
+    ],
+    "added": "2026-12-21"
   }
 ]
