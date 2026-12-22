@@ -5428,5 +5428,135 @@
       "under someone’s wing"
     ],
     "added": "2026-12-21"
+  },
+  {
+    "w": "hedge",
+    "ipa": "/hedʒ/",
+    "pos": "verb",
+    "vi": "phòng ngừa rủi ro, giảm thiểu rủi ro bằng cách dàn trải",
+    "ex": "Let’s hedge our bets with a smaller test budget first.",
+    "col": [
+      "hedge your bets",
+      "hedge against risk",
+      "hedge a position"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "underpin",
+    "ipa": "/ˌʌndəˈpɪn/",
+    "pos": "verb",
+    "vi": "làm nền tảng, củng cố, hỗ trợ",
+    "ex": "Clean tracking data underpins every decision we make about budgets.",
+    "col": [
+      "underpin a strategy",
+      "underpin the results",
+      "underpinned by data"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "elicit",
+    "ipa": "/ɪˈlɪsɪt/",
+    "pos": "verb",
+    "vi": "gợi ra, khơi lấy (phản hồi, phản ứng)",
+    "ex": "Good questions elicit honest feedback from customers during interviews.",
+    "col": [
+      "elicit a response",
+      "elicit feedback",
+      "elicit a reaction"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "outlook",
+    "ipa": "/ˈaʊtlʊk/",
+    "pos": "noun",
+    "vi": "triển vọng, viễn cảnh",
+    "ex": "The Q3 outlook looks cautious, so we should trim spend.",
+    "col": [
+      "positive outlook",
+      "short-term outlook",
+      "bleak outlook"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "viable",
+    "ipa": "/ˈvaɪəbl/",
+    "pos": "adjective",
+    "vi": "khả thi, có thể sinh lời",
+    "ex": "The campaign is viable only if cost per lead drops.",
+    "col": [
+      "commercially viable",
+      "economically viable",
+      "viable option"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "trigger",
+    "ipa": "/ˈtrɪɡər/",
+    "pos": "verb",
+    "vi": "kích hoạt, gây ra",
+    "ex": "A sudden drop in conversions can trigger an automatic alert.",
+    "col": [
+      "trigger an alert",
+      "trigger event",
+      "trigger a response"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "sheepish",
+    "ipa": "/ˈʃiːpɪʃ/",
+    "pos": "adjective",
+    "vi": "ngượng ngùng, xấu hổ vì lỗi nhỏ của mình",
+    "ex": "He gave a sheepish smile after missing the deadline again.",
+    "col": [
+      "sheepish grin",
+      "sheepish smile",
+      "feel sheepish"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "affectionate",
+    "ipa": "/əˈfekʃənət/",
+    "pos": "adjective",
+    "vi": "trìu mến, tình cảm",
+    "ex": "My grandmother is warm and affectionate, always asking about my day.",
+    "col": [
+      "affectionate nickname",
+      "affectionate tone",
+      "affectionate towards someone"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "cringe",
+    "ipa": "/krɪndʒ/",
+    "pos": "verb",
+    "vi": "rùng mình xấu hổ, ngượng chín mặt",
+    "ex": "I cringe every time I reread my first ad copy.",
+    "col": [
+      "cringe at something",
+      "make someone cringe",
+      "cringe-worthy"
+    ],
+    "added": "2026-12-22"
+  },
+  {
+    "w": "grumble",
+    "ipa": "/ˈɡrʌmbl/",
+    "pos": "verb",
+    "vi": "càu nhàu, phàn nàn lầm bầm",
+    "ex": "The team grumbled about the new approval process, but they adapted quickly.",
+    "col": [
+      "grumble about something",
+      "grumble under one’s breath",
+      "grumble to oneself"
+    ],
+    "added": "2026-12-22"
   }
 ]
