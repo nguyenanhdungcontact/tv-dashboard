@@ -1,36 +1,36 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Địa lý",
-   "title": "Nơi nào trên Trái Đất có thời gian một ngày ngắn nhất?",
-   "body": "Trên bề mặt sao Mộc, một ngày chỉ kéo dài khoảng 10 giờ đồng hồ do tốc độ tự quay cực nhanh của hành tinh này. Điều này khiến bầu khí quyển của nó bị bóp méo và tạo ra những trận bão khổng lồ."
+   "topic": "Vũ trụ",
+   "title": "Hoàng hôn trên sao Hỏa có màu xanh kỳ lạ",
+   "body": "Trái ngược với màu đỏ rực ở Trái Đất, hoàng hôn trên sao Hỏa lại hiện lên với sắc xanh lam mờ ảo. Hiện tượng này xảy ra do bụi mịn trong khí quyển hành tinh đỏ tán xạ ánh sáng theo cách chọn lọc, cho phép ánh sáng xanh xuyên qua nhiều hơn khi mặt trời lặn."
+  },
+  {
+   "topic": "Lịch sử Việt Nam",
+   "title": "Bức thư của Nguyễn Trãi từng cứu sống cả một thành",
+   "body": "Thay vì dùng vũ lực, Nguyễn Trãi đã sử dụng nghệ thuật tâm lý chiến qua các bức thư gửi vào thành Chi Lông. Những lời lẽ thấu tình đạt lý và sắc bén đã khiến quân địch tự tan rã mà không tốn một giọt máu."
   },
   {
    "topic": "Động vật",
-   "title": "Loài chim nào có khả năng nhớ mặt từng con người?",
-   "body": "Chim quạ có trí nhớ siêu phàm và có thể nhận diện, ghi nhớ khuôn mặt con người trong nhiều năm. Thậm chí, chúng còn truyền đạt lại ấn tượng tốt hoặc xấu về bạn cho thế hệ sau biết."
+   "title": "Loài hươu cao cổ ngủ rất ít mỗi ngày",
+   "body": "Hươu cao cổ nổi tiếng là loài có thời gian ngủ ngắn nhất trong thế giới động vật, thường chỉ từ 30 phút đến dưới hai tiếng mỗi ngày. Hơn nữa, chúng thường chỉ ngủ những giấc ngắn vài phút ngay khi đang đứng để kịp thời trốn chạy kẻ thù."
   },
   {
-   "topic": "Công nghệ",
-   "title": "Tin nhắn SMS đầu tiên trong lịch sử có nội dung gì?",
-   "body": "Tin nhắn văn bản đầu tiên được gửi vào năm 1992 bởi một kỹ sư trẻ ở Anh qua mạng của Vodafone. Nội dung của nó chỉ đơn giản là 'Chúc mừng Giáng sinh', được gửi từ máy tính đến điện thoại di động."
+   "topic": "Ẩm thực",
+   "title": "Nguồn gốc bất ngờ của kem ốc quế",
+   "body": "Chiếc vỏ ốc quế quen thuộc ra đời một cách tình cờ tại hội chợ thế giới năm 1904. Khi một quầy bán kem hết đĩa đựng, người thợ làm bánh quế bên cạnh đã nhanh trí cuộn bánh lại thành hình nón để giúp giữ viên kem."
+  },
+  {
+   "topic": "Địa lý",
+   "title": "Sa mạc lớn nhất thế giới thực ra ở rất lạnh",
+   "body": "Khi nhắc đến sa mạc, chúng ta thường nghĩ ngay đến những cồn cát nóng bỏng. Tuy nhiên, sa mạc lớn nhất trên Trái Đất lại chính là Nam Cực, một hoang mạc băng giá khổng lồ với lượng mưa cực kỳ thấp hàng năm."
   },
   {
    "topic": "Khoa học",
-   "title": "Kim loại nào có thể tan chảy ngay trong lòng bàn tay?",
-   "body": "Gallium là một kim loại đặc biệt có nhiệt độ nóng chảy cực kỳ thấp, chỉ khoảng 29,8 độ C. Nếu bạn cầm một mẩu Gallium trên tay, nhiệt độ cơ thể người sẽ làm nó chuyển từ thể rắn sang thể lỏng ngay lập tức."
-  },
-  {
-   "topic": "Lịch sử thế giới",
-   "title": "Vua nào từng dùng nĩa ăn uống và bị người đời chê cười?",
-   "body": "Vào thế kỷ 11, một vị công chúa Byzantine đã mang chiếc nĩa hai chải đến châu Âu và bị giới tu sĩ kịch liệt phản đối. Họ cho rằng việc dùng công cụ bằng kim loại để gắp thức ăn là một sự xúc phạm đối với bàn tay do Chúa ban tặng."
-  },
-  {
-   "topic": "Tâm lý học",
-   "title": "Bộ não của bạn thực sự đã quên đi điều gì ngay lúc này?",
-   "body": "Hiện tượng 'hiệu ứng cửa' khiến bạn quên mất mình vừa định làm gì khi bước sang phòng khác. Bộ não coi mỗi ô cửa là một vạch ngăn cách thông tin, tự động xóa bớt dữ liệu cũ để chuẩn bị tiếp nhận không gian mới."
+   "title": "Nước nóng đóng băng nhanh hơn nước lạnh",
+   "body": "Được gọi là hiệu ứng Mpemba, hiện tượng này cho thấy nước nóng đôi khi có thể chuyển hóa thành băng nhanh hơn nước lạnh trong cùng điều kiện. Các nhà khoa học vẫn đang tranh cãi về cơ chế chính xác tạo ra nghịch lý vật lý thú vị này."
   }
  ]
 }
