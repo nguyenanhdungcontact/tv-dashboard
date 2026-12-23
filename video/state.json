@@ -802,7 +802,28 @@
   "3yxGqfwVCYA": "phát trực tiếp",
   "DucMXn4dqSA": "quá ngắn",
   "DcX-IVPupNk": "quá ngắn",
-  "Q7HxvPf-DaI": "quá ngắn"
+  "Q7HxvPf-DaI": "quá ngắn",
+  "cQjiPOmtKSQ": "quá dài",
+  "gyhtTOu0_ls": "quá ngắn",
+  "cSMHPzca8nA": "quá ngắn",
+  "UlBZJe-j0-I": "quá ngắn",
+  "u9QoUpHQSOI": "quá ngắn",
+  "PUcfZLXOYQY": "quá ngắn",
+  "JFkrJjvGFMk": "quá dài",
+  "lZON1TUmSWg": "quá dài",
+  "2Jt9hJevyTQ": "quá ngắn",
+  "9on9vDaiW00": "quá ngắn",
+  "xKeThAgJ7Ng": "không phải tiếng Anh (hi)",
+  "u8bw58sxcfQ": "quá ngắn",
+  "ngjMB3Cq8tk": "quá ngắn",
+  "PkDwzD_wTyI": "quá ngắn",
+  "Arb5U2IRt9Q": "quá ngắn",
+  "GHZv-qPRRso": "không phải tiếng Anh (hi)",
+  "xcyj6Q2NTPE": "không phải tiếng Anh (hi)",
+  "Esculwqi5U4": "quá ngắn",
+  "3YATDQ6l9_U": "quá ngắn",
+  "P6_GE3KNrWw": "quá dài",
+  "vacL57wLU3I": "quá ngắn"
  },
  "retries": {
   "rrkrvAUbU9Y": 2,
@@ -823,7 +844,6 @@
   "hGfsCxFmZtw": 1
  },
  "added_per_day": {
-  "2026-11-22": 0,
   "2026-11-23": 0,
   "2026-11-24": 0,
   "2026-11-25": 0,
@@ -852,6 +872,7 @@
   "2026-12-18": 0,
   "2026-12-19": 0,
   "2026-12-21": 0,
-  "2026-12-22": 0
+  "2026-12-22": 0,
+  "2026-12-23": 0
  }
 }
