@@ -1,36 +1,36 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
    "topic": "Vũ trụ",
-   "title": "Hoàng hôn trên sao Hỏa có màu xanh kỳ lạ",
-   "body": "Trái ngược với màu đỏ rực ở Trái Đất, hoàng hôn trên sao Hỏa lại hiện lên với sắc xanh lam mờ ảo. Hiện tượng này xảy ra do bụi mịn trong khí quyển hành tinh đỏ tán xạ ánh sáng theo cách chọn lọc, cho phép ánh sáng xanh xuyên qua nhiều hơn khi mặt trời lặn."
+   "title": "Mưa sapphire và hồng ngọc trên hành tinh ngoài hệ mặt trời",
+   "body": "Trên hành tinh WASP-121b, nhiệt độ cực cao khiến các đám mây không chứa nước mà được cấu tạo từ hơi kim loại bay hơi, tạo ra những cơn mưa sapphire và hồng ngọc lấp lánh rơi xuống bề mặt."
   },
   {
    "topic": "Lịch sử Việt Nam",
-   "title": "Bức thư của Nguyễn Trãi từng cứu sống cả một thành",
-   "body": "Thay vì dùng vũ lực, Nguyễn Trãi đã sử dụng nghệ thuật tâm lý chiến qua các bức thư gửi vào thành Chi Lông. Những lời lẽ thấu tình đạt lý và sắc bén đã khiến quân địch tự tan rã mà không tốn một giọt máu."
+   "title": "Vị trạng nguyên trẻ tuổi nhất lịch sử phong kiến nước ta",
+   "body": "Nguyễn Hiền đỗ Trạng nguyên vào năm mới 13 tuổi, thiết lập kỷ lục chưa từng có. Ông nổi tiếng thông minh xuất chúng nhưng cũng rất nghịch ngợm, từng bị vua phạt bắt đi tu một thời gian ngắn."
   },
   {
    "topic": "Động vật",
-   "title": "Loài hươu cao cổ ngủ rất ít mỗi ngày",
-   "body": "Hươu cao cổ nổi tiếng là loài có thời gian ngủ ngắn nhất trong thế giới động vật, thường chỉ từ 30 phút đến dưới hai tiếng mỗi ngày. Hơn nữa, chúng thường chỉ ngủ những giấc ngắn vài phút ngay khi đang đứng để kịp thời trốn chạy kẻ thù."
+   "title": "Loài sứa bất tử có thể đảo ngược vòng đời sinh học",
+   "body": "Loài sứa Turritopsis dohrnii có khả năng quay ngược vòng đời từ giai đoạn trưởng thành về lại dạng polyp ban đầu khi gặp nguy hiểm hoặc đói kém, nhờ đó chúng gần như không bao giờ chết vì tuổi già."
+  },
+  {
+   "topic": "Tâm lý học",
+   "title": "Hiệu ứng tâm lý khiến bạn thích một bài hát sau nhiều lần nghe",
+   "body": "Hiệu ứng tiếp xúc thuần túy (Mere-exposure effect) giải thích vì sao bạn có thể ghét một bài hát lúc đầu nhưng lạiâm thầm thích nó sau khi nghe đi nghe lại nhiều lần trên các mạng xã hội."
+  },
+  {
+   "topic": "Công nghệ",
+   "title": "Chuột máy tính đầu tiên trong lịch sử được làm bằng gỗ",
+   "body": "Nguyên mẫu chuột máy tính đầu tiên do Douglas Engelbart chế tạo vào năm 1964 chỉ là một khối gỗ hình chữ nhật với một bánh xe nhỏ bên dưới và một dây cáp duy nhất kéo dài ở phía sau."
   },
   {
    "topic": "Ẩm thực",
-   "title": "Nguồn gốc bất ngờ của kem ốc quế",
-   "body": "Chiếc vỏ ốc quế quen thuộc ra đời một cách tình cờ tại hội chợ thế giới năm 1904. Khi một quầy bán kem hết đĩa đựng, người thợ làm bánh quế bên cạnh đã nhanh trí cuộn bánh lại thành hình nón để giúp giữ viên kem."
-  },
-  {
-   "topic": "Địa lý",
-   "title": "Sa mạc lớn nhất thế giới thực ra ở rất lạnh",
-   "body": "Khi nhắc đến sa mạc, chúng ta thường nghĩ ngay đến những cồn cát nóng bỏng. Tuy nhiên, sa mạc lớn nhất trên Trái Đất lại chính là Nam Cực, một hoang mạc băng giá khổng lồ với lượng mưa cực kỳ thấp hàng năm."
-  },
-  {
-   "topic": "Khoa học",
-   "title": "Nước nóng đóng băng nhanh hơn nước lạnh",
-   "body": "Được gọi là hiệu ứng Mpemba, hiện tượng này cho thấy nước nóng đôi khi có thể chuyển hóa thành băng nhanh hơn nước lạnh trong cùng điều kiện. Các nhà khoa học vẫn đang tranh cãi về cơ chế chính xác tạo ra nghịch lý vật lý thú vị này."
+   "title": "Nguồn gốc bất ngờ của những chiếc bánh quy fortune cookie",
+   "body": "Mặc dù luôn xuất hiện trong các nhà hàng Trung Hoa tại Mỹ, bánh quy may mắn thực ra được sáng tạo bởi những người thợ làm bánh người Nhật Bản định cư tại thành phố San Francisco từ đầu thế kỷ 20."
   }
  ]
 }
