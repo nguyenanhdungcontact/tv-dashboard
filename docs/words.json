@@ -5558,5 +5558,135 @@
       "grumble to oneself"
     ],
     "added": "2026-12-22"
+  },
+  {
+    "w": "bid strategy",
+    "ipa": "/bɪd ˈstrætədʒi/",
+    "pos": "noun phrase",
+    "vi": "chiến lược đặt giá thầu",
+    "ex": "We’ll switch to a target CPA bid strategy next week.",
+    "col": [
+      "adjust the bid strategy",
+      "automated bid strategy",
+      "review the bid strategy"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "outweigh",
+    "ipa": "/ˌaʊtˈweɪ/",
+    "pos": "verb",
+    "vi": "lớn hơn, vượt trội hơn về giá trị",
+    "ex": "The long-term brand gains outweigh the higher short-term cost per click.",
+    "col": [
+      "benefits outweigh the risks",
+      "far outweigh the costs",
+      "outweigh the drawbacks"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "standardize",
+    "ipa": "/ˈstændədaɪz/",
+    "pos": "verb",
+    "vi": "chuẩn hóa",
+    "ex": "We should standardize naming conventions across all campaigns before the audit.",
+    "col": [
+      "standardize reporting templates",
+      "standardize naming conventions",
+      "standardize the process"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "proof of concept",
+    "ipa": "/ˈpruːf əv ˈkɒnsept/",
+    "pos": "noun phrase",
+    "vi": "bản thử nghiệm chứng minh tính khả thi",
+    "ex": "Let’s run a small proof of concept before committing the full budget.",
+    "col": [
+      "run a proof of concept",
+      "successful proof of concept",
+      "build a proof of concept"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "mislead",
+    "ipa": "/mɪsˈliːd/",
+    "pos": "verb",
+    "vi": "làm hiểu sai, đánh lừa",
+    "ex": "Vanity metrics can mislead us into thinking the campaign is working.",
+    "col": [
+      "mislead stakeholders",
+      "easily misled",
+      "deliberately mislead"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "pinpoint",
+    "ipa": "/ˈpɪnpɔɪnt/",
+    "pos": "verb",
+    "vi": "xác định chính xác",
+    "ex": "Our analysis pinpointed the exact drop in conversions to the checkout page.",
+    "col": [
+      "pinpoint the cause",
+      "pinpoint the issue",
+      "pinpoint exactly where"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "yearn for",
+    "ipa": "/jɜːn fɔː/",
+    "pos": "phrasal verb",
+    "vi": "khao khát, mong mỏi",
+    "ex": "After months of remote work, she yearns for real face-to-face conversations.",
+    "col": [
+      "yearn for stability",
+      "yearn for connection",
+      "yearn for a fresh start"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "humbled",
+    "ipa": "/ˈhʌmbld/",
+    "pos": "adjective",
+    "vi": "cảm thấy khiêm tốn, biết ơn",
+    "ex": "I felt humbled by how much my team supported me.",
+    "col": [
+      "deeply humbled",
+      "humbled by the response",
+      "feel humbled"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "jaded",
+    "ipa": "/ˈdʒeɪdɪd/",
+    "pos": "adjective",
+    "vi": "chai sạn, mệt mỏi vì quá nhiều trải nghiệm",
+    "ex": "Years of cold pitches have left him jaded about new software.",
+    "col": [
+      "become jaded",
+      "jaded by experience",
+      "jaded and cynical"
+    ],
+    "added": "2026-12-23"
+  },
+  {
+    "w": "let it slide",
+    "ipa": "/let ɪt slaɪd/",
+    "pos": "idiom",
+    "vi": "bỏ qua, cho qua",
+    "ex": "I’ll let it slide this time, but don’t miss the next deadline.",
+    "col": [
+      "let small things slide",
+      "let the mistake slide",
+      "let it slide this once"
+    ],
+    "added": "2026-12-23"
   }
 ]
