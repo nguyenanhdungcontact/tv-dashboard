@@ -5688,5 +5688,135 @@
       "let it slide this once"
     ],
     "added": "2026-12-23"
+  },
+  {
+    "w": "outcome",
+    "ipa": "/ˈaʊtkʌm/",
+    "pos": "noun",
+    "vi": "kết quả, hệ quả cuối cùng",
+    "ex": "The test’s outcome will guide our budget for next quarter.",
+    "col": [
+      "desired outcome",
+      "expected outcome",
+      "positive outcome"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "headwind",
+    "ipa": "/ˈhedwɪnd/",
+    "pos": "noun",
+    "vi": "yếu tố cản trở, khó khăn bên ngoài",
+    "ex": "Rising CPCs are a real headwind for our Q3 targets.",
+    "col": [
+      "face headwinds",
+      "economic headwinds",
+      "strong headwinds"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "incentive",
+    "ipa": "/ɪnˈsentɪv/",
+    "pos": "noun",
+    "vi": "động lực, ưu đãi khuyến khích",
+    "ex": "Offering a discount is a strong incentive for first-time buyers.",
+    "col": [
+      "financial incentive",
+      "incentive program",
+      "provide an incentive"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "inflate",
+    "ipa": "/ɪnˈfleɪt/",
+    "pos": "verb",
+    "vi": "thổi phồng, làm tăng giả tạo",
+    "ex": "Bot traffic can inflate our click numbers and mislead the team.",
+    "col": [
+      "inflate the numbers",
+      "inflate costs",
+      "artificially inflated"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "dilute",
+    "ipa": "/daɪˈluːt/",
+    "pos": "verb",
+    "vi": "làm loãng, làm giảm tác động",
+    "ex": "Broad targeting can dilute the message for high-intent users.",
+    "col": [
+      "dilute the message",
+      "dilute the impact",
+      "diluted by"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "nudge",
+    "ipa": "/nʌdʒ/",
+    "pos": "verb",
+    "vi": "nhắc nhẹ, thúc đẩy nhẹ nhàng",
+    "ex": "Could you nudge the client about approving the creative?",
+    "col": [
+      "gentle nudge",
+      "nudge someone toward",
+      "nudge someone to do something"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "mourn",
+    "ipa": "/mɔːn/",
+    "pos": "verb",
+    "vi": "thương tiếc, đau buồn vì mất mát",
+    "ex": "She still mourns the loss of her grandmother last spring.",
+    "col": [
+      "mourn the loss of",
+      "mourn someone’s passing",
+      "publicly mourn"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "fess up",
+    "ipa": "/ˌfes ˈʌp/",
+    "pos": "phrasal verb",
+    "vi": "thú nhận, nhận lỗi",
+    "ex": "He finally fessed up that he’d forgotten to pause the campaign.",
+    "col": [
+      "fess up to something",
+      "fess up about",
+      "finally fess up"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "reproach",
+    "ipa": "/rɪˈprəʊtʃ/",
+    "pos": "verb",
+    "vi": "trách móc, khiển trách nhẹ",
+    "ex": "I didn’t mean to reproach you for missing the meeting.",
+    "col": [
+      "beyond reproach",
+      "gentle reproach",
+      "reproach someone for"
+    ],
+    "added": "2026-12-24"
+  },
+  {
+    "w": "wounded",
+    "ipa": "/ˈwuːndɪd/",
+    "pos": "adjective",
+    "vi": "bị tổn thương (về cảm xúc hoặc lòng tự trọng)",
+    "ex": "Her wounded pride made her avoid the team for days.",
+    "col": [
+      "deeply wounded",
+      "wounded pride",
+      "emotionally wounded"
+    ],
+    "added": "2026-12-24"
   }
 ]
