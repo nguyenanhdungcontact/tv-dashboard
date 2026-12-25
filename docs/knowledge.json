@@ -1,36 +1,36 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
    "topic": "Vũ trụ",
-   "title": "Hành tinh nào quay nhanh đến mức gần như tự xé toạc?",
-   "body": "Sao Mộc quay một vòng quanh trục chỉ chưa đầy mười giờ. Tốc độ chóng mặt này khiến hành tinh khổng lồ này bị phình to ở vùng xích đạo và dẹt lại ở hai cực."
+   "title": "Hành tinh nào có một năm ngắn hơn một ngày của chính nó?",
+   "body": "Sao Kim mất nhiều thời gian để quay quanh trục của nó hơn là quay quanh Mặt Trời. Do đó, một ngày trên Sao Kim dài hơn một năm của hành tinh này."
   },
   {
    "topic": "Cơ thể người",
-   "title": "Mũi của bạn có khả năng kỳ diệu gì với mùi hương?",
-   "body": "Khứu giác của con người có thể phân biệt tới hơn một nghìn tỷ mùi hương khác nhau. Khả năng này mạnh mẽ hơn rất nhiều so với những gì chúng ta thường nghĩ về cơ thể mình."
+   "title": "Axit trong dạ dày của bạn mạnh đến mức nào?",
+   "body": "Dịch vị dạ dày chứa axit clohydric đủ mạnh để làm mòn lưỡi dao cạo. Tuy nhiên, lớp niêm mạc dạ dày liên tục tự tái tạo để bảo vệ chính nó khỏi bị tiêu hóa."
   },
   {
-   "topic": "Lịch sử Việt Nam",
-   "title": "Vị vua nào của Việt Nam lên ngôi khi mới lên bảy tuổi?",
-   "body": "Vua Lý Nhân Tông là vị hoàng đế lên ngôi khi còn rất nhỏ và có thời gian trị vì dài nhất trong lịch sử phong kiến Việt Nam. Dù tuổi đời còn rất trẻ, ông đã để lại nhiều dấu ấn lớn trong việc củng cố đất nước."
+   "topic": "Lịch sử thế giới",
+   "title": "Nữ hoàng Cleopatra sống gần thời đại nào hơn bạn tưởng?",
+   "body": "Cleopatra sống gần với thời điểm phát minh ra iPhone hơn là thời điểm xây dựng Đại kim tự tháp Giza. Khoảng cách thời gian giữa bà và các kim tự tháp là hàng nghìn năm."
   },
   {
    "topic": "Động vật",
-   "title": "Loài thú nào có thể nhảy xa gấp nhiều lần cơ thể?",
-   "body": "Chuột túi kangaroo có thể thực hiện những cú nhảy xa kinh ngạc nhờ vào đôi chân sau cực kỳ mạnh mẽ và phần đuôi đóng vai trò như một bánh lái thăng bằng hoàn hảo."
+   "title": "Loài côn trùng nào từng thống trị Trái Đất trước khủng long?",
+   "body": "Chuồn chuồn tiền sử trong thời kỳ Carbon có sải cánh rộng tới gần một mét, lớn bằng cả một con chim ưng. Chúng phát triển khổng lồ nhờ lượng oxy trong khí quyển lúc bấy giờ rất cao."
   },
   {
-   "topic": "Công nghệ",
-   "title": "Mã vạch đầu tiên trên thế giới được quét bán món gì?",
-   "body": "Sản phẩm đầu tiên trong lịch sử được quét mã vạch tại siêu thị chính là một gói kẹo cao su vị trái cây. Sự kiện này đã mở ra cuộc cách mạng mua sắm toàn cầu."
+   "topic": "Ẩm thực",
+   "title": "Cà chua và khoai tây từng bị coi là chất độc ở châu Âu?",
+   "body": "Khi mới được đưa từ châu Mỹ sang châu Âu, người ta sợ hãi cà chua vì chúng thuộc họ thực vật có độc. Phải mất nhiều thế kỷ chúng mới được chấp nhận làm thực phẩm."
   },
   {
-   "topic": "Tâm lý học",
-   "title": "Hiện tượng deja vu xảy ra do bộ não hiểu nhầm điều gì?",
-   "body": "Deja vu là cảm giác quen thuộc đến kỳ lạ khi đối diện với một khung cảnh hoàn hảo chưa từng thấy. Các nhà tâm lý học cho rằng đây là lúc não bộ nhầm lẫn giữa ký ức ngắn hạn và dài hạn."
+   "topic": "Địa lý",
+   "title": "Nơi nào trên Trái Đất có dòng thời gian thay đổi kỳ lạ nhất?",
+   "body": "Quần đảo Diomede nằm giữa eo biển Bering chỉ cách nhau vài km nhưng lại chênh lệch nhau tới gần một ngày. Một đảo thuộc Nga đi trước đảo bên kia thuộc Mỹ gần 21 tiếng."
   }
  ]
 }
