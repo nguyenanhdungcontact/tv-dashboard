@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
- "updated": "Cập nhật 00:02 thứ Sáu, 25/12/2026",
- "generated_at": "2026-12-25T00:02+07:00",
+ "updated": "Cập nhật 09:55 thứ Sáu, 25/12/2026",
+ "generated_at": "2026-12-25T09:55+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,64 +10,44 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Shark Thủy bị tuyên án chung thân và phải bồi thường 5.870 tỷ đồng",
-     "summary": "Ông Thủy bị xác định chủ mưu vụ lừa đảo hơn 10.000 bị hại, chiếm đoạt 8.400 tỷ đồng nhưng khắc phục không đáng kể.",
+     "title": "Nhiều chính sách mới về ôtô và xe máy chính thức có hiệu lực từ năm 2027",
+     "summary": "Nhiều quy định mới như bỏ tem kiểm định, nâng chuẩn khí thải và thay đổi thuế bán tải sẽ tác động trực tiếp đến người dùng xe trong năm 2027.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "24/12",
-     "time": "12:06",
-     "link": "https://vnexpress.net/shark-thuy-bi-tuyen-an-chung-than-boi-thuong-5-870-ty-dong-5159381.html"
+     "time": "14:31",
+     "link": "https://vnexpress.net/cac-quy-dinh-moi-ve-oto-xe-may-hieu-luc-tu-2027-5159686.html"
     },
     {
-     "title": "Miền Bắc chuyển rét đậm từ đêm nay với nhiệt độ dưới 10 độ C",
-     "summary": "Không khí lạnh mạnh tràn xuống khiến miền Bắc rét đậm từ đêm 25/12, vùng núi cao có nơi dưới 5 độ C.",
+     "title": "Sân bay Long Thành tổ chức diễn tập vận hành phục vụ chuyến bay quốc tế",
+     "summary": "Máy bay thật và nhân viên đóng vai hành khách được huy động để kiểm tra khả năng vận hành trước khi sân bay Long Thành chính thức khai thác thương mại.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "24/12",
-     "time": "09:49",
-     "link": "https://vnexpress.net/mien-bac-ret-dam-tu-dem-mai-ha-noi-duoi-10-do-c-5159595.html"
+     "date": "25/12",
+     "time": "05:46",
+     "link": "https://vnexpress.net/san-bay-long-thanh-dien-tap-phuc-vu-chuyen-bay-quoc-te-5159947.html"
     },
     {
-     "title": "Người dùng bức xúc vì ứng dụng ngân hàng bảo trì đột xuất cả ngày",
-     "summary": "Dịch vụ trực tuyến gián đoạn kéo dài mà không báo trước khiến nhiều khách hàng rơi vào thế bị động.",
+     "title": "Khu vực công có thể bắt đầu trả lương theo vị trí việc làm từ năm 2030",
+     "summary": "Phó thủ tướng Phạm Thị Thanh Trà cho biết khu vực công sẽ chuyển sang cơ chế này khi hệ thống vị trí việc làm cơ bản được chuẩn hóa.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "24/12",
-     "time": "13:30",
-     "link": "https://vnexpress.net/buc-xuc-vi-ung-dung-ngan-hang-bao-tri-dot-xuat-keo-dai-5159496.html"
+     "time": "19:54",
+     "link": "https://vnexpress.net/co-the-tra-luong-theo-vi-tri-viec-lam-tu-nam-2030-5159892.html"
     },
     {
-     "title": "Hệ thống chính trị đặt mục tiêu giảm 4% biên chế trong năm 2027",
-     "summary": "Thường trực Ban Bí thư yêu cầu tinh giản biên chế theo lộ trình từng năm để đạt mục tiêu giảm 10% đến năm 2031.",
+     "title": "TP.HCM thông sớm hai nhánh cầu nút giao Rừng Sác giúp xe đi Cần Giờ",
+     "summary": "Hai nhánh cầu tại nút giao Rừng Sác dự kiến khai thác từ giữa tháng 1/2027, mở lối đi đường bộ thay vì phải qua phà.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "24/12",
-     "time": "12:05",
-     "link": "https://vnexpress.net/he-thong-chinh-tri-phan-dau-giam-4-bien-che-nam-2027-5159674.html"
-    },
-    {
-     "title": "Hà Nội cấm xe ôm công nghệ chạy xăng trong vùng phát thải thấp",
-     "summary": "Từ ngày 1/1/2027, khu vực Cửa Nam mở rộng sẽ hạn chế xe xăng và ôtô dưới chuẩn khí thải mức 4.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "24/12",
-     "time": "06:00",
-     "link": "https://vnexpress.net/ha-noi-han-che-xe-xang-trong-vung-phat-thai-thap-ra-sao-5159506.html"
-    },
-    {
-     "title": "Pin dự phòng của hành khách bất ngờ bốc cháy trên metro Bến Thành - Suối Tiên",
-     "summary": "Sự cố xảy ra khi tàu dừng tại ga Nhà hát Thành phố, nhân viên đã nhanh chóng đưa thiết bị ra ngoài xử lý.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "24/12",
-     "time": "15:16",
-     "link": "https://vnexpress.net/pin-du-phong-cua-khach-chay-tren-metro-ben-thanh-suoi-tien-5159785.html"
+     "time": "18:13",
+     "link": "https://vnexpress.net/tp-hcm-thong-som-2-nhanh-cau-nut-giao-rung-sac-giup-xe-di-can-gio-khong-qua-pha-5159862.html"
     }
    ]
   },
@@ -77,38 +57,28 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Techcombank International được cấp phép tại Trung tâm Tài chính Quốc gia",
-     "summary": "Ngân hàng này nằm trong nhóm những đơn vị đầu tiên nhận giấy phép thành lập tại VIFC.",
+     "title": "Các ngân hàng trung ương đối mặt với bốn bài toán lớn trong năm 2027",
+     "summary": "Lạm phát, rủi ro kinh tế và an ninh từ trí tuệ nhân tạo cùng áp lực chính trị đặt ra nhiều thách thức cho chính sách tiền tệ toàn cầu.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "25/12",
-     "time": "00:02",
-     "link": "https://tuoitre.vn/techcombank-international-ngan-hang-dau-tien-duoc-cap-phep-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-100261224203858927.htm"
+     "time": "04:00",
+     "link": "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html"
     },
     {
-     "title": "Giá vàng miếng và vàng nhẫn SJC đồng loạt tăng 1 triệu đồng mỗi lượng",
-     "summary": "Thị trường trong nước điều chỉnh tăng theo đà hồi phục của giá vàng thế giới lên vùng 3.646 USD/ounce.",
+     "title": "Chính phủ yêu cầu không gây sức ép hạ lãi suất mà tập trung đẩy mạnh tín dụng",
+     "summary": "Thủ tướng Lê Minh Hưng cho biết ngân hàng cần chủ động dẫn dắt thị trường và cung ứng vốn hiệu quả để phục vụ tăng trưởng kinh tế.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
-     "date": "25/12",
-     "time": "00:02",
-     "link": "https://tuoitre.vn/gia-vang-ngay-giang-sinh-hoi-phuc-gan-43-usd-ounce-sjc-tang-1-trieu-dong-luong-100261224205335413.htm"
-    },
-    {
-     "title": "Thuế giá trị gia tăng áp dụng trở lại mức 10% từ ngày 1/1/2027",
-     "summary": "Chính sách giảm 2% thuế VAT sẽ chính thức kết thúc và quay về mức cũ đối với các nhóm hàng hóa.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
+     "source": "VnExpress",
      "date": "24/12",
-     "time": "22:40",
-     "link": "https://thanhnien.vn/thue-gia-tri-gia-tang-tro-lai-muc-10-tu-112027-185261224222013252.htm"
+     "time": "23:20",
+     "link": "https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html"
     },
     {
-     "title": "Đề xuất cấm đồ nhựa dùng một lần tại quán cà phê và hàng ăn từ năm 2030",
-     "summary": "Ống hút và bát đĩa nhựa dùng một lần sẽ bị dừng sử dụng tại chỗ ở các cơ sở F&B.",
+     "title": "Đề xuất cấm dùng đồ nhựa một lần tại các quán cà phê và hàng ăn từ năm 2030",
+     "summary": "Ống hút, thìa và đĩa nhựa dùng một lần được đề xuất dừng sử dụng tại chỗ ở các cơ sở kinh doanh dịch vụ ăn uống từ cuối năm 2030.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -117,34 +87,44 @@
      "link": "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html"
     },
     {
-     "title": "Hộ kinh doanh doanh thu trên 3 tỷ đồng chưa phải đổi cách tính thuế ngay",
-     "summary": "Các hộ đã chọn tính thuế theo doanh thu từ đầu năm được tiếp tục áp dụng đến hết năm.",
+     "title": "Xuất khẩu sầu riêng đạt 4,3 tỷ USD nhưng phần lớn phụ thuộc thị trường Trung Quốc",
+     "summary": "Kim ngạch xuất khẩu sầu riêng vượt kỷ lục năm trước, trong đó gần 96% giá trị đến từ thị trường Trung Quốc.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "24/12",
-     "time": "21:29",
-     "link": "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html"
+     "time": "14:57",
+     "link": "https://vnexpress.net/xuat-khau-sau-rieng-lap-ky-luc-nhung-chu-yeu-xuat-sang-trung-quoc-5159589.html"
     },
     {
-     "title": "Ví điện tử Ngân Lượng thông báo ngừng hoạt động từ tháng 2/2027",
-     "summary": "Nền tảng trung gian thanh toán do Shark Bình sáng lập sẽ dừng toàn bộ dịch vụ ví và cổng thanh toán.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "24/12",
-     "time": "13:53",
-     "link": "https://vnexpress.net/vi-dien-tu-do-shark-binh-sang-lap-sap-ngung-hoat-dong-5159726.html"
-    },
-    {
-     "title": "Người Việt chốt đơn gần 70.000 bộ áo dài trong ngày sale trên sàn thương mại",
-     "summary": "Xu hướng sắm đồ Tết sớm năm 2027 bắt đầu bùng nổ trên các nền tảng trực tuyến từ giữa tháng 12.",
+     "title": "Techcombank International là ngân hàng đầu tiên được cấp phép tại VIFC",
+     "summary": "Ngân hàng này nằm trong nhóm đơn vị đầu tiên được cấp phép thành lập tại Trung tâm Tài chính Quốc tế Việt Nam.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "25/12",
-     "time": "00:02",
-     "link": "https://tuoitre.vn/nguoi-viet-mua-gan-70000-bo-ao-dai-chi-trong-dip-sale-12-12-tren-mot-san-thuong-mai-dien-tu-100261224153343274.htm"
+     "time": "09:55",
+     "link": "https://tuoitre.vn/techcombank-international-ngan-hang-dau-tien-duoc-cap-phep-thanh-lap-tai-trung-tam-tai-chinh-quoc-te-viet-nam-100261224203858927.htm"
+    },
+    {
+     "title": "Kinh tế Việt Nam vượt Thái Lan về quy mô tính theo sức mua tương đương",
+     "summary": "Truyền thông khu vực đánh giá sự vươn lên của kinh tế Việt Nam đang làm thay đổi tương quan tại Đông Nam Á nhờ thu hút đầu tư tốt.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/bao-thai-lan-kinh-te-viet-nam-vuot-thai-lan-ve-quy-mo-tinh-theo-suc-mua-1002612241541322.htm"
+    },
+    {
+     "title": "Hơn 500 thương hiệu hàng hiệu giảm giá mạnh tại sự kiện City Sale ở TP.HCM",
+     "summary": "Chuỗi sự kiện kích cầu tiêu dùng tại TP.HCM quy tụ nhiều nhãn hàng thời trang và mỹ phẩm với mức ưu đãi lớn dịp cuối năm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/tphcm-hon-500-thuong-hieu-hang-hieu-co-uu-dai-len-den-80-khach-tranh-nhau-mua-100261224155831721.htm"
     }
    ]
   },
@@ -154,54 +134,74 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Người Việt chi 36,2 triệu USD cho các ứng dụng AI tạo sinh năm nay",
-     "summary": "Mức chi tiêu cho AI tăng gấp đôi so với năm ngoái, trong đó gần một nửa ngân sách dành riêng cho ChatGPT.",
+     "title": "Doanh nghiệp trong nước phát triển thành công dòng máy tính tích hợp AI",
+     "summary": "Sản phẩm mới ra mắt được trang bị khả năng xử lý dữ liệu trực tiếp trên thiết bị mà không cần kết nối Internet.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "24/12",
-     "time": "08:28",
-     "link": "https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html"
+     "date": "25/12",
+     "time": "07:00",
+     "link": "https://vnexpress.net/ai-laptop-do-ky-su-viet-phat-trien-5159899.html"
     },
     {
-     "title": "EVNSPC hoàn thành chuyển đổi số và ứng dụng AI trong quản lý lưới điện",
-     "summary": "Đơn vị đã số hóa toàn bộ hệ thống đo đếm và đưa công nghệ UAV vào vận hành thực tiễn.",
+     "title": "Thiết bị mạng 5G do Việt Nam phát triển đã xuất khẩu sang Mỹ và Ấn Độ",
+     "summary": "Hạ tầng 5G nội địa không chỉ phục vụ thị trường trong nước với độ phủ cao mà bắt đầu ghi nhận các đơn hàng quốc tế.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
-     "date": "24/12",
-     "time": "22:15",
-     "link": "https://thanhnien.vn/chuyen-doi-so-toan-dien-evnspc-nang-tam-quan-tri-va-chat-luong-cung-ung-dien-185261224214047724.htm"
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm"
     },
     {
-     "title": "Volkswagen ID. Era 9X trình làng tại Việt Nam với giá từ 2,999 tỷ đồng",
-     "summary": "Mẫu SUV cỡ lớn tích hợp công nghệ EREV cho phép di chuyển quãng đường hơn 1.650 km.",
+     "title": "Nvidia và các chuyên gia cảnh báo đề xuất gắn công tắc tự khóa vào chip AI",
+     "summary": "Mỹ muốn trang bị tính năng tự khóa cho phần cứng AI nhưng giới công nghệ lo ngại rủi ro bị tin tặc lợi dụng tấn công.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
-     "date": "24/12",
-     "time": "19:57",
-     "link": "https://thanhnien.vn/volkswagen-id-era-9x-ngap-tran-cong-nghe-xin-chot-gia-tu-2999-ti-dong-185261224195712111.htm"
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/my-muon-cai-cong-tac-tu-khoa-vao-chip-ai-nvidia-va-chuyen-gia-canh-bao-100261221133221477.htm"
     },
     {
-     "title": "Mô hình AI mới của OpenAI giúp tạo trò chơi 3D chỉ trong vài giờ",
-     "summary": "Công nghệ này cho phép một cá nhân hoàn thành sản phẩm thay vì cần cả đội ngũ phát triển.",
+     "title": "Tạp chí Science vinh danh các giải pháp toán học đột phá do AI tạo ra",
+     "summary": "Trí tuệ nhân tạo được chọn là thành tựu khoa học hàng đầu năm nhờ khả năng giải quyết thành công nhiều bài toán hóc búa.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "24/12",
-     "time": "10:30",
-     "link": "https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html"
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/ai-giai-nhung-bai-toan-hoc-bua-nhat-duoc-vinh-danh-la-dot-pha-khoa-hoc-nam-2026-100261218142526042.htm"
     },
     {
-     "title": "VNPT ra mắt mạng di động Dayup cho phép cộng dồn dữ liệu chưa dùng",
-     "summary": "Đây là thương hiệu viễn thông thứ hai của tập đoàn bên cạnh mạng VinaPhone truyền thống.",
+     "title": "Việt Nam nhận tài trợ hàng nghìn thiết bị Internet vệ tinh Starlink",
+     "summary": "Số thiết bị kết nối mạng qua vệ tinh này được bàn giao để hỗ trợ triển khai hạ tầng viễn thông tại các khu vực khó khăn.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/trump-international-tang-viet-nam-4000-thiet-bi-internet-ve-tinh-starlink-100261217165955714.htm"
+    },
+    {
+     "title": "AI có khả năng tự cải tiến và vượt trội con người trong nhiều lĩnh vực vào 2028",
+     "summary": "Nghiên cứu dự báo trí tuệ nhân tạo có xác suất cao đạt năng lực vượt trội con người trong lập trình và y học trong thời gian tới.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/ai-tu-cai-tien-con-nguoi-co-the-bi-vuot-mat-vao-2028-100261212113515877.htm"
+    },
+    {
+     "title": "OpenAI công bố tài liệu chi tiết về cách công cụ tìm kiếm xếp hạng kết quả",
+     "summary": "Tài liệu mới phát hành giải thích cơ chế đề xuất, xếp hạng kết quả tìm kiếm web và cách cá nhân hóa trải nghiệm người dùng.",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
      "date": "24/12",
-     "time": "15:56",
-     "link": "https://vnexpress.net/vnpt-co-them-mang-di-dong-moi-ngoai-vinaphone-5159780.html"
+     "time": "19:51",
+     "link": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html"
     }
    ]
   },
@@ -211,24 +211,34 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Khu vực công có thể áp dụng trả lương theo vị trí việc làm từ năm 2030",
-     "summary": "Phó thủ tướng cho biết chính sách này sẽ triển khai khi hệ thống vị trí việc làm được chuẩn hóa cơ bản.",
+     "title": "Giao diện quản lý quảng cáo Google Ads chính thức hỗ trợ chế độ tối",
+     "summary": "Nền tảng Google Ads trên nền web đã bổ sung tính năng giao diện tối giúp nhà quảng cáo thuận tiện hơn trong quá trình làm việc.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
+     "source": "Search Engine Roundtable",
      "date": "24/12",
-     "time": "19:54",
-     "link": "https://vnexpress.net/co-the-tra-luong-theo-vi-tri-viec-lam-tu-nam-2030-5159892.html"
+     "time": "19:41",
+     "link": "https://www.seroundtable.com/google-ads-dark-mode-42845.html"
     },
     {
-     "title": "Home Credit triển khai chiến dịch tiếp cận 28,5 triệu khách hàng",
-     "summary": "Doanh nghiệp tài chính khai thác câu chuyện lao động thực tế để xây dựng chương trình truyền thông.",
+     "title": "Google Ads thử nghiệm hiển thị mô tả quảng cáo chi tiết trong AI Overviews",
+     "summary": "Hệ thống đang thử nghiệm viết dòng giới thiệu kết hợp danh sách gạch đầu dòng tóm tắt cho các quảng cáo hiển thị trực tiếp.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
+     "source": "Search Engine Roundtable",
      "date": "24/12",
-     "time": "15:00",
-     "link": "https://vnexpress.net/home-credit-xay-chien-dich-truyen-thong-tu-cau-chuyen-khach-hang-5159740.html"
+     "time": "19:31",
+     "link": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html"
+    },
+    {
+     "title": "Google Business Profile bổ sung tùy chọn xác thực nhanh qua điện thoại và email",
+     "summary": "Nền tảng quản lý doanh nghiệp vừa cập nhật nhãn xác thực nhanh nhằm giúp chủ doanh nghiệp hoàn tất thủ tục thuận tiện hơn.",
+     "points": [],
+     "why": "",
+     "source": "Search Engine Roundtable",
+     "date": "24/12",
+     "time": "19:21",
+     "link": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html"
     }
    ]
   },
@@ -238,14 +248,31 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "TP.HCM thông xe sớm hai nhánh cầu nút giao Rừng Sác đi Cần Giờ",
-     "summary": "Dự án khai thác từ giữa tháng 1/2027 giúp ôtô từ nội đô và Đồng Nai đi Cần Giờ không phải qua phà.",
+     "title": "Thời tiết lạnh đậm làm tăng đáng kể nguy cơ đột quỵ và bệnh thần kinh",
+     "summary": "Nhiệt độ giảm sâu là yếu tố kích hoạt các biến cố tim mạch và tai biến, đặc biệt nguy hiểm đối với người có tiền sử huyết áp cao.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "24/12",
-     "time": "18:13",
-     "link": "https://vnexpress.net/tp-hcm-thong-som-2-nhanh-cau-nut-giao-rung-sac-giup-xe-di-can-gio-khong-qua-pha-5159862.html"
+     "date": "25/12",
+     "time": "08:15",
+     "link": "https://vnexpress.net/mien-bac-ret-dam-bac-si-canh-bao-dot-quy-va-benh-than-kinh-nguy-hiem-5159965.html"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "name": "Ý nghĩa",
+   "color": "--c-heart",
+   "items": [
+    {
+     "title": "Ca sĩ Hoàng Dũng thay đổi phong cách âm nhạc để làm mới bản thân",
+     "summary": "Nam ca sĩ từng gắn liền với các bản ballad ngọt ngào nay chuyển hướng sang những sắc thái âm nhạc mạnh mẽ và nhiều thử thách hơn.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "25/12",
+     "time": "09:55",
+     "link": "https://tuoitre.vn/hoang-dung-chang-tho-gio-da-rat-mau-lua-100261225064817706.htm"
     }
    ]
   }
