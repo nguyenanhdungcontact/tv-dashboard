@@ -5818,5 +5818,135 @@
       "emotionally wounded"
     ],
     "added": "2026-12-24"
+  },
+  {
+    "w": "scope",
+    "ipa": "/skəʊp/",
+    "pos": "noun",
+    "vi": "phạm vi",
+    "ex": "Let’s define the scope before we commit to any budget.",
+    "col": [
+      "in scope",
+      "scope of work",
+      "broaden the scope"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "exceed",
+    "ipa": "/ɪkˈsiːd/",
+    "pos": "verb",
+    "vi": "vượt quá, vượt mức",
+    "ex": "Our new campaign exceeded the target CPA within two weeks.",
+    "col": [
+      "exceed expectations",
+      "exceed the budget",
+      "greatly exceed"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "brainstorm",
+    "ipa": "/ˈbreɪnstɔːm/",
+    "pos": "verb",
+    "vi": "động não, lên ý tưởng",
+    "ex": "Let’s brainstorm some hooks for the headline before Friday.",
+    "col": [
+      "brainstorm session",
+      "brainstorm ideas",
+      "brainstorm with the team"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "tangible",
+    "ipa": "/ˈtændʒəbl/",
+    "pos": "adjective",
+    "vi": "rõ ràng, có thể đo lường được",
+    "ex": "The client wants tangible results, not just impressions and clicks.",
+    "col": [
+      "tangible results",
+      "tangible benefits",
+      "tangible evidence"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "sponsor",
+    "ipa": "/ˈspɒnsə/",
+    "pos": "noun",
+    "vi": "người bảo trợ, người ủng hộ dự án",
+    "ex": "We need an executive sponsor to approve the new budget.",
+    "col": [
+      "executive sponsor",
+      "project sponsor",
+      "sponsor a campaign"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "hinder",
+    "ipa": "/ˈhɪndə/",
+    "pos": "verb",
+    "vi": "cản trở, làm chậm",
+    "ex": "Slow page speed can hinder conversions, especially on mobile devices.",
+    "col": [
+      "hinder progress",
+      "hinder growth",
+      "hinder performance"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "remorse",
+    "ipa": "/rɪˈmɔːs/",
+    "pos": "noun",
+    "vi": "sự hối hận, ân hận",
+    "ex": "She felt no remorse after firing the underperforming vendor.",
+    "col": [
+      "show remorse",
+      "feel remorse",
+      "deep remorse"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "heartwarming",
+    "ipa": "/ˈhɑːtwɔːmɪŋ/",
+    "pos": "adjective",
+    "vi": "ấm lòng, cảm động",
+    "ex": "Seeing my daughter’s first steps was truly heartwarming.",
+    "col": [
+      "heartwarming story",
+      "heartwarming moment",
+      "heartwarming gesture"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "shaken",
+    "ipa": "/ˈʃeɪkən/",
+    "pos": "adjective",
+    "vi": "bàng hoàng, xúc động, bị chấn động",
+    "ex": "He was still shaken after the car accident last night.",
+    "col": [
+      "badly shaken",
+      "shaken up",
+      "visibly shaken"
+    ],
+    "added": "2026-12-25"
+  },
+  {
+    "w": "sympathetic",
+    "ipa": "/ˌsɪmpəˈθetɪk/",
+    "pos": "adjective",
+    "vi": "thông cảm, cảm thông",
+    "ex": "My manager was surprisingly sympathetic when I explained my family emergency.",
+    "col": [
+      "sympathetic ear",
+      "sympathetic listener",
+      "sympathetic towards"
+    ],
+    "added": "2026-12-25"
   }
 ]
