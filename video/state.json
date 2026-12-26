@@ -845,7 +845,14 @@
   "6WdROYyRtfY": "quá ngắn",
   "sujzfNfEPEU": "quá ngắn",
   "oCgQts0yh_Q": "quá ngắn",
-  "RdDSLK4xV_g": "quá ngắn"
+  "RdDSLK4xV_g": "quá ngắn",
+  "TuoksOhg2Nc": "quá ngắn",
+  "o5Sg1fEvl2w": "quá ngắn",
+  "AS3WV_cwPn4": "quá ngắn",
+  "TGdBCAXS3tw": "quá ngắn",
+  "51To2mDetOc": "quá dài",
+  "HazT0Tgy15k": "quá ngắn",
+  "IsyW4mUFc6Q": "quá ngắn"
  },
  "retries": {
   "rrkrvAUbU9Y": 2,
@@ -866,7 +873,6 @@
   "hGfsCxFmZtw": 1
  },
  "added_per_day": {
-  "2026-11-25": 0,
   "2026-11-26": 0,
   "2026-11-27": 0,
   "2026-11-28": 0,
@@ -895,6 +901,7 @@
   "2026-12-22": 0,
   "2026-12-23": 0,
   "2026-12-24": 0,
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  }
 }
