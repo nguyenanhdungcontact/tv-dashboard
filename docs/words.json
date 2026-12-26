@@ -5948,5 +5948,135 @@
       "sympathetic towards"
     ],
     "added": "2026-12-25"
+  },
+  {
+    "w": "scrutiny",
+    "ipa": "/ˈskruːtəni/",
+    "pos": "noun",
+    "vi": "sự xem xét kỹ lưỡng",
+    "ex": "The campaign’s budget is under scrutiny after the sudden cost spike.",
+    "col": [
+      "under scrutiny",
+      "close scrutiny",
+      "public scrutiny"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "allocation",
+    "ipa": "/ˌæləˈkeɪʃn/",
+    "pos": "noun",
+    "vi": "sự phân bổ",
+    "ex": "Our budget allocation favors high-converting campaigns over brand awareness.",
+    "col": [
+      "budget allocation",
+      "resource allocation",
+      "fair allocation"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "dataset",
+    "ipa": "/ˈdeɪtəset/",
+    "pos": "noun",
+    "vi": "bộ dữ liệu",
+    "ex": "Clean the dataset before training the model, or results will mislead us.",
+    "col": [
+      "training dataset",
+      "large dataset",
+      "historical dataset"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "impact",
+    "ipa": "/ˈɪmpækt/",
+    "pos": "verb",
+    "vi": "tác động đến",
+    "ex": "Seasonal dips can impact our weekly conversion numbers significantly.",
+    "col": [
+      "impact on revenue",
+      "have an impact",
+      "far-reaching impact"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "vet",
+    "ipa": "/vet/",
+    "pos": "verb",
+    "vi": "kiểm tra kỹ, thẩm định",
+    "ex": "Let’s vet the new creatives with legal before we launch anything.",
+    "col": [
+      "vet a proposal",
+      "vet candidates",
+      "thoroughly vet"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "implication",
+    "ipa": "/ˌɪmplɪˈkeɪʃn/",
+    "pos": "noun",
+    "vi": "hệ quả, hàm ý",
+    "ex": "What are the implications of pausing brand campaigns for next quarter?",
+    "col": [
+      "far-reaching implications",
+      "legal implications",
+      "implications for"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "melancholy",
+    "ipa": "/ˈmelənkɒli/",
+    "pos": "adjective",
+    "vi": "u sầu, buồn man mác",
+    "ex": "She felt a quiet melancholy whenever she revisited her old hometown.",
+    "col": [
+      "a sense of melancholy",
+      "melancholy mood",
+      "melancholy tune"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "conflicted",
+    "ipa": "/kənˈflɪktɪd/",
+    "pos": "adjective",
+    "vi": "day dứt, mâu thuẫn trong lòng",
+    "ex": "I feel conflicted about leaving the team but the offer is too good.",
+    "col": [
+      "feel conflicted about",
+      "deeply conflicted",
+      "conflicted feelings"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "compassion",
+    "ipa": "/kəmˈpæʃn/",
+    "pos": "noun",
+    "vi": "lòng trắc ẩn",
+    "ex": "Her compassion for struggling colleagues made her a natural mentor.",
+    "col": [
+      "show compassion",
+      "deep compassion",
+      "compassion fatigue"
+    ],
+    "added": "2026-12-26"
+  },
+  {
+    "w": "confrontation",
+    "ipa": "/ˌkɒnfrənˈteɪʃn/",
+    "pos": "noun",
+    "vi": "cuộc đối đầu, đối chất",
+    "ex": "I avoided confrontation for months, but the tension was becoming unbearable.",
+    "col": [
+      "avoid confrontation",
+      "face a confrontation",
+      "heated confrontation"
+    ],
+    "added": "2026-12-26"
   }
 ]
