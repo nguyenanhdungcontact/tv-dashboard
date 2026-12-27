@@ -1,36 +1,36 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
    "topic": "Vũ trụ",
-   "title": "Hành tinh nào có một năm ngắn hơn một ngày của chính nó?",
-   "body": "Sao Kim mất nhiều thời gian để quay quanh trục của nó hơn là quay quanh Mặt Trời. Do đó, một ngày trên Sao Kim dài hơn một năm của hành tinh này."
+   "title": "Hành tinh nào có một năm ngắn hơn một ngày?",
+   "body": "Sao Kim quay quanh trục của chính nó cực kỳ chậm, mất tới 243 ngày Trái Đất để hoàn thành một vòng tự quay. Trong khi đó, hành tinh này chỉ mất khoảng 225 ngày để đi hết một vòng quanh Mặt Trời."
   },
   {
    "topic": "Cơ thể người",
-   "title": "Axit trong dạ dày của bạn mạnh đến mức nào?",
-   "body": "Dịch vị dạ dày chứa axit clohydric đủ mạnh để làm mòn lưỡi dao cạo. Tuy nhiên, lớp niêm mạc dạ dày liên tục tự tái tạo để bảo vệ chính nó khỏi bị tiêu hóa."
+   "title": "Mũi của bạn có khả năng ghi nhớ tới một nghìn tỷ mùi hương",
+   "body": "Bộ não con người có thể phân biệt và ghi nhớ một nghìn tỷ mùi hương khác nhau. Khả năng này mạnh mẽ hơn rất nhiều so với thị giác và thính giác, đồng thời gắn liền trực tiếp với các vùng não xử lý cảm xúc."
   },
   {
    "topic": "Lịch sử thế giới",
-   "title": "Nữ hoàng Cleopatra sống gần thời đại nào hơn bạn tưởng?",
-   "body": "Cleopatra sống gần với thời điểm phát minh ra iPhone hơn là thời điểm xây dựng Đại kim tự tháp Giza. Khoảng cách thời gian giữa bà và các kim tự tháp là hàng nghìn năm."
+   "title": "Nữ hoàng Cleopatra sống gần thời đại ra đời của iPhone hơn",
+   "body": "Nữ hoàng Cleopatra sinh ra vào khoảng năm 69 trước Công nguyên, thời gian này gần với thời điểm phát minh ra iPhone hơn là khoảng thời gian Đại kim tự tháp Giza được xây dựng."
   },
   {
    "topic": "Động vật",
-   "title": "Loài côn trùng nào từng thống trị Trái Đất trước khủng long?",
-   "body": "Chuồn chuồn tiền sử trong thời kỳ Carbon có sải cánh rộng tới gần một mét, lớn bằng cả một con chim ưng. Chúng phát triển khổng lồ nhờ lượng oxy trong khí quyển lúc bấy giờ rất cao."
+   "title": "Loài thú nào có thể nhảy xa gấp nhiều lần cơ thể?",
+   "body": "Chuột túi kangaroo sở hữu đôi chân cực kỳ mạnh mẽ, cho phép chúng nhảy xa tới gần mười mét chỉ trong một cú bật duy nhất. Chúng sử dụng đuôi làm bánh lái để giữ thăng bằng hoàn hảo khi đang ở trên không trung."
   },
   {
    "topic": "Ẩm thực",
-   "title": "Cà chua và khoai tây từng bị coi là chất độc ở châu Âu?",
-   "body": "Khi mới được đưa từ châu Mỹ sang châu Âu, người ta sợ hãi cà chua vì chúng thuộc họ thực vật có độc. Phải mất nhiều thế kỷ chúng mới được chấp nhận làm thực phẩm."
+   "title": "Món kẹo marshmallow ban đầu được làm từ nhựa cây",
+   "body": "Nguồn gốc của kẹo marshmallow bắt nguồn từ Ai Cập cổ đại, nơi người ta trộn nhựa từ rễ cây dâm bụt đầm lầy với mật ong và các loại hạt. Công thức truyền thống này tạo ra một loại dược liệu trị ho quý giá thay vì món ăn vặt."
   },
   {
-   "topic": "Địa lý",
-   "title": "Nơi nào trên Trái Đất có dòng thời gian thay đổi kỳ lạ nhất?",
-   "body": "Quần đảo Diomede nằm giữa eo biển Bering chỉ cách nhau vài km nhưng lại chênh lệch nhau tới gần một ngày. Một đảo thuộc Nga đi trước đảo bên kia thuộc Mỹ gần 21 tiếng."
+   "topic": "Marketing",
+   "title": "Mã vạch đầu tiên trên thế giới được quét để bán món gì?",
+   "body": "Sản phẩm đầu tiên trong lịch sử được quét mã vạch UPC tại một siêu thị vào năm 1974 là một gói kẹo cao su Wrigley. Sự kiện này đã mở ra cuộc cách mạng quản lý hàng hóa toàn cầu cho ngành bán lẻ."
   }
  ]
 }
