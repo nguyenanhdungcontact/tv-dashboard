@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28",
- "updated": "Cập nhật 09:41 thứ Hai, 28/12/2026",
- "generated_at": "2026-12-28T09:41+07:00",
+ "date": "2026-12-29",
+ "updated": "Cập nhật 03:37 thứ Ba, 29/12/2026",
+ "generated_at": "2026-12-29T03:37+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,34 +10,44 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Khánh thành dự án ngăn triều 10.000 tỷ đồng tại TP HCM",
-     "summary": "Công trình giúp giảm ngập cho 570 km2 khu vực nội đô, nơi có hơn 6,5 triệu người sinh sống sau 10 năm triển khai.",
+     "title": "Liên thông dữ liệu y tế 47 bệnh viện ở TP HCM",
+     "summary": "Hơn 23 triệu bản ghi từ 47 bệnh viện đã kết nối vào kho dữ liệu y tế TP HCM, giúp bác sĩ tra cứu kết quả xét nghiệm và hình ảnh chẩn đoán từ tuyến trước.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "27/12",
-     "time": "18:55",
-     "link": "https://vnexpress.net/khanh-thanh-du-an-ngan-trieu-lon-nhat-tp-hcm-5160765.html"
+     "date": "28/12",
+     "time": "11:21",
+     "link": "https://vnexpress.net/lien-thong-du-lieu-y-te-47-benh-vien-o-tp-hcm-benh-nhan-khong-can-tai-chup-chieu-5160885.html"
     },
     {
-     "title": "Chính thức thông xe 17 km đầu tiên của Vành đai 3 TP.HCM",
-     "summary": "Đoạn tuyến chính cao tốc từ nút giao cao tốc TP.HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn vừa được đưa vào khai thác.",
+     "title": "Đoạn 17 km Vành đai 3 TP HCM trên cao chính thức khai thác",
+     "summary": "Đoạn tuyến trên cao nối Tân Vạn với cao tốc TP HCM - Long Thành - Dầu Giây đã thông xe, mở ra hướng lưu thông mới cho khu vực phía đông thành phố.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "28/12",
+     "time": "12:33",
+     "link": "https://vnexpress.net/dien-mao-17-km-vanh-dai-3-tp-hcm-ngay-dau-khai-thac-5160982.html"
+    },
+    {
+     "title": "Miền Bắc rét đậm, Nam Bộ chuẩn bị đón nắng nóng trở lại",
+     "summary": "Thời tiết cả nước phân hóa rõ rệt khi miền Bắc duy trì rét đậm và có nguy cơ xuất hiện băng giá, trong khi Nam Bộ giảm dần độ mát mẻ và sắp trở lại thời tiết nắng nóng.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "29/12",
+     "time": "03:37",
+     "link": "https://tuoitre.vn/thoi-tiet-hom-nay-29-12-bac-bo-ret-dam-vung-nui-cao-co-bang-gia-nam-bo-bi-nang-nong-tro-lai-10026122817370341.htm"
+    },
+    {
+     "title": "Thủ tướng yêu cầu số hóa toàn bộ văn bằng trước ngày 15/1/2027",
+     "summary": "Việc số hóa văn bằng, chứng chỉ của người sinh từ năm 1970 trở đi phải hoàn thành để tích hợp lên VNeID, thay thế giấy tờ truyền thống khi giải quyết thủ tục hành chính.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "28/12",
-     "time": "09:17",
-     "link": "https://thanhnien.vn/17-km-dau-tien-cua-vanh-dai-3-tphcm-chinh-thuc-thong-xe-185261228091410382.htm"
-    },
-    {
-     "title": "Du lịch Việt Nam đón 24 triệu lượt khách quốc tế trong năm 2026",
-     "summary": "Đây là mức cao nhất từ trước đến nay, với tổng thu từ khách du lịch vượt 1,1 triệu tỉ đồng.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "28/12",
-     "time": "09:23",
-     "link": "https://thanhnien.vn/viet-nam-don-24-trieu-luot-khach-quoc-te-cao-nhat-tu-truoc-toi-nay-185261228091912006.htm"
+     "time": "21:12",
+     "link": "https://thanhnien.vn/so-hoa-toan-bo-van-bang-chung-chi-cua-nguoi-sinh-tu-nam-1970-truoc-ngay-1512027-185261228202156016.htm"
     }
    ]
   },
@@ -47,54 +57,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Khảo sát Kitco dự báo vàng và bạc tăng giá trong năm 2027",
-     "summary": "Trong khi đó bạch kim và đồng có thể chịu nhiều áp lực giảm giá vào năm sau.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "28/12",
-     "time": "05:46",
-     "link": "https://vnexpress.net/vang-bac-du-bao-tang-gia-nam-2027-5160734.html"
-    },
-    {
-     "title": "Vốn đầu tư mạo hiểm vào Việt Nam chạm đáy 9 năm",
-     "summary": "Năm 2026, giá trị vốn mạo hiểm và khoản vay dành cho doanh nghiệp khởi nghiệp đạt gần 164 triệu USD.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "28/12",
-     "time": "05:50",
-     "link": "https://vnexpress.net/dong-von-dau-tu-mao-hiem-vao-viet-nam-thap-nhat-9-nam-5160761.html"
-    },
-    {
-     "title": "PV GAS khởi công kho cảng LNG Vũng Áng hơn 30.000 tỷ đồng",
-     "summary": "Dự án có công suất thiết kế 3 triệu tấn mỗi năm và dự kiến vận hành từ đầu năm 2030.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "28/12",
-     "time": "05:29",
-     "link": "https://vnexpress.net/pv-gas-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-tai-ha-tinh-5160798.html"
-    },
-    {
-     "title": "Trao giấy phép cho hai ngân hàng đầu tiên tại Trung tâm Tài chính TP.HCM",
-     "summary": "Techcombank International và MB Global nhận giấy phép thành lập để chuẩn bị cho các giao dịch trong năm 2027.",
+     "title": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+     "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom chính thức được cấp phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa tại Việt Nam.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "28/12",
-     "time": "09:41",
-     "link": "https://tuoitre.vn/vifc-hcmc-trao-giay-phep-cho-2-ngan-hang-thanh-vien-mo-duong-cho-nhung-giao-dich-dau-tien-trong-2027-100261227134624243.htm"
+     "date": "29/12",
+     "time": "03:37",
+     "link": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
     },
     {
-     "title": "VinRobotics ghi nhận đơn hàng 2 triệu USD từ VinFast",
-     "summary": "Công ty robot hai năm tuổi của ông Phạm Nhật Vượng có đơn hàng đầu tiên trong cùng hệ sinh thái.",
+     "title": "Hà Nội đề xuất biến hàng trăm ha vỉa hè thành bọt biển chống ngập",
+     "summary": "Thành phố đề xuất thí điểm mô hình đô thị bọt biển tại 28 phường, chuyển đổi phần lớn diện tích vỉa hè sang vật liệu thấm nước nhằm giảm thiểu tình trạng ngập úng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "27/12",
-     "time": "20:20",
-     "link": "https://vnexpress.net/cong-ty-robot-2-nam-tuoi-cua-ong-pham-nhat-vuong-ban-2-trieu-usd-hang-cho-vinfast-5160759.html"
+     "date": "28/12",
+     "time": "15:54",
+     "link": "https://vnexpress.net/ha-noi-muon-bien-hang-tram-ha-via-he-thanh-bot-bien-chong-ngap-5161061.html"
+    },
+    {
+     "title": "Phó thủ tướng yêu cầu truy dòng tiền để triệt phá hàng giả online",
+     "summary": "Cơ quan chức năng được yêu cầu làm rõ trách nhiệm của các sàn thương mại điện tử, đơn vị thanh toán và vận chuyển nhằm xử lý triệt để tình trạng buôn bán hàng giả.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "28/12",
+     "time": "15:00",
+     "link": "https://vnexpress.net/pho-thu-tuong-yeu-cau-truy-dong-tien-hang-gia-online-5161051.html"
+    },
+    {
+     "title": "Vinachem được yêu cầu phát triển hóa chất phục vụ bán dẫn và xe điện",
+     "summary": "Tập đoàn Hóa chất Việt Nam được định hướng mở rộng sản xuất các loại hóa chất tinh khiết phục vụ ngành công nghiệp bán dẫn, vật liệu mới và pin xe điện.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/pho-thu-tuong-yeu-cau-vinachem-phat-trien-hoa-chat-phuc-vu-ban-dan-xe-dien-5161233.html"
     }
    ]
   },
@@ -104,98 +104,71 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Chính sách khoa học công nghệ Việt Nam có nhiều thay đổi lớn",
-     "summary": "Nhiều luật mới có hiệu lực và cơ chế tài trợ nghiên cứu mở rộng giúp tạo bước chuyển trong năm 2026.",
+     "title": "Phó thủ tướng yêu cầu không để công nghệ nội địa đi nhập khẩu",
+     "summary": "Tại Diễn đàn kinh tế số Việt Nam 2026, lãnh đạo Chính phủ yêu cầu tháo gỡ vướng mắc để nhà nước là người đặt hàng đầu tiên cho sản phẩm công nghệ trong nước.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "28/12",
-     "time": "08:30",
-     "link": "https://vnexpress.net/mot-nam-nhieu-thay-doi-ve-chinh-sach-cho-khoa-hoc-cong-nghe-viet-5159008.html"
+     "time": "12:42",
+     "link": "https://vnexpress.net/pho-thu-tuong-khong-the-de-cong-nghe-viet-lam-ra-lai-di-nhap-khau-5160995.html"
     },
     {
-     "title": "Thiết bị 5G do Việt Nam phát triển nhận đơn hàng quốc tế",
-     "summary": "Sản phẩm đã có đơn hàng từ Ấn Độ, Mỹ và UAE trong khi mạng 5G trong nước đã phủ sóng phần lớn dân số.",
+     "title": "Đà Nẵng thí điểm giao hàng bằng thiết bị bay không người lái",
+     "summary": "Sở Khoa học và Công nghệ TP Đà Nẵng phối hợp với các doanh nghiệp thử nghiệm công nghệ UAV để giao hàng và phát triển kinh tế tầm thấp tại địa phương.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "28/12",
-     "time": "09:41",
-     "link": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm"
+     "time": "16:59",
+     "link": "https://vnexpress.net/da-nang-thi-diem-giao-hang-bang-uav-5161147.html"
     },
     {
-     "title": "Zalo AI Summit 2026 thu hút hơn 450 kỹ sư tham dự",
-     "summary": "Sự kiện tập trung thảo luận về chủ đề Việt Nam trong làn sóng AI tác nhân với lượng người theo dõi lớn trực tuyến.",
+     "title": "Kinh tế số Việt Nam chuyển dịch sang tạo giá trị thực",
+     "summary": "Diễn đàn Kinh tế số Việt Nam 2026 tập trung thảo luận các giải pháp tháo gỡ rào cản cho doanh nghiệp nhỏ và đo lường hiệu quả chuyển đổi số một cách thực chất.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "28/12",
-     "time": "09:41",
-     "link": "https://tuoitre.vn/zalo-ai-summit-2026-voi-chu-de-viet-nam-trong-lan-song-ai-tac-nhan-100261215184307508.htm"
+     "time": "09:38",
+     "link": "https://vnexpress.net/kinh-te-so-viet-nam-chuyen-dich-tu-cai-dat-sang-tao-gia-tri-thuc-5160863.html"
     },
     {
-     "title": "Năm 2027 có thể chứng kiến một người vận hành doanh nghiệp nhờ AI",
-     "summary": "Mô hình doanh nghiệp một người được dự báo phát triển mạnh mẽ nhờ sự hỗ trợ của các công cụ trí tuệ nhân tạo.",
+     "title": "Công ty Nhật Bản yêu cầu nhân viên giao phần lớn công việc cho AI",
+     "summary": "Một công ty dịch thuật tại Tokyo đã áp dụng quy định mới, yêu cầu nhân viên tập trung vào một số ít nhiệm vụ cốt lõi và chuyển giao các vai trò còn lại cho trí tuệ nhân tạo.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "28/12",
-     "time": "09:41",
-     "link": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm"
+     "time": "08:00",
+     "link": "https://vnexpress.net/cong-ty-nhat-ban-yeu-cau-nhan-vien-chi-lam-3-viec-con-lai-giao-ai-5160764.html"
     }
    ]
   },
   {
-   "id": "work",
-   "name": "Quảng cáo & AI",
-   "color": "--c-work",
+   "id": "heart",
+   "name": "Ý nghĩa",
+   "color": "--c-heart",
    "items": [
     {
-     "title": "Google Business Profile ghi nhận lượng tài khoản bị tạm ngưng tăng mạnh",
-     "summary": "Nhiều doanh nghiệp nhận thông báo đình chỉ hồ sơ từ khoảng ngày 23 tháng 12 qua kỳ nghỉ lễ.",
-     "points": [],
-     "why": "",
-     "source": "Search Engine Roundtable",
-     "date": "28/12",
-     "time": "01:24",
-     "link": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html"
-    }
-   ]
-  },
-  {
-   "id": "life",
-   "name": "Cuộc sống",
-   "color": "--c-life",
-   "items": [
-    {
-     "title": "Cụ bà 99 tuổi tại Hà Tĩnh duy trì thói quen chạy bộ mỗi sáng",
-     "summary": "Cụ vẫn dậy từ 4 giờ để chạy bộ, làm việc nhà, thích du lịch và thu hút lượng lớn người theo dõi trên mạng xã hội.",
+     "title": "Thiền sư Bhutan chia sẻ góc nhìn về hạnh phúc và sự bình an",
+     "summary": "Đại diện tu viện Bhutan cho rằng con người vẫn cảm thấy cô đơn giữa đủ đầy vật chất khi còn đo đếm giá trị bản thân bằng sự so sánh thay vì kết nối với xung quanh.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "28/12",
-     "time": "06:00",
-     "link": "https://vnexpress.net/cu-ba-99-tuoi-o-ha-tinh-van-chay-bo-va-me-xem-quyen-anh-5160220.html"
+     "date": "29/12",
+     "time": "00:00",
+     "link": "https://vnexpress.net/thien-su-tu-bhutan-binh-an-den-tu-tam-khong-phai-nho-giau-co-5160595.html"
     },
     {
-     "title": "Uống cà phê ngay sau khi thức dậy làm tăng cortisol tạm thời",
-     "summary": "Thói quen này giúp tỉnh táo nhưng cũng có thể làm tăng huyết áp và đường huyết trong cơ thể.",
+     "title": "Hơn 100.000 trẻ em vùng khó khăn được cải thiện điều kiện học tập",
+     "summary": "Trong năm qua, nhiều công trình trường học mới đã được xây dựng và cải tạo tại các vùng sâu, vùng xa, góp phần nâng cao chất lượng giáo dục cho học sinh nghèo.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "28/12",
-     "time": "05:00",
-     "link": "https://vnexpress.net/dieu-gi-xay-ra-khi-ban-uong-ca-phe-ngay-sau-thuc-day-5160469.html"
-    },
-    {
-     "title": "Bữa sáng nhiều muối tạo ra gánh nặng lớn cho thận",
-     "summary": "Thói quen ăn nhanh với các thực phẩm chế biến sẵn chứa hàm lượng muối cao không tốt cho sức khỏe lâu dài.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "28/12",
-     "time": "00:05",
-     "link": "https://vnexpress.net/bua-sang-nhieu-muoi-hai-than-the-nao-5155318.html"
+     "time": "16:37",
+     "link": "https://vnexpress.net/quy-hy-vong-nang-cap-dieu-kien-hoc-cho-hon-100-000-tre-em-vung-kho-khan-5161026.html"
     }
    ]
   }
