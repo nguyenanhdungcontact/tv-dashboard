@@ -1,0 +1,143 @@
+{
+ "id": "2OgJRfSeE2Q",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ trải nghiệm chân thực của tác giả về áp lực tâm lý và tình trạng mất ngủ trầm trọng khi chăm con nhỏ, dẫn đến khủng hoảng tinh thần. Qua quá trình trị liệu, tạm dừng công việc và rèn luyện thói quen ngủ cho con, gia đình anh đã vượt qua giai đoạn khó khăn để tìm lại hạnh phúc.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 18.48,
+   "d": 4.48,
+   "phrase": "war of attrition",
+   "ipa": "/wɔr əv əˈtrɪʃən/",
+   "quote": ">> It was a war of attrition, a military",
+   "meaning_vi": "cuộc chiến tiêu hao sức lực",
+   "usage_vi": "Dùng để mô tả một tình huống hoặc công việc kéo dài, vắt kiệt sức lực và tinh thần của các bên tham gia.",
+   "example_en": "Preparing for high-stakes exams while working full-time often feels like a war of attrition.",
+   "example_vi": "Chuẩn bị cho các kỳ thi quan trọng trong khi làm việc toàn thời gian thường tạo cảm giác như một cuộc chiến tiêu hao sức lực."
+  },
+  {
+   "t": 21.08,
+   "d": 5.92,
+   "phrase": "wear down",
+   "ipa": "/wɛr daʊn/",
+   "quote": "strategy designed to wear down the enemy",
+   "meaning_vi": "bào mòn tinh thần / làm kiệt sức",
+   "usage_vi": "Dùng khi áp lực hoặc khó khăn kéo dài liên tục làm ai đó mệt mỏi và mất dần ý chí.",
+   "example_en": "Months of strict sleep deprivation gradually wore down his emotional resilience.",
+   "example_vi": "Nhiều tháng thiếu ngủ trầm trọng đã dần bào mòn khả năng phục hồi cảm xúc của anh ấy."
+  },
+  {
+   "t": 186.17,
+   "d": 4.24,
+   "phrase": "hold it together",
+   "ipa": "/hoʊld ɪt təˈɡɛðər/",
+   "quote": "struggling to hold it together. Still, I",
+   "meaning_vi": "giữ bình tĩnh / duy trì sự ổn định tâm lý",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên để diễn tả việc ai đó cố gắng không suy sụp khi đối mặt với căng thẳng lớn.",
+   "example_en": "Despite the immense pressure during the crisis, the manager managed to hold it together.",
+   "example_vi": "Dù chịu áp lực khổng lồ trong cuộc khủng hoảng, người quản lý vẫn giữ được sự bình tĩnh."
+  },
+  {
+   "t": 194.61,
+   "d": 6.6,
+   "phrase": "hit rock bottom",
+   "ipa": "/hɪt rɑk ˈbɑtəm/",
+   "quote": "I remember the moment that I hit rock bottom. I held our son to sleep. I put",
+   "meaning_vi": "chạm đáy tuyệt vọng",
+   "usage_vi": "Thành ngữ xuất sắc cho IELTS Speaking khi kể về thời điểm tuyệt vọng nhất trong cuộc đời trước khi vươn lên.",
+   "example_en": "He hit rock bottom after his business failed, but that experience forced him to rethink his life goals.",
+   "example_vi": "Anh ấy đã chạm đáy tuyệt vọng sau khi doanh nghiệp thất bại, nhưng trải nghiệm đó đã buộc anh ấy phải suy nghĩ lại về mục tiêu cuộc đời."
+  },
+  {
+   "t": 263.57,
+   "d": 8.25,
+   "phrase": "chip away at",
+   "ipa": "/tʃɪp əˈweɪ æt/",
+   "quote": "slowly chipping away that really build",
+   "meaning_vi": "gặm nhấm / làm suy yếu dần",
+   "usage_vi": "Dùng khi những yếu tố nhỏ tác động tiêu cực liên tục làm giảm dần sức khỏe, sự tự tin hoặc mối quan hệ.",
+   "example_en": "Constant minor arguments can slowly chip away at a healthy marriage.",
+   "example_vi": "Những tranh cãi nhỏ liên tục có thể từ từ gặm nhấm một cuộc hôn nhân khỏe mạnh."
+  },
+  {
+   "t": 389.45,
+   "d": 5.44,
+   "phrase": "drown out",
+   "ipa": "/draʊn aʊt/",
+   "quote": "on my headphones, and tried to drown out",
+   "meaning_vi": "át tiếng / lấn áp âm thanh",
+   "usage_vi": "Dùng khi một âm thanh lớn làm cho âm thanh khác không thể nghe thấy, hoặc nghĩa bóng là cố quên đi suy nghĩ.",
+   "example_en": "She put on noise-canceling headphones to drown out the loud street traffic.",
+   "example_vi": "Cô ấy đeo tai nghe chống ồn để át đi tiếng giao thông ồn ào ngoài đường."
+  },
+  {
+   "t": 415.18,
+   "d": 4.84,
+   "phrase": "set someone off",
+   "ipa": "/sɛt ˈsʌmwʌn ɒf/",
+   "quote": "would set me off, positive or negative.",
+   "meaning_vi": "kích động / làm ai bùng nổ cảm xúc",
+   "usage_vi": "Cụm động từ tự nhiên tả việc một sự cố nhỏ khiến ai đó bất ngờ nổi giận hoặc bật khóc.",
+   "example_en": "When people are severely exhausted, even a tiny mistake can set them off.",
+   "example_vi": "Khi con người kiệt sức trầm trọng, ngay cả một lỗi nhỏ cũng có thể khiến họ bùng nổ."
+  },
+  {
+   "t": 474.54,
+   "d": 5.56,
+   "phrase": "sense of clarity",
+   "ipa": "/sɛns əv ˈklærəti/",
+   "quote": "but I mostly felt this sense of clarity",
+   "meaning_vi": "cảm giác nhận thức sáng tỏ",
+   "usage_vi": "Cụm danh từ trang trọng thích hợp cho IELTS Writing/Speaking khi nói về sự thấu hiểu rõ ràng sau biến cố.",
+   "example_en": "Stepping back from work provided him with a profound sense of clarity about his priorities.",
+   "example_vi": "Tạm dừng công việc đã mang lại cho anh ấy cảm giác nhận thức sáng tỏ sâu sắc về các ưu tiên của mình."
+  },
+  {
+   "t": 569.3,
+   "d": 5.08,
+   "phrase": "get by",
+   "ipa": "/ɡɛt baɪ/",
+   "quote": "getting by and it probably took months",
+   "meaning_vi": "xoay xở qua ngày",
+   "usage_vi": "Dùng khi nói về việc sống hoặc làm việc ở mức vừa đủ chấp nhận được trong hoàn cảnh thiếu thốn hay mệt mỏi.",
+   "example_en": "For the first few weeks of the project, the team was just getting by on minimal sleep.",
+   "example_vi": "Trong vài tuần đầu của dự án, cả đội chỉ vừa đủ xoay xở qua ngày với lượng thời gian ngủ tối thiểu."
+  },
+  {
+   "t": 576.38,
+   "d": 3.72,
+   "phrase": "be in a funk",
+   "ipa": "/bi ɪn ə fʌŋk/",
+   "quote": "depressed and very much in a funk, but",
+   "meaning_vi": "rơi vào trạng thái chán nản",
+   "usage_vi": "Thành ngữ thân mật tả tình trạng tâm lý buồn u ủ, thiếu động lực trong một khoảng thời gian.",
+   "example_en": "It is completely normal to be in a funk after experiencing a major career setback.",
+   "example_vi": "Rơi vào trạng thái chán nản sau khi gặp thất bại lớn trong sự nghiệp là điều hoàn toàn bình thường."
+  },
+  {
+   "t": 600.26,
+   "d": 4.72,
+   "phrase": "catch a glimpse of",
+   "ipa": "/kætʃ ə ɡlɪmps əv/",
+   "quote": "us. Nat and I started to see glimpses of",
+   "meaning_vi": "thoáng thấy / nhận ra dấu hiệu của",
+   "usage_vi": "Collocation ghi điểm trong IELTS để mô tả việc bắt đầu nhìn thấy lại hy vọng, niềm vui hoặc bản ngã.",
+   "example_en": "After months of therapy, she finally began to catch a glimpse of her old self.",
+   "example_vi": "Sau nhiều tháng trị liệu, cô ấy cuối cùng đã bắt đầu thoáng thấy lại hình ảnh bản thân trước đây."
+  },
+  {
+   "t": 732.12,
+   "d": 3.18,
+   "phrase": "reframe",
+   "ipa": "/ˌriːˈfreɪm/",
+   "quote": "have, I think helps us to reframe and",
+   "meaning_vi": "thay đổi góc nhìn",
+   "usage_vi": "Động từ cao cấp phù hợp cho IELTS Writing Task 2 khi nói về tư duy tích cực và giải quyết khó khăn.",
+   "example_en": "Reframing challenges as opportunities for growth can significantly reduce mental stress.",
+   "example_vi": "Thay đổi góc nhìn xem thử thách là cơ hội để phát triển có thể giảm đáng kể căng thẳng tâm lý."
+  }
+ ]
+}

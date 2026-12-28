@@ -1,0 +1,143 @@
+{
+ "id": "jpWiqfdsdFQ",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích cách xây dựng và vận hành doanh nghiệp dựa trên hệ thống để giảm sự phụ thuộc vào chủ doanh nghiệp. Tác giả hướng dẫn phương pháp vẽ sơ đồ quy trình, ủy quyền hiệu quả và xử lý điểm nghẽn để mở rộng quy mô thành công.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 8.8,
+   "d": 4.08,
+   "phrase": "catch up",
+   "ipa": "/kætʃ ʌp/",
+   "quote": "always trying to catch up, and wondering",
+   "meaning_vi": "bắt kịp công việc, chạy đua với thời gian",
+   "usage_vi": "Dùng khi bạn bị chậm tiến độ hoặc dồn đống công việc và phải nỗ lực làm bù để kịp hạn chót.",
+   "example_en": "I spent the entire weekend working just to catch up on unanswered emails.",
+   "example_vi": "Tôi đã dành cả cuối tuần để làm việc chỉ nhằm giải quyết cho xong các email chưa trả lời."
+  },
+  {
+   "t": 69.76,
+   "d": 4.64,
+   "phrase": "feedback loop",
+   "ipa": "/ˈfiːdbæk luːp/",
+   "quote": "feedback loop. That is a system and you",
+   "meaning_vi": "vòng phản hồi, cơ chế tiếp thu phản hồi",
+   "usage_vi": "Thường dùng trong quản trị, công nghệ hoặc học tập để chỉ chu trình thu thập kết quả và điều chỉnh hành động.",
+   "example_en": "Establishing a clear feedback loop helps software developers fix bugs much faster.",
+   "example_vi": "Việc thiết lập một vòng phản hồi rõ ràng giúp các lập trình viên sửa lỗi nhanh hơn nhiều."
+  },
+  {
+   "t": 76.4,
+   "d": 4.08,
+   "phrase": "gamechanger",
+   "ipa": "/ˈɡeɪmˌtʃeɪndʒər/",
+   "quote": "which is gamechanging because it means",
+   "meaning_vi": "yếu tố thay đổi cục diện, bước ngoặt",
+   "usage_vi": "Dùng để mô tả một ý tưởng, sản phẩm hoặc sự kiện làm thay đổi hoàn toàn cách thức hoạt động của một lĩnh vực.",
+   "example_en": "Adopting artificial intelligence in customer service proved to be a real gamechanger for the company.",
+   "example_vi": "Việc áp dụng trí tuệ nhân tạo vào dịch vụ khách hàng đã chứng minh là một bước ngoặt thực sự cho công ty."
+  },
+  {
+   "t": 199.6,
+   "d": 3.28,
+   "phrase": "align with",
+   "ipa": "/əˈlaɪn wɪð/",
+   "quote": "that every task has a goal which aligns",
+   "meaning_vi": "phù hợp với, nhất quán với",
+   "usage_vi": "Thường dùng trong công việc và thi IELTS Writing/Speaking khi nói về mục tiêu, chiến lược hoặc giá trị cá nhân.",
+   "example_en": "Every marketing campaign must align with our core brand values.",
+   "example_vi": "Mỗi chiến dịch tiếp thị đều phải nhất quán với các giá trị thương hiệu cốt lõi của chúng tôi."
+  },
+  {
+   "t": 321.6,
+   "d": 3.52,
+   "phrase": "free up",
+   "ipa": "/friː ʌp/",
+   "quote": "hire someone to free up your time or you",
+   "meaning_vi": "giải phóng (thời gian, nguồn lực)",
+   "usage_vi": "Dùng khi bạn sắp xếp công việc hoặc loại bỏ tác vụ phụ để có thêm thời gian rảnh cho việc quan trọng hơn.",
+   "example_en": "Delegating administrative tasks freed up my time to focus on strategic planning.",
+   "example_vi": "Ủy quyền các công việc hành chính đã giải phóng thời gian để tôi tập trung vào lập kế hoạch chiến lược."
+  },
+  {
+   "t": 350.56,
+   "d": 3.52,
+   "phrase": "day-to-day operations",
+   "ipa": "/ˌdeɪ tə ˈdeɪ ˌɑːpəˈreɪʃənz/",
+   "quote": "we can remove you from the day-to-day operations of your business, we need to",
+   "meaning_vi": "các hoạt động vận hành hằng ngày",
+   "usage_vi": "Cụm danh từ chuyên dùng trong môi trường doanh nghiệp hoặc tổ chức để chỉ các công việc diễn ra thường nhật.",
+   "example_en": "The manager oversees the day-to-day operations of the hotel to ensure smooth service.",
+   "example_vi": "Người quản lý giám sát các hoạt động vận hành hằng ngày của khách sạn để đảm bảo dịch vụ diễn ra trơn tru."
+  },
+  {
+   "t": 447.12,
+   "d": 4.08,
+   "phrase": "hand off",
+   "ipa": "/hænd ɑːf/",
+   "quote": "delegation to go well. And when you hand it off, it frees up a bit more time,",
+   "meaning_vi": "bàn giao (nhiệm vụ, dự án)",
+   "usage_vi": "Dùng khi chuyển giao trách nhiệm làm một công việc gì đó cho đồng nghiệp hoặc người khác.",
+   "example_en": "Once the design phase is completed, we will hand off the project to the development team.",
+   "example_vi": "Khi giai đoạn thiết kế hoàn tất, chúng tôi sẽ bàn giao dự án cho đội ngũ phát triển."
+  },
+  {
+   "t": 507.2,
+   "d": 4.32,
+   "phrase": "boomerang back to",
+   "ipa": "/ˈbuːməræŋ bæk tuː/",
+   "quote": "everything boomerangs back to them. So",
+   "meaning_vi": "dội ngược trở lại, quay lại người cũ xử lý",
+   "usage_vi": "Ẩn dụ về chiếc gậy boomerang, dùng khi công việc đã ủy quyền nhưng do làm chưa dứt điểm nên rốt cuộc vẫn phải trả về tay bạn.",
+   "example_en": "If you do not set clear guidelines, delegated tasks will always boomerang back to you.",
+   "example_vi": "Nếu bạn không đưa ra hướng dẫn rõ ràng, các công việc đã giao cuối cùng sẽ luôn quay trở lại tay bạn."
+  },
+  {
+   "t": 523.68,
+   "d": 3.92,
+   "phrase": "the bigger picture",
+   "ipa": "/ðə ˈbɪɡər ˈpɪktʃər/",
+   "quote": "responsible for. Connect to the bigger picture and explain the why and the how,",
+   "meaning_vi": "bức tranh toàn cảnh, mục tiêu dài hạn",
+   "usage_vi": "Thường đi với động từ see, look at, focus on. Dùng khi khuyên ai đó đừng sa đà vào tiểu tiết mà hãy nhìn toàn cục.",
+   "example_en": "Effective leaders always focus on the bigger picture rather than getting bogged down in minor details.",
+   "example_vi": "Những nhà lãnh đạo hiệu quả luôn tập trung vào bức tranh toàn cảnh thay vì bị sa lầy vào những chi tiết nhỏ nhặt."
+  },
+  {
+   "t": 557.76,
+   "d": 3.44,
+   "phrase": "double down on",
+   "ipa": "/ˈdʌbəl daʊn ɑːn/",
+   "quote": "doubled down on. This will remove the",
+   "meaning_vi": "tăng cường đầu tư, tập trung gấp đôi vào",
+   "usage_vi": "Xuất phát từ bài bạc nhưng hiện rất phổ biến trong kinh doanh/cuộc sống khi muốn dồn hết nguồn lực vào chiến lược đang hiệu quả.",
+   "example_en": "The company decided to double down on online marketing after seeing huge ROI from social media ads.",
+   "example_vi": "Công ty quyết định dồn lực gấp đôi vào tiếp thị trực tuyến sau khi thấy tỷ suất sinh lời lớn từ quảng cáo mạng xã hội."
+  },
+  {
+   "t": 645.6,
+   "d": 3.92,
+   "phrase": "be ruthless with",
+   "ipa": "/biː ˈruːθləs wɪð/",
+   "quote": "ruthless with your time and you can't be",
+   "meaning_vi": "kiên quyết, kiên định loại bỏ điều gì (đặc biệt là thời gian)",
+   "usage_vi": "Dùng khi diễn tả thái độ vô cùng nghiêm khắc và dứt khoát đối với việc quản lý thời gian, chi tiêu hoặc ưu tiên.",
+   "example_en": "To finish her thesis on time, she had to be ruthless with her schedule and turn down social invitations.",
+   "example_vi": "Để hoàn thành luận văn đúng hạn, cô ấy đã phải cực kỳ nghiêm khắc với lịch trình của mình và từ chối các lời mời tụ tập."
+  },
+  {
+   "t": 699.28,
+   "d": 3.2,
+   "phrase": "act as a bottleneck",
+   "ipa": "/ækt æz ə ˈbɑːtlnek/",
+   "quote": "performing the worst, which is acting as a bottleneck and is limiting the",
+   "meaning_vi": "đóng vai trò là điểm nghẽn, gây ách tắc",
+   "usage_vi": "Dùng để chỉ một khâu, một người hoặc một bộ phận làm chậm toàn bộ tiến độ của hệ thống.",
+   "example_en": "Slow approval processes often act as a bottleneck in corporate decision-making.",
+   "example_vi": "Quy trình phê duyệt chậm chạp thường đóng vai trò là điểm nghẽn trong việc ra quyết định của doanh nghiệp."
+  }
+ ]
+}

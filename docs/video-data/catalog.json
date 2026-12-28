@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "rows": [
   {
    "id": "travel",
@@ -1805,6 +1805,138 @@
    "published": "2026-12-22",
    "level": "B2",
    "n": 11
+  },
+  {
+   "id": "1kyqxCUULwg",
+   "row": "travel",
+   "title": "I Went to China to See What 2050 Looks Like.",
+   "channel": "Lost LeBlanc",
+   "dur": "25:20",
+   "added": "2026-12-28",
+   "published": "2026-12-26",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "edydK7QcDZM",
+   "row": "travel",
+   "title": "Italian Street Food at Night!! (Tourists DON'T Come Here)",
+   "channel": "Mark Wiens",
+   "dur": "33:55",
+   "added": "2026-12-28",
+   "published": "2026-12-20",
+   "level": "B2",
+   "n": 10
+  },
+  {
+   "id": "fEVz-G-31iY",
+   "row": "travel",
+   "title": "i quit my job and went to oaxaca city mexico alone at the most beautiful time of year",
+   "channel": "Claire Holt",
+   "dur": "20:56",
+   "added": "2026-12-28",
+   "published": "2026-12-16",
+   "level": "B2",
+   "n": 10
+  },
+  {
+   "id": "eO3MCeMcelY",
+   "row": "tech",
+   "title": "iPhone Duo or iPad Mini + iPhone 18 Pro?",
+   "channel": "Samuel Nam",
+   "dur": "13:11",
+   "added": "2026-12-28",
+   "published": "2026-12-15",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "Qz0THjpwvb4",
+   "row": "tech",
+   "title": "Phones don't get better than this.",
+   "channel": "Ryan-Thomas",
+   "dur": "11:48",
+   "added": "2026-12-28",
+   "published": "2026-12-19",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "2OgJRfSeE2Q",
+   "row": "life",
+   "title": "I'm tired.",
+   "channel": "Matt D'Avella",
+   "dur": "14:20",
+   "added": "2026-12-28",
+   "published": "2026-12-22",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "vvReakxFmAc",
+   "row": "ted",
+   "title": "The 4-Billion-Year History of Sound on Earth | David George Haskell, Matthew Mikkelsen | TED",
+   "channel": "TED",
+   "dur": "12:48",
+   "added": "2026-12-28",
+   "published": "2026-12-27",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "jpWiqfdsdFQ",
+   "row": "biz",
+   "title": "If you don't understand systems, you don't understand business",
+   "channel": "Ross Harkness",
+   "dur": "11:55",
+   "added": "2026-12-28",
+   "published": "2026-12-27",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "rge7ggFAO88",
+   "row": "learn",
+   "title": "Achieving Your Goals Is Hard Until You Build Systems Like This",
+   "channel": "Ali Abdaal",
+   "dur": "18:11",
+   "added": "2026-12-28",
+   "published": "2026-12-26",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "otcEbZZ9fac",
+   "row": "talk",
+   "title": "Has the Narcissist Trained You to Love Mediocrity?",
+   "channel": "DoctorRamani",
+   "dur": "11:27",
+   "added": "2026-12-28",
+   "published": "2026-12-21",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "h_eoe--f5Jk",
+   "row": "world",
+   "title": "The Most Terrifying Virus on Earth",
+   "channel": "Kurzgesagt – In a Nutshell",
+   "dur": "15:59",
+   "added": "2026-12-28",
+   "published": "2026-12-15",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "zAVLvtXqXPY",
+   "row": "travel",
+   "title": "Europe's $750M Skyscraper Fail",
+   "channel": "The B1M",
+   "dur": "20:00",
+   "added": "2026-12-28",
+   "published": "2026-12-16",
+   "level": "C1",
+   "n": 12
   }
  ]
 }

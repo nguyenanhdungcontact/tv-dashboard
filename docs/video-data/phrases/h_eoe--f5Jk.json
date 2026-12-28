@@ -1,0 +1,132 @@
+{
+ "id": "h_eoe--f5Jk",
+ "created": "2026-12-28",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích nguồn gốc lịch sử, cơ chế phá hủy hệ miễn dịch nguy hiểm của virus HIV và hành trình y học khống chế căn bệnh từng tàn phá nhân loại. Nhờ những bước tiến đột phá của khoa học, HIV từ một bản án tử hình đã trở thành một bệnh mãn tính có thể kiểm soát nếu người bệnh tiếp cận đủ thuốc.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 63.68,
+   "d": 5.52,
+   "phrase": "make headlines",
+   "ipa": "/meɪk ˈhed.laɪnz/",
+   "quote": "HIV is rarely making headlines anymore because humans forget quickly,",
+   "meaning_vi": "lên trang nhất, thu hút sự chú ý của truyền thông",
+   "usage_vi": "Dùng khi nói về sự kiện, sản phẩm hoặc tin tức đột phá gây sốt dư luận.",
+   "example_en": "The young entrepreneur's AI startup made headlines across global tech magazines.",
+   "example_vi": "Công ty khởi nghiệp AI của doanh nhân trẻ đã lên trang nhất khắp các tạp chí công nghệ toàn cầu."
+  },
+  {
+   "t": 88.72,
+   "d": 5.52,
+   "phrase": "count oneself lucky",
+   "ipa": "/kaʊnt wʌnˈself ˈlʌk.i/",
+   "quote": "Despite the scale of the devastation, we can actually count ourselves lucky:",
+   "meaning_vi": "thấy bản thân may mắn",
+   "usage_vi": "Dùng trong giao tiếp daily life hoặc Speaking khi cảm thấy may mắn vì thoát khỏi một rủi ro lớn.",
+   "example_en": "We should count ourselves lucky that the flight was not cancelled despite the severe storm.",
+   "example_vi": "Chúng ta nên thấy mình may mắn vì chuyến bay không bị hủy dù bão rất lớn."
+  },
+  {
+   "t": 204.96,
+   "d": 3.84,
+   "phrase": "fizzle out",
+   "ipa": "/ˈfɪz.əl aʊt/",
+   "quote": "quickly fizzle out in evolutionary dead ends.",
+   "meaning_vi": "lụi tàn dần, kết thúc thầm lặng",
+   "usage_vi": "Mô tả trào lưu, dự án hoặc xu hướng ban đầu rầm rộ nhưng sau đó xẹp xuống mà không đạt kết quả.",
+   "example_en": "Initial public enthusiasm for the new policy quickly fizzled out after a few weeks.",
+   "example_vi": "Sự hào hứng ban đầu của công chúng đối với chính sách mới đã nhanh chóng lụi tàn sau vài tuần."
+  },
+  {
+   "t": 226.4,
+   "d": 6.8,
+   "phrase": "change the game",
+   "ipa": "/tʃeɪndʒ ðə ɡeɪm/",
+   "quote": "Until some 100 years ago when an ancient family of retroviruses changed the game.",
+   "meaning_vi": "thay đổi cục diện, tạo ra bước ngoặt",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking/Writing khi bàn về công nghệ, chính sách hoặc phát minh cách mạng.",
+   "example_en": "The invention of smartphone technology completely changed the game for communication.",
+   "example_vi": "Sự ra đời của công nghệ điện thoại thông minh đã hoàn toàn thay đổi cục diện ngành giao tiếp."
+  },
+  {
+   "t": 648.56,
+   "d": 4.48,
+   "phrase": "force into the spotlight",
+   "ipa": "/fɔːrs ˈɪn.tə ðə ˈspɑːt.laɪt/",
+   "quote": "But activists, patients, doctors, and scientists forced the pandemic into the spotlight and mobilized an unprecedented scientific effort.",
+   "meaning_vi": "đưa ra ánh sáng dư luận, buộc công chúng chú ý",
+   "usage_vi": "Dùng khi đề cập tới chiến dịch xã hội hoặc truyền thông giúp dư luận tập trung vào một vấn đề cấp thiết.",
+   "example_en": "Recent protests have forced environmental protection issues into the spotlight.",
+   "example_vi": "Các cuộc biểu tình gần đây đã đưa các vấn đề bảo vệ môi trường ra trước ánh sáng dư luận."
+  },
+  {
+   "t": 742.4,
+   "d": 4.44,
+   "phrase": "the cherry on top",
+   "ipa": "/ðə ˈtʃer.i ɑːn tɑːp/",
+   "quote": "And then came the cherry on top: drugs that prevent the virus from",
+   "meaning_vi": "điểm cộng hoàn hảo, yếu tố tuyệt vời nhất thêm vào",
+   "usage_vi": "Idiom tuyệt vời trong Speaking để mô tả điều làm cho một trải nghiệm tốt trở nên trọn vẹn hơn nữa.",
+   "example_en": "Winning the customer service award was the cherry on top of a successful business year.",
+   "example_vi": "Giành được giải thưởng dịch vụ khách hàng là điểm cộng hoàn hảo cho một năm kinh doanh thành công."
+  },
+  {
+   "t": 746.84,
+   "d": 5.88,
+   "phrase": "get a foothold",
+   "ipa": "/ɡet ə ˈfʊt.hoʊld/",
+   "quote": "getting a foothold inside your DNA, breaking the cycle of infection itself.",
+   "meaning_vi": "tạo bước đệm, có chỗ đứng ban đầu",
+   "usage_vi": "Thường dùng trong kinh doanh, công việc hoặc nghiên cứu khi bắt đầu xâm nhập vào một môi trường mới.",
+   "example_en": "Startups often offer free trials to get a foothold in competitive markets.",
+   "example_vi": "Các công ty khởi nghiệp thường cung cấp bản dùng thử miễn phí để tạo chỗ đứng trong thị trường cạnh tranh."
+  },
+  {
+   "t": 799.92,
+   "d": 6.0,
+   "phrase": "hinge on",
+   "ipa": "/hɪndʒ ɑːn/",
+   "quote": "more than ever before – but today your survival mostly hinges on your access to",
+   "meaning_vi": "phụ thuộc hoàn toàn vào",
+   "usage_vi": "Cụm động từ C1 nâng cao thay thế cho 'depend on' rất phù hợp cho IELTS Writing Task 2 và Speaking.",
+   "example_en": "The success of the international merger will hinge on smooth cultural integration.",
+   "example_vi": "Sự thành công của vụ sáp nhập quốc tế sẽ phụ thuộc hoàn toàn vào việc tích hợp văn hóa diễn ra suôn sẻ."
+  },
+  {
+   "t": 844.0,
+   "d": 6.57,
+   "phrase": "sow the seeds of",
+   "ipa": "/soʊ ðə siːdz əv/",
+   "quote": "And with global funding being cut we might actually sow the seeds for new outbreaks.",
+   "meaning_vi": "gieo mầm cho (kết quả/hậu quả tương lai)",
+   "usage_vi": "Ẩn dụ cao cấp trong IELTS Writing/Speaking khi phân tích mối quan hệ nguyên nhân - kết quả dài hạn.",
+   "example_en": "Ignoring customer dissatisfaction can sow the seeds of long-term brand damage.",
+   "example_vi": "Việc phớt lờ sự bất mãn của khách hàng có thể gieo mầm cho thiệt hại thương hiệu về lâu dài."
+  },
+  {
+   "t": 861.84,
+   "d": 5.12,
+   "phrase": "unparalleled",
+   "ipa": "/ʌnˈpær.ə.leld/",
+   "quote": "explosion of scientific and medical progress unparalleled in history.",
+   "meaning_vi": "chưa từng có, không gì sánh bằng",
+   "usage_vi": "Tính từ C2 giúp ghi điểm Lexical Resource khi miêu tả quy mô, tốc độ phát triển hoặc thành tựu xuất sắc.",
+   "example_en": "The region experienced an unprecedented period of economic growth and unparalleled innovation.",
+   "example_vi": "Khu vực này đã trải qua một thời kỳ phát triển kinh tế chưa từng có và đổi mới không gì sánh kịp."
+  },
+  {
+   "t": 866.96,
+   "d": 7.36,
+   "phrase": "bring to one's knees",
+   "ipa": "/brɪŋ tuː wʌnz niːz/",
+   "quote": "We turned a disease that forced nations to their knees, into a terror we can contain.",
+   "meaning_vi": "khuất phục, làm cho suy thoái hoặc kiệt quệ",
+   "usage_vi": "Thành ngữ ấn tượng khi thảo luận về khủng hoảng kinh tế, thiên tai hay dịch bệnh tác động nghiêm trọng.",
+   "example_en": "The unexpected supply chain disruption brought several manufacturing industries to their knees.",
+   "example_vi": "Sự gián đoạn chuỗi cung ứng ngoài dự kiến đã làm gục ngã nhiều ngành sản xuất."
+  }
+ ]
+}

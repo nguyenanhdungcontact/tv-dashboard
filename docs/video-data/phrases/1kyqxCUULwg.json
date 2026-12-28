@@ -1,0 +1,143 @@
+{
+ "id": "1kyqxCUULwg",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video khám phá Thâm Quyến và Quảng Châu, hai siêu đô thị công nghệ của Trung Quốc với giao hàng bằng drone, ứng dụng tích hợp đa năng và xe điện hiện đại. Tác giả đánh giá sự chuyển mình từ lắp ráp sang sáng tạo của quốc gia này, đồng thời trải nghiệm dịch vụ y tế cao cấp giá rẻ và đặt ra câu hỏi về cái giá của sự tiện nghi.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 25.34,
+   "d": 4.32,
+   "phrase": "hurtle towards",
+   "ipa": "/ˈhɜːrtəl təˈwɔːrdz/",
+   "quote": "ordinary. We're hurtling towards the",
+   "meaning_vi": "lao nhanh tới (tương lai/kết quả)",
+   "usage_vi": "Mô tả sự di chuyển hoặc thay đổi diễn ra rất nhanh và không thể cản lại, thích hợp cho IELTS Speaking/Writing Task 2.",
+   "example_en": "Technology is hurtling towards an era where artificial intelligence controls daily routines.",
+   "example_vi": "Công nghệ đang lao nhanh tới một kỷ nguyên nơi trí tuệ nhân tạo điều khiển các hoạt động thường nhật."
+  },
+  {
+   "t": 185.37,
+   "d": 4.52,
+   "phrase": "language barrier",
+   "ipa": "/ˈlæŋɡwɪdʒ ˈbæriər/",
+   "quote": "in a massive language barrier and you're",
+   "meaning_vi": "rào cản ngôn ngữ",
+   "usage_vi": "Thường dùng khi thảo luận về du lịch, môi trường làm việc quốc tế hoặc định cư.",
+   "example_en": "Despite the language barrier, they managed to communicate effectively using simple gestures.",
+   "example_vi": "Dù có rào cản ngôn ngữ, họ vẫn giao tiếp hiệu quả bằng những cử chỉ đơn giản."
+  },
+  {
+   "t": 357.59,
+   "d": 3.52,
+   "phrase": "rough around the edges",
+   "ipa": "/rʌf əˈraʊnd ðə ˈedʒɪz/",
+   "quote": "it's like a little rough around the edges, but I mean, this is still early",
+   "meaning_vi": "còn thô sơ, chưa hoàn thiện kỹ",
+   "usage_vi": "Mô tả sản phẩm, kỹ năng hoặc ý tưởng bước đầu còn vụng về nhưng đầy tiềm năng.",
+   "example_en": "The prototype is still a bit rough around the edges, but the core functionality works perfectly.",
+   "example_vi": "Mẫu thử nghiệm vẫn còn hơi thô sơ, nhưng chức năng cốt lõi thì hoạt động hoàn hảo."
+  },
+  {
+   "t": 505.82,
+   "d": 3.92,
+   "phrase": "for the foreseeable future",
+   "ipa": "/fər ðə fɔːrˈsiːəbəl ˈfjuːtʃər/",
+   "quote": "foreseeable future.",
+   "meaning_vi": "trong tương lai gần (có thể dự đoán được)",
+   "usage_vi": "Cụm từ C1 rất ghi điểm trong IELTS Speaking/Writing khi dự đoán xu hướng.",
+   "example_en": "Remote work will likely remain the standard for the foreseeable future.",
+   "example_vi": "Làm việc từ xa có lẽ sẽ vẫn là tiêu chuẩn trong tương lai gần."
+  },
+  {
+   "t": 706.7,
+   "d": 3.56,
+   "phrase": "goose chase",
+   "ipa": "/ˈɡuːs tʃeɪs/",
+   "quote": "sent on a big goose chase to try to",
+   "meaning_vi": "cuộc tìm kiếm tốn công vô ích",
+   "usage_vi": "Thường đi trong thành ngữ 'wild goose chase', chỉ việc nỗ lực tìm kiếm thứ khó tìm hoặc không tồn tại.",
+   "example_en": "Searching for that rare spare part turned out to be a wild goose chase.",
+   "example_vi": "Tìm kiếm linh kiện thay thế hiếm đó rốt cuộc lại là một cuộc tìm kiếm tốn công vô ích."
+  },
+  {
+   "t": 722.38,
+   "d": 4.44,
+   "phrase": "behemoth",
+   "ipa": "/bɪˈhiːməθ/",
+   "quote": "and love as being these behemoths with",
+   "meaning_vi": "gã khổng lồ (tập đoàn/công ty lớn)",
+   "usage_vi": "Dùng trong bài viết hoặc nói về kinh tế/công nghệ để chỉ các tập đoàn quy mô cực lớn.",
+   "example_en": "The tech behemoth announced a billion-dollar investment in renewable energy.",
+   "example_vi": "Tập đoàn công nghệ khổng lồ đã thông báo khoản đầu tư một tỷ đô la vào năng lượng tái tạo."
+  },
+  {
+   "t": 782.12,
+   "d": 5.24,
+   "phrase": "the equation has flipped",
+   "ipa": "/ðə ɪˈkweɪʒən hæz flɪpt/",
+   "quote": "anymore. The equation has completely [music] flipped. By being the hands and",
+   "meaning_vi": "cục diện đã đảo ngược hoàn toàn",
+   "usage_vi": "Nhấn mạnh sự thay đổi vị thế hoặc tương quan lực lượng giữa hai bên.",
+   "example_en": "Once dependent on foreign imports, the nation built its own factories and the equation has flipped.",
+   "example_vi": "Từng phụ thuộc vào nhập khẩu nước ngoài, quốc gia này đã tự xây nhà máy và cục diện đã đảo ngược hoàn toàn."
+  },
+  {
+   "t": 916.78,
+   "d": 4.04,
+   "phrase": "tip of the spear",
+   "ipa": "/tɪp əv ðə spɪr/",
+   "quote": "it's only the tip of the spear because",
+   "meaning_vi": "lực lượng tiên phong, mũi nhọn",
+   "usage_vi": "Ẩn dụ chỉ cá nhân, tổ chức hay thành phố đi đầu trong một xu hướng hay công nghệ.",
+   "example_en": "Startup hubs are acting as the tip of the spear in driving national economic growth.",
+   "example_vi": "Các trung tâm khởi nghiệp đang đóng vai trò làm mũi nhọn thúc đẩy tăng trưởng kinh tế quốc gia."
+  },
+  {
+   "t": 1184.52,
+   "d": 4.24,
+   "phrase": "out of arm's reach",
+   "ipa": "/aʊt əv ɑːrmz riːtʃ/",
+   "quote": "people, it's completely out of arm's reach. You won't be able to afford it.",
+   "meaning_vi": "ngoài tầm tay (quá đắt đỏ hoặc khó tiếp cận)",
+   "usage_vi": "Nói về sản phẩm, dịch vụ hoặc cơ hội mà người bình thường khó chi trả hay chạm tới.",
+   "example_en": "Private healthcare in many developed countries remains out of arm's reach for average citizens.",
+   "example_vi": "Y tế tư nhân ở nhiều nước phát triển vẫn nằm ngoài tầm tay đối với những người dân bình thường."
+  },
+  {
+   "t": 1198.32,
+   "d": 4.12,
+   "phrase": "apples to apples",
+   "ipa": "/ˈæpəlz tuː ˈæpəlz/",
+   "quote": "to apples to apples compare what this",
+   "meaning_vi": "so sánh tương đồng, công bằng",
+   "usage_vi": "Thường dùng trong cấu trúc 'an apples-to-apples comparison' khi so sánh giá cả hoặc chất lượng giữa hai thứ cùng đẳng cấp.",
+   "example_en": "To get an accurate price estimate, you need to make an apples-to-apples comparison of both options.",
+   "example_vi": "Để có mức định giá chính xác, bạn cần đưa ra sự so sánh tương đồng giữa cả hai lựa chọn."
+  },
+  {
+   "t": 1245.53,
+   "d": 3.92,
+   "phrase": "peace of mind",
+   "ipa": "/piːs əv maɪnd/",
+   "quote": "for peace [music] of mind. So I threw in",
+   "meaning_vi": "sự an tâm, tâm trí thảnh thơi",
+   "usage_vi": "Dùng khi nói về sự chuẩn bị, kiểm tra sức khỏe hoặc mua bảo hiểm để tránh lo âu.",
+   "example_en": "Regular health check-ups give elderly patients peace of mind about their well-being.",
+   "example_vi": "Kiểm tra sức khỏe định kỳ mang lại sự an tâm cho các bệnh nhân cao tuổi về tình trạng sức khỏe của họ."
+  },
+  {
+   "t": 1498.31,
+   "d": 4.28,
+   "phrase": "come at the cost of",
+   "ipa": "/kʌm æt ðə kɔːst əv/",
+   "quote": "friction from life comes at the cost of",
+   "meaning_vi": "phải trả giá bằng, đánh đổi bằng",
+   "usage_vi": "Cụm từ C1 rất ghi điểm trong IELTS Writing Task 2 khi tranh luận về mặt trái của phát triển.",
+   "example_en": "Rapid economic progress should not come at the cost of environmental destruction.",
+   "example_vi": "Sự tiến bộ kinh tế nhanh chóng không nên đi kèm với cái giá là sự hủy hoại môi trường."
+  }
+ ]
+}

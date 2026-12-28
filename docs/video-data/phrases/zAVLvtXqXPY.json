@@ -1,0 +1,143 @@
+{
+ "id": "zAVLvtXqXPY",
+ "created": "2026-12-28",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích lý do dự án tòa nhà cao tầng Elbtower tại Hamburg bị đình trệ do sự sụp đổ tài chính của tập đoàn bất động sản Signa và nhà sáng lập Rene Benko. Để giải cứu công trình dở dang này, chính quyền thành phố cùng các nhà đầu tư đang thảo luận phương án cắt giảm chiều cao và chuyển một phần tòa nhà thành bảo tàng lịch sử tự nhiên.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 28.24,
+   "d": 5.2,
+   "phrase": "grind to a halt",
+   "ipa": "/ɡraɪnd tuː ə hɔːlt/",
+   "quote": "work suddenly ground to a halt and stayed that way.",
+   "meaning_vi": "từ từ chậm lại rồi dừng hẳn, đình trệ",
+   "usage_vi": "Dùng khi mô tả giao thông, công việc kinh doanh hoặc một dự án bị ngừng trệ hoàn toàn.",
+   "example_en": "Production ground to a halt after the main factory lost power.",
+   "example_vi": "Việc sản xuất đã ngưng trệ hoàn toàn sau khi nhà máy chính bị mất điện."
+  },
+  {
+   "t": 37.76,
+   "d": 5.92,
+   "phrase": "fall victim to",
+   "ipa": "/fɔːl ˈvɪktɪm tuː/",
+   "quote": "former chancellor, had fallen victim to a scandal that sent shockwaves across Europe.",
+   "meaning_vi": "trở thành nạn nhân của",
+   "usage_vi": "Thường dùng trong văn viết và IELTS để chỉ ai đó/cái gì chịu thiệt hại do hoàn cảnh, khủng hoảng hay tội phạm.",
+   "example_en": "Many small businesses fell victim to the economic downturn.",
+   "example_vi": "Nhiều doanh nghiệp nhỏ đã trở thành nạn nhân của sự suy thoái kinh tế."
+  },
+  {
+   "t": 143.68,
+   "d": 2.4,
+   "phrase": "be deterred from",
+   "ipa": "/biː dɪˈtɜːrd frəm/",
+   "quote": "Now you'd think that most cities would be deterred",
+   "meaning_vi": "bị nản lòng, ngần ngại không làm gì",
+   "usage_vi": "Cấu trúc 'be deterred from + V-ing' dùng khi một khó khăn hay rủi ro làm ai đó chùn bước.",
+   "example_en": "Young entrepreneurs should not be deterred from taking calculated risks.",
+   "example_vi": "Các nhà khởi nghiệp trẻ không nên bị nản lòng trước việc chấp nhận rủi ro có tính toán."
+  },
+  {
+   "t": 461.6,
+   "d": 3.36,
+   "phrase": "word gets out",
+   "ipa": "/wɜːrd ɡets aʊt/",
+   "quote": "Word got out that Signa was having major financial difficulties,",
+   "meaning_vi": "tin tức/thông tin bị rò rỉ ra ngoài",
+   "usage_vi": "Dùng khi một bí mật, kế hoạch hoặc tin đồn bắt đầu lan truyền rộng rãi.",
+   "example_en": "If word gets out about the merger, the stock price will skyrocket.",
+   "example_vi": "Nếu tin tức về vụ sáp nhập bị rò rỉ ra ngoài, giá cổ phiếu sẽ tăng vọt."
+  },
+  {
+   "t": 518.32,
+   "d": 5.36,
+   "phrase": "in the red",
+   "ipa": "/ɪn ðə red/",
+   "quote": "Signature Prime's operative business, after interest, was deep in the red. So,",
+   "meaning_vi": "thua lỗ, thâm hụt tài chính",
+   "usage_vi": "Thành ngữ kinh doanh chỉ tình trạng doanh nghiệp hoặc cá nhân có chi phí vượt quá thu nhập.",
+   "example_en": "The company operated in the red for three consecutive quarters.",
+   "example_vi": "Công ty đã hoạt động trong tình trạng thua lỗ suốt ba quý liên tiếp."
+  },
+  {
+   "t": 551.76,
+   "d": 5.36,
+   "phrase": "red flag",
+   "ipa": "/red flæɡ/",
+   "quote": "Another red flag was the group's lack of transparency. Despite controlling billions",
+   "meaning_vi": "dấu hiệu cảnh báo nguy hiểm/bất thường",
+   "usage_vi": "Chỉ một tín hiệu đáng nghi ngại trong công việc, tài chính hoặc đời sống hàng ngày.",
+   "example_en": "A lack of financial transparency is always a major red flag for investors.",
+   "example_vi": "Sự thiếu minh bạch tài chính luôn là một dấu hiệu cảnh báo lớn đối với các nhà đầu tư."
+  },
+  {
+   "t": 574.32,
+   "d": 6.24,
+   "phrase": "house of cards",
+   "ipa": "/haʊs əv kɑːrdz/",
+   "quote": "Valuations were going down instead of up, and so the whole house of cards collapsed.",
+   "meaning_vi": "mô hình/kế hoạch mong manh dễ sụp đổ",
+   "usage_vi": "Ẩn dụ chỉ một tổ chức hoặc cấu trúc nhìn bề ngoài có vẻ chắc chắn nhưng nền tảng rất yếu kém.",
+   "example_en": "Without solid funding, their ambitious expansion plan turned out to be a house of cards.",
+   "example_vi": "Nếu không có nguồn vốn vững chắc, kế hoạch mở rộng đầy tham vọng của họ hóa ra chỉ là một mô hình dễ sụp đổ."
+  },
+  {
+   "t": 620.16,
+   "d": 4.56,
+   "phrase": "fizzle out",
+   "ipa": "/ˈfɪzl aʊt/",
+   "quote": "But by this point, all that early optimism had long since fizzled out.",
+   "meaning_vi": "tàn lụi, xẹp lép, kết thúc không đi đến đâu",
+   "usage_vi": "Nói về một phong trào, sự kiện hay kế hoạch lúc đầu rầm rộ nhưng sau đó yếu dần rồi thất bại.",
+   "example_en": "The initial excitement around the new product slowly fizzled out.",
+   "example_vi": "Sự hào hứng ban đầu dành cho sản phẩm mới dần dần tàn lụi."
+  },
+  {
+   "t": 624.72,
+   "d": 6.08,
+   "phrase": "have one's fair share of",
+   "ipa": "/hæv wʌnz fer ʃer əv/",
+   "quote": "In fact. This project had its fair share of critics even before it was put on hold.",
+   "meaning_vi": "nếm trải/trải qua nhiều (khó khăn, thử thách)",
+   "usage_vi": "Rất hữu ích trong IELTS Speaking để nhấn mạnh ai đó đã từng trải qua vô số kinh nghiệm hay vấn đề.",
+   "example_en": "Every successful leader has had their fair share of setbacks.",
+   "example_vi": "Mỗi nhà lãnh đạo thành công đều từng trải qua vô số thất bại."
+  },
+  {
+   "t": 655.6,
+   "d": 4.88,
+   "phrase": "eyesore",
+   "ipa": "/ˈaɪsɔːr/",
+   "quote": "eyesore was getting increasingly embarrassing for everyone involved.",
+   "meaning_vi": "công trình/vật chướng mắt, làm xấu cảnh quan",
+   "usage_vi": "Dùng trong chủ đề Urban Planning hoặc Architecture để miêu tả một tòa nhà xấu xí hoặc bỏ hoang.",
+   "example_en": "The abandoned factory in the city center has become an absolute eyesore.",
+   "example_vi": "Nhà máy bị bỏ hoang ở trung tâm thành phố đã trở thành một công trình vô cùng chướng mắt."
+  },
+  {
+   "t": 906.24,
+   "d": 2.08,
+   "phrase": "out of the blue",
+   "ipa": "/aʊt əv ðə bluː/",
+   "quote": "Although it might sound a little out of the blue,",
+   "meaning_vi": "bất ngờ, đột ngột không báo trước",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi kể về một sự việc xảy ra hoàn toàn ngoài dự đoán.",
+   "example_en": "One day, out of the blue, she received a job offer from an international corporation.",
+   "example_vi": "Một ngày nọ, thật bất ngờ, cô ấy nhận được lời mời làm việc từ một tập đoàn quốc tế."
+  },
+  {
+   "t": 997.04,
+   "d": 4.72,
+   "phrase": "look on the bright side",
+   "ipa": "/lʊk ɑːn ðə braɪt saɪd/",
+   "quote": "But look on the bright side. That change also means that it's now over",
+   "meaning_vi": "nhìn vào mặt tích cực của vấn đề",
+   "usage_vi": "Dùng để thể hiện tinh thần lạc quan hoặc động viên người khác khi đối mặt với khó khăn.",
+   "example_en": "Even though we lost the match, we should look on the bright side and learn from our mistakes.",
+   "example_vi": "Dù chúng ta thua trận đấu, chúng ta vẫn nên nhìn vào mặt tích cực và rút kinh nghiệm từ những sai lầm."
+  }
+ ]
+}
