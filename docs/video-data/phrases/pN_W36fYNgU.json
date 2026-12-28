@@ -1,0 +1,132 @@
+{
+ "id": "pN_W36fYNgU",
+ "created": "2026-12-28",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đưa người xem khám phá ẩm thực đường phố và chợ hải sản nổi tiếng tại thành phố Catania, Sicily với các món ăn độc đáo từ bữa sáng kem Granita đến các món hải sản tươi sống và mì Ý đậm đà. Qua đó, người xem được trải nghiệm không khí náo nhiệt của chợ cá và nét văn hóa ẩm thực truyền thống vô cùng phong phú của vùng đất này.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 247.25,
+   "d": 1.23,
+   "phrase": "staple",
+   "ipa": "/ˈsteɪ.pəl/",
+   "quote": "This is a staple.",
+   "meaning_vi": "thực phẩm chủ đạo, yếu tố cơ bản",
+   "usage_vi": "Dùng để mô tả một món ăn, sản phẩm hoặc chủ đề vô cùng phổ biến và không thể thiếu trong đời sống hoặc văn hóa.",
+   "example_en": "Rice is a staple food in many Asian countries.",
+   "example_vi": "Cơm là thực phẩm chủ đạo ở nhiều quốc gia châu Á."
+  },
+  {
+   "t": 458.52,
+   "d": 0.83,
+   "phrase": "palate cleanser",
+   "ipa": "/ˈpæl.ət ˌklɛn.zər/",
+   "quote": "Dude, that lemon is like a palate cleanser.",
+   "meaning_vi": "món ăn làm sạch vị giác",
+   "usage_vi": "Thường dùng trong ẩm thực để chỉ món ăn nhẹ giúp làm sạch hương vị cũ trước khi thưởng thức món mới.",
+   "example_en": "A light lemon sorbet served between courses acts as a refreshing palate cleanser.",
+   "example_vi": "Kem tuyết chanh nhẹ nhàng phục vụ giữa các món ăn đóng vai trò như một món làm sạch vị giác tươi mát."
+  },
+  {
+   "t": 534.59,
+   "d": 2.69,
+   "phrase": "sugar rush",
+   "ipa": "/ˈʃʊɡ.ər rʌʃ/",
+   "quote": "Nothing like a massive sugar rush in the morning.",
+   "meaning_vi": "cảm giác hưng phấn do nạp nhiều đường",
+   "usage_vi": "Dùng để diễn tả sự bùng nổ năng lượng đột ngột ngay sau khi ăn hoặc uống đồ ngọt.",
+   "example_en": "The kids experienced a massive sugar rush after eating the birthday cake.",
+   "example_vi": "Lũ trẻ trải qua cảm giác hưng phấn tột độ sau khi ăn bánh sinh nhật."
+  },
+  {
+   "t": 558.65,
+   "d": 4.35,
+   "phrase": "catch of the day",
+   "ipa": "/kætʃ əv ðə deɪ/",
+   "quote": "Already seeing some, some of the fresh catch of the day, but,",
+   "meaning_vi": "hải sản tươi đánh bắt trong ngày",
+   "usage_vi": "Thường thấy ở thực đơn nhà hàng hải sản hoặc chợ cá để chỉ những loại hải sản mới đánh bắt.",
+   "example_en": "The restaurant serves the fresh catch of the day cooked with olive oil and garlic.",
+   "example_vi": "Nhà hàng phục vụ hải sản tươi đánh bắt trong ngày chế biến cùng dầu ô liu và tỏi."
+  },
+  {
+   "t": 738.91,
+   "d": 3.52,
+   "phrase": "be blown away",
+   "ipa": "/bi bloʊn əˈweɪ/",
+   "quote": "and they were blown away by the risotto alla pescatora.",
+   "meaning_vi": "bị ấn tượng mạnh, kinh ngạc",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking để diễn tả sự kinh ngạc hoặc ấn tượng sâu sắc trước một trải nghiệm tuyệt vời.",
+   "example_en": "I was completely blown away by the stunning view from the top of the mountain.",
+   "example_vi": "Tôi hoàn toàn bị ấn tượng mạnh trước cảnh tượng tuyệt đẹp từ đỉnh núi."
+  },
+  {
+   "t": 814.97,
+   "d": 5.39,
+   "phrase": "a medley of",
+   "ipa": "/ə ˈmɛd.li əv/",
+   "quote": "A medley. Oh, the next seafood.",
+   "meaning_vi": "một sự kết hợp phong phú",
+   "usage_vi": "Dùng để miêu tả sự hòa quyện của nhiều hương vị, âm thanh hoặc thành phần khác nhau.",
+   "example_en": "The dish offered a delightful medley of sweet and savory flavors.",
+   "example_vi": "Món ăn mang lại sự hòa quyện tuyệt vời giữa hương vị ngọt và mặn."
+  },
+  {
+   "t": 1241.09,
+   "d": 0.83,
+   "phrase": "overpowering",
+   "ipa": "/ˌoʊ.vɚˈpaʊ.ɚ.ɪŋ/",
+   "quote": "Like, it's not overpowering, but it's rich.",
+   "meaning_vi": "quá mạnh, lấn ướt",
+   "usage_vi": "Dùng khi nói về mùi vị, hương thơm hoặc cảm xúc quá nồng đậm khiến những yếu tố khác bị lu mờ.",
+   "example_en": "The garlic flavor was not overpowering, allowing the natural taste of the fish to shine.",
+   "example_vi": "Vị tỏi không quá nồng lấn ướt, giúp hương vị tự nhiên của cá nổi bật lên."
+  },
+  {
+   "t": 1308.98,
+   "d": 3.92,
+   "phrase": "as classic as it gets",
+   "ipa": "/æz ˈklæs.ɪk æz ɪt ɡɛts/",
+   "quote": "The freshness of the parsley, that's as classic as it gets.",
+   "meaning_vi": "chuẩn vị kinh điển",
+   "usage_vi": "Cấu trúc nhấn mạnh một món ăn, phong cách hoặc văn hóa đã đạt tới chuẩn mực truyền thống nhất.",
+   "example_en": "A simple Italian pizza with mozzarella and basil is as classic as it gets.",
+   "example_vi": "Một chiếc bánh pizza Ý đơn giản với phô mai mozzarella và húng tây là chuẩn vị kinh điển nhất."
+  },
+  {
+   "t": 1540.6,
+   "d": 1.95,
+   "phrase": "the definition of",
+   "ipa": "/ðə ˌdɛf.əˈnɪʃ.ən əv/",
+   "quote": "That's the definition of both",
+   "meaning_vi": "ví dụ điển hình của",
+   "usage_vi": "Dùng để nhấn mạnh ai đó hoặc cái gì đó là minh chứng rõ nét nhất cho một đặc tính nào đó.",
+   "example_en": "This cozy local diner is the definition of comfort food.",
+   "example_vi": "Quán ăn địa phương ấm cúng này là ví dụ điển hình cho những món ăn thuần túy mang lại sự thoải mái."
+  },
+  {
+   "t": 1580.68,
+   "d": 2.59,
+   "phrase": "outdo oneself",
+   "ipa": "/ˌaʊtˈduː wʌnˈsɛlf/",
+   "quote": "I think this meal has outdone itself.",
+   "meaning_vi": "vượt qua chính mình, làm tốt hơn mong đợi",
+   "usage_vi": "Dùng để khen ngợi ai đó (hoặc bản thân) vừa tạo ra một kết quả xuất sắc hơn hẳn những lần trước.",
+   "example_en": "The chef really outdid himself with tonight's seven-course seafood dinner.",
+   "example_vi": "Vị đầu bếp thực sự đã vượt qua chính mình với bữa tối hải sản 7 món tối nay."
+  },
+  {
+   "t": 1693.91,
+   "d": 0.55,
+   "phrase": "replenish",
+   "ipa": "/rɪˈplɛn.ɪʃ/",
+   "quote": "Replenish your salts.",
+   "meaning_vi": "bổ sung, làm đầy lại",
+   "usage_vi": "Từ vựng IELTS ăn điểm, dùng trong các chủ đề sức khỏe, năng lượng hoặc nguồn tài nguyên.",
+   "example_en": "You need to drink plenty of fluids to replenish lost electrolytes after a workout.",
+   "example_vi": "Bạn cần uống nhiều nước để bổ sung lại lượng chất điện giải đã mất sau khi tập luyện."
+  }
+ ]
+}

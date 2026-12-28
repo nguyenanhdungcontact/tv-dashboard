@@ -1,0 +1,132 @@
+{
+ "id": "5chMqjcWBMo",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đánh giá chi tiết cụm máy ảnh và trải nghiệm tổng thể trên Google Pixel 11 Pro, nhấn mạnh sự nâng cấp phần cứng camera telephoto ấn tượng. Tác giả khẳng định đây là chiếc điện thoại Android toàn diện nhất hiện tại nhờ sự kết hợp xuất sắc giữa phần mềm, hiệu năng và thiết kế gọn gàng.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 8.36,
+   "d": 4.24,
+   "phrase": "tread water",
+   "ipa": "/trɛd ˈwɔːtər/",
+   "quote": "Samsung are sort of treading water in",
+   "meaning_vi": "giậm chân tại chỗ, không tiến triển",
+   "usage_vi": "Dùng khi mô tả một cá nhân hoặc công ty chỉ đang duy trì trạng thái hiện tại mà không đạt được sự phát triển mới.",
+   "example_en": "While competitor tech companies are launching innovative AI tools, many traditional firms are merely treading water.",
+   "example_vi": "Trong khi các công ty công nghệ đối thủ đang ra mắt các công cụ AI đột phá, nhiều công ty truyền thống lại chỉ đang giậm chân tại chỗ."
+  },
+  {
+   "t": 29.0,
+   "d": 4.92,
+   "phrase": "all-round",
+   "ipa": "/ˌɔːl ˈraʊnd/",
+   "quote": "best all round phone you can buy when",
+   "meaning_vi": "toàn diện, giỏi nhiều mặt",
+   "usage_vi": "Dùng để miêu tả một sản phẩm, dịch vụ hoặc cá nhân thể hiện tốt ở hầu hết các tiêu chí.",
+   "example_en": "She proved to be an all-round candidate with strong leadership skills and technical expertise.",
+   "example_vi": "Cô ấy đã chứng tỏ mình là một ứng viên toàn diện với kỹ năng lãnh đạo tốt và chuyên môn kỹ thuật giỏi."
+  },
+  {
+   "t": 76.04,
+   "d": 3.68,
+   "phrase": "sift through",
+   "ipa": "/sɪft θruː/",
+   "quote": "that you really have to sift through the",
+   "meaning_vi": "sàng lọc, tìm kiếm kỹ lưỡng",
+   "usage_vi": "Dùng khi bạn phải xem xét tỉ mỉ một lượng lớn thông tin, tài liệu hoặc dữ liệu để tìm ra chi tiết quan trọng.",
+   "example_en": "Iltis IELTS candidates often have to sift through complex charts to highlight key trends.",
+   "example_vi": "Thí sinh thi IELTS thường phải sàng lọc các biểu đồ phức tạp để làm nổi bật những xu hướng chính."
+  },
+  {
+   "t": 103.0,
+   "d": 4.42,
+   "phrase": "be on record",
+   "ipa": "/bi ɑːn rɪˈkɔːrd/",
+   "quote": "telephoto and I'm on record saying that",
+   "meaning_vi": "chính thức tuyên bố hoặc ghi nhận công khai",
+   "usage_vi": "Dùng khi đề cập đến quan điểm cá nhân đã được phát biểu công khai và có bằng chứng ghi lại.",
+   "example_en": "The Minister is on record as saying that renewable energy will be a top priority.",
+   "example_vi": "Bộ trưởng đã chính thức tuyên bố công khai rằng năng lượng tái tạo sẽ là ưu tiên hàng đầu."
+  },
+  {
+   "t": 155.08,
+   "d": 3.68,
+   "phrase": "do the heavy lifting",
+   "ipa": "/duː ðə ˈhɛvi ˈlɪftɪŋ/",
+   "quote": "to do all the heavy lifting particularly",
+   "meaning_vi": "gánh vác phần việc nặng nhọc nhất",
+   "usage_vi": "Dùng để mô tả bộ phận, công cụ hoặc cá nhân thực hiện khối lượng công việc chính hoặc khó khăn nhất.",
+   "example_en": "Automated algorithms do the heavy lifting in data analysis, saving researchers hundreds of hours.",
+   "example_vi": "Các thuật toán tự động gánh vác phần việc nặng nhọc nhất trong phân tích dữ liệu, giúp các nhà nghiên cứu tiết kiệm hàng trăm giờ."
+  },
+  {
+   "t": 269.76,
+   "d": 5.6,
+   "phrase": "warm to",
+   "ipa": "/wɔːrm tuː/",
+   "quote": "Pro is astonishing. I slowly warmed to",
+   "meaning_vi": "dần trở nên thích hoặc chấp nhận cái gì",
+   "usage_vi": "Dùng khi thái độ của bạn thay đổi từ trung lập hoặc hoài nghi sang thiện cảm theo thời gian.",
+   "example_en": "Although I was skeptical at first, I gradually warmed to the new working arrangements.",
+   "example_vi": "Dù ban đầu tôi có chút hoài nghi, tôi đã dần trở nên thích những hình thức làm việc mới này."
+  },
+  {
+   "t": 338.52,
+   "d": 4.7,
+   "phrase": "gravitate towards",
+   "ipa": "/ˈɡrævɪteɪt təˈwɔːrdz/",
+   "quote": "probably why I've gravitated towards the",
+   "meaning_vi": "có xu hướng nghiêng về, bị thu hút bởi",
+   "usage_vi": "Dùng để miêu tả sự tự nhiên bị thu hút bởi một lựa chọn, phong cách hoặc thói quen nào đó.",
+   "example_en": "Young consumers increasingly gravitate towards eco-friendly brands.",
+   "example_vi": "Người tiêu dùng trẻ tuổi ngày càng có xu hướng nghiêng về các thương hiệu thân thiện với môi trường."
+  },
+  {
+   "t": 349.68,
+   "d": 3.24,
+   "phrase": "a big deal",
+   "ipa": "/ə bɪɡ diːl/",
+   "quote": "big deal to me.",
+   "meaning_vi": "điều quan trọng, vấn đề lớn",
+   "usage_vi": "Dùng để nhấn mạnh ý nghĩa hoặc tầm ảnh hưởng của một sự việc hay tính năng nào đó.",
+   "example_en": "Getting a high score in IELTS Writing is a big deal for overseas study applicants.",
+   "example_vi": "Đạt điểm cao trong bài thi IELTS Writing là một điều rất quan trọng đối với các ứng viên du học."
+  },
+  {
+   "t": 375.16,
+   "d": 3.76,
+   "phrase": "push something to its limits",
+   "ipa": "/pʊʃ ˈsʌmθɪŋ tuː ɪts ˈlɪmɪts/",
+   "quote": "years now. Like sure, when I'm pushing these to their [music] limits in my",
+   "meaning_vi": "đẩy cái gì đến giới hạn tối đa",
+   "usage_vi": "Dùng khi kiểm tra, vận hành thiết bị hoặc khả năng của con người ở mức tải tối đa.",
+   "example_en": "Extreme sports athletes constantly push their bodies to their limits.",
+   "example_vi": "Các vận động viên thể thao mạo hiểm liên tục đẩy cơ thể họ đến những giới hạn tối đa."
+  },
+  {
+   "t": 418.36,
+   "d": 3.52,
+   "phrase": "a real bummer",
+   "ipa": "/ə rɪəl ˈbʌmər/",
+   "quote": "compared to last year is a real bummer",
+   "meaning_vi": "điều đáng tiếc, sự thất vọng",
+   "usage_vi": "Thành ngữ giao tiếp tự nhiên dùng khi muốn bày tỏ sự tiếc nuối về một điểm trừ nhỏ hoặc tình huống không như ý.",
+   "example_en": "It was a real bummer that our flight was delayed by five hours.",
+   "example_vi": "Thật là một điều đáng tiếc khi chuyến bay của chúng tôi bị hoãn tới năm tiếng."
+  },
+  {
+   "t": 451.0,
+   "d": 4.68,
+   "phrase": "jump ship",
+   "ipa": "/dʒʌmp ʃɪp/",
+   "quote": "jumped ship went to the 8, the 8 Pro,",
+   "meaning_vi": "chuyển sang đối thủ, bỏ hàng ngũ",
+   "usage_vi": "Dùng khi một ai đó quyết định rời bỏ tổ chức, thương hiệu hoặc nền tảng hiện tại để chuyển sang một giải pháp thay thế.",
+   "example_en": "Many users jumped ship to rival streaming platforms after the sudden price hike.",
+   "example_vi": "Nhiều người dùng đã chuyển sang các nền tảng phát trực tuyến đối thủ sau đợt tăng giá đột ngột."
+  }
+ ]
+}

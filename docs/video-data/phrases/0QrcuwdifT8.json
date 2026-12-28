@@ -1,0 +1,143 @@
+{
+ "id": "0QrcuwdifT8",
+ "created": "2026-12-28",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Diễn giả chia sẻ hành trình cá nhân từ một nhà nghiên cứu đến khi chính mình trở thành người mẹ khuyết tật sau tai nạn, qua đó khẳng định phụ huynh khuyết tật luôn sáng tạo ra những giải pháp thực tế thay vì chỉ dằn dỗi bởi khó khăn. Bài nói truyền cảm hứng về tư duy tập trung vào giải pháp mà bất kỳ ai cũng có thể áp dụng để chủ động và tích cực hơn trong cuộc sống.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 76.82,
+   "d": 3.13,
+   "phrase": "stack the odds against",
+   "ipa": "/stæk ðə ɑːdz əˈɡenst/",
+   "quote": "despite society stacking the odds against them.",
+   "meaning_vi": "tạo ra bất lợi hoặc khó khăn dồn dập cho ai",
+   "usage_vi": "Dùng khi mô tả hoàn cảnh hoặc hệ thống gây nhiều bất lợi cho ai đó (rất tốt cho IELTS Writing Task 2 và Speaking).",
+   "example_en": "Young entrepreneurs often feel the market stacks the odds against them when competing with giant corporations.",
+   "example_vi": "Các doanh nhân trẻ thường cảm thấy thị trường tạo ra nhiều bất lợi cho họ khi cạnh tranh với các tập đoàn khổng lồ."
+  },
+  {
+   "t": 97.72,
+   "d": 4.96,
+   "phrase": "out of nowhere",
+   "ipa": "/aʊt əv ˈnoʊ.wer/",
+   "quote": "My accident literally came out of nowhere.",
+   "meaning_vi": "bất ngờ xuất hiện, không hề báo trước",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên hoặc kể chuyện (IELTS Speaking Part 2) khi có sự cố hay cơ hội xảy ra đột ngột.",
+   "example_en": "While we were driving along the coastal road, a heavy rainstorm came out of nowhere.",
+   "example_vi": "Khi chúng tôi đang lái xe dọc đường bờ biển, một trận mưa bão lớn bất ngờ ập đến không báo trước."
+  },
+  {
+   "t": 227.14,
+   "d": 5.0,
+   "phrase": "at odds with",
+   "ipa": "/æt ɑːdz wɪð/",
+   "quote": "I realized I was at odds with my own research,",
+   "meaning_vi": "mâu thuẫn, xung đột hoặc không phù hợp với",
+   "usage_vi": "Dùng khi so sánh hai quan điểm, lý thuyết hoặc hành động chọi nhau.",
+   "example_en": "His actions during the meeting were at odds with the values he usually promotes.",
+   "example_vi": "Hành động của anh ấy trong cuộc họp mâu thuẫn với những giá trị mà anh ấy thường cổ xúy."
+  },
+  {
+   "t": 254.21,
+   "d": 2.84,
+   "phrase": "twist of fate",
+   "ipa": "/twɪst əv feɪt/",
+   "quote": "In a weird twist of fate,",
+   "meaning_vi": "trò đùa của số phận, bước ngoặt định mệnh bất ngờ",
+   "usage_vi": "Dùng khi kể về sự kiện cuộc đời có biến cố hoặc sự trùng hợp ngẫu nhiên đầy bất ngờ.",
+   "example_en": "By a strange twist of fate, the two childhood friends reunited at an international conference twenty years later.",
+   "example_vi": "Bởi một trò đùa kỳ lạ của số phận, hai người bạn thời thơ ấu đã tái ngộ tại một hội thảo quốc tế sau hai mươi năm."
+  },
+  {
+   "t": 380.63,
+   "d": 2.21,
+   "phrase": "fall short",
+   "ipa": "/fɔːl ʃɔːrt/",
+   "quote": "they usually fall short",
+   "meaning_vi": "không đạt yêu cầu, không đáp ứng được kỳ vọng",
+   "usage_vi": "Dùng khi đánh giá hiệu quả của chính sách, phương pháp hay nỗ lực cá nhân.",
+   "example_en": "The new policy aimed to reduce traffic jams, but it fell short of expectations.",
+   "example_vi": "Chính sách mới nhằm mục đích giảm ùn tắc giao thông, nhưng nó đã không đạt được như kỳ vọng."
+  },
+  {
+   "t": 513.47,
+   "d": 3.04,
+   "phrase": "solution-focused approach",
+   "ipa": "/səˈluː.ʃən ˈfoʊ.kəst əˈproʊtʃ/",
+   "quote": "if we had taken a solution-focused approach,",
+   "meaning_vi": "cách tiếp cận tập trung vào giải pháp",
+   "usage_vi": "Dùng trong bối cảnh công việc, quản lý, học tập hoặc thảo luận IELTS Task 2.",
+   "example_en": "Adopting a solution-focused approach helped the team complete the project ahead of the deadline.",
+   "example_vi": "Áp dụng cách tiếp cận tập trung vào giải pháp đã giúp nhóm hoàn thành dự án trước thời hạn."
+  },
+  {
+   "t": 537.37,
+   "d": 2.63,
+   "phrase": "out and about",
+   "ipa": "/aʊt ənd əˈbaʊt/",
+   "quote": "was for him and I to be able to go out and about",
+   "meaning_vi": "đi ra ngoài, tham gia các hoạt động thường ngày",
+   "usage_vi": "Thành ngữ tự nhiên trong Speaking khi nói về sinh hoạt, du lịch hoặc dạo phố.",
+   "example_en": "It was wonderful to see so many families out and about enjoying the sunny weekend.",
+   "example_vi": "Thật tuyệt vời khi thấy nhiều gia đình đi ra ngoài vui chơi tận hưởng ngày cuối tuần nắng đẹp."
+  },
+  {
+   "t": 565.98,
+   "d": 4.55,
+   "phrase": "sense of self-efficacy",
+   "ipa": "/sens əv ˌself ˈef.ə.kə.si/",
+   "quote": "and an increased sense of self-efficacy,",
+   "meaning_vi": "cảm giác tự tin vào năng lực của bản thân",
+   "usage_vi": "Cụm thuật ngữ tâm lý cao cấp (C1/C2), rất hay cho các chủ đề tâm lý, giáo dục trong IELTS Speaking/Writing.",
+   "example_en": "Encouraging students to set small personal goals can boost their sense of self-efficacy.",
+   "example_vi": "Khuyến khích học sinh đặt ra các mục tiêu nhỏ cá nhân có thể nâng cao cảm giác tự tin vào khả năng của chính mình."
+  },
+  {
+   "t": 581.33,
+   "d": 6.17,
+   "phrase": "craft and tailor",
+   "ipa": "/kræft ənd ˈteɪ.lər/",
+   "quote": "and then we craft and tailor the solutions to our values and lifestyles,",
+   "meaning_vi": "thiết kế và điều chỉnh cho phù hợp riêng",
+   "usage_vi": "Cụm động từ kết hợp (collocation) thể hiện sự tinh tế khi tùy biến giải pháp hay dịch vụ cho khách hàng/người học.",
+   "example_en": "Educators should craft and tailor their lessons to meet the diverse needs of learners.",
+   "example_vi": "Các nhà giáo dục nên thiết kế và điều chỉnh bài giảng để đáp ứng nhu cầu đa dạng của người học."
+  },
+  {
+   "t": 656.78,
+   "d": 6.38,
+   "phrase": "tackle a problem",
+   "ipa": "/ˈtæk.əl ə ˈprɑː.bləm/",
+   "quote": "to tackle the larger problem of universal accessibility,",
+   "meaning_vi": "giải quyết, đối mặt với một vấn đề",
+   "usage_vi": "Collocation tự nhiên và ăn điểm trong IELTS Writing Task 2 & Speaking Part 3 khi nói về giải pháp.",
+   "example_en": "Governments around the world are trying to tackle the problem of climate change.",
+   "example_vi": "Chính phủ khắp nơi trên thế giới đang cố gắng giải quyết vấn đề biến đổi khí hậu."
+  },
+  {
+   "t": 737.73,
+   "d": 2.67,
+   "phrase": "know full well",
+   "ipa": "/noʊ fʊl wel/",
+   "quote": "on something she knew full well she couldn't do,",
+   "meaning_vi": "biết rất rõ, hoàn toàn ý thức được",
+   "usage_vi": "Dùng để nhấn mạnh ai đó thức tỉnh/biết rõ hậu quả hay sự thật nhưng vẫn đưa ra lựa chọn.",
+   "example_en": "She stayed up late watching movies, knowing full well she had an early shift the next morning.",
+   "example_vi": "Cô ấy thức khuya xem phim dù biết rất rõ sáng hôm sau mình có ca làm sớm."
+  },
+  {
+   "t": 798.67,
+   "d": 3.71,
+   "phrase": "sleep through the night",
+   "ipa": "/sliːp θruː ðə naɪt/",
+   "quote": "Well consider a child who’s not sleeping through the night.",
+   "meaning_vi": "ngủ thẳng giấc cả đêm",
+   "usage_vi": "Cụm từ đời sống tự nhiên khi nói về sức khỏe, thói quen sinh hoạt hoặc chăm sóc trẻ nhỏ.",
+   "example_en": "After a long day of hiking, the tired travelers slept right through the night.",
+   "example_vi": "Sau một ngày dài đi bộ đường dài, những du khách mệt mỏi đã ngủ thẳng giấc suốt cả đêm."
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "rows": [
   {
    "id": "travel",
@@ -1673,6 +1673,138 @@
    "published": "2026-12-13",
    "level": "B2",
    "n": 12
+  },
+  {
+   "id": "CU0YN4OZBXE",
+   "row": "biz",
+   "title": "How to Switch Off From Your Business On Command",
+   "channel": "Ross Harkness",
+   "dur": "13:22",
+   "added": "2026-12-27",
+   "published": "2026-12-20",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "pN_W36fYNgU",
+   "row": "travel",
+   "title": "How Italians Eat BREAKFAST in Sicily!! (I'm Still Shocked)",
+   "channel": "Mark Wiens",
+   "dur": "28:46",
+   "added": "2026-12-27",
+   "published": "2026-12-16",
+   "level": "B2",
+   "n": 11
+  },
+  {
+   "id": "tITlztd16ZM",
+   "row": "travel",
+   "title": "i quit my job and went to prague during holiday season",
+   "channel": "Claire Holt",
+   "dur": "25:00",
+   "added": "2026-12-27",
+   "published": "2026-12-23",
+   "level": "B2",
+   "n": 9
+  },
+  {
+   "id": "0QrcuwdifT8",
+   "row": "ted",
+   "title": "What We Can Learn from Parents with Disabilities | Marjorie Aunos | TED",
+   "channel": "TED",
+   "dur": "14:49",
+   "added": "2026-12-27",
+   "published": "2026-12-26",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "NpH9iAxD3gk",
+   "row": "world",
+   "title": "Why the US military tracks Santa",
+   "channel": "Vox",
+   "dur": "6:52",
+   "added": "2026-12-27",
+   "published": "2026-12-21",
+   "level": "B2",
+   "n": 10
+  },
+  {
+   "id": "Etdgrwx6Ppk",
+   "row": "talk",
+   "title": "The Toxic Messages Hidden in Your Favorite Christmas Songs",
+   "channel": "DoctorRamani",
+   "dur": "22:22",
+   "added": "2026-12-27",
+   "published": "2026-12-23",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "i0xzb3iY_e0",
+   "row": "tech",
+   "title": "Brand new iPads are a scam.",
+   "channel": "Ryan-Thomas",
+   "dur": "8:07",
+   "added": "2026-12-27",
+   "published": "2026-11-14",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "5chMqjcWBMo",
+   "row": "tech",
+   "title": "I'm gonna say something outrageous.",
+   "channel": "Ryan-Thomas",
+   "dur": "8:17",
+   "added": "2026-12-27",
+   "published": "2026-10-24",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "2ssukFhcQ68",
+   "row": "learn",
+   "title": "10 Habits to Make 2027 Your Best Year Yet",
+   "channel": "Ali Abdaal",
+   "dur": "17:52",
+   "added": "2026-12-27",
+   "published": "2026-12-21",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "-1Fhry-Mqks",
+   "row": "life",
+   "title": "I tried to optimize my life. It made it worse.",
+   "channel": "Matt D'Avella",
+   "dur": "12:30",
+   "added": "2026-12-27",
+   "published": "2026-04-30",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "zGyx7nRqyg4",
+   "row": "biz",
+   "title": "How I Became a Product Manager with NO Experience",
+   "channel": "harshibar",
+   "dur": "7:58",
+   "added": "2026-12-27",
+   "published": "2023-04-04",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "sZqP5stWABk",
+   "row": "travel",
+   "title": "i quit my job and went to oaxaca city mexico alone | part 2",
+   "channel": "Claire Holt",
+   "dur": "25:31",
+   "added": "2026-12-27",
+   "published": "2026-12-22",
+   "level": "B2",
+   "n": 11
   }
  ]
 }

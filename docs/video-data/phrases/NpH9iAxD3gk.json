@@ -1,0 +1,121 @@
+{
+ "id": "NpH9iAxD3gk",
+ "created": "2026-12-28",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Chương trình theo dõi Ông già Noel của quân đội Mỹ bắt nguồn từ một cuộc gọi nhầm số vào thời Kỳ Chiến tranh Lạnh năm 1955. Dù câu chuyện ban đầu có phần thêu dệt, quân đội Mỹ đã nhanh chóng biến sự cố này thành chiến dịch truyền thông hiệu quả nhằm làm dịu hình ảnh quân sự trong mắt công chúng.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 37.76,
+   "d": 12.48,
+   "phrase": "a staple",
+   "ipa": "/ə ˈsteɪ.pəl/",
+   "quote": "now beloved Santa Tracker? And how did it become a Christmas staple?",
+   "meaning_vi": "phần thiết yếu, sản phẩm hoặc hoạt động chủ đạo",
+   "usage_vi": "Dùng để mô tả một hoạt động, món ăn hoặc sự kiện quen thuộc đến mức không thể thiếu trong dịp nào đó.",
+   "example_en": "Street food tour has become a staple of tourism in Hanoi.",
+   "example_vi": "Chuyến tour ẩm thực đường phố đã trở thành một phần không thể thiếu của du lịch Hà Nội."
+  },
+  {
+   "t": 62.24,
+   "d": 7.36,
+   "phrase": "back up",
+   "ipa": "/bæk ʌp/",
+   "quote": "Before we get to the nuclear fallout, let's back up. What Matt's describing actually starts in the",
+   "meaning_vi": "quay lại mốc thời gian hoặc điểm trước đó",
+   "usage_vi": "Dùng khi thuyết trình hoặc kể chuyện để quay lại giải thích thông tin trước đó.",
+   "example_en": "Before we look at current sales, let's back up to last quarter's results.",
+   "example_vi": "Trước khi xem doanh số hiện tại, hãy quay lại kết quả của quý trước."
+  },
+  {
+   "t": 132.0,
+   "d": 8.96,
+   "phrase": "play along",
+   "ipa": "/pleɪ əˈlɑːŋ/",
+   "quote": "braced for a Soviet attack. Instead, a child asked for Santa. He played along, and so did",
+   "meaning_vi": "hùa theo, hợp tác theo tình huống",
+   "usage_vi": "Dùng khi ai đó giả vờ đồng ý hoặc nương theo một trò đùa hay tình huống bất ngờ.",
+   "example_en": "She realized it was a surprise party and played along so as not to ruin the fun.",
+   "example_vi": "Cô ấy nhận ra đó là tiệc bất ngờ và hùa theo để không làm hỏng cuộc vui."
+  },
+  {
+   "t": 149.28,
+   "d": 9.36,
+   "phrase": "countless times",
+   "ipa": "/ˈkaʊnt.ləs taɪmz/",
+   "quote": "Christmas story. Maybe a little too perfect. It's been told and retold countless times, but the real",
+   "meaning_vi": "vô số lần",
+   "usage_vi": "Cụm từ nhấn mạnh rất hay dùng trong IELTS Speaking để nói về thói quen hoặc sự việc lặp lại nhiều lần.",
+   "example_en": "I have visited that coastal town countless times because of its serene atmosphere.",
+   "example_vi": "Tôi đã ghé thăm thị trấn ven biển đó vô số lần vì không khí bình yên của nó."
+  },
+  {
+   "t": 218.4,
+   "d": 6.8,
+   "phrase": "see an opening",
+   "ipa": "/siː ən ˈoʊ.pə.nɪŋ/",
+   "quote": "he was in fact Santa Claus. However, that first call happened, Shoup saw an opening. I think he",
+   "meaning_vi": "nhận ra thời cơ / cơ hội thuận lợi",
+   "usage_vi": "Dùng trong công việc hoặc kinh doanh khi ai đó nhìn ra một cơ hội tốt để nắm bắt.",
+   "example_en": "The entrepreneur saw an opening in the market for eco-friendly packaging.",
+   "example_vi": "Nhà khởi nghiệp đã nhìn thấy cơ hội trên thị trường cho bao bì thân thiện với môi trường."
+  },
+  {
+   "t": 266.24,
+   "d": 6.24,
+   "phrase": "play right into someone's hands",
+   "ipa": "/pleɪ raɪt ˈɪn.tuː ˈsʌm.wʌnz hændz/",
+   "quote": "The Air Force had turned Santa into a Cold War cause. I think it played right into the hands",
+   "meaning_vi": "vô tình làm đúng điều có lợi cho đối phương",
+   "usage_vi": "Dùng khi một hành động vô tình tạo lợi thế hoàn hảo cho bên kia.",
+   "example_en": "By reacting angrily in the debate, he played right into his rival's hands.",
+   "example_vi": "Bằng cách phản ứng tức giận trong buổi tranh luận, anh ấy đã vô tình làm đúng theo mong muốn của đối thủ."
+  },
+  {
+   "t": 300.48,
+   "d": 7.28,
+   "phrase": "cast someone as something",
+   "ipa": "/kæst ˈsʌm.wʌn æz ˈsʌm.θɪŋ/",
+   "quote": "could buy. A story that cast them as Santa's heroic American guardians.",
+   "meaning_vi": "xây dựng / khắc họa hình ảnh ai đó như là...",
+   "usage_vi": "Dùng trong truyền thông hoặc báo chí khi mô tả một tổ chức/cá nhân dưới một vai trò nào đó.",
+   "example_en": "The media cast the young founder as a tech visionary.",
+   "example_vi": "Truyền thông đã khắc họa nhà sáng lập trẻ tuổi như một nhà kiến tạo tầm nhìn công nghệ."
+  },
+  {
+   "t": 310.0,
+   "d": 8.88,
+   "phrase": "drop out of the papers",
+   "ipa": "/drɑːp aʊt əv ðə ˈpeɪ.pɚz/",
+   "quote": "After 1955, the story drops out of the papers for a couple of years. Then in 1958, CONAD becomes",
+   "meaning_vi": "chìm vào quên lãng, không còn xuất hiện trên báo chí",
+   "usage_vi": "Dùng khi một sự kiện hoặc tin tức dần biến mất khỏi truyền thông đại chúng.",
+   "example_en": "After the scandal ended, the story quickly dropped out of the papers.",
+   "example_vi": "Sau khi bê bối kết thúc, câu chuyện nhanh chóng chìm vào quên lãng trên mặt báo."
+  },
+  {
+   "t": 374.16,
+   "d": 6.56,
+   "phrase": "case study",
+   "ipa": "/ˈkeɪs ˌstʌd.i/",
+   "quote": "but it's really a tradition now. This is not life or death, but it is an interesting case study",
+   "meaning_vi": "bài học thực tế, trường hợp điển hình",
+   "usage_vi": "Rất phù hợp trong IELTS Writing và Speaking để ví von một sự việc cụ thể như một bài học phân tích.",
+   "example_en": "This campaign serves as a fascinating case study in viral marketing.",
+   "example_vi": "Chiến dịch này đóng vai trò như một bài học thực tế thú vị về tiếp thị lan truyền."
+  },
+  {
+   "t": 380.72,
+   "d": 7.52,
+   "phrase": "soften the image of something",
+   "ipa": "/ˈsɑː.fən ðə ˈɪm.ɪdʒ əv ˈsʌm.θɪŋ/",
+   "quote": "for how to soften the image of a incredibly dark thing that our government feels like it has to do,",
+   "meaning_vi": "làm dịu đi hình ảnh của cái gì",
+   "usage_vi": "Dùng trong chủ đề PR, thương hiệu hoặc chính trị khi muốn tạo thiện cảm cho một hình tượng cứng nhắc.",
+   "example_en": "The tech firm launched a charity project to soften its corporate image.",
+   "example_vi": "Công ty công nghệ đã khởi động một dự án thiện nguyện để làm dịu đi hình ảnh doanh nghiệp của mình."
+  }
+ ]
+}
