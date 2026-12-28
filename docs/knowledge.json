@@ -1,36 +1,36 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Vũ trụ",
-   "title": "Hành tinh nào có một năm ngắn hơn một ngày?",
-   "body": "Sao Kim quay quanh trục của chính nó cực kỳ chậm, mất tới 243 ngày Trái Đất để hoàn thành một vòng tự quay. Trong khi đó, hành tinh này chỉ mất khoảng 225 ngày để đi hết một vòng quanh Mặt Trời."
-  },
-  {
    "topic": "Cơ thể người",
-   "title": "Mũi của bạn có khả năng ghi nhớ tới một nghìn tỷ mùi hương",
-   "body": "Bộ não con người có thể phân biệt và ghi nhớ một nghìn tỷ mùi hương khác nhau. Khả năng này mạnh mẽ hơn rất nhiều so với thị giác và thính giác, đồng thời gắn liền trực tiếp với các vùng não xử lý cảm xúc."
-  },
-  {
-   "topic": "Lịch sử thế giới",
-   "title": "Nữ hoàng Cleopatra sống gần thời đại ra đời của iPhone hơn",
-   "body": "Nữ hoàng Cleopatra sinh ra vào khoảng năm 69 trước Công nguyên, thời gian này gần với thời điểm phát minh ra iPhone hơn là khoảng thời gian Đại kim tự tháp Giza được xây dựng."
+   "title": "Xương của bạn thực ra nhiều hơn khi bạn lớn lên?",
+   "body": "Khi mới sinh ra, cơ thể một em bé có khoảng 300 chiếc xương. Tuy nhiên, khi trưởng thành, con số này giảm xuống còn 206 do nhiều xương nhỏ đã tự động hợp nhất lại với nhau trong quá trình phát triển."
   },
   {
    "topic": "Động vật",
-   "title": "Loài thú nào có thể nhảy xa gấp nhiều lần cơ thể?",
-   "body": "Chuột túi kangaroo sở hữu đôi chân cực kỳ mạnh mẽ, cho phép chúng nhảy xa tới gần mười mét chỉ trong một cú bật duy nhất. Chúng sử dụng đuôi làm bánh lái để giữ thăng bằng hoàn hảo khi đang ở trên không trung."
+   "title": "Loài bạch tuộc sở hữu tới ba trái tim và máu màu xanh?",
+   "body": "Bạch tuộc là sinh vật vô cùng kỳ lạ khi có đến ba trái tim để bơm máu đi khắp cơ thể. Hơn nữa, do sử dụng gốc đồng thay vì gốc sắt để vận chuyển oxy, máu của chúng có màu xanh dương đặc trưng."
+  },
+  {
+   "topic": "Địa lý",
+   "title": "Sa mạc lớn nhất thế giới không hề có cát và rất lạnh?",
+   "body": "Nhiều người lầm tưởng sa mạc lớn nhất là Sahara, nhưng thực chất danh hiệu này thuộc về Nam Cực. Đây là một sa mạc lạnh giá, khô hạn bậc nhất hành tinh và toàn bộ bề mặt được bao phủ bởi băng tuyết dày."
   },
   {
    "topic": "Ẩm thực",
-   "title": "Món kẹo marshmallow ban đầu được làm từ nhựa cây",
-   "body": "Nguồn gốc của kẹo marshmallow bắt nguồn từ Ai Cập cổ đại, nơi người ta trộn nhựa từ rễ cây dâm bụt đầm lầy với mật ong và các loại hạt. Công thức truyền thống này tạo ra một loại dược liệu trị ho quý giá thay vì món ăn vặt."
+   "title": "Nguồn gốc thực sự bất ngờ của chiếc bánh sừng bò croissant?",
+   "body": "Dù gắn liền với ẩm thực Pháp, bánh croissant thực chất lại bắt nguồn từ Áo với tên gọi Kipferl. Món bánh này được tạo ra để kỷ niệm chiến thắng trước đế quốc Ottoman, lấy cảm hứng từ hình bán nguyệt trên cờ của họ."
   },
   {
-   "topic": "Marketing",
-   "title": "Mã vạch đầu tiên trên thế giới được quét để bán món gì?",
-   "body": "Sản phẩm đầu tiên trong lịch sử được quét mã vạch UPC tại một siêu thị vào năm 1974 là một gói kẹo cao su Wrigley. Sự kiện này đã mở ra cuộc cách mạng quản lý hàng hóa toàn cầu cho ngành bán lẻ."
+   "topic": "Lịch sử thế giới",
+   "title": "Hoàng đế La Mã từng tuyên chiến với cả vị thần biển?",
+   "body": "Hoàng đế Caligula từng ra lệnh cho các binh sĩ của mình xếp hàng dọc bờ biển và phóng lao xuống nước. Hành động kỳ lạ này là để thể hiện sự tức giận và trừng phạt vị thần biển Neptune vì đã làm gián đoạn chuyến hải quân."
+  },
+  {
+   "topic": "Khoa học",
+   "title": "Nước nóng đôi khi lại đóng băng nhanh hơn nước lạnh?",
+   "body": "Hiện tượng này được gọi là hiệu ứng Mpemba, trong đó nước ấm hoặc nước nóng đặt vào ngăn đá có thể chuyển thành băng nhanh hơn nước lạnh trong cùng điều kiện. Các nhà khoa học vẫn đang tranh luận về nguyên nhân chính xác của hiện tượng lạ này."
   }
  ]
 }
