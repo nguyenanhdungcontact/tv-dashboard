@@ -1,17 +1,144 @@
 {
- "date": "2026-12-29",
- "updated": "Cập nhật 11:34 thứ Ba, 29/12/2026",
- "generated_at": "2026-12-29T11:34+07:00",
+ "date": "2026-12-30",
+ "updated": "Cập nhật 00:44 thứ Tư, 30/12/2026",
+ "generated_at": "2026-12-30T00:44+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
+  {
+   "id": "hot",
+   "name": "Nổi bật",
+   "color": "--c-hot",
+   "items": [
+    {
+     "title": "Nguồn cung nhà ở quanh Vành đai 3 dự kiến tăng gấp ba sau 4 năm",
+     "summary": "Quỹ đất lớn và hạ tầng liên vùng thúc đẩy loạt khu đô thị hình thành dọc Vành đai 3, đưa nguồn cung nhà ở tại các cửa ngõ thành phố dự kiến tăng gấp ba vào năm 2030.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "06:28",
+     "link": "https://vnexpress.net/nguon-cung-nha-o-quanh-vanh-dai-3-co-the-tang-gap-ba-sau-4-nam-5158793.html"
+    },
+    {
+     "title": "Nhu cầu tuyển dụng lao động Xây dựng và Sản xuất dự báo tăng năm 2027",
+     "summary": "Nhu cầu lao động hai ngành Xây dựng và Sản xuất được dự báo tăng, nhưng doanh nghiệp không dễ tuyển dụng và giữ chân nhân sự.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "06:00",
+     "link": "https://vnexpress.net/cuoc-dua-gianh-cong-nhan-va-tho-ky-thuat-nam-2027-5161090.html"
+    },
+    {
+     "title": "Ngành hàng không Việt Nam lần đầu vượt mốc một triệu chuyến bay",
+     "summary": "Năm 2026, ngành hàng không Việt Nam lần đầu đạt sản lượng điều hành 1.003.846 chuyến, tăng gần 8% so với năm trước.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "16:58",
+     "link": "https://vnexpress.net/hang-khong-viet-nam-vuot-moc-dieu-hanh-mot-trieu-chuyen-bay-5161517.html"
+    },
+    {
+     "title": "Thủ tướng yêu cầu không chạy theo phong trào đầu tư sân bay và cảng biển",
+     "summary": "Năm 2027, Thủ tướng yêu cầu ngành tài chính huy động và phân bổ nguồn lực hiệu quả, đánh giá kỹ các đề xuất đầu tư để tránh lãng phí.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/thu-tuong-khong-chay-theo-phong-trao-lam-san-bay-cang-bien-khu-thuong-mai-tu-do-10026122920351663.htm"
+    },
+    {
+     "title": "Metro số 1 TP.HCM miễn phí toàn bộ vé và tăng chuyến dịp Tết Dương lịch",
+     "summary": "Công ty Đường sắt Đô thị số 1 tăng chuyến và miễn phí 100% vé tuyến metro số 1 nhân dịp Tết Dương lịch 2027 để phục vụ người dân.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/metro-so-1-tphcm-mien-ve-ngay-1-1-2027-chay-them-chuyen-phuc-vu-nguoi-dan-don-nam-moi-10026122920324376.htm"
+    },
+    {
+     "title": "Thuế VAT trở lại mức 10% khiến nhiều đơn vị điều chỉnh giá bán",
+     "summary": "Việc thuế giá trị gia tăng quay về mức 10% khiến một số đơn vị kinh doanh cân nhắc điều chỉnh giá và tranh thủ nhập hàng trước thời hạn.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/vat-tang-tro-lai-10-gia-ruc-rich-tang-nhieu-noi-tranh-thu-mua-truoc-gio-g-100261228213006242.htm"
+    },
+    {
+     "title": "Việt Nam đề xuất hai sáng kiến tại Hội nghị cấp cao Mê Kông - Lan Thương",
+     "summary": "Phát triển chuỗi cung ứng nông sản chất lượng cao và kết nối thanh niên 6 nước là hai sáng kiến được đề xuất tại hội nghị.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "29/12",
+     "time": "19:51",
+     "link": "https://thanhnien.vn/hai-sang-kien-cua-viet-nam-tai-hoi-nghi-cap-cao-me-kong-lan-thuong-185261229191537417.htm"
+    }
+   ]
+  },
   {
    "id": "money",
    "name": "Kinh tế",
    "color": "--c-work",
    "items": [
     {
-     "title": "Nhà đầu tư có sáu tháng để dừng giao dịch trên các sàn tiền số không phép",
-     "summary": "Sau khi sàn crypto đầu tiên được cấp phép, nhà đầu tư phải chuyển tài sản về hệ thống nội địa để tránh mức xử phạt hành chính theo quy định.",
+     "title": "Nhiều thay đổi về thuế và phí áp dụng từ năm 2027",
+     "summary": "Nhiều hàng hóa trở lại mức thuế VAT 10%, rượu bia và nước ngọt chịu thuế cao hơn, trong khi đất bỏ hoang bắt đầu bị đánh thuế.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "30/12",
+     "time": "00:05",
+     "link": "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html"
+    },
+    {
+     "title": "Kim ngạch xuất khẩu rau quả Việt Nam lần đầu vượt mốc 10 tỷ USD",
+     "summary": "Xuất khẩu rau quả Việt Nam ghi nhận cột mốc mới khi tất cả các thị trường lớn đều tăng mạnh sức mua.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "30/12",
+     "time": "00:01",
+     "link": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html"
+    },
+    {
+     "title": "Thu ngân sách nhà nước lần đầu vượt mốc 3 triệu tỷ đồng",
+     "summary": "Thu ngân sách cả năm ước đạt 3,134 triệu tỷ đồng, vượt xa dự toán và tăng trưởng mạnh so với năm trước đó.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "20:27",
+     "link": "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html"
+    },
+    {
+     "title": "Thị trường chứng khoán bật tăng mạnh mẽ từ đáy một năm rưỡi",
+     "summary": "Lực cầu bắt đáy xuất hiện trong phiên chiều giúp VN-Index hồi phục đáng kể, trái với lo ngại giảm sâu của thị trường.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "15:43",
+     "link": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html"
+    },
+    {
+     "title": "Những lưu ý quan trọng về thuế dành cho cá nhân và hộ kinh doanh",
+     "summary": "Người nộp thuế cần hoàn thiện hồ sơ người phụ thuộc, hoàn thành nghĩa vụ tài chính và cập nhật mức thuế VAT mới trên hệ thống.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "15:25",
+     "link": "https://vnexpress.net/ca-nhan-ho-kinh-doanh-luu-y-gi-ve-thue-truoc-ngay-1-1-2027-5161296.html"
+    },
+    {
+     "title": "Nhà đầu tư có sáu tháng để dừng giao dịch trên sàn tiền số không phép",
+     "summary": "Sau khi sàn tiền số đầu tiên được cấp phép, nhà đầu tư có thời hạn chuyển đổi trước khi các hệ thống không phép bị xử phạt.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -20,8 +147,8 @@
      "link": "https://vnexpress.net/nha-dau-tu-con-6-thang-de-dung-giao-dich-tren-san-crypto-khong-phep-5161198.html"
     },
     {
-     "title": "Người dân có thể thanh toán hóa đơn thiết yếu trực tiếp qua ứng dụng VNeID",
-     "summary": "Tài khoản định danh điện tử mức độ hai cho phép tra cứu và thanh toán tiền điện, nước cùng các dịch vụ khác bằng mã QR ngân hàng.",
+     "title": "Người dân có thể thanh toán hóa đơn thiết yếu trực tiếp qua VNeID",
+     "summary": "Tài khoản định danh điện tử mức độ 2 cho phép người dùng tra cứu và thanh toán điện, nước, viễn thông và bảo hiểm nhanh chóng.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -30,34 +157,44 @@
      "link": "https://vnexpress.net/nguoi-dan-co-the-dong-tien-dien-nuoc-bao-hiem-qua-vneid-5161195.html"
     },
     {
-     "title": "Giá vàng miếng và vàng nhẫn trong nước đồng loạt giảm mạnh đầu tuần",
-     "summary": "Thị trường vàng trong nước điều chỉnh giảm sâu theo đà đi xuống của thế giới khi đồng USD duy trì sức mạnh.",
+     "title": "Khu công nghệ cao TP.HCM đặt mục tiêu thu hút 1,6 tỷ USD vốn mới",
+     "summary": "Ban quản lý kỳ vọng gia tăng nguồn vốn đầu tư cấp mới và duy trì giá trị sản xuất lớn trong năm 2027.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "29/12",
-     "time": "11:34",
-     "link": "https://tuoitre.vn/gia-vang-hom-nay-29-12-the-gioi-hut-hoi-vang-trong-nuoc-dong-loat-giam-11-trieu-dong-luong-100261229070839012.htm"
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/khu-cong-nghe-cao-tphcm-muon-thu-hut-16-ti-usd-von-moi-nam-2027-100261229173850188.htm"
     },
     {
-     "title": "TP.HCM khép lại năm 2026 với nhiều giải thưởng du lịch toàn cầu",
-     "summary": "Thành phố lần đầu được vinh danh là điểm đến hàng đầu thế giới và dẫn đầu toàn cầu về mảng ẩm thực đường phố trong năm qua.",
+     "title": "Ngành điện TP.HCM đầu tư mạnh hạ tầng phục vụ tăng trưởng hai con số",
+     "summary": "Tổng công ty Điện lực TP.HCM triển khai các giải pháp nâng cấp lưới điện và chuyển đổi số để đáp ứng nhu cầu phụ tải tăng cao.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "29/12",
-     "time": "11:34",
-     "link": "https://tuoitre.vn/nam-2026-dai-thang-tphcm-ghi-dau-an-tren-ban-do-du-lich-the-gioi-100261229052904485.htm"
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/nganh-dien-tphcm-dau-tu-manh-luoi-dien-cho-muc-tieu-tang-truong-hai-con-so-100261229095915616.htm"
     },
     {
-     "title": "Tồn kho chung cư thương mại tăng cao đòi hỏi dòng tiền phải tái cơ cấu",
-     "summary": "Lượng nhà ở tồn đọng tại các dự án tăng mạnh so với cùng kỳ, tạo áp lực lớn lên khả năng thanh khoản của thị trường địa ốc.",
+     "title": "TP.HCM đặt mục tiêu tăng trưởng GRDP từ 10,5% đến 11% trong năm 2027",
+     "summary": "Thành phố phấn đấu vượt mức chỉ tiêu do Trung ương giao và sẽ thông qua các nghị quyết quan trọng về phát triển đô thị.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "29/12",
-     "time": "11:34",
-     "link": "https://tuoitre.vn/bai-toan-chung-cu-cuoi-nam-tai-co-cau-de-khoi-thong-dong-tien-100261229091635274.htm"
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/nam-2027-se-la-nam-tang-toc-but-pha-cua-tphcm-100261229170156761.htm"
+    },
+    {
+     "title": "Đề xuất miễn thuế nhập khẩu đơn hàng online nhỏ lẻ gây nhiều tranh luận",
+     "summary": "Giới kinh doanh đặt câu hỏi liệu mức trần áp dụng có ngăn được tình trạng chia nhỏ đơn hàng để né thuế hay không.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/mien-thue-nhap-khau-don-hang-online-khong-qua-1-trieu-muc-tran-48-trieu-dong-nam-co-du-chan-chia-nho-don-hang-10026122916401137.htm"
     }
    ]
   },
@@ -67,44 +204,84 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Việt Nam chính thức có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
-     "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom nhận giấy phép hoạt động, trở thành đơn vị đầu tiên cung cấp dịch vụ tổ chức thị trường này tại Việt Nam.",
+     "title": "Sinh viên phát hiện lỗ hổng bảo mật trên thiết bị thu phát của Starlink",
+     "summary": "Hai sinh viên nghiên cứu thành công cách truy cập vào hệ thống ăng-ten vệ tinh mà không cần tiếp cận vật lý.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "19:00",
+     "link": "https://vnexpress.net/hai-sinh-vien-hack-thanh-cong-ang-ten-starlink-5161534.html"
+    },
+    {
+     "title": "Tỷ lệ người dùng sở hữu chữ ký số tại Việt Nam tăng mạnh",
+     "summary": "Số lượng chứng thư số cấp mới ghi nhận mức tăng trưởng cao khi dịch vụ xác thực số ngày càng phổ biến.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "13:42",
+     "link": "https://vnexpress.net/hon-70-nguoi-viet-co-chu-ky-so-5161418.html"
+    },
+    {
+     "title": "Nhiều cuộc tấn công mạng quy mô lớn nhắm vào hạ tầng thiết yếu",
+     "summary": "Hàng loạt sự cố an ninh mạng ghi nhận sự tham gia của các công nghệ tự động hóa trong giai đoạn cuối năm.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "08:00",
+     "link": "https://vnexpress.net/hacker-khuay-dao-the-gioi-nhung-ngay-cuoi-nam-5160890.html"
+    },
+    {
+     "title": "Cụm từ liên quan đến việc bị AI thay thế thành từ của năm tại Nhật Bản",
+     "summary": "Giới chuyên môn và cộng đồng mạng Nhật Bản chọn từ khóa phản ánh sự lo ngại về việc công nghệ trí tuệ nhân tạo soán ngôi.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "06:14",
+     "link": "https://vnexpress.net/bi-ai-thay-the-thanh-tu-cua-nam-2026-tai-nhat-ban-5161153.html"
+    },
+    {
+     "title": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+     "summary": "Một doanh nghiệp trong nước vừa nhận giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản số chính thức.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "29/12",
-     "time": "11:34",
+     "date": "30/12",
+     "time": "00:44",
      "link": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
     },
     {
-     "title": "Google triển khai biện pháp bảo vệ Gemini trước nguy cơ AI phá vỡ mã hóa",
-     "summary": "Hãng công nghệ bắt đầu tăng cường an ninh trên các mô hình AI mới để ngăn chặn việc bị lợi dụng tấn công các hệ thống mã hóa bảo mật.",
+     "title": "Google triển khai biện pháp ngăn AI phá vỡ các hệ thống mã hóa",
+     "summary": "Các mô hình ngôn ngữ lớn được tích hợp lớp bảo vệ mới nhằm tránh bị lợi dụng tấn công các dịch vụ bảo mật.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "29/12",
-     "time": "11:34",
+     "date": "30/12",
+     "time": "00:44",
      "link": "https://tuoitre.vn/google-tang-cuong-bao-ve-gemini-truoc-nguy-co-ai-pha-vo-ma-hoa-100261228111255485.htm"
     },
     {
-     "title": "Đà Nẵng bắt đầu thử nghiệm dịch vụ giao hàng bằng thiết bị bay không người lái",
-     "summary": "Thành phố phối hợp với các doanh nghiệp công nghệ triển khai thử nghiệm UAV nhằm thúc đẩy kinh tế tầm thấp và hoạt động vận chuyển mới.",
+     "title": "Mô hình doanh nghiệp một người vận hành nhờ AI được dự báo bùng nổ",
+     "summary": "Trí tuệ nhân tạo tạo đà cho sự phát triển của các doanh nghiệp siêu nhỏ có quy mô nhân sự tối giản trong năm tới.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "28/12",
-     "time": "16:59",
-     "link": "https://vnexpress.net/da-nang-thi-diem-giao-hang-bang-uav-5161147.html"
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm"
     },
     {
-     "title": "Nhà toán học Terence Tao cảnh báo rủi ro béo phì nhận thức do phụ thuộc AI",
-     "summary": "Việc tiếp nhận quá nhiều giải pháp sẵn có từ trí tuệ nhân tạo khiến não bộ thiếu sự rèn luyện và đối mặt với nguy cơ trì trệ.",
+     "title": "Thiết bị mạng 5G 'Make in Vietnam' vươn ra thị trường quốc tế",
+     "summary": "Các sản phẩm hạ tầng viễn thông do doanh nghiệp Việt nghiên cứu đã nhận được đơn hàng từ nhiều quốc gia.",
      "points": [],
      "why": "",
-     "source": "VnExpress",
-     "date": "28/12",
-     "time": "16:00",
-     "link": "https://vnexpress.net/gs-terence-tao-phu-thuoc-ai-co-the-gay-beo-phi-nhan-thuc-5160960.html"
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm"
     }
    ]
   },
@@ -114,24 +291,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "PMAX được xướng tên ở nhiều hạng mục tại Vạn Xuân Awards 2026",
-     "summary": "PMAX ghi dấu ấn tại Vạn Xuân Awards 2026 khi bốn lần nhận giải thưởng quan trọng, trong đó có lần thứ hai đạt danh hiệu Công ty truyền thông kỹ thuật số xuất sắc.",
+     "title": "Áp lực chi phí quảng cáo và cuộc đua hoa hồng của môi giới bất động sản",
+     "summary": "Phía sau những con số giao dịch khủng trên mạng xã hội là áp lực gồng lỗ chi phí truyền thông và chia sẻ hoa hồng.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "29/12",
-     "time": "11:34",
-     "link": "https://tuoitre.vn/pmax-dat-cu-dup-tai-van-xuan-awards-2026-100261228195249383.htm"
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/theo-dau-dong-tien-cho-moi-gioi-bat-dong-san-he-lo-chieu-cat-mau-giu-khach-gong-minh-quang-cao-100261228082744914.htm"
     },
     {
-     "title": "Năm 2027 chứng kiến sự bùng nổ của mô hình doanh nghiệp một người nhờ AI",
-     "summary": "Sự phát triển mạnh mẽ của trí tuệ nhân tạo được dự báo sẽ tạo điều kiện cho một cá nhân vận hành toàn bộ quy mô doanh nghiệp trong thời gian tới.",
+     "title": "Giải pháp chứng thực chữ ký số của Việt Nam nhận giải thưởng lớn",
+     "summary": "Nhiều nền tảng công nghệ trong nước được vinh danh nhờ tối ưu hóa quy trình ký số cho các tổ chức và doanh nghiệp.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "29/12",
-     "time": "11:34",
-     "link": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm"
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/vnpay-ca-vao-top-5-dich-vu-chung-thuc-chu-ky-so-tot-nhat-nam-2026-100261229191127298.htm"
+    },
+    {
+     "title": "Doanh nghiệp Việt tìm lời giải chuyển hóa năng lực kỹ thuật thành lợi thế",
+     "summary": "Nhiều đơn vị cần chiến lược bài bản hơn để đưa sản phẩm công nghệ và kỹ thuật tiếp cận thị trường hiệu quả.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/tim-giai-phap-cho-nhieu-doanh-nghiep-viet-co-nang-luc-ky-thuat-nhung-chua-tao-duoc-loi-the-canh-tranh-100261229175707845.htm"
+    },
+    {
+     "title": "Mã độc tự động đổi lệnh chuyển tiền gây thiệt hại lớn cho doanh nghiệp",
+     "summary": "Các chiến dịch tấn công nhắm vào bộ phận kế toán tạo ra rủi ro lớn về dòng tiền và quy trình tài chính nội bộ.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/ma-doc-tu-chuyen-tien-doanh-nghiep-nga-thiet-hai-hang-ti-ruble-100261224223858867.htm"
     }
    ]
   },
@@ -141,44 +338,64 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Thiền sư Bhutan cho rằng bình an nội tại không xuất phát từ sự giàu có",
-     "summary": "Nhiếp chính vương Gyalwa Dokhampa nhận định con người vẫn cảm thấy cô đơn khi đo đếm giá trị bản thân bằng vật chất và sự so sánh.",
+     "title": "Diễn viên Nhật Bản bất ngờ khi được hàng xóm mời ăn lẩu tại chung cư",
+     "summary": "Nghe tiếng nhạc lớn ngoài hành lang, một nghệ sĩ người nước ngoài đã vô cùng ngạc nhiên khi được mời tham gia bữa ăn chung.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "29/12",
-     "time": "00:00",
-     "link": "https://vnexpress.net/thien-su-bhutan-binh-an-den-tu-tam-khong-phai-nho-giau-co-5160595.html"
+     "time": "12:27",
+     "link": "https://vnexpress.net/dien-vien-nhat-bat-ngo-vi-duoc-moi-an-lau-o-sanh-chung-cu-viet-nam-5161404.html"
     },
     {
-     "title": "Khoa học Mỹ chỉ ra lợi ích của việc thực hiện thiền chánh niệm mỗi ngày",
-     "summary": "Chỉ với thời gian ngắn thực hành thiền, hoạt động não bộ liên quan đến khả năng nhận biết lỗi sai được cải thiện đáng kể.",
+     "title": "Tàu hỏa hơi nước lịch sử chuẩn bị đón khách trở lại qua đèo Hải Vân",
+     "summary": "Sau thời gian chạy thử nghiệm, đoàn tàu cổ phục vụ du lịch chính thức quay lại hoạt động vào đầu năm sau.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "29/12",
+     "time": "20:00",
+     "link": "https://vnexpress.net/tau-hoi-nuoc-66-tuoi-truoc-ngay-don-khach-tro-lai-5161396.html"
+    },
+    {
+     "title": "Làng nghề tận dụng vật liệu thừa phát triển mô hình du lịch cộng đồng",
+     "summary": "Địa phương khai thác các sản phẩm thủ công từ vật liệu tái chế nhằm tạo thêm sinh kế cho người dân và thu hút khách.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/bien-luoi-vun-thanh-san-pham-du-lich-100261229193810457.htm"
+    },
+    {
+     "title": "Nhiếp ảnh gia mang máy ảnh đắt tiền ra phố đi bộ chụp ảnh miễn phí",
+     "summary": "Nhiều người dân và du khách tại khu vực trung tâm thành phố bất ngờ nhận được những bức ảnh kỷ niệm hoàn toàn miễn phí.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "29/12",
-     "time": "09:59",
-     "link": "https://thanhnien.vn/nhom-nha-khoa-hoc-my-phat-hien-loi-ich-cua-20-phut-thien-chanh-niem-18526122907412205.htm"
+     "time": "19:00",
+     "link": "https://thanhnien.vn/mang-may-anh-gan-100-trieu-dong-den-nha-tho-duc-ba-chup-anh-mien-phi-185261228133826186.htm"
     },
     {
-     "title": "Quán ốc độc đáo ở làng chài Quy Nhơn bán theo lượng hải sản đánh bắt",
-     "summary": "Quán ăn nhỏ tại địa phương chỉ mở bán vài giờ mỗi ngày với thực đơn thay đổi hoàn toàn phụ thuộc vào chuyến đi biển của ngư dân.",
+     "title": "Hồ Xuân Hương lần đầu tổ chức trình diễn thể thao dưới nước đón năm mới",
+     "summary": "Thành phố Đà Lạt chuẩn bị sự kiện trình diễn mô tô nước và ván bay phục vụ người dân trong thời khắc chuyển giao năm mới.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
-     "date": "29/12",
-     "time": "11:25",
-     "link": "https://thanhnien.vn/quan-oc-o-lang-chai-quy-nhon-ghe-ve-co-hai-san-gi-thi-ban-mon-do-185261224120554097.htm"
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/lan-dau-trinh-dien-jetski-flyboard-tren-ho-xuan-huong-don-nam-moi-2027-10026122917055195.htm"
     },
     {
-     "title": "Áo bà ba truyền thống kết hợp phụ kiện hiện đại tạo dấu ấn riêng",
-     "summary": "Sự kết hợp giữa chất liệu lụa mềm mại và tư duy phối màu mới giúp trang phục truyền thống trở thành lựa chọn thời trang ấn tượng.",
+     "title": "Đà Lạt đứng đầu danh sách điểm đến được khách Việt chọn dịp nghỉ lễ",
+     "summary": "Thành phố sương mù tiếp tục là lựa chọn hàng đầu của nhiều gia đình và cặp đôi trong kỳ nghỉ ngắn ngày.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
-     "date": "29/12",
-     "time": "10:00",
-     "link": "https://thanhnien.vn/giu-tron-net-duyen-tham-voi-ao-ba-ba-185261227183410757.htm"
+     "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/top-5-diem-den-duoc-khach-viet-yeu-thich-dip-tet-duong-lich-da-lat-dung-dau-100261229162338411.htm"
     }
    ]
   },
@@ -188,44 +405,24 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Văn hóa hòa bình bắt đầu từ những ứng xử nhỏ trong đời sống hằng ngày",
-     "summary": "Sự thấu hiểu và cách giao tiếp nhẹ nhàng với mọi người xung quanh chính là nền tảng vững chắc để xây dựng sự hòa hợp xã hội.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "29/12",
-     "time": "11:13",
-     "link": "https://thanhnien.vn/van-hoa-hoa-binh-tren-khong-gian-so-tap-2-dung-lai-mot-nhip-truoc-khi-phan-xet-185261221125106971.htm"
-    },
-    {
-     "title": "Hành trình đứng lên sau thất bại của người sáng lập trung tâm nghề",
-     "summary": "Vượt qua giai đoạn nợ nần và khủng hoảng sự nghiệp, một cá nhân đã xây dựng thành công cơ sở đào tạo việc làm cho người khuyết tật.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "29/12",
-     "time": "10:00",
-     "link": "https://thanhnien.vn/anh-chuyen-xe-lan-va-nhung-lan-lam-lai-tu-dau-185261228214731426.htm"
-    },
-    {
-     "title": "Sinh viên Việt Nam giành giải quốc tế với phim hoạt hình về nghệ thuật hát bội",
-     "summary": "Tác phẩm hoạt hình 3D lấy cảm hứng từ bộ môn nghệ thuật truyền thống đã xuất sắc giành giải thưởng đặc biệt tại đấu trường quốc tế.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "29/12",
-     "time": "11:00",
-     "link": "https://thanhnien.vn/sv-dh-duy-tan-gianh-giai-quoc-te-voi-phim-hoat-hinh-3d-ve-hat-boi-185261229100745343.htm"
-    },
-    {
-     "title": "Vườn quốc gia Bạch Mã kỷ niệm hành trình ba thập kỷ bảo vệ hệ sinh thái",
-     "summary": "Bộ phim tài liệu ghi lại nỗ lực giữ gìn mảng xanh, cứu hộ động vật và phát triển du lịch sinh thái bền vững trong suốt 35 năm qua.",
+     "title": "Người phụ nữ mắc bệnh hiểm nghèo gửi tặng trứng gà tri ân nhà hảo tâm",
+     "summary": "Sau khi nhận được sự hỗ trợ để vượt qua khó khăn mùa thiên tai, người phụ nữ đã gửi quà quê để cảm ơn mạnh thường quân.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
+     "date": "30/12",
+     "time": "00:44",
+     "link": "https://tuoitre.vn/duoc-tang-40-con-ga-giong-sau-lu-nay-nguoi-phu-nu-bi-ung-thu-goi-tang-an-nhan-300-qua-trung-ga-10026122918525286.htm"
+    },
+    {
+     "title": "Chàng trai vượt mưa lũ chăm sóc bạn gái mắc bệnh hiểm nghèo suốt nhiều năm",
+     "summary": "Câu chuyện tình cảm bền bỉ qua hơn một thập kỷ của cặp đôi tại miền Trung thu hút nhiều sự quan tâm từ cộng đồng.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
      "date": "29/12",
-     "time": "11:34",
-     "link": "https://tuoitre.vn/bach-ma-35-nam-giu-rung-xanh-kien-tao-di-san-ben-vung-10026122908461688.htm"
+     "time": "19:02",
+     "link": "https://thanhnien.vn/chuyen-tinh-14-nam-ben-ban-gai-suy-than-giai-doan-cuoi-muon-ghe-di-vien-giua-mua-lu-185261229180952536.htm"
     }
    ]
   }

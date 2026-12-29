@@ -1,36 +1,36 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Lịch sử Việt Nam",
-   "title": "Vị trạng nguyên đặc biệt không lấy vợ suốt đời",
-   "body": "Trạng nguyên Nguyễn Hiền nổi tiếng thông minh xuất chúng từ nhỏ. Sau khi đỗ đạt cao, ông từng từ chối về quê vinh歸 vì lý do riêng và dành trọn đời cống hiến cho triều đình nhà Trần."
+   "topic": "Vũ trụ",
+   "title": "Mưa sắt nóng chảy ở một thế giới xa xôi",
+   "body": "Hành tinh ngoại lai WASP-76b nóng đến mức ban ngày kim loại bay hơi, rồi ngưng tụ thành những giọt mưa sắt rơi xuống phần tối của hành tinh."
+  },
+  {
+   "topic": "Lịch sử thế giới",
+   "title": "Nguồn gốc bất ngờ của chiếc nĩa ăn uống",
+   "body": "Khi chiếc nĩa đầu tiên xuất hiện ở châu Âu vào thế kỷ 11, người dân đã coi đó là sự xúc phạm thần linh và ghê tởm vì cho rằng con người chỉ nên dùng tay."
+  },
+  {
+   "topic": "Động vật",
+   "title": "Loài cá biết sử dụng công cụ để sinh tồn",
+   "body": "Cá voi lưng gù tạo ra những tấm lưới bằng bong bóng khí để vây bắt đàn cá nhỏ, thể hiện khả năng phối hợp săn mồi vô cùng tinh vi."
   },
   {
    "topic": "Cơ thể người",
-   "title": "Đôi mắt bạn có khả năng kỳ diệu về màu sắc",
-   "body": "Võng mạc con người có thể phân biệt tới hàng triệu sắc thái màu khác nhau. Đặc biệt, phụ nữ mang gen đột biến hiếm có thể nhìn thấy hàng trăm triệu màu mà người bình thường không bao giờ cảm nhận được."
+   "title": "Bộ não con người tiêu thụ năng lượng đáng kinh ngạc",
+   "body": "Dù chỉ chiếm khoảng 2% trọng lượng cơ thể, bộ não của bạn lại tiêu thụ đến 20% tổng năng lượng, chủ yếu dùng để duy trì hoạt động của các tế bào thần kinh."
   },
   {
    "topic": "Địa lý",
-   "title": "Hồ nước ngọt khổng lồ có loài cá mập nước mặn sinh sống",
-   "body": "Hồ Nicaragua nổi tiếng thế giới vì là nơi duy nhất chứa các loài cá mập đại dương dù hoàn toàn là nước ngọt. Nguyên nhân là do các hoạt động kiến tạo địa chất từng biến vịnh biển thành hồ nội địa."
+   "title": "Đảo độc lập bị bỏ quên giữa đại dương",
+   "body": "Đảo Bouvet được mệnh danh là hòn đảo hoang vắng nhất thế giới, nằm cô lập giữa Nam Đại dương và thuộc quyền sở hữu của Na Uy nhưng không có người ở."
   },
   {
-   "topic": "Ẩm thực",
-   "title": "Món phở truyền thống từng có một biến tấu lạ lùng",
-   "body": "Vào những năm giữa thế kỷ 20, ở Hà Nội từng xuất hiện món phở xào không cần nước dùng nhưng lại kết hợp với khoai tây chiên. Đây là sự giao thoa ẩm thực độc đáo trong giai đoạn nhiều biến động."
-  },
-  {
-   "topic": "Marketing",
-   "title": "Chiêu trò quảng cáo tạo nên cơn sốt củ cải đường",
-   "body": "Vào thời kỳ phong tỏa kinh tế châu Âu thế kỷ 19, các nhà quảng cáo đã khéo léo biến củ cải đường thành biểu tượng ngọt ngào thay thế đường mía quý hiếm, tạo ra một trong những chiến dịch thành công nhất."
-  },
-  {
-   "topic": "Tâm lý học",
-   "title": "Hiện tượng não bộ tạo ra ký ức giả một cách hoàn hảo",
-   "body": "Bộ não con người có xu hướng tự động lấp đầy những khoảng trống trong ký ức bằng các chi tiết tưởng tượng. Do đó, bạn hoàn toàn có thể nhớ rất rõ một sự kiện chưa từng xảy ra trong đời thực."
+   "topic": "Công nghệ",
+   "title": "Mật khẩu đầu tiên trong lịch sử máy tính",
+   "body": "Hệ thống mật khẩu máy tính đầu tiên được ra mắt vào năm 1961 tại Viện Công nghệ Massachusetts nhằm cho phép nhiều người dùng chung một máy tính lớn."
   }
  ]
 }
