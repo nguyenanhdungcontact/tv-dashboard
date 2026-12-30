@@ -1,36 +1,36 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
    "topic": "Vũ trụ",
-   "title": "Mưa sắt nóng chảy ở một thế giới xa xôi",
-   "body": "Hành tinh ngoại lai WASP-76b nóng đến mức ban ngày kim loại bay hơi, rồi ngưng tụ thành những giọt mưa sắt rơi xuống phần tối của hành tinh."
-  },
-  {
-   "topic": "Lịch sử thế giới",
-   "title": "Nguồn gốc bất ngờ của chiếc nĩa ăn uống",
-   "body": "Khi chiếc nĩa đầu tiên xuất hiện ở châu Âu vào thế kỷ 11, người dân đã coi đó là sự xúc phạm thần linh và ghê tởm vì cho rằng con người chỉ nên dùng tay."
-  },
-  {
-   "topic": "Động vật",
-   "title": "Loài cá biết sử dụng công cụ để sinh tồn",
-   "body": "Cá voi lưng gù tạo ra những tấm lưới bằng bong bóng khí để vây bắt đàn cá nhỏ, thể hiện khả năng phối hợp săn mồi vô cùng tinh vi."
+   "title": "Hành tinh nào có một năm ngắn hơn một ngày của chính nó?",
+   "body": "Sao Kim quay quanh trục của chính nó cực kỳ chậm, mất tới 243 ngày Trái Đất để hoàn thành một vòng quay. Trong khi đó, hành tinh này chỉ mất khoảng 225 ngày để đi hết một vòng quanh Mặt Trời."
   },
   {
    "topic": "Cơ thể người",
-   "title": "Bộ não con người tiêu thụ năng lượng đáng kinh ngạc",
-   "body": "Dù chỉ chiếm khoảng 2% trọng lượng cơ thể, bộ não của bạn lại tiêu thụ đến 20% tổng năng lượng, chủ yếu dùng để duy trì hoạt động của các tế bào thần kinh."
+   "title": "Mũi của bạn có khả năng ghi nhớ tới một nghìn tỷ mùi hương",
+   "body": "Khứu giác con người tinh nhạy hơn chúng ta tưởng rất nhiều. Não bộ có thể phân biệt và ghi nhớ khoảng một nghìn tỷ mùi hương khác nhau, vượt trội hơn hẳn so với thị giác và thính giác trong nhiều trường hợp."
+  },
+  {
+   "topic": "Lịch sử Việt Nam",
+   "title": "Bức thư của Nguyễn Trãi từng cứu sống cả một thành",
+   "body": "Trong cuộc kháng chiến chống quân Minh, Nguyễn Trãi đã dùng mưu kế viết thư thảo bằng nước keo và mỡ bôi lên lá cây. Kiến kéo đến ăn theo các nét chữ tạo thành lời đồn thiên mệnh, khiến tướng giặc hoảng sợ đầu hàng mà không cần tốn một viên đạn."
   },
   {
    "topic": "Địa lý",
-   "title": "Đảo độc lập bị bỏ quên giữa đại dương",
-   "body": "Đảo Bouvet được mệnh danh là hòn đảo hoang vắng nhất thế giới, nằm cô lập giữa Nam Đại dương và thuộc quyền sở hữu của Na Uy nhưng không có người ở."
+   "title": "Hồ nước ngọt khổng lồ có loài cá mập nước mặn sinh sống",
+   "body": "Hồ Nicaragua tại Trung Mỹ vốn là một hồ nước ngọt nhưng lại là nhà của hàng trăm con cá mập bò, một loài vốn chỉ sống ở biển. Chúng đã thích nghi hoàn hảo khi dòng sông kết nối hồ bị chặn lại bởi các hoạt động kiến tạo từ hàng triệu năm trước."
   },
   {
-   "topic": "Công nghệ",
-   "title": "Mật khẩu đầu tiên trong lịch sử máy tính",
-   "body": "Hệ thống mật khẩu máy tính đầu tiên được ra mắt vào năm 1961 tại Viện Công nghệ Massachusetts nhằm cho phép nhiều người dùng chung một máy tính lớn."
+   "topic": "Ẩm thực",
+   "title": "Nguồn gốc bất ngờ của những chiếc bánh quy fortune cookie",
+   "body": "Nhiều người lầm tưởng bánh quy may mắn có xuất xứ từ Trung Quốc nhưng thực chất chúng lại do những người thợ làm bánh gốc Nhật Bản tại California sáng tạo ra dựa trên một loại bánh truyền thống ít ngọt của Kyoto."
+  },
+  {
+   "topic": "Tâm lý học",
+   "title": "Hiện tượng deja vu xảy ra do bộ não hiểu nhầm điều gì?",
+   "body": "Cảm giác quen thuộc đến kỳ lạ khi đối diện với một khung cảnh mới thực chất là lúc não bộ nhận diện được sự tương đồng cấu trúc không gian. Hệ thần kinh vô tình ghi nhận sự trùng khớp này trước khi ý thức kịp nhận ra, tạo ra ký ức giả về một khoảnh khắc từng xảy ra."
   }
  ]
 }
