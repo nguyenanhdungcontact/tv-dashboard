@@ -11,9 +11,10 @@ struct PlannerData {
         let doneAt: Double
     }
     struct Event {
-        let title, tag, day: String
+        let id, title, tag, day: String
         let color: Int
         let days: Int
+        var when: String { days == 0 ? "hôm nay" : days < 0 ? "đã qua \(-days) ngày" : "\(days) ngày nữa" }
     }
 
     let updatedAt: Double
@@ -78,19 +79,19 @@ struct PlannerData {
     private static let lunarHolidays = [(1, 1, "Tết Nguyên Đán"), (15, 1, "Rằm tháng Giêng"), (10, 3, "Giỗ Tổ Hùng Vương"),
         (15, 4, "Lễ Phật đản"), (5, 5, "Tết Đoan ngọ"), (15, 7, "Vu Lan"), (15, 8, "Trung thu"), (23, 12, "Ông Công Ông Táo")]
 
-    /// Everything coming up in the next 400 days, soonest first.
-    func events(from today: String) -> [Event] {
-        let end = Day.add(today, 400), years = (Int(today.prefix(4))! - 1)...(Int(end.prefix(4))! + 1)
+    /// Everything coming up in the next `span` days, soonest first.
+    func events(from today: String, span: Int = 400) -> [Event] {
+        let end = Day.add(today, span), years = (Int(today.prefix(4))! - 1)...(Int(end.prefix(4))! + 1)
         var out: [Event] = []
-        func push(_ title: String, _ tag: String, _ day: String?, _ color: Int) {
+        func push(_ id: String, _ title: String, _ tag: String, _ day: String?, _ color: Int) {
             guard let day, day >= today, day <= end else { return }
-            out.append(Event(title: title, tag: tag, day: day, color: color, days: Day.between(today, day)))
+            out.append(Event(id: id, title: title, tag: tag, day: day, color: color, days: Day.between(today, day)))
         }
         for item in items where item.isMilestone {
             guard let first = item.date else { continue }
             let tag = item.tag.isEmpty ? "o" : item.tag
             let color = (tag == "o" ? color(of: item) : nil) ?? Self.tagColors[tag] ?? Self.palette[0]
-            if item.rep.isEmpty { push(item.title, tag, first, color); continue }
+            if item.rep.isEmpty { push(item.id, item.title, tag, first, color); continue }
             let lunar = item.rep == "l" ? Lunar.of(first) : nil
             for year in years {
                 let day: String?
@@ -99,14 +100,37 @@ struct PlannerData {
                     let md = first.hasSuffix("02-29") && !leap ? "02-28" : String(first.suffix(5))
                     day = "\(year)-\(md)"
                 }
-                if let day, day >= first { push(item.title, tag, day, color) }
+                if let day, day >= first { push(item.id, item.title, tag, day, color) }
             }
         }
         for year in years {
-            for (md, name) in Self.holidays { push(name, "g", "\(year)-\(md)", Self.tagColors["g"]!) }
-            for (d, m, name) in Self.lunarHolidays { push(name, "g", Lunar.key(d, m, year), Self.tagColors["g"]!) }
+            for (md, name) in Self.holidays { push("holiday " + name, name, "g", "\(year)-\(md)", Self.tagColors["g"]!) }
+            for (d, m, name) in Self.lunarHolidays { push("holiday " + name, name, "g", Lunar.key(d, m, year), Self.tagColors["g"]!) }
         }
         return out.sorted { $0.day == $1.day ? $0.tag > $1.tag : $0.day < $1.day }
+    }
+
+    // MARK: Countdown
+
+    /// Days a countdown can be set to, each once: milestones, then giỗ and birthdays, then holidays.
+    func choices(from today: String) -> [Event] {
+        var seen = Set<String>()
+        let all = events(from: today, span: 1500).filter { seen.insert($0.id).inserted }
+        return all.filter { $0.tag == "o" } + all.filter { $0.tag == "r" || $0.tag == "b" } + all.filter { $0.tag == "g" }
+    }
+
+    /// The next time this day comes. A milestone that is over is still returned, with negative days.
+    func event(_ id: String, from today: String) -> Event? {
+        if let next = events(from: today, span: 1500).first(where: { $0.id == id }) { return next }
+        guard let item = items.first(where: { $0.id == id && $0.isMilestone }), let day = item.date else { return nil }
+        let tag = item.tag.isEmpty ? "o" : item.tag
+        return Event(id: id, title: item.title, tag: tag, day: day, color: color(of: item) ?? Self.palette[0],
+                     days: Day.between(today, day))
+    }
+
+    func nextEvent(from today: String) -> Event? {
+        let all = events(from: today)
+        return all.first { $0.tag == "o" } ?? all.first
     }
 
     // MARK: Rhythm

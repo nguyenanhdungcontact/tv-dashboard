@@ -8,6 +8,7 @@ final class Store {
     private(set) var data = SharedStore.local()
     private(set) var offline = false
     @ObservationIgnored private var edits = 0
+    @ObservationIgnored private var offered: [String] = []
 
     var waiting: Int { _ = data; return TaskInbox.waiting.count + TaskInbox.marks.count }
 
@@ -67,6 +68,9 @@ final class Store {
     private func show() {
         withAnimation { data = SharedStore.local() }
         WidgetCenter.shared.reloadAllTimelines()
+        // The watch face lists one countdown per milestone, so tell it when they change.
+        let now = data?.choices(from: Day.key(.now)).map { $0.id + $0.title } ?? []
+        if now != offered { offered = now; WidgetCenter.shared.invalidateConfigurationRecommendations() }
     }
 
     /// The published page names the synced data's address; the watch reads it from there once.
@@ -77,7 +81,7 @@ final class Store {
         guard let base = html.firstMatch(of: /FB='(https:\/\/[a-z0-9.-]+\.firebasedatabase\.app)'/)?.1,
               var code = html.firstMatch(of: /FBDEF='([a-z0-9-]+)'/)?.1 else { return }
         #if targetEnvironment(simulator)
-        if let test = ProcessInfo.processInfo.environment["PLANNER_TEST_STORE"] { code = Substring(test) }
+        if let test = SharedStore.testStore { code = Substring(test) }
         #endif
         SharedStore.save(remote: "\(base)/sync/\(code)/tempo.json")
     }

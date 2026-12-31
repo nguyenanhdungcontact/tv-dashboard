@@ -6,6 +6,7 @@ struct PlannerWatchWidgets: WidgetBundle {
     var body: some Widget {
         AddWidget()
         DayWidget()
+        CountdownWidget()
     }
 }
 
@@ -100,6 +101,56 @@ struct DayWidgetView: View {
         default:
             Gauge(value: progress) { Text("việc") } currentValueLabel: { Text("\(open.count)") }
                 .gaugeStyle(.accessoryCircular).tint(Color.accent)
+        }
+    }
+}
+
+struct CountdownWidget: Widget {
+    var body: some WidgetConfiguration {
+        AppIntentConfiguration(kind: "countdown", intent: CountdownIntent.self, provider: CountdownProvider()) { entry in
+            CountdownWidgetView(entry: entry).containerBackground(.clear, for: .widget)
+        }
+        .configurationDisplayName("Đếm ngược")
+        .description("Còn bao nhiêu ngày tới milestone bạn chọn.")
+        .supportedFamilies([.accessoryRectangular, .accessoryCircular, .accessoryCorner, .accessoryInline])
+    }
+}
+
+struct CountdownWidgetView: View {
+    @Environment(\.widgetFamily) private var family
+    let entry: CountdownEntry
+
+    var body: some View {
+        if let hero = entry.hero {
+            let number = hero.days == 0 ? "Nay" : "\(abs(hero.days))"
+            switch family {
+            case .accessoryInline: Text("\(hero.title) · \(hero.when)")
+            case .accessoryCorner:
+                Text(number).font(.title2).minimumScaleFactor(0.6).foregroundStyle(Color.accent).widgetAccentable()
+                    .widgetLabel(hero.title)
+            case .accessoryRectangular:
+                HStack(spacing: 10) {
+                    Text(number).font(.system(size: 40, weight: .medium)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.5)
+                        .foregroundStyle(Color.accent).widgetAccentable()
+                    VStack(alignment: .leading, spacing: 0) {
+                        Text(hero.title).font(.headline).lineLimit(2).minimumScaleFactor(0.8).privacySensitive()
+                        Text(hero.days == 0 ? "hôm nay" : (hero.days < 0 ? "ngày đã qua · " : "ngày nữa · ") + Day.label(hero.day))
+                            .font(.caption2).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.8)
+                    }
+                    Spacer(minLength: 0)
+                }
+            default:
+                ZStack {
+                    AccessoryWidgetBackground()
+                    VStack(spacing: -2) {
+                        Text(number).font(.system(size: 22, weight: .medium)).minimumScaleFactor(0.6)
+                            .foregroundStyle(Color.accent).widgetAccentable()
+                        Text(hero.days < 0 ? "đã qua" : "ngày").font(.system(size: 10))
+                    }
+                }
+            }
+        } else {
+            Text(entry.data == nil ? "Mở Planner một lần" : "Chưa có milestone")
         }
     }
 }

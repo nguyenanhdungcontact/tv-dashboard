@@ -100,22 +100,23 @@ struct TodayView: View {
 
 struct CountdownView: View {
     @Environment(\.widgetFamily) private var family
-    let entry: Entry
+    let entry: CountdownEntry
 
     var body: some View {
         if let data = entry.data {
             let events = data.events(from: entry.today)
             let milestones = events.filter { $0.tag == "o" }
-            if let hero = milestones.first ?? events.first {
+            if let hero = entry.hero {
                 switch family {
                 case .accessoryCircular:
                     VStack(spacing: -2) {
-                        Text("\(hero.days)").font(.system(size: 26, weight: .medium)).minimumScaleFactor(0.6).widgetAccentable()
-                        Text("ngày").font(.system(size: 11))
+                        Text(hero.days == 0 ? "Nay" : "\(abs(hero.days))").font(.system(size: 26, weight: .medium))
+                            .minimumScaleFactor(0.6).widgetAccentable()
+                        Text(hero.days < 0 ? "đã qua" : "ngày").font(.system(size: 11))
                     }
                 case .accessoryRectangular:
                     VStack(alignment: .leading, spacing: 1) {
-                        Text(when(hero.days)).font(.headline).widgetAccentable()
+                        Text(hero.when.prefix(1).uppercased() + hero.when.dropFirst()).font(.headline).widgetAccentable()
                         Text(hero.title).font(.caption).lineLimit(2).privacySensitive()
                     }.frame(maxWidth: .infinity, alignment: .leading)
                 case .systemMedium:
@@ -133,19 +134,17 @@ struct CountdownView: View {
         } else { Empty() }
     }
 
-    private func when(_ n: Int) -> String { n == 0 ? "Hôm nay" : "\(n) ngày nữa" }
-
     /// Next milestones first, then family days, so the list is never empty.
     private func rest(_ milestones: [PlannerData.Event], _ events: [PlannerData.Event], _ hero: PlannerData.Event) -> [PlannerData.Event] {
-        Array((milestones.dropFirst() + events.filter { $0.tag != "o" && $0.title != hero.title }).prefix(3))
+        Array((milestones + events.filter { $0.tag != "o" }).filter { $0.id != hero.id }.prefix(3))
     }
 
     private func big(_ e: PlannerData.Event) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            Text(e.days == 0 ? "Nay" : "\(e.days)").number(68, .thin)
+            Text(e.days == 0 ? "Nay" : "\(abs(e.days))").number(68, .thin)
                 .foregroundStyle(LinearGradient(colors: [Color(rgb: 0xffb27a), .accent], startPoint: .top, endPoint: .bottom))
                 .widgetAccentable()
-            Text(e.days == 0 ? "là hôm nay" : "ngày nữa").font(.system(size: 12)).foregroundStyle(Color.ink2)
+            Text(e.days == 0 ? "là hôm nay" : e.days < 0 ? "ngày đã qua" : "ngày nữa").font(.system(size: 12)).foregroundStyle(Color.ink2)
             Spacer(minLength: 4)
             Text(e.title).font(.system(size: 15, weight: .medium)).foregroundStyle(Color.ink).lineLimit(2)
                 .minimumScaleFactor(0.85).privacySensitive()

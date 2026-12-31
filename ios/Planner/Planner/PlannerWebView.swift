@@ -19,7 +19,7 @@ struct PlannerWebView: UIViewRepresentable {
         scripts.insert("simulator", at: 0)  // never write to the real data from a test device
         let env = ProcessInfo.processInfo.environment
         let offline = Int(env["PLANNER_OFFLINE_SECONDS"] ?? "") ?? 0
-        let testStore = env["PLANNER_TEST_STORE"] ?? ""
+        let testStore = SharedStore.testStore ?? ""
         config.userContentController.addUserScript(
             WKUserScript(source: "window.__offlineSeconds=\(offline);window.__testStore='\(testStore)'", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         #endif

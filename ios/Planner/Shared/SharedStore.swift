@@ -11,6 +11,14 @@ enum SharedStore {
         defaults?.string(forKey: "remote").flatMap(URL.init(string:)).flatMap { $0.scheme == "https" ? $0 : nil }
     }
 
+    #if targetEnvironment(simulator)
+    /// The store given in PLANNER_TEST_STORE, remembered for launches from the Home Screen or a widget.
+    static var testStore: String? {
+        if let name = ProcessInfo.processInfo.environment["PLANNER_TEST_STORE"] { defaults?.set(name, forKey: "testStore") }
+        return defaults?.string(forKey: "testStore")
+    }
+    #endif
+
     static func local() -> PlannerData? {
         defaults?.string(forKey: "state").flatMap { PlannerData(json: Data($0.utf8), waiting: TaskInbox.waiting, marks: TaskInbox.marks) }
     }

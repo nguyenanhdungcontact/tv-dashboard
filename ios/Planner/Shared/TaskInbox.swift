@@ -51,6 +51,9 @@ enum TaskInbox {
         guard !adds.isEmpty || !marks.isEmpty else { return true }
         guard let url = SharedStore.remote else { return false }
         #if targetEnvironment(simulator)
+        guard url.path.contains("/planner-test-") else { return false }  // never write to the real data from a test device
+        #endif
+        #if targetEnvironment(simulator)
         guard url.path().contains("/sync/planner-test-") else { return false }  // never write to the real data
         #endif
         for _ in 0..<5 {

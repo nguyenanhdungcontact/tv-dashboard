@@ -48,11 +48,11 @@ struct TodayWidget: Widget {
 
 struct CountdownWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "countdown", provider: Provider()) { entry in
+        AppIntentConfiguration(kind: "countdown", intent: CountdownIntent.self, provider: CountdownProvider()) { entry in
             CountdownView(entry: entry).ground().widgetURL(URL(string: "planner://capture"))
         }
         .configurationDisplayName("Đếm ngược")
-        .description("Còn bao nhiêu ngày tới milestone kế tiếp.")
+        .description("Còn bao nhiêu ngày tới milestone bạn chọn.")
         .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular, .accessoryCircular])
     }
 }
