@@ -12,7 +12,7 @@ enum SharedStore {
     }
 
     static func local() -> PlannerData? {
-        defaults?.string(forKey: "state").flatMap { PlannerData(json: Data($0.utf8), waiting: TaskInbox.waiting) }
+        defaults?.string(forKey: "state").flatMap { PlannerData(json: Data($0.utf8), waiting: TaskInbox.waiting, marks: TaskInbox.marks) }
     }
 
     /// The newer of the app's copy and the synced copy, so edits made on the web show up too.
@@ -23,7 +23,7 @@ enum SharedStore {
               let (data, response) = try? await URLSession.shared.data(
                 for: URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 8)),
               (response as? HTTPURLResponse)?.statusCode == 200,
-              let theirs = PlannerData(json: data, waiting: TaskInbox.waiting) else { return mine }
+              let theirs = PlannerData(json: data, waiting: TaskInbox.waiting, marks: TaskInbox.marks) else { return mine }
         guard let mine, mine.updatedAt >= theirs.updatedAt else { return theirs }
         return mine
     }

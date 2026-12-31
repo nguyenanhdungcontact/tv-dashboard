@@ -1,30 +1,50 @@
 import Foundation
 
-/// Adds tasks to the synced data from outside the page (Shortcuts, the Action button).
-/// The write is conditional: if anything changed since the read, the server refuses it and we read again,
-/// so nothing made on another device can be overwritten. Tasks that cannot be sent wait here.
+/// Changes the synced data from outside the page: adds tasks (Shortcuts, the Action button, the watch) and
+/// ticks them (the watch). The write is conditional: if anything changed since the read, the server refuses it
+/// and we read again, so nothing made on another device can be overwritten. Changes that cannot be sent wait here.
 enum TaskInbox {
-    private static let key = "inbox"
+    struct Mark: Codable, Equatable {
+        let done: Bool
+        let at: Double
+    }
+
+    private static let addsKey = "inbox", marksKey = "marks"
+    private static let lock = NSLock()
 
     static var waiting: [[String: Any]] {
-        SharedStore.defaults?.array(forKey: key) as? [[String: Any]] ?? []
+        SharedStore.defaults?.array(forKey: addsKey) as? [[String: Any]] ?? []
+    }
+    static var marks: [String: Mark] {
+        SharedStore.defaults?.data(forKey: marksKey).flatMap { try? JSONDecoder().decode([String: Mark].self, from: $0) } ?? [:]
     }
 
     /// Returns true once the task is in the synced data, false if it is waiting for a connection.
     static func add(title: String, day: String?, project: String?) async -> Bool {
-        let now = (Date.now.timeIntervalSince1970 * 1000).rounded()
+        queue(title: title, day: day, project: project)
+        return await send()
+    }
+
+    static func queue(title: String, day: String?, project: String?) {
         var task: [String: Any] = ["id": "q" + UUID().uuidString.lowercased().replacingOccurrences(of: "-", with: "").prefix(11),
                                    "title": String(title.prefix(300)), "created": Int(now), "done": false, "sample": false]
         task["date"] = day
         task["projectId"] = project
-        SharedStore.defaults?.set(waiting + [task], forKey: key)
-        return await send()
+        lock.withLock { SharedStore.defaults?.set(waiting + [task], forKey: addsKey) }
+    }
+
+    static func queue(done: Bool, id: String) {
+        lock.withLock {
+            var all = marks
+            all[id] = Mark(done: done, at: now)
+            save(all)
+        }
     }
 
     @discardableResult
     static func send() async -> Bool {
-        let tasks = waiting
-        guard !tasks.isEmpty else { return true }
+        let adds = waiting, marks = marks
+        guard !adds.isEmpty || !marks.isEmpty else { return true }
         guard let url = SharedStore.remote else { return false }
         #if targetEnvironment(simulator)
         guard url.path().contains("/sync/planner-test-") else { return false }  // never write to the real data
@@ -35,16 +55,26 @@ enum TaskInbox {
             guard let (data, response) = try? await URLSession.shared.data(for: read),
                   let http = response as? HTTPURLResponse, http.statusCode == 200,
                   let etag = http.value(forHTTPHeaderField: "ETag"),
-                  var root = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return false }
+                  var root = try? JSONSerialization.jsonObject(with: data) as? [String: Any],
+                  root["tasks"] == nil || root["tasks"] is [Any] else { return false }
 
             var all = root["tasks"] as? [Any] ?? []
             let known = Set(all.compactMap { ($0 as? [String: Any])?["id"] as? String })
-            let new = tasks.filter { !known.contains($0["id"] as? String ?? "") }
-            if new.isEmpty { return remove(tasks) }
+            let new = adds.filter { !known.contains($0["id"] as? String ?? "") }
+            var changed = !new.isEmpty
             all += new as [Any]
+            for i in all.indices {
+                guard var task = all[i] as? [String: Any], let mark = marks[task["id"] as? String ?? ""],
+                      task["done"] as? Bool ?? false != mark.done else { continue }
+                task["done"] = mark.done
+                task["da"] = mark.done ? Int(mark.at) : 0
+                all[i] = task
+                changed = true
+            }
+            if !changed { return settle(adds, marks) }
             root["tasks"] = all
             let before = (root["updatedAt"] as? NSNumber)?.intValue ?? 0
-            root["updatedAt"] = max(Int(Date.now.timeIntervalSince1970 * 1000), before + 1)
+            root["updatedAt"] = max(Int(now), before + 1)
 
             guard let body = try? JSONSerialization.data(withJSONObject: root) else { return false }
             var write = URLRequest(url: url, timeoutInterval: 8)
@@ -56,16 +86,26 @@ enum TaskInbox {
                   let status = (reply as? HTTPURLResponse)?.statusCode else { return false }
             if status == 200 {
                 SharedStore.save(json: String(decoding: body, as: UTF8.self))
-                return remove(tasks)
+                return settle(adds, marks)
             }
             if status != 412 { return false }
         }
         return false
     }
 
-    private static func remove(_ sent: [[String: Any]]) -> Bool {
-        let ids = Set(sent.compactMap { $0["id"] as? String })
-        SharedStore.defaults?.set(waiting.filter { !ids.contains($0["id"] as? String ?? "") }, forKey: key)
+    /// Forgets what was sent. A task ticked again in the meantime keeps its newer mark.
+    private static func settle(_ adds: [[String: Any]], _ sent: [String: Mark]) -> Bool {
+        lock.withLock {
+            let ids = Set(adds.compactMap { $0["id"] as? String })
+            SharedStore.defaults?.set(waiting.filter { !ids.contains($0["id"] as? String ?? "") }, forKey: addsKey)
+            save(marks.filter { sent[$0.key] != $0.value })
+        }
         return true
     }
+
+    private static func save(_ marks: [String: Mark]) {
+        SharedStore.defaults?.set(try? JSONEncoder().encode(marks), forKey: marksKey)
+    }
+
+    private static var now: Double { (Date.now.timeIntervalSince1970 * 1000).rounded() }
 }

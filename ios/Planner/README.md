@@ -13,6 +13,10 @@ sync and YouTube behave as in Safari. It adds haptics and a notification when a 
 - `Planner/AddTaskIntent.swift` is the "Thêm việc" action for Shortcuts, Siri and the Action button. It adds a task without
   opening the app. `Shared/TaskInbox.swift` writes only if the store has not changed since it was read, and keeps the task
   on the phone until that succeeds.
+- `Watch/` is the Apple Watch app (dictate a task into today, list the day, tick and untick) and `WatchWidgets/` its
+  watch face buttons. The watch talks to the synced store itself through `TaskInbox`, reading the address once from the published
+  page, so it does not follow a custom sync code set on the iPhone. It ships inside the iPhone app; to install it alone, use
+  `devicectl` with `Planner.app/Watch/PlannerWatch.app`.
 - To test sync both ways without touching real data, launch a simulator build with
   `PLANNER_TEST_STORE=planner-test-<random>`, then delete that store.
 - Signing: create `Config/Local.xcconfig` with `DEVELOPMENT_TEAM = <team id>` (not committed).

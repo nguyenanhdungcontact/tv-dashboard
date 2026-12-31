@@ -3,7 +3,7 @@ import Foundation
 /// The parts of the Tempo data the widgets show. Follows the page's own rules
 /// (occ, evMap, hStreak in iphone.html) so both show the same thing.
 struct PlannerData {
-    struct Item {
+    struct Item: Identifiable {
         let id, title: String
         let project, date: String?
         let isMilestone, done: Bool
@@ -25,8 +25,9 @@ struct PlannerData {
     static let palette = [0xff6b2c, 0xe7b75f, 0xe0798a, 0x7fb2e5, 0x8fcfa8, 0xb8a1e6]
     static let tagColors = ["o": 0xff6b2c, "r": 0xf2645f, "b": 0xee7fb0, "g": 0x56c98a]
 
-    /// `waiting` holds tasks added by a shortcut that are not in the synced data yet.
-    init?(json: Data, waiting: [[String: Any]] = []) {
+    /// `waiting` holds tasks added by a shortcut or the watch, and `marks` tasks ticked on the watch,
+    /// that are not in the synced data yet.
+    init?(json: Data, waiting: [[String: Any]] = [], marks: [String: TaskInbox.Mark] = [:]) {
         guard let root = try? JSONSerialization.jsonObject(with: json) as? [String: Any] else { return nil }
         updatedAt = (root["updatedAt"] as? NSNumber)?.doubleValue ?? 0
         var colors: [String: Int] = [:], names: [(id: String, name: String)] = []
@@ -43,11 +44,11 @@ struct PlannerData {
         let extra = waiting.filter { !known.contains($0["id"] as? String ?? "") }
         items = (saved + extra as [Any]).compactMap { any in
             guard let t = any as? [String: Any], let id = t["id"] as? String else { return nil }
-            let day = t["date"] as? String
+            let day = t["date"] as? String, mark = marks[id]
             return Item(id: id, title: t["title"] as? String ?? "", project: t["projectId"] as? String,
                         date: day?.count == 10 ? day : nil, isMilestone: t["kind"] as? String == "m",
-                        done: t["done"] as? Bool ?? false, tag: t["tag"] as? String ?? "",
-                        rep: t["rep"] as? String ?? "", doneAt: (t["da"] as? NSNumber)?.doubleValue ?? 0)
+                        done: mark?.done ?? (t["done"] as? Bool ?? false), tag: t["tag"] as? String ?? "",
+                        rep: t["rep"] as? String ?? "", doneAt: mark.map { $0.done ? $0.at : 0 } ?? (t["da"] as? NSNumber)?.doubleValue ?? 0)
         }
         focus = (root["flog"] as? [String: Any] ?? [:]).mapValues { day in
             (day as? [Any] ?? []).reduce(0) { $0 + ((($1 as? [String: Any])?["m"] as? NSNumber)?.intValue ?? 0) }
@@ -59,6 +60,11 @@ struct PlannerData {
     // MARK: Tasks
 
     func open(on day: String) -> [Item] { items.filter { !$0.isMilestone && !$0.done && $0.date == day } }
+    /// Finished tasks of that day, and older ones that were finished on it.
+    func finished(on day: String) -> [Item] {
+        items.filter { !$0.isMilestone && $0.done
+            && ($0.date == day || $0.doneAt > 0 && Day.key(Date(timeIntervalSince1970: $0.doneAt / 1000)) == day) }
+    }
     func total(on day: String) -> Int { items.filter { !$0.isMilestone && $0.date == day }.count }
     func overdue(before day: String) -> [Item] {
         items.filter { !$0.isMilestone && !$0.done && ($0.date ?? day) < day }.sorted { $0.date! > $1.date! }
