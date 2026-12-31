@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
- "updated": "Cập nhật 10:26 thứ Năm, 31/12/2026",
- "generated_at": "2026-12-31T10:26+07:00",
+ "date": "2027-01-01",
+ "updated": "Cập nhật 00:42 thứ Sáu, 01/01/2027",
+ "generated_at": "2027-01-01T00:42+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
   {
@@ -10,44 +10,14 @@
    "color": "--c-hot",
    "items": [
     {
-     "title": "Trưởng ban Tuyên giáo Trung ương nhấn mạnh tầm quan trọng của thông tin chính thống",
-     "summary": "Ông Trịnh Văn Quyết cho rằng nếu thông tin chính thống đến chậm thì tin giả sẽ chiếm thế thượng phong và ảnh hưởng đến tư tưởng người dân.",
+     "title": "Hà Nội cấm xe máy chạy xăng vận tải ứng dụng vào vùng phát thải thấp từ 2027",
+     "summary": "Khu vực áp dụng rộng 3,6 km2 từ 1/1/2027, đồng thời cấm ô tô không đạt chuẩn khí thải mức 4 và xe tải xăng dầu trên 3,5 tấn.",
      "points": [],
      "why": "",
      "source": "VnExpress",
-     "date": "30/12",
-     "time": "18:41",
-     "link": "https://vnexpress.net/tran-dia-tu-tuong-nam-ngay-tren-chiec-dien-thoai-5161976.html"
-    },
-    {
-     "title": "TP HCM được giao hơn 244.200 tỷ đồng vốn đầu tư công năm 2027",
-     "summary": "Thành phố nhận mức vốn kỷ lục để tập trung tạo nguồn lực phát triển hạ tầng chiến lược và thúc đẩy tăng trưởng kinh tế.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/12",
-     "time": "16:46",
-     "link": "https://vnexpress.net/tp-hcm-duoc-giao-von-dau-tu-cong-ky-luc-5161932.html"
-    },
-    {
-     "title": "Thanh tra Chính phủ đưa Garena, VNG, Google và TikTok vào kế hoạch thanh tra",
-     "summary": "Cơ quan chức năng sẽ tiến hành thanh tra về phòng chống rửa tiền và hoạt động quảng cáo đối với các doanh nghiệp này trong năm 2027.",
-     "points": [],
-     "why": "",
-     "source": "Tuổi Trẻ",
      "date": "31/12",
-     "time": "10:26",
-     "link": "https://tuoitre.vn/thanh-tra-chinh-phu-dua-garena-vng-google-tiktok-vao-ke-hoach-thanh-tra-nam-2027-100261231080954111.htm"
-    },
-    {
-     "title": "Miền Bắc đón không khí lạnh và rét đậm trong kỳ nghỉ tết Dương lịch 2027",
-     "summary": "Đợt không khí lạnh mạnh khiến nhiệt độ giảm sâu, vùng núi cao có nơi dưới 8 độ C trong suốt những ngày nghỉ đầu năm.",
-     "points": [],
-     "why": "",
-     "source": "Thanh Niên",
-     "date": "31/12",
-     "time": "09:08",
-     "link": "https://thanhnien.vn/mien-bac-ret-dam-trong-suot-ky-nghi-tet-duong-lich-2027-185261231071933515.htm"
+     "time": "13:00",
+     "link": "https://vnexpress.net/xe-nao-bi-cam-vao-vung-phat-thai-thap-ha-noi-tu-1-1-2027-5162280.html"
     }
    ]
   },
@@ -57,8 +27,48 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Giá vàng miếng trong nước giảm xuống mức thấp nhất hơn một năm",
-     "summary": "Các thương hiệu đồng loạt điều chỉnh giá bán vàng miếng về mốc 132 triệu đồng một lượng vào phiên giao dịch cuối năm.",
+     "title": "Thu ngân sách nhà nước tại TP.HCM lần đầu vượt mốc 1 triệu tỷ đồng",
+     "summary": "Tổng thu ngân sách trên địa bàn TP.HCM trong năm 2026 đã chính thức cán mốc 1.001.158 tỷ đồng, đặt mục tiêu 1,1 triệu tỷ năm sau.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/thu-ngan-sach-tphcm-lan-dau-vuot-moc-1-trieu-ti-dong-nam-2027-muc-tieu-11-trieu-ti-100261231211356851.htm"
+    },
+    {
+     "title": "Tổng thống Mỹ Donald Trump ký luật cấm xe hơi Trung Quốc đến ít nhất 2042",
+     "summary": "Nhà Trắng xác nhận Tổng thống Mỹ đã chính thức ký văn bản pháp luật cấm các loại ô tô xuất xứ từ Trung Quốc.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "16:20",
+     "link": "https://vnexpress.net/ong-trump-ky-luat-cam-oto-trung-quoc-5162348.html"
+    },
+    {
+     "title": "VN-Index giảm gần 205 điểm trong năm 2026 đánh dấu mức sụt giảm mạnh nhất",
+     "summary": "Chỉ số chứng khoán khép lại năm cuối ở mức sát 1.580 điểm, ghi nhận năm sụt giảm sâu nhất kể từ năm 2022.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "15:55",
+     "link": "https://vnexpress.net/chung-khoan-giam-gan-205-diem-trong-nam-2026-5162366.html"
+    },
+    {
+     "title": "TP.HCM thu hút gần 10 tỷ USD kiều hối bất chấp biến động toàn cầu",
+     "summary": "Lượng kiều hối chuyển về thành phố phục hồi mạnh mẽ trong những tháng cuối năm, duy trì mức nền tảng cao.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "11:12",
+     "link": "https://vnexpress.net/tp-hcm-nhan-gan-10-ty-usd-kieu-hoi-du-bien-dong-toan-cau-5162109.html"
+    },
+    {
+     "title": "Giá vàng miếng trong nước rơi xuống mức thấp nhất hơn một năm qua",
+     "summary": "Các thương hiệu lớn điều chỉnh giá bán vàng miếng về vùng 132 triệu đồng một lượng trong phiên giao dịch cuối năm.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -67,54 +77,34 @@
      "link": "https://vnexpress.net/gia-vang-moi-nhat-hom-nay-ngay-31-12-5162132.html"
     },
     {
-     "title": "Giới đầu tư săn tìm doanh nghiệp ứng dụng AI để tăng năng suất",
-     "summary": "Dòng vốn đầu tư đang chuyển dịch từ hạ tầng phần cứng sang các công ty thực tế sử dụng AI để cắt giảm chi phí và nâng cao lợi nhuận.",
+     "title": "Hơn 1,2 tỷ cổ phiếu HD Securities chính thức giao dịch trên sàn HoSE",
+     "summary": "Cổ phiếu HDX lên sàn với giá tham chiếu 38.900 đồng mỗi cổ phiếu, hướng tới mục tiêu kết nối dòng vốn toàn cầu.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "31/12",
-     "time": "00:02",
-     "link": "https://vnexpress.net/gioi-dau-tu-san-tim-doanh-nghiep-tang-nang-suat-nho-ai-5161958.html"
+     "time": "11:30",
+     "link": "https://vnexpress.net/hon-1-2-ty-co-phieu-hdx-len-san-hose-5162118.html"
     },
     {
-     "title": "Tổng tài sản của Agribank chính thức cán mốc 3 triệu tỷ đồng",
-     "summary": "Ngân hàng này tiếp tục duy trì vị trí trong nhóm các tổ chức tín dụng có quy mô tài sản lớn nhất tại thị trường Việt Nam.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "31/12",
-     "time": "08:00",
-     "link": "https://vnexpress.net/tong-tai-san-agribank-can-moc-3-trieu-ty-dong-5162042.html"
-    },
-    {
-     "title": "TP HCM thu hút gần 22 tỷ USD vốn đầu tư nước ngoài trong năm 2026",
-     "summary": "Kết quả này vượt gấp đôi kế hoạch đề ra và đóng góp lớn vào mức tăng trưởng GRDP hai con số của thành phố.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "30/12",
-     "time": "18:22",
-     "link": "https://vnexpress.net/tp-hcm-thu-hut-gan-22-ty-usd-von-fdi-nam-2026-5161884.html"
-    },
-    {
-     "title": "Thuế VAT với nhiều mặt hàng trở lại mức 10% từ đầu năm 2027",
-     "summary": "Chính sách giảm thuế giá trị gia tăng xuống 8% nhằm kích thích tiêu dùng đã khép lại sau gần 5 năm áp dụng.",
+     "title": "Sàn giao dịch tài sản mã hóa SCEX chính thức vận hành từ đầu tháng 1/2027",
+     "summary": "Sàn tài sản mã hóa đầu tiên được cấp phép tại Việt Nam công bố danh sách 16 mã tài sản và mua bảo hiểm quốc tế.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "31/12",
-     "time": "10:26",
-     "link": "https://tuoitre.vn/hang-thoi-trang-dich-vu-goi-xe-ve-may-bay-thong-bao-thue-vat-tro-lai-10-tu-1-1-2027-100261230222718541.htm"
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/san-tai-san-ma-hoa-dau-tien-duoc-cap-phep-tai-viet-nam-van-hanh-tu-ngay-5-1-2027-10026123115520902.htm"
     },
     {
-     "title": "Điện máy Xanh hợp tác chiến lược với 5 hãng máy tính lớn",
-     "summary": "Chuỗi bán lẻ bắt tay cùng HP, Dell, ASUS, Acer và Lenovo để tối ưu nguồn cung, giá bán và đẩy mạnh trải nghiệm AI cho khách hàng.",
+     "title": "Thuế VAT với các mặt hàng xăng dầu chính thức trở lại mức 10% từ ngày mai",
+     "summary": "Ba sắc thuế khác tiếp tục được giữ mức 0 đến hết quý I nhưng thuế giá trị gia tăng đối với xăng dầu được khôi phục.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
-     "date": "31/12",
-     "time": "10:26",
-     "link": "https://tuoitre.vn/dien-may-xanh-hop-tac-voi-5-hang-laptop-tang-trai-nghiem-mua-sam-100261230161750144.htm"
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/giu-3-sac-thue-xang-dau-o-muc-0-den-het-quy-1-2027-vat-tro-lai-10-100261231150754882.htm"
     }
    ]
   },
@@ -124,8 +114,8 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Trực thăng do kỹ sư Việt Nam chế tạo lần đầu bay thử thành công",
-     "summary": "Mẫu máy bay trực thăng VT-H1 do Viettel nghiên cứu và phát triển đã cất cánh thử nghiệm thành công đánh dấu mốc mới cho công nghệ nội địa.",
+     "title": "Kỹ sư Viettel chế tạo thành công trực thăng VT-H1 bay thử nghiệm lần đầu",
+     "summary": "Máy bay trực thăng VT-H1 do Việt Nam tự nghiên cứu, thiết kế và chế tạo đã thực hiện chuyến bay thử nghiệm cất cánh thành công.",
      "points": [],
      "why": "",
      "source": "VnExpress",
@@ -134,24 +124,34 @@
      "link": "https://vnexpress.net/truc-thang-do-viet-nam-che-tao-lan-dau-bay-thu-thanh-cong-5162040.html"
     },
     {
-     "title": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
-     "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom chính thức nhận giấy phép tổ chức thị trường giao dịch loại tài sản này.",
+     "title": "Elon Musk tạm cắt quyền truy cập AI Anthropic tại Tesla và SpaceX",
+     "summary": "Tỷ phú Elon Musk cho biết đã tạm thời ngưng sử dụng các mô hình AI Anthropic do dữ liệu bị sai lệch nhưng nay đã nối lại.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "31/12",
-     "time": "10:26",
-     "link": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
+     "time": "13:00",
+     "link": "https://vnexpress.net/elon-musk-tam-cat-quyen-truy-cap-ai-anthropic-tai-tesla-spacex-5162103.html"
     },
     {
-     "title": "Thiết bị mạng 5G của Việt Nam ghi nhận đơn hàng quốc tế",
-     "summary": "Sản phẩm do doanh nghiệp trong nước phát triển đã có đơn hàng từ Mỹ, Ấn Độ, UAE trong khi mạng trong nước đã phủ sóng rộng khắp.",
+     "title": "Nhiều thuật ngữ công nghệ phản ánh nỗi lo mất việc vì AI trong năm 2026",
+     "summary": "Các khái niệm như đốt token, quá tải não hay mất việc vì AI trở thành từ khóa nổi bật phản ánh tác động của công nghệ.",
      "points": [],
      "why": "",
-     "source": "Tuổi Trẻ",
+     "source": "VnExpress",
      "date": "31/12",
-     "time": "10:26",
-     "link": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm"
+     "time": "09:00",
+     "link": "https://vnexpress.net/the-gioi-cong-nghe-2026-qua-nhung-thuat-ngu-gay-sot-5161610.html"
+    },
+    {
+     "title": "Công cụ bảo mật mạng Artex bị lợi dụng trong loạt vụ tấn công toàn cầu",
+     "summary": "Phần mềm vốn ra đời để bảo vệ hệ thống mạng nay lại trở thành công cụ đứng sau nhiều vụ xâm nhập trái phép liên tục.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "12:00",
+     "link": "https://vnexpress.net/cong-cu-ai-dung-sau-loat-vu-tan-cong-mang-toan-cau-5161985.html"
     }
    ]
   },
@@ -161,24 +161,218 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Nhiều người lao động phổ thông loay hoay trước làn sóng số hóa",
-     "summary": "Tiểu thương và người kinh doanh nhỏ lẻ đang cần thêm các chương trình hỗ trợ tiếp cận kỹ năng số và thương mại điện tử hiệu quả hơn.",
+     "title": "Mô hình Trạm Công dân số mở rộng hệ sinh thái y tế phục vụ cộng đồng",
+     "summary": "Sáng kiến cải cách hành chính giúp người dân dễ dàng theo dõi sức khỏe cá nhân và đo huyết áp nhanh chóng sau giờ làm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/tram-cong-dan-so-tu-sang-kien-cai-cach-hanh-chinh-den-he-sinh-thai-y-te-so-phuc-vu-cong-dong-100261231193150521.htm"
+    },
+    {
+     "title": "Đào tạo nghề cho người đặc thù cần bám sát nhu cầu thực tế của doanh nghiệp",
+     "summary": "Các cơ sở giáo dục nghề nghiệp trước khi mở lớp cần khảo sát kỹ các vị trí tuyển dụng và kỹ năng thị trường cần.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/day-nghe-cho-nguoi-cai-nghien-man-han-tu-phai-hoi-doanh-nghiep-can-gi-100261231190032292.htm"
+    },
+    {
+     "title": "Bộ Giáo dục và Đào tạo nghiêm cấm thu thêm tiền suất ăn đã có nguồn hỗ trợ",
+     "summary": "Nhà trường không được phép thu từ phụ huynh phần kinh phí bữa ăn bán trú đã được ngân sách hoặc nguồn khác bảo đảm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/truong-hoc-khong-duoc-thu-phu-huynh-khoan-tien-suat-an-da-co-nguon-ho-tro-100261231185558755.htm"
+    },
+    {
+     "title": "Bộ Công an hướng dẫn quy định liên kết tài khoản dịch vụ công với VNeID",
+     "summary": "Người dân tự chủ động thực hiện liên kết các tài khoản giao dịch điện tử hoàn toàn miễn phí và không bắt buộc.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/bo-cong-an-huong-dan-quy-dinh-bat-buoc-lien-ket-11-nhom-tai-khoan-voi-vneid-100261231132602104.htm"
+    },
+    {
+     "title": "Đại học Công nghiệp Hà Nội loại bỏ hoàn toàn phương thức xét học bạ năm 2027",
+     "summary": "Xu hướng bỏ xét học bạ lan rộng trong các trường đại học công lập khi Bộ Giáo dục và Đào tạo siết chặt số lượng phương thức.",
      "points": [],
      "why": "",
      "source": "Thanh Niên",
      "date": "31/12",
-     "time": "10:00",
-     "link": "https://thanhnien.vn/dua-ky-nang-so-va-ai-den-gan-hon-voi-moi-nguoi-lao-dong-185261231092720003.htm"
+     "time": "21:35",
+     "link": "https://thanhnien.vn/tuyen-sinh-2027-them-mot-dai-hoc-cong-lap-khong-xet-hoc-ba-18526123121211048.htm"
     },
     {
-     "title": "Mô hình doanh nghiệp một người vận hành nhờ AI được dự báo bùng nổ",
-     "summary": "Sự phát triển của các công cụ trí tuệ nhân tạo trong năm 2027 giúp một cá nhân có thể quản lý toàn bộ hoạt động kinh doanh.",
+     "title": "Trường Đại học Sư phạm TP.HCM bỏ hoàn toàn điểm học bạ trong tuyển sinh 2027",
+     "summary": "Phương thức tuyển sinh năm tới kết hợp điểm thi tốt nghiệp với kỳ thi đánh giá năng lực chuyên biệt thay vì xét học bạ.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "31/12",
+     "time": "21:30",
+     "link": "https://thanhnien.vn/truong-dh-su-pham-tphcm-bo-han-diem-hoc-ba-trong-tuyen-sinh-nam-2027-185261231211113168.htm"
+    },
+    {
+     "title": "Ngân hàng MSB ra mắt giải pháp quản lý tài chính số cho hộ kinh doanh",
+     "summary": "Nền tảng tích hợp công cụ thanh toán, quản lý doanh thu và tư vấn thuế giúp hộ kinh doanh tối ưu vận hành.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "20:00",
+     "link": "https://vnexpress.net/msb-ho-tro-ho-kinh-doanh-quan-ly-dong-tien-thue-tren-nen-tang-so-5162451.html"
+    },
+    {
+     "title": "247Express mang giải pháp chuỗi cung ứng tối ưu đến các khu công nghiệp",
+     "summary": "Đơn vị vận chuyển phối hợp cùng diễn đàn khu công nghiệp hỗ trợ doanh nghiệp sản xuất tháo gỡ điểm nghẽn logistics.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "09:00",
+     "link": "https://vnexpress.net/247express-dua-giai-phap-chuoi-cung-ung-den-khu-cong-nghiep-5161768.html"
+    },
+    {
+     "title": "Khu vực cửa ngõ phía Bắc TP.HCM định hướng phát triển đô thị khoa học công nghệ",
+     "summary": "Không gian tăng trưởng mới được hình thành dựa trên nền tảng tri thức, công nghệ và đổi mới sáng tạo sau ba thập niên.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/walktalk-di-cung-thuong-hieu-dien-mao-moi-cua-ngo-phia-bac-tphcm-100261231140712957.htm"
+    }
+   ]
+  },
+  {
+   "id": "life",
+   "name": "Cuộc sống",
+   "color": "--c-life",
+   "items": [
+    {
+     "title": "Tỉnh Đồng Nai triển khai trung tâm thụ tinh trong ống nghiệm thứ hai",
+     "summary": "Cơ sở y tế mới giúp giải quyết nhu cầu khám chữa bệnh vô sinh hiếm muộn lớn tại khu vực Biên Hòa và vùng lân cận.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/dong-nai-trien-khai-trung-tam-thu-tinh-trong-ong-nghiem-thu-hai-100261231210304222.htm"
+    },
+    {
+     "title": "Sáu thói quen sinh hoạt đơn giản giúp bảo vệ sức khỏe tim mạch hiệu quả",
+     "summary": "Bác sĩ chuyên khoa khuyến nghị những thay đổi nhỏ trong lối sống hằng ngày để duy trì trái tim khỏe mạnh lâu dài.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "01/01",
+     "time": "00:14",
+     "link": "https://thanhnien.vn/6-thoi-quen-tot-cho-suc-khoe-tim-mach-nen-bat-dau-trong-nam-2027-185261231105416837.htm"
+    },
+    {
+     "title": "Bốn loại rau củ quả màu tím chứa nhiều chất chống oxy hóa ngừa ung thư",
+     "summary": "Hợp chất anthocyanin tự nhiên trong thực phẩm sắc tím mang lại nhiều lợi ích thiết thực cho sức khỏe người dùng.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "01/01",
+     "time": "00:14",
+     "link": "https://thanhnien.vn/4-loai-rau-cu-mau-tim-co-the-giup-ngan-ngua-ung-thu-185261229115957158.htm"
+    },
+    {
+     "title": "Du khách quốc tế hòa chung không khí đếm ngược chào năm mới tại TP.HCM",
+     "summary": "Nhiều kiều bào và du khách nước ngoài chọn quay lại thành phố đúng dịp giao thừa để tận hưởng khoảnh khắc sum vầy.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
      "date": "31/12",
-     "time": "10:26",
-     "link": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm"
+     "time": "23:01",
+     "link": "https://thanhnien.vn/du-khach-phap-cho-don-giao-thua-o-tphcm-12-nam-moi-tro-lai-noi-minh-sinh-ra-185261231230151368.htm"
+    },
+    {
+     "title": "Bệnh viện Đà Nẵng phẫu thuật cắt bỏ khối u vú nặng chín ký cho bệnh nhân",
+     "summary": "Người phụ nữ nhập viện muộn với khối u phát triển khổng lồ gây đau đớn và tình trạng thiếu máu nghiêm trọng.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "31/12",
+     "time": "21:24",
+     "link": "https://thanhnien.vn/cat-bo-khoi-u-vu-khong-lo-nang-9-kg-cho-nu-benh-nhan-nguoi-gia-rai-185261231201042799.htm"
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "name": "Ý nghĩa",
+   "color": "--c-heart",
+   "items": [
+    {
+     "title": "Người đàn ông Bỉ quyết định bỏ việc tại châu Âu để đến Việt Nam kết hôn",
+     "summary": "Chuyến du lịch chữa lành sau thất tình đã giúp anh cơ duyên gặp gỡ và nên duyên vợ chồng với cô gái Việt Nam.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "06:29",
+     "link": "https://vnexpress.net/nguoi-dan-ong-bi-bo-viec-de-chinh-phuc-co-gai-viet-5155740.html"
+    },
+    {
+     "title": "Người anh làm đủ nghề nuôi em trai ăn học vừa nhận bằng khen của tỉnh",
+     "summary": "Chủ tịch UBND tỉnh đã trao bằng khen biểu dương nghị lực vượt khó của người anh lao động vất vả nuôi em tốt nghiệp thủ khoa.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "09:15",
+     "link": "https://vnexpress.net/nguoi-anh-lam-du-nghe-nuoi-em-thanh-thu-khoa-duoc-khen-thuong-5162089.html"
+    },
+    {
+     "title": "Tù binh Ukraine quyết định cầu hôn bạn gái ngay khi được trao trả tự do",
+     "summary": "Sau hơn hai năm chịu cảnh giam giữ, việc đầu tiên người lính nghĩ tới khi trở về quê hương là tìm gặp và hỏi cưới người yêu.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
+     "date": "31/12",
+     "time": "20:00",
+     "link": "https://vnexpress.net/tu-binh-ukraine-cau-hon-ban-gai-ngay-khi-duoc-tra-tu-do-5162309.html"
+    },
+    {
+     "title": "EVNSPC trao tặng hai trăm căn nhà Đại đoàn kết cho người dân Phú Quốc",
+     "summary": "Chương trình hỗ trợ thiết thực mang lại mái ấm kiên cố và thắp lên hy vọng vươn lên cho các hộ gia đình khó khăn.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/evnspc-ho-tro-14-ti-xay-200-nha-dai-doan-ket-cho-ho-dan-kho-khan-o-phu-quoc-10026123121351399.htm"
+    },
+    {
+     "title": "Thân nhân xúc động nhận di ảnh liệt sĩ được phục dựng trong ngày cuối năm",
+     "summary": "Nhiều gia đình tại TP.HCM không giấu được niềm xúc động khi đón nhận những kỷ vật thiêng liêng của người thân đã hy sinh.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/nhung-cuoc-gap-lai-nguoi-than-qua-di-anh-liet-si-ngay-cuoi-nam-2026-100261231204908981.htm"
+    },
+    {
+     "title": "Lực lượng chức năng hoàn thành quy tập hơn một nghìn hài cốt liệt sĩ",
+     "summary": "Chiến dịch kéo dài nhiều ngày tại công viên Lê Thị Riêng kết thúc với hàng nghìn phần mộ liệt sĩ được tìm thấy và quy tập.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "01/01",
+     "time": "00:42",
+     "link": "https://tuoitre.vn/khep-lai-nam-2026-cua-chien-dich-500-ngay-dem-quy-tap-1344-hai-cot-liet-si-tai-cong-vien-le-thi-rieng-100261231194442366.htm"
     }
    ]
   }
