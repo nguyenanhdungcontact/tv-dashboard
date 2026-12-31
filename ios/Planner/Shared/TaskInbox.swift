@@ -3,10 +3,14 @@ import Foundation
 /// Changes the synced data from outside the page: adds tasks (Shortcuts, the Action button, the watch) and
 /// ticks them (the watch). The write is conditional: if anything changed since the read, the server refuses it
 /// and we read again, so nothing made on another device can be overwritten. Changes that cannot be sent wait here.
+/// When a ticked task was also edited elsewhere in the meantime, the edit wins and the tick is dropped.
+/// Nothing here ever removes a task.
 enum TaskInbox {
     struct Mark: Codable, Equatable {
         let done: Bool
         let at: Double
+        /// The task as this device last saw it, to notice edits made elsewhere. Nil while the task itself is unsent.
+        var seen: String?
     }
 
     private static let addsKey = "inbox", marksKey = "marks"
@@ -36,7 +40,7 @@ enum TaskInbox {
     static func queue(done: Bool, id: String) {
         lock.withLock {
             var all = marks
-            all[id] = Mark(done: done, at: now)
+            all[id] = Mark(done: done, at: now, seen: all[id].map(\.seen) ?? savedTask(id).map(look))
             save(all)
         }
     }
@@ -65,13 +69,14 @@ enum TaskInbox {
             all += new as [Any]
             for i in all.indices {
                 guard var task = all[i] as? [String: Any], let mark = marks[task["id"] as? String ?? ""],
+                      mark.seen == nil || mark.seen == look(task),
                       task["done"] as? Bool ?? false != mark.done else { continue }
                 task["done"] = mark.done
                 task["da"] = mark.done ? Int(mark.at) : 0
                 all[i] = task
                 changed = true
             }
-            if !changed { return settle(adds, marks) }
+            if !changed { return settle(adds, marks, all) }
             root["tasks"] = all
             let before = (root["updatedAt"] as? NSNumber)?.intValue ?? 0
             root["updatedAt"] = max(Int(now), before + 1)
@@ -86,21 +91,39 @@ enum TaskInbox {
                   let status = (reply as? HTTPURLResponse)?.statusCode else { return false }
             if status == 200 {
                 SharedStore.save(json: String(decoding: body, as: UTF8.self))
-                return settle(adds, marks)
+                return settle(adds, marks, all)
             }
             if status != 412 { return false }
         }
         return false
     }
 
-    /// Forgets what was sent. A task ticked again in the meantime keeps its newer mark.
-    private static func settle(_ adds: [[String: Any]], _ sent: [String: Mark]) -> Bool {
+    /// Forgets what was sent. A task ticked again in the meantime keeps its newer mark, now measured against `tasks`.
+    private static func settle(_ adds: [[String: Any]], _ sent: [String: Mark], _ tasks: [Any]) -> Bool {
         lock.withLock {
             let ids = Set(adds.compactMap { $0["id"] as? String })
             SharedStore.defaults?.set(waiting.filter { !ids.contains($0["id"] as? String ?? "") }, forKey: addsKey)
-            save(marks.filter { sent[$0.key] != $0.value })
+            var left = marks.filter { sent[$0.key] != $0.value }
+            for case let task as [String: Any] in tasks {
+                if let id = task["id"] as? String, sent[id] != nil, left[id] != nil { left[id]!.seen = look(task) }
+            }
+            save(left)
         }
         return true
+    }
+
+    private static func savedTask(_ id: String) -> [String: Any]? {
+        guard let text = SharedStore.defaults?.string(forKey: "state"),
+              let root = try? JSONSerialization.jsonObject(with: Data(text.utf8)) as? [String: Any] else { return nil }
+        return (root["tasks"] as? [Any])?.lazy.compactMap { $0 as? [String: Any] }.first { $0["id"] as? String == id }
+    }
+
+    /// What a person can change about a task, as comparable text.
+    private static func look(_ task: [String: Any]) -> String {
+        let texts = ["title", "projectId", "stageId", "date", "kind", "tag", "rep"].map { task[$0] as? String ?? "" }
+        let log = (task["log"] as? [String: Any]).flatMap { try? JSONSerialization.data(withJSONObject: $0, options: .sortedKeys) }
+        return (texts + ["\(task["done"] as? Bool ?? false)", log.map { String(decoding: $0, as: UTF8.self) } ?? ""])
+            .joined(separator: "\u{1f}")
     }
 
     private static func save(_ marks: [String: Mark]) {

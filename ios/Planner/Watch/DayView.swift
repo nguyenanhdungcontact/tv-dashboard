@@ -16,6 +16,7 @@ struct DayView: View {
         return List {
             Button { store.dictate() } label: {
                 Label("Đọc để thêm việc", systemImage: "mic.fill").font(.headline).foregroundStyle(.black)
+                    .lineLimit(1).minimumScaleFactor(0.7)
                     .frame(maxWidth: .infinity)
             }
             .listRowBackground(RoundedRectangle(cornerRadius: 22).fill(Color.accent))
