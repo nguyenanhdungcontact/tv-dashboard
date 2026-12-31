@@ -1,0 +1,2 @@
+// Team ID is kept out of the public repo: Config/Local.xcconfig holds DEVELOPMENT_TEAM = XXXXXXXXXX
+#include? "Local.xcconfig"
