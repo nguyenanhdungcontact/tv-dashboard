@@ -10,6 +10,9 @@ sync and YouTube behave as in Safari. It adds haptics and a notification when a 
 - `Widgets/` holds four widgets (today, countdown, lunar and family days, weekly rhythm). They only read: the newer of
   the app's copy (App Group) and the synced copy. `Shared/` ports the page's calendar and milestone rules; if those
   change in the page, change them there too.
+- `Planner/AddTaskIntent.swift` is the "Thêm việc" action for Shortcuts, Siri and the Action button. It adds a task without
+  opening the app. `Shared/TaskInbox.swift` writes only if the store has not changed since it was read, and keeps the task
+  on the phone until that succeeds.
 - To test sync both ways without touching real data, launch a simulator build with
   `PLANNER_TEST_STORE=planner-test-<random>`, then delete that store.
 - Signing: create `Config/Local.xcconfig` with `DEVELOPMENT_TEAM = <team id>` (not committed).

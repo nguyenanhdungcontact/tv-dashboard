@@ -18,23 +18,30 @@ struct PlannerData {
 
     let updatedAt: Double
     let items: [Item]
+    let projects: [(id: String, name: String)]
     private let projectColors: [String: Int]
     private let focus: [String: Int]
 
     static let palette = [0xff6b2c, 0xe7b75f, 0xe0798a, 0x7fb2e5, 0x8fcfa8, 0xb8a1e6]
     static let tagColors = ["o": 0xff6b2c, "r": 0xf2645f, "b": 0xee7fb0, "g": 0x56c98a]
 
-    init?(json: Data) {
+    /// `waiting` holds tasks added by a shortcut that are not in the synced data yet.
+    init?(json: Data, waiting: [[String: Any]] = []) {
         guard let root = try? JSONSerialization.jsonObject(with: json) as? [String: Any] else { return nil }
         updatedAt = (root["updatedAt"] as? NSNumber)?.doubleValue ?? 0
-        var colors: [String: Int] = [:]
+        var colors: [String: Int] = [:], names: [(id: String, name: String)] = []
         for case let p as [String: Any] in root["projects"] as? [Any] ?? [] {
             guard let id = p["id"] as? String else { continue }
             let index = max(0, (p["color"] as? NSNumber)?.intValue ?? 0)
+            names.append((id, p["name"] as? String ?? ""))
             colors[id] = Self.palette[index % Self.palette.count]
         }
         projectColors = colors
-        items = (root["tasks"] as? [Any] ?? []).compactMap { any in
+        projects = names
+        let saved = root["tasks"] as? [Any] ?? []
+        let known = Set(saved.compactMap { ($0 as? [String: Any])?["id"] as? String })
+        let extra = waiting.filter { !known.contains($0["id"] as? String ?? "") }
+        items = (saved + extra as [Any]).compactMap { any in
             guard let t = any as? [String: Any], let id = t["id"] as? String else { return nil }
             let day = t["date"] as? String
             return Item(id: id, title: t["title"] as? String ?? "", project: t["projectId"] as? String,

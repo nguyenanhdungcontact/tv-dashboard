@@ -64,7 +64,7 @@ struct LunarWidget: Widget {
         }
         .configurationDisplayName("Âm lịch và ngày nhớ")
         .description("Ngày âm, trăng, giỗ, sinh nhật và ngày lễ sắp tới.")
-        .supportedFamilies([.systemSmall, .systemMedium])
+        .supportedFamilies([.systemSmall, .systemMedium, .accessoryRectangular, .accessoryCircular, .accessoryInline])
     }
 }
 
@@ -75,6 +75,6 @@ struct RhythmWidget: Widget {
         }
         .configurationDisplayName("Nhịp tuần")
         .description("Chuỗi ngày có việc xong và 7 ngày gần nhất.")
-        .supportedFamilies([.systemSmall])
+        .supportedFamilies([.systemSmall, .accessoryCircular])
     }
 }

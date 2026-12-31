@@ -163,6 +163,27 @@ struct LunarView: View {
         // Giỗ and birthdays come from Planner; holidays are known without it.
         let events = (entry.data ?? PlannerData(json: Data("{}".utf8))!).events(from: entry.today).filter { $0.tag != "o" }
         let next = events.first { $0.tag != "g" } ?? events.first
+        switch family {
+        case .accessoryInline:
+            Text("\(lunar.day)/\(lunar.month) âm" + (next.map { " · \($0.title) \($0.days)d" } ?? ""))
+        case .accessoryCircular:
+            VStack(spacing: -1) {
+                Text("\(lunar.day)").font(.system(size: 26, weight: .medium)).widgetAccentable()
+                Text("th \(lunar.month) âm").font(.system(size: 10))
+            }
+        case .accessoryRectangular:
+            VStack(alignment: .leading, spacing: 1) {
+                Text("\(lunar.day) tháng \(lunar.month) âm").font(.headline).widgetAccentable()
+                ForEach(Array(events.prefix(2).enumerated()), id: \.offset) {
+                    Text("\($0.element.title) · \($0.element.days == 0 ? "nay" : "\($0.element.days) ngày")")
+                        .font(.caption).lineLimit(1).privacySensitive()
+                }
+            }.frame(maxWidth: .infinity, alignment: .leading)
+        default: home(lunar, events, next)
+        }
+    }
+
+    private func home(_ lunar: Lunar.Date, _ events: [PlannerData.Event], _ next: PlannerData.Event?) -> some View {
         HStack(alignment: .top, spacing: 20) {
             VStack(alignment: .leading, spacing: 0) {
                 HStack(alignment: .top) {
@@ -192,11 +213,18 @@ struct LunarView: View {
 }
 
 struct RhythmView: View {
+    @Environment(\.widgetFamily) private var family
     let entry: Entry
 
     var body: some View {
         if let data = entry.data {
             let r = data.rhythm(today: entry.today), top = max(r.week.map(\.done).max() ?? 1, 1)
+            if family == .accessoryCircular {
+                VStack(spacing: 0) {
+                    Image(systemName: r.doneToday ? "flame.fill" : "flame").font(.system(size: 16)).widgetAccentable()
+                    Text("\(r.streak)").font(.system(size: 22, weight: .medium))
+                }
+            } else {
             VStack(alignment: .leading, spacing: 0) {
                 HStack(alignment: .firstTextBaseline, spacing: 6) {
                     Text("\(r.streak)").number(44).foregroundStyle(Color.ink)
@@ -222,6 +250,7 @@ struct RhythmView: View {
                     Text("Focus \(r.focus) phút").font(.system(size: 11)).foregroundStyle(Color.ink2).padding(.top, 5)
                 }
             }.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+            }
         } else { Empty() }
     }
 }

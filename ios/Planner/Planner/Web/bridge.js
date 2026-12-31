@@ -27,5 +27,6 @@
     if (!told && /^https:.*\/sync\/[^/]+\/tempo\.json$/.test(String(u))) { told = true; post({ remote: String(u) }) }
     return get.call(this, u, o);
   };
+  addEventListener('online', () => post({ online: true }));
   try { watch(localStorage.getItem('tempo.v1')) } catch (e) {}
 })();

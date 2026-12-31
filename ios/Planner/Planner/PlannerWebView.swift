@@ -101,6 +101,7 @@ final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate, WKScriptM
         #endif
         if let remote = body["remote"] as? String { SharedStore.save(remote: remote) }
         if let state = body["state"] as? String { SharedStore.save(json: state); reloadWidgetsSoon() }
+        if body["online"] != nil { Task { await TaskInbox.send() } }
         if let haptic = body["haptic"] as? String {
             switch haptic {
             case "done": UINotificationFeedbackGenerator().notificationOccurred(.success)
