@@ -1,12 +1,17 @@
 # Planner (iPhone)
 
 Swift app around the Tempo page (`docs/tempo/iphone.html`), shown under its real web address so storage,
-sync and YouTube behave as in Safari. It adds haptics and a notification when a focus session ends.
+sync and YouTube behave as in Safari. It adds haptics and a notification when a focus session ends, plus Home and Lock Screen widgets.
 
 - A copy of the page ships in `Planner/Web/iphone.html` for offline use. A newer published page is downloaded
   on launch and used from the next one, so most page changes need no rebuild.
 - Storage keys and the sync path keep the name `tempo`: that is where the data lives.
 - Simulator builds read the real store but never write to it (`Web/simulator.js`).
+- `Widgets/` holds four widgets (today, countdown, lunar and family days, weekly rhythm). They only read: the newer of
+  the app's copy (App Group) and the synced copy. `Shared/` ports the page's calendar and milestone rules; if those
+  change in the page, change them there too.
+- To test sync both ways without touching real data, launch a simulator build with
+  `PLANNER_TEST_STORE=planner-test-<random>`, then delete that store.
 - Signing: create `Config/Local.xcconfig` with `DEVELOPMENT_TEAM = <team id>` (not committed).
 
 Install on a connected iPhone (repeat every 7 days with a free Apple account):

@@ -1,8 +1,12 @@
 import SwiftUI
 import UserNotifications
 import WebKit
+import WidgetKit
 
 struct PlannerWebView: UIViewRepresentable {
+    /// The tab a widget asked for; cleared once shown.
+    @Binding var tab: String?
+
     func makeCoordinator() -> Coordinator { Coordinator() }
 
     func makeUIView(context: Context) -> WKWebView {
@@ -13,9 +17,11 @@ struct PlannerWebView: UIViewRepresentable {
         var scripts = ["bridge"]
         #if targetEnvironment(simulator)
         scripts.insert("simulator", at: 0)  // never write to the real data from a test device
-        let offline = Int(ProcessInfo.processInfo.environment["PLANNER_OFFLINE_SECONDS"] ?? "") ?? 0
+        let env = ProcessInfo.processInfo.environment
+        let offline = Int(env["PLANNER_OFFLINE_SECONDS"] ?? "") ?? 0
+        let testStore = env["PLANNER_TEST_STORE"] ?? ""
         config.userContentController.addUserScript(
-            WKUserScript(source: "window.__offlineSeconds=\(offline)", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+            WKUserScript(source: "window.__offlineSeconds=\(offline);window.__testStore='\(testStore)'", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         #endif
         for name in scripts {
             let file = Bundle.main.url(forResource: name, withExtension: "js")!
@@ -38,7 +44,11 @@ struct PlannerWebView: UIViewRepresentable {
         return web
     }
 
-    func updateUIView(_ web: WKWebView, context: Context) {}
+    func updateUIView(_ web: WKWebView, context: Context) {
+        guard let tab else { return }
+        context.coordinator.open(tab)
+        DispatchQueue.main.async { self.tab = nil }
+    }
 }
 
 final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate, WKScriptMessageHandler, UNUserNotificationCenterDelegate {
@@ -52,7 +62,33 @@ final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate, WKScriptM
         Task { await PageStore.refresh() }
     }
 
+    // MARK: Widgets
+
+    private var loaded = false
+    private var pendingTab: String?
+    private var widgetReload: DispatchWorkItem?
+
+    func open(_ tab: String) {
+        guard ["capture", "plan", "focus", "hist"].contains(tab) else { return }
+        guard loaded else { pendingTab = tab; return }
+        web?.evaluateJavaScript("location.hash = '\(tab)'")
+    }
+
+    func webView(_ web: WKWebView, didFinish navigation: WKNavigation!) {
+        loaded = true
+        if let tab = pendingTab { pendingTab = nil; open(tab) }
+    }
+
+    private func reloadWidgetsSoon() {
+        widgetReload?.cancel()
+        let work = DispatchWorkItem { WidgetCenter.shared.reloadAllTimelines() }
+        widgetReload = work
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1, execute: work)
+    }
+
     private func show() {
+        loaded = false
+
         web?.loadSimulatedRequest(URLRequest(url: PageStore.url), responseHTML: PageStore.html())
     }
 
@@ -63,6 +99,8 @@ final class Coordinator: NSObject, WKNavigationDelegate, WKUIDelegate, WKScriptM
         #if targetEnvironment(simulator)
         if let log = body["log"] as? String { NSLog("[sync] %@", log) }
         #endif
+        if let remote = body["remote"] as? String { SharedStore.save(remote: remote) }
+        if let state = body["state"] as? String { SharedStore.save(json: state); reloadWidgetsSoon() }
         if let haptic = body["haptic"] as? String {
             switch haptic {
             case "done": UINotificationFeedbackGenerator().notificationOccurred(.success)
