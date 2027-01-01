@@ -369,7 +369,7 @@ def main():
     if vp.out_of_turns():
         todo = [v for v in todo if (made.get(v) or {}).get("s") != "later" or (made.get(v) or {}).get("ask", 0) < asks[v].get("t", 0)]
     today = dt.date.today().isoformat()
-    daily = local.get("daily") != today and dt.datetime.now().hour >= DAILY_HOUR
+    daily = local.get("daily") != today and dt.datetime.now().hour >= DAILY_HOUR and not vp.out_of_turns()
     last = local.get("explore", {})
     # Thả tim / bỏ qua: đợi bạn ngừng bấm 1 phút rồi tìm một thể, cách lượt trước ít nhất 10 phút
     touched = max([v.get("t", 0) for v in likes.values()], default=0)
@@ -385,8 +385,25 @@ def main():
     if not DRY and not os.environ.get("NO_PUSH"):
         subprocess.run(["bash", "scripts/git_sync.sh", "--pull-only"], cwd=vp.ROOT)
 
-    # 1) Video bạn vừa bấm: làm trước, xong cái nào báo cái đó
-    while todo and not vp.out_of_turns():
+    # 1) Sở thích và Khám phá: dưới một phút, nên làm trước
+    found, shelves = read("found"), []
+    look = (changed or (daily and not todo)) and rested
+    if look:
+        try:
+            write({"explore/state": "work"})
+            understand(topics, found)
+            shelves = look_around(vd.load(vd.SOURCES, {"rows": []}), topics, found, likes, local, read_one("explore"), asks)
+        except Exception as e:
+            write({"explore/state": ""})
+            print(f"  ! Khám phá: {type(e).__name__} {str(e)[:160]}")
+        if not shelves:
+            local["rest"] = time.time() + 1800
+        vd.save(LOCAL, local)
+
+    # 2) Video bạn vừa bấm, xong cái nào báo cái đó. Còn nhiều thì lượt sau làm tiếp, để kịp nghe lựa chọn mới
+    for _ in range(2):
+        if not todo or vp.out_of_turns():
+            break
         batch, todo = todo[:3], todo[3:]
         for vid in batch:
             print(f"  → {vid} {str(asks[vid].get('title', ''))[:60]}", flush=True)
@@ -402,30 +419,19 @@ def main():
         write({f"made/{vid}": d or {"s": "later", "why": "Chưa được, máy sẽ tự thử lại sau ít phút", "t": now_ms(), "ask": asks[vid].get("t", 0)}
                for vid, d in done.items()})
     late = {f"made/{vid}": {"s": "later", "why": "Hôm nay hết lượt AI miễn phí, máy sẽ tự làm tiếp sau 15:00", "t": now_ms(), "ask": asks[vid].get("t", 0)}
-            for vid in todo if (made.get(vid) or {}).get("s") != "later"}
+            for vid in todo if vp.out_of_turns() and (made.get(vid) or {}).get("s") != "later"}
     if late:
         write(late)
 
-    # 2) Sở thích, Khám phá, và lượt tìm video mỗi ngày
-    if (daily or changed) and rested:
-        found, shelves = read("found"), []
-        try:
-            write({"explore/state": "work"})
-            understand(topics, found)
-            shelves = look_around(vd.load(vd.SOURCES, {"rows": []}), topics, found, likes, local, read_one("explore"), asks)
-        except Exception as e:
-            write({"explore/state": ""})
-            print(f"  ! Khám phá: {type(e).__name__} {str(e)[:160]}")
-        if daily:
-            local["daily"] = today                # mỗi ngày một lần, kể cả khi lỗi giữa chừng
-            vd.save(LOCAL, local)
-            vd.main.found = None
-            vd.main(my_row(vd.load(vd.SOURCES, None), topics, found, likes, shelves))
-            push(f"Video mới và cụm từ (chạy trên máy) {today}")
-            if vd.main.found == 0:                # không tìm được gì cả là do mạng: 30 phút nữa làm lại
-                local["daily"], shelves = "", []
-        if not shelves:
-            local["rest"] = time.time() + 1800
+    # 3) Lượt tìm video mỗi ngày, khi không còn ai chờ
+    if daily and look and not todo:
+        local["daily"] = today                    # mỗi ngày một lần, kể cả khi lỗi giữa chừng
+        vd.save(LOCAL, local)
+        vd.main.found = None
+        vd.main(my_row(vd.load(vd.SOURCES, None), topics, found, likes, shelves))
+        push(f"Video mới và cụm từ (chạy trên máy) {today}")
+        if vd.main.found == 0:                    # không tìm được gì cả là do mạng: 30 phút nữa làm lại
+            local["daily"], local["rest"] = "", time.time() + 1800
     vd.save(LOCAL, local)
     return 0
 
