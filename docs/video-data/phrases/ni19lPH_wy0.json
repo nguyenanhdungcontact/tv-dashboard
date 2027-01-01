@@ -1,0 +1,132 @@
+{
+ "id": "ni19lPH_wy0",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video chia sẻ quy trình làm việc thực tế của một nhà thiết kế sản phẩm khi áp dụng các công cụ AI để tối ưu hóa việc ghi chú, phân tích yêu cầu và tạo mẫu nhanh. Tác giả cũng nhấn mạnh việc chỉ tận dụng AI như một trợ lý đắc lực chứ không để công nghệ thay thế tư duy sáng tạo và cái hồn riêng của người thiết kế.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 3.68,
+   "d": 5.04,
+   "phrase": "get someone thinking",
+   "ipa": "/ɡɛt ˈsʌmwʌn ˈθɪŋkɪŋ/",
+   "quote": "is finally out. It got me thinking about",
+   "meaning_vi": "khiến ai đó phải suy ngẫm, trăn trở",
+   "usage_vi": "Dùng khi một sự kiện, câu hỏi hay góc nhìn mới làm bạn bắt đầu suy nghĩ sâu sắc về một vấn đề.",
+   "example_en": "Reading that article about remote work really got me thinking about my long-term career goals.",
+   "example_vi": "Đọc bài báo về làm việc từ xa khiến tôi thực sự suy ngẫm về mục tiêu sự nghiệp lâu dài của mình."
+  },
+  {
+   "t": 33.2,
+   "d": 5.84,
+   "phrase": "decipher",
+   "ipa": "/dɪˈsaɪfər/",
+   "quote": "GPT. I use CHP to basically decipher a",
+   "meaning_vi": "giải mã, làm rõ thông tin khó hiểu",
+   "usage_vi": "Dùng trong ngữ cảnh cần phân tích, đọc hiểu văn bản, chữ viết hoặc yêu cầu công việc phức tạp, mơ hồ.",
+   "example_en": "It took our team several hours to decipher the client's vague project requirements.",
+   "example_vi": "Nhóm chúng tôi mất vài giờ đồng hồ để giải mã những yêu cầu dự án mơ hồ từ phía khách hàng."
+  },
+  {
+   "t": 64.24,
+   "d": 4.64,
+   "phrase": "take on",
+   "ipa": "/teɪk ɑːn/",
+   "quote": "As a designer, recently I've taken on a",
+   "meaning_vi": "đảm nhận, nhận thêm (công việc, thử thách)",
+   "usage_vi": "Cụm động từ phổ biến thường đi kèm với các danh từ như 'project', 'responsibility' hoặc 'challenge'.",
+   "example_en": "She decided to take on extra freelance projects to gain more industry experience.",
+   "example_vi": "Cô ấy quyết định nhận thêm các dự án tự do bên ngoài để tích lũy thêm kinh nghiệm trong ngành."
+  },
+  {
+   "t": 67.04,
+   "d": 4.24,
+   "phrase": "domain expertise",
+   "ipa": "/doʊˈmeɪn ˌɛkspərˈtiːz/",
+   "quote": "few projects that require some domain expertise like trading. Thanks to chat",
+   "meaning_vi": "kiến thức chuyên môn trong một lĩnh vực cụ thể",
+   "usage_vi": "Cụm danh từ trang trọng, rất hữu ích trong IELTS Writing Task 2 hoặc Speaking Part 3 khi thảo luận về năng lực làm việc.",
+   "example_en": "Consultants need deep domain expertise to solve complex financial issues for their clients.",
+   "example_vi": "Các chuyên viên tư vấn cần có chuyên môn sâu trong lĩnh vực để giải quyết các vấn đề tài chính phức tạp cho khách hàng."
+  },
+  {
+   "t": 104.72,
+   "d": 5.12,
+   "phrase": "identify gaps",
+   "ipa": "/aɪˈdɛntɪfaɪ ɡæps/",
+   "quote": "my user flow and identify if there are any gaps in my user flow. Another way is",
+   "meaning_vi": "nhận diện các lỗ hổng, thiếu sót",
+   "usage_vi": "Collocation mang tính học thuật và thực tiễn, dùng khi đánh giá hệ thống, bài viết nghiên cứu hoặc quy trình làm việc.",
+   "example_en": "A thorough review helped the researchers identify gaps in the existing literature.",
+   "example_vi": "Một cuộc rà soát kỹ lưỡng đã giúp các nhà nghiên cứu phát hiện ra những khoảng trống trong các tài liệu hiện có."
+  },
+  {
+   "t": 148.48,
+   "d": 4.32,
+   "phrase": "draw the line",
+   "ipa": "/drɔː ðə laɪn/",
+   "quote": "here's where I draw the line. I refuse",
+   "meaning_vi": "vạch rõ ranh giới, đặt giới hạn không nhượng bộ",
+   "usage_vi": "Thành ngữ chỉ việc đặt ra điểm dừng rõ ràng đối với điều gì đó mà bạn không sẵn sàng chấp nhận vượt qua.",
+   "example_en": "I support using technology for assistance, but I draw the line at letting it replace human creativity completely.",
+   "example_vi": "Tôi ủng hộ việc dùng công nghệ để hỗ trợ, nhưng tôi vạch ra ranh giới rõ ràng trước việc để nó thay thế hoàn toàn sự sáng tạo của con người."
+  },
+  {
+   "t": 174.24,
+   "d": 4.4,
+   "phrase": "push boundaries",
+   "ipa": "/pʊʃ ˈbaʊndəriz/",
+   "quote": "They push boundaries. And when you",
+   "meaning_vi": "bứt phá các giới hạn, đổi mới sáng tạo",
+   "usage_vi": "Cụm từ ghi điểm cao khi nói về nghệ thuật, công nghệ hoặc sự đổi mới dám thách thức lối mòn thông thường.",
+   "example_en": "Innovative artists always seek to push boundaries and explore unconventional concepts.",
+   "example_vi": "Những nghệ sĩ sáng tạo luôn tìm cách vượt qua các giới hạn và khám phá những ý niệm khác biệt."
+  },
+  {
+   "t": 206.0,
+   "d": 4.56,
+   "phrase": "whip up",
+   "ipa": "/wɪp ʌp/",
+   "quote": "basically whip up a prototype in like 5",
+   "meaning_vi": "tạo nhanh, làm nhanh cái gì đó",
+   "usage_vi": "Cụm động từ tự nhiên trong giao tiếp thường ngày, dùng khi nhanh chóng tạo ra bản thảo, bài thuyết trình hoặc bữa ăn.",
+   "example_en": "Give me ten minutes and I can whip up a quick draft of the presentation.",
+   "example_vi": "Cho tôi mười phút là tôi có thể phác thảo nhanh một bản thuyết trình."
+  },
+  {
+   "t": 229.76,
+   "d": 4.48,
+   "phrase": "trial and error",
+   "ipa": "/ˌtraɪəl ənd ˈɛrər/",
+   "quote": "rotates. After a few trial and errors",
+   "meaning_vi": "phương pháp thử và sai, vừa làm vừa rút kinh nghiệm",
+   "usage_vi": "Cụm danh từ cố định nói về quá trình học hỏi, thử nghiệm nhiều lần thất bại cho đến khi đạt kết quả mong muốn.",
+   "example_en": "Through trial and error, she finally figured out the best way to manage her time.",
+   "example_vi": "Qua nhiều lần thử và rút kinh nghiệm, cuối cùng cô ấy cũng tìm ra cách tốt nhất để quản lý thời gian của mình."
+  },
+  {
+   "t": 321.6,
+   "d": 5.44,
+   "phrase": "leverage",
+   "ipa": "/ˈlɛvərɪdʒ/",
+   "quote": "with AI, but rather you're leveraging AI",
+   "meaning_vi": "tận dụng tối đa một nguồn lực/công cụ để tạo lợi thế",
+   "usage_vi": "Động từ học thuật cao cấp thay thế cho 'use', rất được đánh giá cao trong IELTS Writing và môi trường công sở.",
+   "example_en": "Small businesses can leverage social media to reach international audiences at minimal cost.",
+   "example_vi": "Các doanh nghiệp nhỏ có thể tận dụng mạng xã hội để tiếp cận khách hàng quốc tế với chi phí tối thiểu."
+  },
+  {
+   "t": 333.44,
+   "d": 4.0,
+   "phrase": "align with",
+   "ipa": "/əˈlaɪn wɪð/",
+   "quote": "direction and align with your client or",
+   "meaning_vi": "đồng nhất, thống nhất quan điểm hoặc định hướng với ai/cái gì",
+   "usage_vi": "Cụm từ thông dụng trong môi trường doanh nghiệp khi cần đảm bảo kế hoạch ăn khớp với khách hàng hoặc tầm nhìn công ty.",
+   "example_en": "We must ensure our marketing campaign aligns with the company's long-term vision.",
+   "example_vi": "Chúng ta phải đảm bảo chiến dịch tiếp thị phù hợp và đồng bộ với tầm nhìn dài hạn của công ty."
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "YMflZ9vOYrk",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video kể về tòa nhà 26 tầng nuôi lợn độc đáo tại Trung Quốc do một ông trùm xi măng xây dựng nhằm đối phó với dịch tả lợn châu Phi và sự suy giảm của ngành xây dựng. Tuy nhiên, làn sóng đổ xô xây dựng trang trại quy mô lớn dẫn đến dư thừa nguồn cung, khiến giá thịt lợn lao dốc và dự án đối mặt với nhiều thách thức.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 56.28,
+   "d": 4.34,
+   "phrase": "keep a close eye on",
+   "ipa": "/kiːp ə kloʊs aɪ ɑːn/",
+   "quote": "so the government keeps a close eye on prices, and has a stash of frozen pork",
+   "meaning_vi": "theo dõi sát sao, để mắt kỹ",
+   "usage_vi": "Dùng trong cả văn nói và viết khi muốn nhấn mạnh việc giám sát chặt chẽ biến động giá cả, tiến độ công việc hoặc hành vi.",
+   "example_en": "The financial team needs to keep a close eye on currency fluctuations this quarter.",
+   "example_vi": "Đội ngũ tài chính cần theo dõi sát sao sự biến động tiền tệ trong quý này."
+  },
+  {
+   "t": 181.78,
+   "d": 2.94,
+   "phrase": "halt the spread of",
+   "ipa": "/hɔːlt ðə sprɛd ʌv/",
+   "quote": "that had to be killed to halt the spread of the epidemic.",
+   "meaning_vi": "ngăn chặn sự lây lan của",
+   "usage_vi": "Cụm cố định mang tính trang trọng cao, rất đắt giá trong bài thi IELTS Writing Task 2 về y tế, công nghệ hoặc thông tin giả.",
+   "example_en": "Strict quarantine measures were introduced to halt the spread of the new variant.",
+   "example_vi": "Các biện pháp cách ly nghiêm ngặt đã được đưa ra nhằm ngăn chặn sự lây lan của biến thể mới."
+  },
+  {
+   "t": 198.04,
+   "d": 1.04,
+   "phrase": "on one's watch",
+   "ipa": "/ɑːn wʌnz wɑːtʃ/",
+   "quote": "on their watch.",
+   "meaning_vi": "dưới thời quản lý hoặc sự giám sát của ai",
+   "usage_vi": "Thường dùng để nói về trách nhiệm của lãnh đạo hoặc người phụ trách khi có sự cố xảy ra trong ca trực/nhiệm kỳ của họ.",
+   "example_en": "The manager vowed that no serious safety violations would occur on his watch.",
+   "example_vi": "Người quản lý tuyên bố rằng sẽ không có vi phạm an toàn nghiêm trọng nào xảy ra dưới thời của ông."
+  },
+  {
+   "t": 367.41,
+   "d": 3.52,
+   "phrase": "at a furious pace",
+   "ipa": "/æt ə ˈfjʊriəs peɪs/",
+   "quote": "China was building apartment blocks and highways at a furious pace.",
+   "meaning_vi": "với tốc độ chóng mặt, cực kỳ nhanh",
+   "usage_vi": "Thành ngữ chỉ tốc độ phát triển hay xây dựng nhanh bất thường, dùng nâng điểm từ vựng thay cho 'very fast'.",
+   "example_en": "Artificial intelligence technology has been advancing at a furious pace over the past two years.",
+   "example_vi": "Công nghệ trí tuệ nhân tạo đã và đang tiến bộ với tốc độ chóng mặt trong suốt hai năm qua."
+  },
+  {
+   "t": 385.19,
+   "d": 1.2,
+   "phrase": "outnumber",
+   "ipa": "/aʊtˈnʌmbər/",
+   "quote": "outnumber the number of births.",
+   "meaning_vi": "áp đảo về số lượng, đông hơn",
+   "usage_vi": "Động từ C1 cực kỳ hữu ích trong IELTS Writing Task 1 và Task 2 khi so sánh số lượng hai nhóm đối tượng.",
+   "example_en": "In many modern universities, female students now outnumber their male counterparts.",
+   "example_vi": "Tại nhiều trường đại học hiện đại, sinh viên nữ hiện nay đã áp đảo về số lượng so với sinh viên nam."
+  },
+  {
+   "t": 406.33,
+   "d": 3.66,
+   "phrase": "diversify into",
+   "ipa": "/daɪˈvɜːrsɪfaɪ ˈɪntuː/",
+   "quote": "Some had diversified into gravel or ready-mixed concrete,",
+   "meaning_vi": "đa dạng hóa sang (lĩnh vực mới)",
+   "usage_vi": "Thuật ngữ kinh tế dùng để miêu tả một công ty hoặc cá nhân mở rộng kinh doanh sang thị trường khác nhằm giảm rủi ro.",
+   "example_en": "To survive in the digital age, several traditional publishers have diversified into podcasting.",
+   "example_vi": "Để tồn tại trong thời đại số, nhiều nhà xuất bản truyền thống đã đa dạng hóa sang làm podcast."
+  },
+  {
+   "t": 422.05,
+   "d": 3.56,
+   "phrase": "break ground on",
+   "ipa": "/breɪk ɡraʊnd ɑːn/",
+   "quote": "The week he broke ground on the tower, in 2020, he spoke to a cement industry",
+   "meaning_vi": "khởi công xây dựng (công trình)",
+   "usage_vi": "Thành ngữ thông dụng trong tin tức và văn phong kinh doanh, chỉ thời điểm một dự án xây dựng chính thức bắt đầu.",
+   "example_en": "The city plans to break ground on a new high-speed rail line early next year.",
+   "example_vi": "Thành phố dự kiến sẽ khởi công xây dựng tuyến đường sắt cao tốc mới vào đầu năm sau."
+  },
+  {
+   "t": 435.95,
+   "d": 3.9,
+   "phrase": "stem from",
+   "ipa": "/stɛm frʌm/",
+   "quote": "dinner. His decision to focus on pigs also stemmed from cement.",
+   "meaning_vi": "bắt nguồn từ, xuất phát từ",
+   "usage_vi": "Cụm động từ học thuật chỉ nguyên nhân gốc rễ của vấn đề, thay thế rất tốt cho cấu trúc 'caused by' hay 'due to'.",
+   "example_en": "His reluctance to speak English stems from a fear of making grammatical mistakes.",
+   "example_vi": "Sự ngần ngại khi nói tiếng Anh của anh ấy bắt nguồn từ nỗi sợ mắc lỗi ngữ pháp."
+  },
+  {
+   "t": 507.93,
+   "d": 2.48,
+   "phrase": "come down to",
+   "ipa": "/kʌm daʊn tuː/",
+   "quote": "His decision to go to 26 stories came down to scale.",
+   "meaning_vi": "chung quy là do, mấu chốt nằm ở",
+   "usage_vi": "Dùng khi muốn tóm gọn yếu tố quan trọng nhất quyết định một kết quả, rất thích hợp cho phần kết luận bài nói IELTS.",
+   "example_en": "Success in IELTS speaking ultimately comes down to consistent daily practice.",
+   "example_vi": "Thành công trong bài thi nói IELTS chung quy là nhờ vào việc luyện tập đều đặn hàng ngày."
+  },
+  {
+   "t": 669.69,
+   "d": 1.22,
+   "phrase": "silver lining",
+   "ipa": "/ˈsɪlvər ˈlaɪnɪŋ/",
+   "quote": "One worker saw a silver lining.",
+   "meaning_vi": "điểm sáng trong nghịch cảnh, niềm an ủi",
+   "usage_vi": "Thường đi trong cụm 'find/see a silver lining', dùng để thể hiện tinh thần lạc quan khi gặp chuyện không may.",
+   "example_en": "Losing my corporate job had a silver lining because it prompted me to launch my own bakery.",
+   "example_vi": "Việc mất công việc văn phòng lại có một điểm sáng vì nó thôi thúc tôi mở tiệm bánh riêng."
+  },
+  {
+   "t": 736.13,
+   "d": 1.4,
+   "phrase": "the other way around",
+   "ipa": "/ði ˈʌðər weɪ əˈraʊnd/",
+   "quote": "It also works the other way around.",
+   "meaning_vi": "ngược lại",
+   "usage_vi": "Thành ngữ giao tiếp phổ biến dùng để đính chính quan hệ nhân quả hoặc vị trí đối lập giữa hai sự vật.",
+   "example_en": "Technology should serve human needs rather than the other way around.",
+   "example_vi": "Công nghệ nên phục vụ nhu cầu của con người chứ không phải ngược lại."
+  },
+  {
+   "t": 844.57,
+   "d": 4.42,
+   "phrase": "dry up",
+   "ipa": "/draɪ ʌp/",
+   "quote": "Farmers lose money and quit, supplies dry up, and the price rises again.",
+   "meaning_vi": "cạn kiệt, biến mất dần",
+   "usage_vi": "Dùng theo nghĩa bóng khi nguồn cung cấp, vốn đầu tư, ý tưởng hay nguồn cảm hứng bị cạn kiệt hoàn toàn.",
+   "example_en": "During the pandemic, international tourism revenue completely dried up for several months.",
+   "example_vi": "Trong suốt đại dịch, doanh thu từ du lịch quốc tế đã hoàn toàn cạn kiệt trong nhiều tháng."
+  },
+  {
+   "t": 856.31,
+   "d": 1.56,
+   "phrase": "wait it out",
+   "ipa": "/weɪt ɪt aʊt/",
+   "quote": "He could afford to wait it out.",
+   "meaning_vi": "kiên nhẫn chờ cho qua (khó khăn)",
+   "usage_vi": "Dùng khi ai đó quyết định không hành động vội vã mà kiên trì chờ đợi cho đến khi một tình huống khó chịu kết thúc.",
+   "example_en": "Instead of selling shares at a loss, seasoned investors decided to wait it out.",
+   "example_vi": "Thay vì bán tháo cổ phiếu chịu lỗ, những nhà đầu tư dày dạn kinh nghiệm đã quyết định kiên nhẫn chờ qua cơn khủng hoảng."
+  }
+ ]
+}
