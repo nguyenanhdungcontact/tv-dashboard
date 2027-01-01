@@ -1,0 +1,165 @@
+{
+ "id": "GjAMvuopeD8",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video giới thiệu phương pháp SPARK gồm năm bước thực tế dựa trên nghiên cứu khoa học nhằm tăng đáng kể khả năng hoàn thành mục tiêu: đặt mục tiêu cụ thể và tích cực, viết ra giấy, phân bổ thời gian trên lịch, lường trước rào cản và theo dõi tiến độ hàng tuần. Tác giả áp dụng phương pháp này vào ba ví dụ quen thuộc là tập thể dục, bỏ thói quen trì hoãn và khởi nghiệp để người xem dễ dàng áp dụng ngay vào cuộc sống.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 16.8,
+   "d": 2.68,
+   "phrase": "boost one's odds",
+   "ipa": "/buːst wʌnz ɑːdz/",
+   "quote": "you can do to massively boost your odds",
+   "meaning_vi": "tăng khả năng, nâng cao cơ hội (đạt được điều gì)",
+   "usage_vi": "Collocation tự nhiên, rất hay để thay thế 'increase your chances' trong IELTS Speaking và Writing.",
+   "example_en": "Practicing mock interviews every evening will definitely boost your odds of passing the visa interview.",
+   "example_vi": "Luyện tập phỏng vấn thử mỗi tối chắc chắn sẽ tăng cơ hội đậu phỏng vấn visa của bạn."
+  },
+  {
+   "t": 45.32,
+   "d": 2.84,
+   "phrase": "be on track (to do something)",
+   "ipa": "/bi ɑːn træk/",
+   "quote": "are on track to achieving that goal? You",
+   "meaning_vi": "đang đi đúng hướng, đúng tiến độ",
+   "usage_vi": "Dùng khi nói về công việc, học tập hoặc kế hoạch cá nhân; sau 'to' có thể là động từ nguyên mẫu hoặc V-ing (thường gặp trong văn nói).",
+   "example_en": "Despite the flight delay, our tour group is still on track to visit all three temples before sunset.",
+   "example_vi": "Dù chuyến bay bị trễ, đoàn du lịch của chúng tôi vẫn đúng tiến độ để tham quan cả ba ngôi đền trước khi mặt trời lặn."
+  },
+  {
+   "t": 55.08,
+   "d": 3.56,
+   "phrase": "empirical research",
+   "ipa": "/ɪmˈpɪrɪkəl ˈriːsɜːrtʃ/",
+   "quote": "35 years of empirical research on goal",
+   "meaning_vi": "nghiên cứu thực nghiệm",
+   "usage_vi": "Collocation học thuật đắt giá cho IELTS Writing Task 2 khi muốn lập luận dựa trên dữ liệu và bằng chứng thực tế.",
+   "example_en": "Urban planners should rely on empirical research before redesigning public transport systems.",
+   "example_vi": "Các nhà quy hoạch đô thị nên dựa vào nghiên cứu thực nghiệm trước khi thiết kế lại hệ thống giao thông công cộng."
+  },
+  {
+   "t": 83.84,
+   "d": 2.88,
+   "phrase": "follow up with someone",
+   "ipa": "/ˈfɑːloʊ ʌp wɪð ˈsʌmwʌn/",
+   "quote": "participants and they followed up with",
+   "meaning_vi": "liên hệ lại, theo dõi tiếp với ai đó",
+   "usage_vi": "Cụm động từ cực kỳ phổ biến trong môi trường công sở khi nhắc lại một việc đã trao đổi hoặc kiểm tra tiến độ.",
+   "example_en": "I sent my CV last week, so I plan to follow up with the hiring manager tomorrow morning.",
+   "example_vi": "Tôi đã gửi CV tuần trước, nên tôi định liên hệ lại với quản lý tuyển dụng vào sáng mai."
+  },
+  {
+   "t": 121.69,
+   "d": 3.16,
+   "phrase": "lump something into one category",
+   "ipa": "/lʌmp ˈsʌmθɪŋ ˈɪntuː wʌn ˈkætəɡɔːri/",
+   "quote": "of like lumped into one category. So",
+   "meaning_vi": "gom chung mọi thứ vào một nhóm",
+   "usage_vi": "Cụm từ giàu sắc thái, dùng khi phân tích rằng các đối tượng khác nhau không nên bị đánh đồng hoặc gộp chung.",
+   "example_en": "It is unfair to lump all remote workers into one category when their jobs differ so widely.",
+   "example_vi": "Thật không công bằng khi gom chung tất cả người làm việc từ xa vào một nhóm trong khi công việc của họ rất khác nhau."
+  },
+  {
+   "t": 137.73,
+   "d": 2.92,
+   "phrase": "land a client",
+   "ipa": "/lænd ə ˈklaɪənt/",
+   "quote": "going to say, land my first paying client within the next three months. So",
+   "meaning_vi": "kiếm được, ký hợp đồng được với một khách hàng",
+   "usage_vi": "Từ 'land' kết hợp tự nhiên với 'client', 'job' hoặc 'deal' để nói về việc đạt được thành công sau nhiều nỗ lực.",
+   "example_en": "After months of improving our portfolio, our small design studio managed to land a major international client.",
+   "example_vi": "Sau nhiều tháng cải thiện hồ sơ năng lực, xưởng thiết kế nhỏ của chúng tôi đã ký được hợp đồng với một khách hàng quốc tế lớn."
+  },
+  {
+   "t": 217.69,
+   "d": 3.84,
+   "phrase": "in fairness",
+   "ipa": "/ɪn ˈfɛrnəs/",
+   "quote": "followed 149 people. So in fairness,",
+   "meaning_vi": "công bằng mà nói",
+   "usage_vi": "Discourse marker rất hữu ích trong IELTS Speaking/Writing để đưa ra một góc nhìn cân bằng hoặc bảo vệ một quan điểm.",
+   "example_en": "The museum was quite crowded; in fairness, it was a national holiday with free admission.",
+   "example_vi": "Bảo tàng khá đông; công bằng mà nói thì hôm đó là ngày nghỉ lễ quốc gia và được miễn phí vé vào cửa."
+  },
+  {
+   "t": 316.69,
+   "d": 2.92,
+   "phrase": "more often than not",
+   "ipa": "/mɔːr ˈɔːfən ðæn nɑːt/",
+   "quote": "And more often than not, people will",
+   "meaning_vi": "thường xuyên hơn là không, phần lớn là",
+   "usage_vi": "Thay thế tuyệt vời và tự nhiên cho 'usually' hoặc 'mostly', đặt ở đầu câu hoặc giữa câu.",
+   "example_en": "More often than not, checking my phone before bed ruins my sleep quality.",
+   "example_vi": "Phần lớn thời gian, việc lướt điện thoại trước khi ngủ đều làm hỏng chất lượng giấc ngủ của tôi."
+  },
+  {
+   "t": 373.25,
+   "d": 3.84,
+   "phrase": "allocate time",
+   "ipa": "/ˈæləkeɪt taɪm/",
+   "quote": "not allocate the time for them in your",
+   "meaning_vi": "phân bổ thời gian",
+   "usage_vi": "Collocation trang trọng và chính xác hơn 'give time', thường đi kèm 'for something' hoặc 'to do something'.",
+   "example_en": "Parents need to allocate time for outdoor activities so children spend less time on screens.",
+   "example_vi": "Cha mẹ cần phân bổ thời gian cho các hoạt động ngoài trời để con trẻ dành ít thời gian trước màn hình hơn."
+  },
+  {
+   "t": 437.07,
+   "d": 2.76,
+   "phrase": "follow through on something",
+   "ipa": "/ˈfɑːloʊ θruː ɑːn ˈsʌmθɪŋ/",
+   "quote": "following through on it. Now, there is a",
+   "meaning_vi": "theo đuổi đến cùng, thực hiện đúng cam kết/dự định",
+   "usage_vi": "Dùng để nói về việc biến lời hứa hoặc kế hoạch thành hành động thực tế thay vì bỏ dở giữa chừng.",
+   "example_en": "He always promises to learn how to cook, but he rarely follows through on it.",
+   "example_vi": "Anh ấy luôn hứa sẽ học nấu ăn, nhưng hiếm khi thực hiện đến cùng."
+  },
+  {
+   "t": 439.83,
+   "d": 3.32,
+   "phrase": "mitigate the risk",
+   "ipa": "/ˈmɪtɪɡeɪt ðə rɪsk/",
+   "quote": "is very easy to do that helps mitigate the risk of this problem. It doesn't",
+   "meaning_vi": "giảm thiểu rủi ro",
+   "usage_vi": "Collocation trình độ C1 rất ghi điểm trong IELTS Writing Task 2 khi bàn về giải pháp cho các vấn đề xã hội hay công nghệ.",
+   "example_en": "Using two-factor authentication helps mitigate the risk of having your online banking account hacked.",
+   "example_vi": "Sử dụng xác thực hai yếu tố giúp giảm thiểu rủi ro tài khoản ngân hàng trực tuyến bị xâm nhập."
+  },
+  {
+   "t": 490.88,
+   "d": 2.32,
+   "phrase": "get the better of someone",
+   "ipa": "/ɡɛt ðə ˈbɛtər əv ˈsʌmwʌn/",
+   "quote": "get the better of me and then I didn't",
+   "meaning_vi": "lấn át, chế ngự được ai đó (thường nói về cảm xúc tiêu cực)",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi cảm xúc như sự giận dữ, lo lắng hay lười biếng khiến bạn mất kiểm soát hoặc không làm được việc.",
+   "example_en": "I almost argued with the rude taxi driver, but I refused to let my frustration get the better of me.",
+   "example_vi": "Tôi suýt nữa đã cãi nhau với tài xế taxi thô lỗ, nhưng tôi không để sự bực tức lấn át bản thân."
+  },
+  {
+   "t": 566.78,
+   "d": 3.0,
+   "phrase": "contrived",
+   "ipa": "/kənˈtraɪvd/",
+   "quote": "little bit contrived, but you get the",
+   "meaning_vi": "gượng ép, thiếu tự nhiên",
+   "usage_vi": "Tính từ nâng cao dùng để nhận xét về ý tưởng, kịch bản phim, câu chuyện hoặc cách đặt tên mang cảm giác sắp đặt quá đà.",
+   "example_en": "The ending of that sci-fi movie felt a bit contrived, as the hero escaped without any logical explanation.",
+   "example_vi": "Cái kết của bộ phim khoa học viễn tưởng đó có vẻ hơi gượng ép, vì người hùng trốn thoát mà không có lời giải thích hợp lý nào."
+  },
+  {
+   "t": 625.26,
+   "d": 2.56,
+   "phrase": "remarkably accurate",
+   "ipa": "/rɪˈmɑːrkəbli ˈækjərət/",
+   "quote": "they are in their goals is remarkably accurate. So whether you're doing this",
+   "meaning_vi": "chính xác đến đáng kinh ngạc",
+   "usage_vi": "Sự kết hợp trạng từ - tính từ rất hay để thay thế 'very accurate' khi đánh giá dữ liệu, công nghệ hoặc dự đoán.",
+   "example_en": "The new translation app is remarkably accurate when converting spoken Vietnamese into natural English.",
+   "example_vi": "Ứng dụng dịch mới chính xác đến đáng kinh ngạc khi chuyển đổi tiếng Việt nói sang tiếng Anh tự nhiên."
+  }
+ ]
+}
