@@ -1,0 +1,132 @@
+{
+ "id": "2RV-kpqknmY",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.5-flash-lite",
+ "summary_vi": "Video này bàn về khái niệm sự hiểu biết hình ảnh trong làm phim, nhấn mạnh rằng bố cục, ánh sáng và chuyển động máy quay phải luôn phục vụ cho việc kể chuyện cảm xúc. Đạo diễn giải thích rằng quá trình theo đuổi sự hoàn hảo trong nghệ thuật là một hành trình học hỏi không bao giờ kết thúc.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 14.72,
+   "d": 3.32,
+   "phrase": "visual literacy",
+   "ipa": "/ˈvɪʒuəl ˈlɪtərəsi/",
+   "quote": "In the case of visual literacy, the",
+   "meaning_vi": "độ am hiểu về hình ảnh",
+   "usage_vi": "Dùng khi nói về khả năng phân tích và hiểu ngôn ngữ hình ảnh trong nghệ thuật hoặc truyền thông.",
+   "example_en": "Developing visual literacy helps students critically analyze the media images they see every day.",
+   "example_vi": "Phát triển khả năng hiểu biết hình ảnh giúp học sinh phân tích một cách phản biện các hình ảnh truyền thông mà các em nhìn thấy mỗi ngày."
+  },
+  {
+   "t": 226.72,
+   "d": 3.76,
+   "phrase": "in tandem with",
+   "ipa": "/ɪn ˈtændəm wɪð/",
+   "quote": "Furthermore, how do we do that in tandem",
+   "meaning_vi": "song hành cùng, phối hợp nhịp nhàng với",
+   "usage_vi": "Dùng trong văn phong học thuật hoặc công việc để chỉ hai yếu tố hoạt động cùng nhau.",
+   "example_en": "Theory must work in tandem with practical training to achieve the best results.",
+   "example_vi": "Lý thuyết phải song hành với đào tạo thực tế để đạt được kết quả tốt nhất."
+  },
+  {
+   "t": 329.24,
+   "d": 4.44,
+   "phrase": "draw attention to",
+   "ipa": "/drɔː əˈtɛnʃən tuː/",
+   "quote": "within the composition. Do not draw attention to your light, just support",
+   "meaning_vi": "thu hút sự chú ý vào, làm nổi bật",
+   "usage_vi": "Dùng khi muốn hướng sự chú ý của người khác vào một chi tiết cụ thể nào đó.",
+   "example_en": "The speaker used vivid examples to draw attention to the main issue of the project.",
+   "example_vi": "Diễn giả đã sử dụng những ví dụ sinh động để thu hút sự chú ý vào vấn đề chính của dự án."
+  },
+  {
+   "t": 344.12,
+   "d": 5.32,
+   "phrase": "strip away",
+   "ipa": "/strɪp əˈweɪ/",
+   "quote": "choices. You learn so you can strip away.",
+   "meaning_vi": "loại bỏ bớt, lược bỏ những thứ không cần thiết",
+   "usage_vi": "Dùng khi nói về việc tối giản hóa hoặc làm rõ bản chất bằng cách bỏ đi các lớp thừa.",
+   "example_en": "We need to strip away unnecessary details and focus on the core problem.",
+   "example_vi": "Chúng ta cần lược bỏ những chi tiết không cần thiết và tập trung vào vấn đề cốt lõi."
+  },
+  {
+   "t": 499.28,
+   "d": 5.6,
+   "phrase": "have the freedom to",
+   "ipa": "/hæv ðə ˈfriːdəm tuː/",
+   "quote": "movement so that you have the freedom to",
+   "meaning_vi": "có sự tự do để làm gì",
+   "usage_vi": "Dùng khi diễn tả việc có đủ quyền hạn hoặc không gian để tự chủ hành động.",
+   "example_en": "Working remotely gives employees the freedom to manage their own schedules.",
+   "example_vi": "Làm việc từ xa mang lại cho nhân viên sự tự do quản lý lịch trình của chính họ."
+  },
+  {
+   "t": 513.28,
+   "d": 5.12,
+   "phrase": "save on",
+   "ipa": "/seɪv ɒn/",
+   "quote": "of paper is an hour saved on the day.",
+   "meaning_vi": "tiết kiệm được (thời gian, tiền bạc, tài nguyên)",
+   "usage_vi": "Dùng khi nói về việc giảm bớt thời gian hoặc chi phí bỏ ra cho việc gì.",
+   "example_en": "Planning your weekly meals in advance can save you a lot of time during busy workdays.",
+   "example_vi": "Lên kế hoạch bữa ăn hàng tuần trước có thể giúp bạn tiết kiệm rất nhiều thời gian trong những ngày làm việc bận rộn."
+  },
+  {
+   "t": 551.12,
+   "d": 4.8,
+   "phrase": "at the end of the day",
+   "ipa": "/æt ði ɛnd ɒv ðə deɪ/",
+   "quote": "too. At the end of the day, visual",
+   "meaning_vi": "xét cho cùng, rốt cuộc thì",
+   "usage_vi": "Dùng khi đưa ra kết luận hoặc điểm mấu chốt quan trọng nhất sau khi cân nhắc mọi thứ.",
+   "example_en": "At the end of the day, honesty is the most important quality in any relationship.",
+   "example_vi": "Xét cho cùng, sự trung thực là phẩm chất quan trọng nhất trong bất kỳ mối quan hệ nào."
+  },
+  {
+   "t": 656.88,
+   "d": 4.04,
+   "phrase": "go hand in hand",
+   "ipa": "/ɡəʊ hænd ɪn hænd/",
+   "quote": "And these go hand in hand. You start",
+   "meaning_vi": "gắn liền với nhau, đi đôi với nhau",
+   "usage_vi": "Dùng để diễn tả hai khái niệm hoặc hành động có mối quan hệ nhân quả hoặc bổ trợ chặt chẽ.",
+   "example_en": "Economic growth and environmental protection must go hand in hand for a sustainable future.",
+   "example_vi": "Tăng trưởng kinh tế và bảo vệ môi trường phải đi đôi với nhau vì một tương lai bền vững."
+  },
+  {
+   "t": 724.88,
+   "d": 4.52,
+   "phrase": "a direct proponent of",
+   "ipa": "/ə daɪˈrɛkt prəˈpoʊnənt ɒv/",
+   "quote": "lens choices are a direct proponent of",
+   "meaning_vi": "một yếu tố thúc đẩy trực tiếp, người ủng hộ trực tiếp",
+   "usage_vi": "Dùng trong văn phong trang trọng để chỉ nguyên nhân hoặc tác nhân chính tạo ra kết quả.",
+   "example_en": "Hard work and dedication are direct proponents of career success.",
+   "example_vi": "Sự chăm chỉ và cống hiến là những yếu tố thúc đẩy trực tiếp sự thành công trong sự nghiệp."
+  },
+  {
+   "t": 914.72,
+   "d": 4.64,
+   "phrase": "subvert expectations",
+   "ipa": "/sʌbˈvɜːt ˌɛkspɛkˈteɪʃənz/",
+   "quote": "creating and subverting expectations",
+   "meaning_vi": "phá vỡ kỳ vọng, đi ngược lại mong đợi thông thường",
+   "usage_vi": "Dùng khi đánh giá nghệ thuật, cốt truyện hoặc chiến lược mang tính sáng tạo, bất ngờ.",
+   "example_en": "The thriller movie completely subverts expectations with its shocking final twist.",
+   "example_vi": "Bộ phim giật gân hoàn toàn phá vỡ mọi kỳ vọng với cú twist cuối phim gây sốc."
+  },
+  {
+   "t": 1010.64,
+   "d": 4.12,
+   "phrase": "come down to",
+   "ipa": "/kʌm daʊn tuː/",
+   "quote": "the end of the day, it comes down to the",
+   "meaning_vi": "quy về, cốt ở, phụ thuộc vào yếu tố chính",
+   "usage_vi": "Dùng khi tóm gọn vấn đề phức tạp vào một nguyên nhân hoặc quyết định cốt lõi duy nhất.",
+   "example_en": "Success in the speaking test often comes down to confidence and clear pronunciation.",
+   "example_vi": "Sự thành công trong bài thi nói thường quy về sự tự tin và phát âm rõ ràng."
+  }
+ ]
+}

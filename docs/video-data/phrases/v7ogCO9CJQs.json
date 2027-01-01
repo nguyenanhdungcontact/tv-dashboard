@@ -1,0 +1,121 @@
+{
+ "id": "v7ogCO9CJQs",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.5-flash-lite",
+ "summary_vi": "Video này kể về cuộc đời và sự nghiệp của nhà thiết kế công nghiệp huyền thoại Dieter Rams, người đã định hình triết lý thiết kế tối giản, hữu dụng và có trách nhiệm với xã hội tại Braun và Vitsoe. Các nguyên tắc và tư duy thiết kế của ông không chỉ ảnh hưởng sâu sắc đến các thế hệ nhà thiết kế sau này mà còn là nền tảng cho triết lý sản phẩm của Apple.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 31.92,
+   "d": 5.52,
+   "phrase": "come of age",
+   "ipa": "/kʌm ʌv eɪdʒ/",
+   "quote": "precision. He came of age during and",
+   "meaning_vi": "trưởng thành, đến tuổi trưởng thành",
+   "usage_vi": "Dùng khi nói về một người hoặc một thế hệ lớn lên trong một giai đoạn lịch sử quan trọng nào đó.",
+   "example_en": "My parents came of age during a time of rapid economic reform in Vietnam.",
+   "example_vi": "Bố mẹ tôi trưởng thành trong thời kỳ cải cách kinh tế nhanh chóng ở Việt Nam."
+  },
+  {
+   "t": 136.8,
+   "d": 5.2,
+   "phrase": "catch the eye",
+   "ipa": "/kætʃ ði aɪ/",
+   "quote": "detail caught the eye of Irwin and Arur",
+   "meaning_vi": "thu hút sự chú ý, lọt vào mắt xanh",
+   "usage_vi": "Dùng khi một vật hoặc một người gây ấn tượng mạnh mẽ và thu hút sự quan sát của ai đó.",
+   "example_en": "Her innovative marketing strategy quickly caught the eye of the CEO.",
+   "example_vi": "Chiến lược marketing đổi mới của cô ấy nhanh chóng lọt vào mắt xanh của giám đốc điều hành."
+  },
+  {
+   "t": 157.04,
+   "d": 5.12,
+   "phrase": "synonymous with",
+   "ipa": "/sɪˈnɑːnɪməs wɪð/",
+   "quote": "Bronn became synonymous with modernism.",
+   "meaning_vi": "đồng nghĩa với, gắn liền với",
+   "usage_vi": "Dùng để diễn tả một cái tên hoặc thương hiệu đại diện hoàn hảo cho một tính chất hay giá trị nào đó.",
+   "example_en": "High quality and reliability are synonymous with Japanese manufacturing.",
+   "example_vi": "Chất lượng cao và độ tin cậy gắn liền với ngành sản xuất của Nhật Bản."
+  },
+  {
+   "t": 343.2,
+   "d": 3.76,
+   "phrase": "form an emotional connection",
+   "ipa": "/fɔːrm ən ɪˈmoʊʃənl kəˈnekʃn/",
+   "quote": "understood that people form emotional connections [music] with objects they",
+   "meaning_vi": "tạo sự kết nối cảm xúc",
+   "usage_vi": "Dùng khi nói về việc con người cảm thấy gắn bó hoặc đồng điệu về mặt tình cảm với một đối tượng nào đó.",
+   "example_en": "Good books and films allow readers to form a deep emotional connection with the characters.",
+   "example_vi": "Những cuốn sách và bộ phim hay cho phép người đọc tạo ra sự kết nối cảm xúc sâu sắc với các nhân vật."
+  },
+  {
+   "t": 372.72,
+   "d": 4.08,
+   "phrase": "at odds with",
+   "ipa": "/ət ɑːdz wɪð/",
+   "quote": "This thinking [music] placed RMS at odds",
+   "meaning_vi": "mâu thuẫn với, trái ngược với",
+   "usage_vi": "Dùng trong văn phong trang trọng để chỉ quan điểm hoặc hành động đi ngược lại với xu hướng chung.",
+   "example_en": "His traditional management style was at odds with the modern startup culture.",
+   "example_vi": "Phong cách quản lý truyền thống của ông ấy trái ngược với văn hóa khởi nghiệp hiện đại."
+  },
+  {
+   "t": 374.56,
+   "d": 6.0,
+   "phrase": "planned obsolescence",
+   "ipa": "/plænd ˌɑːbsəˈlesns/",
+   "quote": "with the emerging culture of planned obsolescence in the 1960s and 1970s when",
+   "meaning_vi": "sự lỗi thời có chủ ý (chiến lược thiết kế sản phẩm nhanh hỏng để người mua phải mua mới)",
+   "usage_vi": "Dùng khi thảo luận về kinh tế học, tiêu dùng, môi trường hoặc chiến lược kinh doanh.",
+   "example_en": "Many critics argue that smartphone manufacturers rely on planned obsolescence to boost sales.",
+   "example_vi": "Nhiều nhà phê bình cho rằng các nhà sản xuất điện thoại thông minh dựa vào sự lỗi thời có chủ ý để thúc đẩy doanh số."
+  },
+  {
+   "t": 573.6,
+   "d": 4.48,
+   "phrase": "approach as a system",
+   "ipa": "/əˈproʊtʃ æz ə ˈsɪstəm/",
+   "quote": "Both companies approach design as a system rather than a collection of",
+   "meaning_vi": "tiếp cận dưới dạng một hệ thống",
+   "usage_vi": "Dùng trong môi trường công việc hoặc học thuật để chỉ tư duy giải quyết vấn đề một cách toàn diện.",
+   "example_en": "Instead of fixing isolated bugs, the engineering team decided to approach the software as a system.",
+   "example_vi": "Thay vì sửa các lỗi riêng lẻ, đội ngũ kỹ thuật quyết định tiếp cận phần mềm dưới dạng một hệ thống."
+  },
+  {
+   "t": 672.96,
+   "d": 4.64,
+   "phrase": "age gracefully",
+   "ipa": "/eɪdʒ ˈɡreɪsfəli/",
+   "quote": "allowed objects to age gracefully",
+   "meaning_vi": "già đi một cách đẹp đẽ, giữ được giá trị theo thời gian",
+   "usage_vi": "Dùng cho cả con người lẫn vật phẩm để chỉ việc giữ được vẻ đẹp hoặc phẩm chất tốt dù thời gian trôi qua.",
+   "example_en": "Classic leather jackets and wooden furniture tend to age gracefully if properly maintained.",
+   "example_vi": "Áo khoác da cổ điển và đồ nội thất bằng gỗ thường giữ được giá trị theo thời gian nếu được bảo quản đúng cách."
+  },
+  {
+   "t": 890.72,
+   "d": 4.72,
+   "phrase": "discipline of reduction",
+   "ipa": "/ˈdɪsəplɪn əv rɪˈdʌkʃn/",
+   "quote": "discipline [music] of reduction, the",
+   "meaning_vi": "nguyên tắc/kỷ luật của sự lược bỏ (tinh giản)",
+   "usage_vi": "Dùng trong thiết kế, nghệ thuật hoặc quản lý khi nói về việc loại bỏ những chi tiết thừa thãi để đạt sự hoàn hảo.",
+   "example_en": "Minimalist architecture requires a strict discipline of reduction to focus only on essentials.",
+   "example_vi": "Kiến trúc tối giản đòi hỏi kỷ luật tinh giản nghiêm ngặt để chỉ tập trung vào những yếu tố thiết yếu."
+  },
+  {
+   "t": 933.12,
+   "d": 6.16,
+   "phrase": "design with conscience",
+   "ipa": "/dɪˈzaɪn wɪð ˈkɑːnʃəns/",
+   "quote": "to design with conscience. His work",
+   "meaning_vi": "thiết kế có lương tâm, có trách nhiệm đạo đức",
+   "usage_vi": "Dùng khi nói về việc sáng tạo sản phẩm mà có cân nhắc đến đạo đức nghề nghiệp và tác động xã hội.",
+   "example_en": "Modern architects must learn to design with conscience to protect the environment.",
+   "example_vi": "Các kiến trúc sư hiện đại phải học cách thiết kế có trách nhiệm để bảo vệ môi trường."
+  }
+ ]
+}

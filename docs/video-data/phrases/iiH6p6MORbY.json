@@ -1,0 +1,121 @@
+{
+ "id": "iiH6p6MORbY",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.5-flash-lite",
+ "summary_vi": "Video này phân tích cách định dạng phim lớn như IMAX và 70mm tạo ra tác động tâm lý mạnh mẽ đến người xem thông qua chiều sâu trường ảnh nông và góc nhìn chân thực. Tác giả cũng nhấn mạnh tầm quan trọng của việc lựa chọn công cụ quay phim phù hợp để truyền tải trọn vẹn câu chuyện.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 63.52,
+   "d": 7.0,
+   "phrase": "psychological impact",
+   "ipa": "/ˌsaɪkəˈlɑdʒɪkəl ˈɪmpækt/",
+   "quote": "can still have a psychological impact on",
+   "meaning_vi": "tác động tâm lý",
+   "usage_vi": "Dùng trong văn cảnh thảo luận về hiệu ứng của nghệ thuật, quảng cáo hoặc sự kiện lên cảm xúc và suy nghĩ con người.",
+   "example_en": "Sad movies often have a deep psychological impact on sensitive viewers.",
+   "example_vi": "Phim buồn thường có tác động tâm lý sâu sắc đến những người xem nhạy cảm."
+  },
+  {
+   "t": 208.32,
+   "d": 5.52,
+   "phrase": "depth of field",
+   "ipa": "/dɛpθ ʌv fild/",
+   "quote": "one, you can get shallow depth of field",
+   "meaning_vi": "chiều sâu trường ảnh",
+   "usage_vi": "Dùng trong nhiếp ảnh và quay phim để chỉ khoảng cách giữa các vật thể gần nhất và xa nhất xuất hiện rõ nét trong khung hình.",
+   "example_en": "Portrait photographers often use a wide aperture to achieve a shallow depth of field.",
+   "example_vi": "Các nhiếp ảnh gia chân dung thường sử dụng khẩu độ lớn để đạt được chiều sâu trường ảnh nông."
+  },
+  {
+   "t": 243.6,
+   "d": 4.0,
+   "phrase": "be pulled towards",
+   "ipa": "/bi pʊld təˈwɔrdz/",
+   "quote": "naturally pulled towards what's in focus",
+   "meaning_vi": "bị thu hút về phía",
+   "usage_vi": "Dùng khi muốn diễn tả sự chú ý hoặc ánh nhìn bị hướng về một điểm cụ thể một cách tự nhiên.",
+   "example_en": "Our eyes are naturally pulled towards bright colors in a dark room.",
+   "example_vi": "Mắt chúng ta tự nhiên bị thu hút về phía những màu sắc sáng trong một căn phòng tối."
+  },
+  {
+   "t": 264.32,
+   "d": 4.8,
+   "phrase": "follow the momentum",
+   "ipa": "/ˈfɑloʊ ðə moʊˈmɛntəm/",
+   "quote": "tracking with her before following the momentum of the shot forward to the",
+   "meaning_vi": "nương theo đà / chuyển động",
+   "usage_vi": "Dùng để mô tả việc di chuyển hoặc hành động theo nhịp điệu và hướng chuyển động sẵn có.",
+   "example_en": "As a dancer, you need to follow the momentum of the music smoothly.",
+   "example_vi": "Là một vũ công, bạn cần nương theo đà của âm nhạc một cách uyển chuyển."
+  },
+  {
+   "t": 350.8,
+   "d": 5.92,
+   "phrase": "on the fly",
+   "ipa": "/ɑn ðə flaɪ/",
+   "quote": "focus on the fly visually from up on the",
+   "meaning_vi": "ngẫu hứng, linh hoạt ngay lúc đó",
+   "usage_vi": "Thành ngữ chỉ việc đưa ra quyết định hoặc xử lý tình huống ngay lập tức mà không có sự chuẩn bị trước.",
+   "example_en": "The speaker had to change his presentation on the fly when the projector broke.",
+   "example_vi": "Diễn giả phải thay đổi bài thuyết trình ngay lập tức khi máy chiếu bị hỏng."
+  },
+  {
+   "t": 457.28,
+   "d": 6.56,
+   "phrase": "convey a sense of",
+   "ipa": "/kənˈveɪ ə sɛns ʌv/",
+   "quote": "to convey a sense of emotional intimacy",
+   "meaning_vi": "truyền tải cảm giác / bầu không khí",
+   "usage_vi": "Cụm từ hữu ích trong văn viết IELTS để diễn tả việc một tác phẩm nghệ thuật, lời nói hay hành động thể hiện được một cảm xúc nào đó.",
+   "example_en": "Her paintings always convey a sense of peace and nostalgia.",
+   "example_vi": "Những bức tranh của cô ấy luôn truyền tải cảm giác bình yên và hoài niệm."
+  },
+  {
+   "t": 485.04,
+   "d": 3.84,
+   "phrase": "put a finger on",
+   "ipa": "/pʊt ə ˈfɪŋɡər ɑn/",
+   "quote": "hard to put a finger on even in what",
+   "meaning_vi": "xác định chính xác (vấn đề, cảm giác)",
+   "usage_vi": "Thành ngữ dùng khi bạn cảm nhận được điều gì đó nhưng khó mà diễn đạt hoặc chỉ rõ nguyên nhân cụ thể.",
+   "example_en": "Something felt wrong about his story, but I couldn't quite put a finger on it.",
+   "example_vi": "Có điều gì đó không ổn trong câu chuyện của anh ấy, nhưng tôi không tài nào xác định rõ được."
+  },
+  {
+   "t": 532.4,
+   "d": 4.64,
+   "phrase": "fill in the gaps",
+   "ipa": "/fɪl ɪn ðə ɡæps/",
+   "quote": "sense and then fill in the gaps with a",
+   "meaning_vi": "lấp đầy khoảng trống, bù đắp phần thiếu sót",
+   "usage_vi": "Dùng khi nói về việc bổ sung thông tin còn thiếu hoặc dùng phương pháp thay thế cho những phần bị hụt.",
+   "example_en": "Research is needed to fill in the gaps in our understanding of this disease.",
+   "example_vi": "Cần có nghiên cứu để lấp đầy những khoảng trống trong hiểu biết của chúng ta về căn bệnh này."
+  },
+  {
+   "t": 690.8,
+   "d": 4.8,
+   "phrase": "visual touchstone",
+   "ipa": "/ˈvɪʒuəl ˈtʌtʃˌstoʊn/",
+   "quote": "These images were a key visual touchstone for S's director Ryan Cougler",
+   "meaning_vi": "tiêu chuẩn / điểm tựa trực quan",
+   "usage_vi": "Dùng trong nghệ thuật, thiết kế hoặc nhiếp ảnh để chỉ nguồn cảm hứng cốt lõi hoặc hình mẫu chuẩn mực.",
+   "example_en": "Those vintage photographs served as a visual touchstone for the fashion collection.",
+   "example_vi": "Những bức ảnh cổ điển đó đóng vai trò là điểm tựa trực quan cho bộ sưu tập thời trang."
+  },
+  {
+   "t": 927.12,
+   "d": 3.92,
+   "phrase": "to your advantage",
+   "ipa": "/tə jʊər ədˈvæntɪdʒ/",
+   "quote": "that to your advantage as a storyteller.",
+   "meaning_vi": "có lợi cho bạn, tận dụng có lợi",
+   "usage_vi": "Dùng khi khuyên ai đó biết cách biến một tình huống hoặc kỹ năng thành thế mạnh của bản thân.",
+   "example_en": "You should use your negotiation skills to your advantage during the interview.",
+   "example_vi": "Bạn nên tận dụng kỹ năng đàm phán của mình để tạo lợi thế trong buổi phỏng vấn."
+  }
+ ]
+}
