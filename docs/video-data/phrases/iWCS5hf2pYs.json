@@ -1,0 +1,143 @@
+{
+ "id": "iWCS5hf2pYs",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video chia sẻ trải nghiệm thực tế khi tự chạy mô hình trí tuệ nhân tạo (local LLM) trên máy tính cá nhân với phần cứng tầm trung thay vì phụ thuộc vào các dịch vụ đám mây đắt đỏ. Tác giả khẳng định giải pháp này vừa tiết kiệm chi phí, bảo mật dữ liệu nhạy cảm, vừa đáp ứng rất tốt đa số nhu cầu tra cứu và nghiên cứu hàng ngày của người dùng phổ thông.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 37.88,
+   "d": 5.92,
+   "phrase": "string together",
+   "ipa": "/strɪŋ təˈɡɛðər/",
+   "quote": "string together GLM and some of the",
+   "meaning_vi": "xâu chuỗi, ghép nối nhiều thứ lại với nhau",
+   "usage_vi": "Dùng khi nói về việc kết hợp nhiều linh kiện, ý tưởng hoặc từ ngữ rời rạc thành một chuỗi hoạt động được.",
+   "example_en": "The startup managed to string together several open-source tools to build an impressive prototype.",
+   "example_vi": "Công ty khởi nghiệp đã xoay xở ghép nối vài công cụ mã nguồn mở lại với nhau để tạo ra một bản thử nghiệm ấn tượng."
+  },
+  {
+   "t": 50.28,
+   "d": 7.0,
+   "phrase": "feasible",
+   "ipa": "/ˈfiːzəbl/",
+   "quote": "what is feasible today. And guess what?",
+   "meaning_vi": "khả thi, có thể thực hiện được",
+   "usage_vi": "Rất hữu ích trong IELTS Writing Task 2 và Speaking khi đánh giá giải pháp cho một vấn đề thực tế.",
+   "example_en": "Adopting solar energy has become economically feasible for middle-class households in recent years.",
+   "example_vi": "Việc sử dụng năng lượng mặt trời đã trở nên khả thi về mặt kinh tế đối với các hộ gia đình trung lưu trong những năm gần đây."
+  },
+  {
+   "t": 63.28,
+   "d": 4.24,
+   "phrase": "value proposition",
+   "ipa": "/ˈvæljuː ˌprɑːpəˈzɪʃn/",
+   "quote": "where I love uh love to live, the value proposition.",
+   "meaning_vi": "giá trị cốt lõi mang lại, tỉ lệ hiệu năng trên giá thành",
+   "usage_vi": "Cụm danh từ cao cấp trong kinh doanh và công nghệ, diễn tả lý do khiến một sản phẩm đáng tiền hoặc đáng sử dụng.",
+   "example_en": "The primary value proposition of this budget airline is direct flights at an unbeatable price.",
+   "example_vi": "Điểm tạo nên giá trị cốt lõi của hãng hàng không giá rẻ này là các chuyến bay thẳng với mức giá không đối thủ."
+  },
+  {
+   "t": 172.25,
+   "d": 4.76,
+   "phrase": "tinker around",
+   "ipa": "/ˈtɪŋkər əˈraʊnd/",
+   "quote": "and kind of tinkered around, modified",
+   "meaning_vi": "mày mò, táy máy thử nghiệm sửa đổi",
+   "usage_vi": "Dùng trong giao tiếp thân mật khi thử nghiệm chỉnh sửa máy móc, mã nguồn hoặc các thiết lập mà không có kế hoạch quá khắt khe.",
+   "example_en": "He spent the entire weekend tinkering around with the settings on his vintage coffee machine.",
+   "example_vi": "Anh ấy dành cả dịp cuối tuần để mày mò các thiết lập trên chiếc máy pha cà phê cổ của mình."
+  },
+  {
+   "t": 180.13,
+   "d": 5.36,
+   "phrase": "a good fit",
+   "ipa": "/ə ɡʊd fɪt/",
+   "quote": "not uh a good fit for it.",
+   "meaning_vi": "lựa chọn phù hợp, giải pháp thích hợp",
+   "usage_vi": "Rất phổ biến trong môi trường làm việc khi đánh giá ứng viên, phương pháp hoặc phần mềm có thích ứng tốt với mục tiêu hay không.",
+   "example_en": "Her calm communication style makes her a good fit for customer dispute resolution.",
+   "example_vi": "Phong cách giao tiếp điềm tĩnh giúp cô ấy trở thành một người rất phù hợp cho công việc giải quyết tranh chấp với khách hàng."
+  },
+  {
+   "t": 206.89,
+   "d": 5.84,
+   "phrase": "level up",
+   "ipa": "/ˈlɛvl ʌp/",
+   "quote": "where you can uh essentially level up",
+   "meaning_vi": "nâng cấp, nâng tầm (kỹ năng, hệ thống)",
+   "usage_vi": "Xuất phát từ thuật ngữ game, nay được dùng rộng rãi trong đời sống và công việc để chỉ sự tiến bộ vượt bậc.",
+   "example_en": "Taking an intensive IELTS course helped her level up her academic writing skills within two months.",
+   "example_vi": "Tham gia một khóa học IELTS cấp tốc đã giúp cô ấy nâng tầm kỹ năng viết học thuật chỉ trong hai tháng."
+  },
+  {
+   "t": 273.49,
+   "d": 6.28,
+   "phrase": "pleasantly surprised",
+   "ipa": "/ˈplɛzntli sərˈpraɪzd/",
+   "quote": "I think you'll be pleasantly surprised.",
+   "meaning_vi": "ngạc nhiên một cách hài lòng/thích thú",
+   "usage_vi": "Collocation tự nhiên rất hay dùng trong IELTS Speaking Part 1 và 2 để miêu tả trải nghiệm tốt hơn mong đợi.",
+   "example_en": "We were pleasantly surprised by how flavorful and diverse the local cuisine was.",
+   "example_vi": "Chúng tôi vô cùng thích thú và bất ngờ trước độ đậm đà và phong phú của nền ẩm thực địa phương."
+  },
+  {
+   "t": 375.81,
+   "d": 5.48,
+   "phrase": "resource-intensive",
+   "ipa": "/rɪˈsɔːrs ɪnˈtɛnsɪv/",
+   "quote": "cleaner, a little bit less resource intensive, and I don't mind Podman. So I",
+   "meaning_vi": "tốn nhiều tài nguyên (phần cứng, nhân lực, năng lượng)",
+   "usage_vi": "Tính từ ghép đắt giá cho chủ đề công nghệ, sản xuất hoặc môi trường trong IELTS Writing.",
+   "example_en": "Training cutting-edge artificial intelligence systems is an extremely resource-intensive process.",
+   "example_vi": "Huấn luyện các hệ thống trí tuệ nhân tạo tiên tiến là một quá trình cực kỳ tốn tài nguyên."
+  },
+  {
+   "t": 427.21,
+   "d": 5.8,
+   "phrase": "gum up",
+   "ipa": "/ɡʌm ʌp/",
+   "quote": "don't really want to gum up a lot of my",
+   "meaning_vi": "làm tắc nghẽn, làm đình trệ hoạt động",
+   "usage_vi": "Thành ngữ mang tính hình ảnh, dùng khi một tác nhân khiến quy trình, bộ máy hoặc dòng chảy công việc bị ứ đọng.",
+   "example_en": "Too many bureaucratic approvals can easily gum up the entire innovation pipeline.",
+   "example_vi": "Quá nhiều khâu phê duyệt quan liêu có thể dễ dàng làm tắc nghẽn toàn bộ quy trình đổi mới sáng tạo."
+  },
+  {
+   "t": 477.5,
+   "d": 6.28,
+   "phrase": "touch base with",
+   "ipa": "/tʌtʃ ˈbeɪs wɪð/",
+   "quote": "we've come. I wanted to touch base with",
+   "meaning_vi": "liên hệ ngắn gọn, trao đổi nhanh tình hình",
+   "usage_vi": "Cụm thành ngữ cực kỳ thịnh hành trong công sở nói tiếng Anh, dùng khi muốn hẹn nói chuyện ngắn để cập nhật tiến độ.",
+   "example_en": "Let's touch base with the project manager tomorrow morning before finalizing the budget.",
+   "example_vi": "Hãy trao đổi nhanh với trưởng dự án vào sáng mai trước khi chốt ngân sách."
+  },
+  {
+   "t": 483.77,
+   "d": 5.6,
+   "phrase": "one-off",
+   "ipa": "/ˈwʌn ɔːf/",
+   "quote": "and it's great for a lot of just one-off",
+   "meaning_vi": "việc chỉ diễn ra một lần, cá biệt",
+   "usage_vi": "Dùng như danh từ hoặc tính từ để chỉ một nhiệm vụ, sự kiện hoặc khoản thanh toán đơn lẻ, không mang tính lặp lại thường xuyên.",
+   "example_en": "The company gave employees a one-off bonus at the end of a particularly profitable year.",
+   "example_vi": "Công ty đã trao cho nhân viên một khoản thưởng một lần vào cuối một năm kinh doanh đặc biệt có lãi."
+  },
+  {
+   "t": 548.4,
+   "d": 4.0,
+   "phrase": "an either-or",
+   "ipa": "/ən ˈaɪðər ɔːr/",
+   "quote": "difference. And it's not an either or.",
+   "meaning_vi": "tình thế chỉ được chọn một trong hai",
+   "usage_vi": "Dùng như danh từ khi thảo luận xem hai phương án có thể cùng tồn tại bổ trợ cho nhau hay bắt buộc phải loại trừ nhau.",
+   "example_en": "Balancing economic development and environmental protection does not have to be an either-or scenario.",
+   "example_vi": "Cân bằng giữa phát triển kinh tế và bảo vệ môi trường không nhất thiết phải là một kịch bản chọn một mất một."
+  }
+ ]
+}

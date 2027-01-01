@@ -2172,6 +2172,39 @@
    "published": "2026-02-02",
    "n": 13,
    "level": "B2"
+  },
+  {
+   "id": "uNr0Y665aG8",
+   "row": "mine",
+   "title": "How I'm teaching myself Electronics",
+   "channel": "Tom Shaw",
+   "dur": "4:19",
+   "added": "2027-01-02",
+   "published": "2026-04-29",
+   "n": 12,
+   "level": "B2"
+  },
+  {
+   "id": "iWCS5hf2pYs",
+   "row": "mine",
+   "title": "My Local AI Setup",
+   "channel": "Chris Titus Tech",
+   "dur": "9:49",
+   "added": "2027-01-02",
+   "published": "2026-12-29",
+   "n": 12,
+   "level": "B2"
+  },
+  {
+   "id": "aN-65z6bvKk",
+   "row": "mine",
+   "title": "Everyone’s Letting AI Hack Their TVs… So I Tried It",
+   "channel": "RelfWolf",
+   "dur": "9:35",
+   "added": "2027-01-02",
+   "published": "2026-11-15",
+   "n": 14,
+   "level": "B2"
   }
  ]
 }

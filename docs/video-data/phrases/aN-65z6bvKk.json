@@ -1,0 +1,165 @@
+{
+ "id": "aN-65z6bvKk",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video ghi lại trải nghiệm người dẫn chương trình dùng công cụ AI Claude Code để can thiệp vào chiếc TV thông minh, tắt các ứng dụng chạy ngầm theo dõi người dùng và loại bỏ toàn bộ quảng cáo. Thậm chí, AI còn tự thiết kế và cài đặt một giao diện màn hình chính mới hoàn toàn theo sở thích cá nhân, giúp TV chạy mượt và nhanh hơn.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 14.32,
+   "d": 5.2,
+   "phrase": "go viral",
+   "ipa": "/ɡoʊ ˈvaɪrəl/",
+   "quote": "went viral was this guy who used clawed",
+   "meaning_vi": "lan truyền nhanh chóng trên mạng xã hội",
+   "usage_vi": "Dùng cho bài đăng, video hoặc tin tức đột ngột nổi tiếng; rất tự nhiên khi nói về công nghệ và truyền thông trong IELTS Speaking.",
+   "example_en": "Her short tutorial on organizing digital files went viral overnight, reaching over two million views.",
+   "example_vi": "Video hướng dẫn ngắn của cô ấy về cách sắp xếp tệp kỹ thuật số đã lan truyền chóng mặt chỉ sau một đêm, đạt hơn hai triệu lượt xem."
+  },
+  {
+   "t": 48.8,
+   "d": 3.92,
+   "phrase": "background process",
+   "ipa": "/ˈbækɡraʊnd ˈprɑːsɛs/",
+   "quote": "switching off all of these background processes makes their TV feel faster and",
+   "meaning_vi": "tiến trình chạy ngầm (trên thiết bị điện tử)",
+   "usage_vi": "Cụm từ chuyên ngành công nghệ phổ biến, dùng khi nói về hiệu suất máy tính, điện thoại hoặc bảo mật dữ liệu.",
+   "example_en": "Closing unnecessary background processes can significantly extend your laptop's battery life while traveling.",
+   "example_vi": "Việc tắt các tiến trình chạy ngầm không cần thiết có thể kéo dài đáng kể thời lượng pin máy tính xách tay của bạn khi đi du lịch."
+  },
+  {
+   "t": 113.44,
+   "d": 5.28,
+   "phrase": "fingers crossed",
+   "ipa": "/ˈfɪŋɡərz krɔːst/",
+   "quote": "and fingers crossed I won't break my TV.",
+   "meaning_vi": "cầu mong mọi chuyện suôn sẻ, hy vọng gặp may",
+   "usage_vi": "Thành ngữ thân mật dùng trong giao tiếp hằng ngày (thường đứng đầu hoặc giữa câu) để diễn đạt sự hy vọng.",
+   "example_en": "We applied for the visa last Monday, so fingers crossed it arrives before our flight next month.",
+   "example_vi": "Chúng tôi đã nộp đơn xin thị thực vào thứ Hai tuần trước, nên hy vọng mọi chuyện suôn sẻ để nó kịp về trước chuyến bay tháng sau."
+  },
+  {
+   "t": 153.04,
+   "d": 4.16,
+   "phrase": "dig around",
+   "ipa": "/dɪɡ əˈraʊnd/",
+   "quote": "do just that, as well as to dig around",
+   "meaning_vi": "lục lọi, tìm hiểu kỹ thông tin",
+   "usage_vi": "Cụm động từ tự nhiên chỉ hành động tìm kiếm sâu trong tài liệu, dữ liệu hoặc không gian để phát hiện điều gì đó.",
+   "example_en": "I had to dig around in the old spreadsheets to find out why our monthly budget didn't match.",
+   "example_vi": "Tôi phải lục lại các bảng tính cũ để tìm ra lý do tại sao ngân sách hằng tháng của chúng tôi không khớp."
+  },
+  {
+   "t": 163.44,
+   "d": 4.56,
+   "phrase": "flag",
+   "ipa": "/flæɡ/",
+   "quote": "what it flagged.",
+   "meaning_vi": "đánh dấu cảnh báo, chỉ ra vấn đề cần chú ý",
+   "usage_vi": "Động từ rất hay dùng trong môi trường công việc và công nghệ khi hệ thống hoặc ai đó phát hiện điểm bất thường.",
+   "example_en": "The accounting software automatically flagged three duplicate invoices before we approved the payment.",
+   "example_vi": "Phần mềm kế toán đã tự động đánh dấu ba hóa đơn bị trùng trước khi chúng tôi duyệt thanh toán."
+  },
+  {
+   "t": 200.56,
+   "d": 5.6,
+   "phrase": "give someone the thumbs up",
+   "ipa": "/ɡɪv ˈsʌmwʌn ðə θʌmz ʌp/",
+   "quote": "rid of some of these adverts. So, I give Claude the thumbs up and off it goes.",
+   "meaning_vi": "bật đèn xanh, đồng ý cho phép ai đó làm gì",
+   "usage_vi": "Thành ngữ mang sắc thái tự nhiên, thay thế hay cho 'approve' hoặc 'say yes' trong cả công việc lẫn đời sống.",
+   "example_en": "Once the manager gave the design team the thumbs up, they launched the new website within a week.",
+   "example_vi": "Ngay khi người quản lý đồng ý duyệt, đội thiết kế đã cho ra mắt trang web mới trong vòng một tuần."
+  },
+  {
+   "t": 225.04,
+   "d": 4.64,
+   "phrase": "have the potential to",
+   "ipa": "/hæv ðə pəˈtɛnʃəl tə/",
+   "quote": "the potential to break the TV software",
+   "meaning_vi": "có khả năng, tiềm năng dẫn đến điều gì",
+   "usage_vi": "Cấu trúc ghi điểm rất tốt trong IELTS Writing và Speaking để đưa ra dự đoán thận trọng thay vì khẳng định tuyệt đối.",
+   "example_en": "Remote work has the potential to improve work-life balance, provided companies set clear boundaries.",
+   "example_vi": "Làm việc từ xa có tiềm năng cải thiện sự cân bằng giữa công việc và cuộc sống, miễn là các công ty đặt ra ranh giới rõ ràng."
+  },
+  {
+   "t": 288.08,
+   "d": 4.71,
+   "phrase": "generic",
+   "ipa": "/dʒəˈnɛrɪk/",
+   "quote": "But this was a generic layout full of",
+   "meaning_vi": "chung chung, đại trà, không có nét riêng",
+   "usage_vi": "Tính từ rất hữu ích khi mô tả thiết kế, sản phẩm hoặc câu trả lời thiếu tính cá nhân hóa (trái nghĩa với 'custom' hay 'tailored').",
+   "example_en": "Instead of buying a generic souvenir from the airport, we chose a handmade ceramic bowl from a local market.",
+   "example_vi": "Thay vì mua một món quà lưu niệm đại trà ở sân bay, chúng tôi đã chọn một chiếc bát gốm làm thủ công tại chợ địa phương."
+  },
+  {
+   "t": 355.2,
+   "d": 5.6,
+   "phrase": "dystopian",
+   "ipa": "/dɪsˈtoʊpiən/",
+   "quote": "now, it felt really dystopian.",
+   "meaning_vi": "mang màu sắc phản địa đàng, đáng lo ngại như tương lai u ám",
+   "usage_vi": "Từ vựng mức C1 rất ấn tượng khi bàn luận về AI, quyền riêng tư, phim ảnh hoặc tác động mặt trái của công nghệ.",
+   "example_en": "Constant surveillance cameras on every street corner can make a modern city feel slightly dystopian.",
+   "example_vi": "Việc lắp đặt camera giám sát dày đặc ở mọi góc phố có thể khiến một thành phố hiện đại mang cảm giác hơi đáng sợ như trong viễn cảnh phản địa đàng."
+  },
+  {
+   "t": 388.96,
+   "d": 4.16,
+   "phrase": "write a brief",
+   "ipa": "/raɪt ə briːf/",
+   "quote": "wrote a brief, told it to include only",
+   "meaning_vi": "viết bản mô tả yêu cầu ngắn gọn (cho dự án)",
+   "usage_vi": "Cụm từ phổ biến trong công việc sáng tạo, thiết kế, marketing và công nghệ khi giao việc hoặc đặt hàng sản phẩm.",
+   "example_en": "Before hiring an interior designer, we should write a brief outlining our style preferences and budget.",
+   "example_vi": "Trước khi thuê nhà thiết kế nội thất, chúng ta nên viết một bản mô tả yêu cầu nêu rõ gu thẩm mỹ và ngân sách."
+  },
+  {
+   "t": 424.72,
+   "d": 5.12,
+   "phrase": "like the look of",
+   "ipa": "/laɪk ðə lʊk əv/",
+   "quote": "prefer? I quite like the look of option",
+   "meaning_vi": "thấy ưng mắt, thích vẻ ngoài hoặc ý tưởng của cái gì",
+   "usage_vi": "Cách diễn đạt rất tự nhiên của người bản xứ khi bày tỏ sự thích thú ban đầu đối với một lựa chọn, món ăn, nơi chốn hay sản phẩm.",
+   "example_en": "I really like the look of that small coastal hotel we saw online, especially its rooftop café.",
+   "example_vi": "Tôi rất ưng mắt khách sạn nhỏ ven biển mà chúng ta xem trên mạng, đặc biệt là quán cà phê trên sân thượng của nó."
+  },
+  {
+   "t": 541.76,
+   "d": 3.92,
+   "phrase": "fairly straightforward",
+   "ipa": "/ˈfɛrli ˌstreɪtˈfɔːrwərd/",
+   "quote": "which is still fairly straightforward as",
+   "meaning_vi": "khá đơn giản, dễ hiểu và dễ làm",
+   "usage_vi": "Cụm từ cực kỳ tự nhiên (nâng cấp từ 'quite easy') dùng trong IELTS Speaking khi mô tả quy trình, công việc hay cách sử dụng công nghệ.",
+   "example_en": "Booking train tickets across Europe is fairly straightforward once you understand how the regional passes work.",
+   "example_vi": "Việc đặt vé tàu khắp châu Âu khá đơn giản một khi bạn hiểu cách hoạt động của các loại thẻ đi tàu theo vùng."
+  },
+  {
+   "t": 550.64,
+   "d": 4.8,
+   "phrase": "reverse engineer",
+   "ipa": "/rɪˈvɜːrs ˌɛndʒɪˈnɪr/",
+   "quote": "can use these tools to reverse engineer",
+   "meaning_vi": "phân tích ngược (từ thành phẩm để tìm hiểu cách hoạt động)",
+   "usage_vi": "Động từ nâng cao hay dùng trong lĩnh vực kỹ thuật, sản phẩm và kinh doanh khi nghiên cứu cách đối thủ hoặc thiết bị vận hành.",
+   "example_en": "A few hobbyists managed to reverse engineer the vintage coffee maker so they could 3D-print replacement parts.",
+   "example_vi": "Một vài người đam mê đã xoay xở phân tích ngược chiếc máy pha cà phê cổ điển để có thể in 3D các bộ phận thay thế."
+  },
+  {
+   "t": 556.4,
+   "d": 4.08,
+   "phrase": "tweak",
+   "ipa": "/twiːk/",
+   "quote": "days tweaking this with more prompts to",
+   "meaning_vi": "tinh chỉnh nhẹ, điều chỉnh chút ít để hoàn thiện hơn",
+   "usage_vi": "Động từ linh hoạt, tự nhiên hơn 'change slightly' khi nói về việc chỉnh sửa bài viết, kế hoạch, công thức nấu ăn hay phần mềm.",
+   "example_en": "She only needed to tweak the wording of her introduction to make the essay sound much more persuasive.",
+   "example_vi": "Cô ấy chỉ cần tinh chỉnh lại cách dùng từ trong phần mở bài để bài luận nghe thuyết phục hơn hẳn."
+  }
+ ]
+}

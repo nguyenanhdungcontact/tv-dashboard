@@ -1,0 +1,143 @@
+{
+ "id": "uNr0Y665aG8",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video chia sẻ hành trình tác giả tự học chế tạo phần cứng điện tử nhằm tìm lại cảm giác sáng tạo thực thụ giữa thời kỳ bùng nổ các công cụ lập trình AI. Qua đó, người nói chia sẻ kinh nghiệm dùng AI như một trợ lý hướng dẫn an toàn và đưa ra các lời khuyên thực tế để người mới bắt đầu học hiệu quả mà không bị nản lòng.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 14.4,
+   "d": 1.7,
+   "phrase": "bits and bobs",
+   "ipa": "/ˌbɪts ən ˈbɑːbz/",
+   "quote": "I've done bits and bobs here",
+   "meaning_vi": "những việc lặt vặt, đồ đạc linh tinh",
+   "usage_vi": "Cụm thành ngữ thân mật, rất tự nhiên trong IELTS Speaking Part 1 và Part 2 khi nói về thói quen, công việc hàng ngày hoặc sở thích cá nhân.",
+   "example_en": "I spent the entire weekend just doing bits and bobs around the house instead of studying.",
+   "example_vi": "Tôi đã dành trọn cả cuối tuần chỉ để làm vài việc lặt vặt quanh nhà thay vì ngồi học bài."
+  },
+  {
+   "t": 25.8,
+   "d": 2.13,
+   "phrase": "level up",
+   "ipa": "/ˌlɛv.əl ˈʌp/",
+   "quote": "But now I want to level up",
+   "meaning_vi": "nâng cấp, nâng tầm (kỹ năng, bản thân)",
+   "usage_vi": "Xuất phát từ giới trò chơi điện tử nhưng nay được dùng rộng rãi trong giao tiếp để chỉ sự tiến bộ hoặc nâng cao trình độ, năng lực.",
+   "example_en": "Consistently reading academic articles will help you level up your vocabulary for the IELTS exam.",
+   "example_vi": "Kiên trì đọc các bài báo học thuật sẽ giúp bạn nâng tầm vốn từ vựng cho kỳ thi IELTS."
+  },
+  {
+   "t": 35.37,
+   "d": 1.37,
+   "phrase": "learning curve",
+   "ipa": "/ˈlɝː.nɪŋ kɝːv/",
+   "quote": "which has been a huge learning curve, but a really fun",
+   "meaning_vi": "quá trình học hỏi kỹ năng mới (thường kèm thử thách)",
+   "usage_vi": "Rất phổ biến trong IELTS Speaking/Writing khi nói về công việc hay học tập; thường đi cùng tính từ 'steep' (dốc/khó khăn lúc đầu) hoặc 'huge'.",
+   "example_en": "Transitioning to a managerial role involved a steep learning curve, but it was well worth the effort.",
+   "example_vi": "Chuyển sang vai trò quản lý đòi hỏi một quá trình học hỏi đầy gian nan lúc đầu, nhưng hoàn toàn xứng đáng với nỗ lực bỏ ra."
+  },
+  {
+   "t": 40.17,
+   "d": 1.6,
+   "phrase": "be dying to do something",
+   "ipa": "/bi ˈdaɪ.ɪŋ tu duː ˈsʌm.θɪŋ/",
+   "quote": "I'm sure you're all dying to ask.",
+   "meaning_vi": "cực kỳ nóng lòng, khao khát muốn làm gì",
+   "usage_vi": "Dùng trong văn phong nói (Speaking Part 1 hoặc 2) để nhấn mạnh sự háo hức, mong mỏi tột cùng đối với một dự định hay trải nghiệm.",
+   "example_en": "After months of lockdown, my partner and I were dying to take a road trip to the coast.",
+   "example_vi": "Sau nhiều tháng bị phong tỏa, vợ chồng tôi cực kỳ nóng lòng muốn làm một chuyến du lịch tự túc ra biển."
+  },
+  {
+   "t": 55.33,
+   "d": 0.83,
+   "phrase": "not hit the same",
+   "ipa": "/nɑːt hɪt ðə seɪm/",
+   "quote": "it just doesn't hit the same as",
+   "meaning_vi": "không mang lại cảm giác thích thú hay thỏa mãn bằng",
+   "usage_vi": "Cách diễn đạt hiện đại, tự nhiên khi so sánh hai trải nghiệm và cảm thấy lựa chọn thứ hai thiếu đi sự hưng phấn của bản gốc hay thực tế.",
+   "example_en": "Watching a live music concert through a phone screen simply does not hit the same as standing in the crowd.",
+   "example_vi": "Xem một buổi hòa nhạc trực tiếp qua màn hình điện thoại thực sự không thể nào 'đã' bằng việc đứng giữa đám đông."
+  },
+  {
+   "t": 76.47,
+   "d": 0.67,
+   "phrase": "on and off",
+   "ipa": "/ˌɑːn ən ˈɔːf/",
+   "quote": "on and off",
+   "meaning_vi": "thất thường, ngắt quãng, lúc có lúc không",
+   "usage_vi": "Cụm trạng từ đứng sau hành động để chỉ một thói quen, sở thích hay quá trình học tập diễn ra không đều đặn.",
+   "example_en": "I practiced playing the piano on and off for two years, which is why I never really mastered it.",
+   "example_vi": "Tôi tập đàn piano bữa đực bữa cái suốt hai năm, đó là lý do vì sao tôi chưa bao giờ thực sự chơi giỏi."
+  },
+  {
+   "t": 80.37,
+   "d": 1.07,
+   "phrase": "allocate time to something",
+   "ipa": "/ˈæl.ə.keɪt taɪm tu ˈsʌm.θɪŋ/",
+   "quote": "allocate my time to.",
+   "meaning_vi": "phân bổ thời gian cho việc gì",
+   "usage_vi": "Cụm từ học thuật chuẩn xác cho IELTS Writing Task 2 và Speaking Part 3 khi bàn luận về quản lý thời gian, cân bằng công việc và cuộc sống.",
+   "example_en": "Working professionals must allocate enough time to rest in order to avoid mental burnout.",
+   "example_vi": "Những người đi làm phải phân bổ đủ thời gian để nghỉ ngơi nhằm tránh tình trạng kiệt quệ tinh thần."
+  },
+  {
+   "t": 88.7,
+   "d": 0.93,
+   "phrase": "engage with",
+   "ipa": "/ɪnˈɡeɪdʒ wɪð/",
+   "quote": "to engage with these",
+   "meaning_vi": "tương tác chủ động, gắn kết với (tài liệu, con người)",
+   "usage_vi": "Từ vựng ăn điểm trong IELTS Writing và Speaking học thuật, chỉ việc chủ động tiếp thu, đối thoại hoặc nghiên cứu sâu một nội dung.",
+   "example_en": "Students tend to engage with course material much better when practical workshops are included.",
+   "example_vi": "Học sinh có xu hướng tương tác chủ động hơn với tài liệu học khi có lồng ghép các buổi thực hành thực tế."
+  },
+  {
+   "t": 116.03,
+   "d": 1.7,
+   "phrase": "it turns out that",
+   "ipa": "/ɪt tɝːnz aʊt ðæt/",
+   "quote": "it turns out that not only is AI",
+   "meaning_vi": "hóa ra là, sự thật cho thấy là",
+   "usage_vi": "Cách dẫn dắt tự nhiên trong cả Speaking và Writing để mở đầu một phát hiện mới hoặc sự việc bất ngờ trái với suy nghĩ ban đầu.",
+   "example_en": "It turns out that waking up just thirty minutes earlier can significantly reduce morning stress.",
+   "example_vi": "Hóa ra việc dậy sớm hơn chỉ ba mươi phút có thể giảm đáng kể sự căng thẳng vào buổi sáng."
+  },
+  {
+   "t": 167.03,
+   "d": 1.43,
+   "phrase": "screw up",
+   "ipa": "/skruː ʌp/",
+   "quote": "screw it up At the moment,",
+   "meaning_vi": "làm hỏng việc, gây ra sai lầm ngớ ngẩn",
+   "usage_vi": "Cụm động từ khẩu ngữ thông dụng trong giao tiếp hàng ngày; thường đi cùng phó từ 'massively' hoặc 'completely' để tăng sắc thái.",
+   "example_en": "Double-check your flight details so you don't screw up the entire holiday schedule.",
+   "example_vi": "Hãy kiểm tra kỹ thông tin chuyến bay để không làm hỏng bét toàn bộ lịch trình kỳ nghỉ nhé."
+  },
+  {
+   "t": 198.0,
+   "d": 0.63,
+   "phrase": "run through",
+   "ipa": "/rʌn θruː/",
+   "quote": "Maybe run through the",
+   "meaning_vi": "duyệt qua nhanh, kiểm tra lướt qua một lượt",
+   "usage_vi": "Dùng trong công việc và cuộc sống khi muốn cùng ai đó rà soát nhanh qua các bước, tài liệu hay kịch bản trước khi thực hiện chính thức.",
+   "example_en": "Let's run through our presentation notes once more before heading into the meeting room.",
+   "example_vi": "Chúng ta hãy lướt lại các ghi chú thuyết trình một lần nữa trước khi bước vào phòng họp nhé."
+  },
+  {
+   "t": 239.0,
+   "d": 1.0,
+   "phrase": "blindly do something",
+   "ipa": "/ˈblaɪnd.li duː ˈsʌm.θɪŋ/",
+   "quote": "Blindly doing what",
+   "meaning_vi": "mù quáng làm gì đó mà thiếu suy xét, kiểm chứng",
+   "usage_vi": "Cụm từ rất đắt cho các bài luận IELTS Writing Task 2 về tư duy phản biện, cảnh báo việc nghe theo lời khuyên hoặc xu hướng một cách thiếu suy nghĩ.",
+   "example_en": "Language learners should not blindly memorize sample essays without understanding the grammatical structures.",
+   "example_vi": "Người học ngôn ngữ không nên mù quáng học vẹt các bài văn mẫu mà không hiểu rõ cấu trúc ngữ pháp."
+  }
+ ]
+}
