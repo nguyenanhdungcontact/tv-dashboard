@@ -1,0 +1,143 @@
+{
+ "id": "ReO9KD4QM_I",
+ "created": "2027-01-01",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Trong video, tác giả chia sẻ những bài học cuộc sống đắt giá mà cô rút ra được ở độ tuổi 20 sau nhiều lần chuyển nhà và trải qua những thay đổi lớn. Cô nhấn mạnh tầm quan trọng của việc duy trì mối quan hệ, chấp nhận rủi ro, học cách tự lập và đưa ra những lựa chọn sống có trách nhiệm.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 11.76,
+   "d": 4.88,
+   "phrase": "settle into",
+   "ipa": "/ˈsɛt.əl ˈɪn.tuː/",
+   "quote": "settling into my new place, I've also",
+   "meaning_vi": "thích nghi, ổn định cuộc sống ở nơi mới",
+   "usage_vi": "Dùng khi bắt đầu quen dần và cảm thấy thoải mái với nhà mới, công việc mới hoặc môi trường sống mới.",
+   "example_en": "It took me a couple of weeks to settle into my new apartment in Tokyo.",
+   "example_vi": "Tôi mất vài tuần để ổn định cuộc sống tại căn hộ mới ở Tokyo."
+  },
+  {
+   "t": 37.04,
+   "d": 3.56,
+   "phrase": "through and through",
+   "ipa": "/θruː ænd θruː/",
+   "quote": "through and through. I love my Netflix,",
+   "meaning_vi": "hoàn toàn, bẩm sinh từ trong ra ngoài",
+   "usage_vi": "Dùng sau danh từ hoặc tính từ để nhấn mạnh ai đó mang đầy đủ bản chất của một đặc điểm nào đó.",
+   "example_en": "She is a city girl through and through, loving the hustle and energy of metropolis life.",
+   "example_vi": "Cô ấy hoàn toàn là một cô gái thành thị, yêu thích sự nhộn nhịp và năng lượng của cuộc sống đô thị."
+  },
+  {
+   "t": 88.88,
+   "d": 4.88,
+   "phrase": "take something for granted",
+   "ipa": "/teɪk ˈsʌm.θɪŋ fɔːr ˈɡræn.tɪd/",
+   "quote": "granted when I was younger. Because in",
+   "meaning_vi": "coi điều gì là hiển nhiên, không biết trân trọng",
+   "usage_vi": "Thường dùng khi nói về mối quan hệ, sức khỏe hoặc cơ hội mà ta chỉ nhận ra giá trị khi đã mất đi.",
+   "example_en": "We often take our good health for granted until we get sick.",
+   "example_vi": "Chúng ta thường coi sức khỏe tốt là điều hiển nhiên cho đến khi bị bệnh."
+  },
+  {
+   "t": 131.48,
+   "d": 3.44,
+   "phrase": "inflection point",
+   "ipa": "/ɪnˈflɛk.ʃən pɔɪnt/",
+   "quote": "that I'm at this inflection point where",
+   "meaning_vi": "bước ngoặt, điểm xoay chuyển cục diện",
+   "usage_vi": "Cụm từ trang trọng, rất ghi điểm trong IELTS Speaking/Writing khi nói về thời điểm thay đổi quan trọng.",
+   "example_en": "Graduating from university was a major inflection point in his personal development.",
+   "example_vi": "Tốt nghiệp đại học là một bước ngoặt lớn trong sự phát triển cá nhân của anh ấy."
+  },
+  {
+   "t": 140.24,
+   "d": 3.56,
+   "phrase": "miss out on",
+   "ipa": "/mɪs aʊt ɑːn/",
+   "quote": "don't want to miss out on any more",
+   "meaning_vi": "bỏ lỡ cơ hội hoặc trải nghiệm thú vị",
+   "usage_vi": "Dùng khi không tham gia hoặc không tận dụng được một cơ hội tốt hay sự kiện vui vẻ.",
+   "example_en": "I decided to go to the networking event because I didn't want to miss out on meeting potential mentors.",
+   "example_vi": "Tôi quyết định đến sự kiện kết nối vì không muốn bỏ lỡ cơ hội gặp gỡ những người cố vấn tiềm năng."
+  },
+  {
+   "t": 197.72,
+   "d": 3.84,
+   "phrase": "put oneself out there",
+   "ipa": "/pʊt wʌnˈsɛlf aʊt ðɛr/",
+   "quote": "overcome my anxieties and put myself out there on the internet. Even with my",
+   "meaning_vi": "chủ động mở lòng, bước ra khỏi vùng an toàn",
+   "usage_vi": "Dùng khi vượt qua sự e ngại để kết giao bạn bè mới, tìm kiếm công việc hoặc thử thách bản thân.",
+   "example_en": "It can be scary to put yourself out there when moving to a city where you know no one.",
+   "example_vi": "Có thể rất đáng sợ khi chủ động mở lòng và kết giao khi chuyển đến một thành phố mà bạn không quen ai."
+  },
+  {
+   "t": 273.92,
+   "d": 3.32,
+   "phrase": "get out of one's own head",
+   "ipa": "/ɡɛt aʊt əv wʌnz oʊn hɛd/",
+   "quote": "if I didn't get out of my own head. And",
+   "meaning_vi": "ngừng suy nghĩ thái quá, bớt tự gây áp lực",
+   "usage_vi": "Dùng khi khuyên ai đó hoặc tự nhắc bản thân ngừng lo lắng viển vông để tập trung hành động thực tế.",
+   "example_en": "Once I got out of my own head, I realized that presenting in public wasn't as terrifying as I thought.",
+   "example_vi": "Khi ngừng suy nghĩ quá nhiều, tôi nhận ra việc thuyết trình trước đám đông không đáng sợ như tôi nghĩ."
+  },
+  {
+   "t": 278.92,
+   "d": 4.64,
+   "phrase": "career pivot",
+   "ipa": "/kəˈrɪr ˈpɪv.ət/",
+   "quote": "big career pivot or starting a new side",
+   "meaning_vi": "sự chuyển hướng nghề nghiệp",
+   "usage_vi": "Thuật ngữ tự nhiên rất hay cho IELTS chủ đề Work khi chuyển sang một lĩnh vực làm việc hoàn toàn mới.",
+   "example_en": "Making a major career pivot in your late twenties requires courage and financial planning.",
+   "example_vi": "Thực hiện một bước chuyển hướng nghề nghiệp lớn ở độ tuổi cuối 20 đòi hỏi sự dũng cảm và kế hoạch tài chính."
+  },
+  {
+   "t": 310.12,
+   "d": 4.32,
+   "phrase": "take a leap",
+   "ipa": "/teɪk ə liːp/",
+   "quote": "big leap and looking back at it now, I",
+   "meaning_vi": "táo bạo mạo hiểm, bước một bước tiến lớn",
+   "usage_vi": "Dùng khi đưa ra quyết định quan trọng, chấp nhận rủi ro để theo đuổi mục tiêu lớn hơn.",
+   "example_en": "Starting her own design studio was a big leap, but it turned out to be the best decision of her life.",
+   "example_vi": "Tự mở xưởng thiết kế riêng là một bước mạo hiểm lớn, nhưng hóa ra lại là quyết định tuyệt vời nhất đời cô ấy."
+  },
+  {
+   "t": 330.08,
+   "d": 3.88,
+   "phrase": "put something on the line",
+   "ipa": "/pʊt ˈsʌm.θɪŋ ɑːn ðə laɪn/",
+   "quote": "putting a lot of money on the line if I",
+   "meaning_vi": "đặt điều gì vào thế rủi ro, mạo hiểm",
+   "usage_vi": "Dùng khi chấp nhận rủi ro lớn về tiền bạc, sự nghiệp hay danh tiếng cho một dự án/quyết định.",
+   "example_en": "Entrepreneurs often put their personal savings on the line to launch a startup.",
+   "example_vi": "Các doanh nhân thường đặt tiền tiết kiệm cá nhân vào thế rủi ro để khởi nghiệp."
+  },
+  {
+   "t": 437.04,
+   "d": 5.52,
+   "phrase": "be intentional with",
+   "ipa": "/biː ɪnˈtɛn.ʃən.əl wɪð/",
+   "quote": "now, I'm a lot more intentional with",
+   "meaning_vi": "chủ động, có mục đích rõ ràng đối với việc gì",
+   "usage_vi": "Dùng khi quản lý thời gian, tài chính hoặc thói quen một cách có tư duy và định hướng rõ ràng.",
+   "example_en": "Learning to be intentional with my spending helped me clear all my student debt.",
+   "example_vi": "Học cách chi tiêu có mục đích rõ ràng đã giúp tôi trả hết nợ sinh viên."
+  },
+  {
+   "t": 462.24,
+   "d": 2.88,
+   "phrase": "put things into perspective",
+   "ipa": "/pʊt θɪŋz ˈɪn.tuː pərˈspɛk.tɪv/",
+   "quote": "now. And I think putting things into perspective, specifically on how my",
+   "meaning_vi": "nhìn nhận lại mọi việc một cách khách quan",
+   "usage_vi": "Cụm từ C1 rất tốt cho IELTS Speaking Part 3 khi đánh giá lại khó khăn hoặc so sánh các ưu tiên trong cuộc sống.",
+   "example_en": "Talking to my mentor helped put my career setbacks into perspective.",
+   "example_vi": "Trò chuyện với người cố vấn đã giúp tôi nhìn nhận lại những thất bại trong sự nghiệp một cách khách quan hơn."
+  }
+ ]
+}

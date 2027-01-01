@@ -1,0 +1,143 @@
+{
+ "id": "eMXr7PWnxvY",
+ "created": "2027-01-01",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đánh giá mẫu điện thoại cũ Samsung Galaxy S25 Edge và giải thích tại sao đây là một món hời lớn trên thị trường máy cũ khi mức giá đã giảm sâu. Tác giả nhấn mạnh thiết kế siêu mỏng nhẹ, trải nghiệm phần mềm tuyệt vời và camera chất lượng dù sản phẩm từng không thành công lúc mới ra mắt.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 1.72,
+   "d": 3.72,
+   "phrase": "if you know, you know",
+   "ipa": "/ɪf juː noʊ, juː noʊ/",
+   "quote": "know, you know, type things. If you've",
+   "meaning_vi": "ai từng trải nghiệm/biết thì mới hiểu",
+   "usage_vi": "Dùng để nói về trải nghiệm hoặc kiến thức mang tính nội bộ, chỉ những người trong cuộc hoặc từng dùng qua mới thấu hiểu giá trị của nó.",
+   "example_en": "That small family-owned bistro in the alley serves the best steak in town—if you know, you know.",
+   "example_vi": "Quán ăn nhỏ do gia đình tự quản trong hẻm đó phục vụ món bít tết ngon nhất thành phố—ai biết thì mới hiểu."
+  },
+  {
+   "t": 26.6,
+   "d": 4.36,
+   "phrase": "stonking great deal",
+   "ipa": "/ˈstɑːŋ.kɪŋ ɡreɪt diːl/",
+   "quote": "they're a stonking great deal on the",
+   "meaning_vi": "món hời cực kỳ lớn",
+   "usage_vi": "Từ lóng thân mật (gốc Anh-Anh) dùng để nhấn mạnh một thương vụ hoặc mức giá cực kỳ hời, tốt bất ngờ.",
+   "example_en": "Buying this refurbished laptop for half the original price was a stonking great deal.",
+   "example_vi": "Mua chiếc máy tính xách tay tân trang này với giá bằng một nửa giá gốc là một món hời cực kỳ lớn."
+  },
+  {
+   "t": 28.6,
+   "d": 4.24,
+   "phrase": "enlighten someone",
+   "ipa": "/ɪnˈlaɪ.tən ˈsʌm.wʌn/",
+   "quote": "used market. Let me enlighten you with",
+   "meaning_vi": "khai sáng, làm rõ cho ai hiểu",
+   "usage_vi": "Dùng trong ngữ cảnh trang trọng hoặc giao tiếp tự nhiên khi bạn muốn cung cấp thông tin mới, hữu ích cho ai đó.",
+   "example_en": "Could you enlighten me on how the new tax policy will affect small businesses?",
+   "example_vi": "Bạn có thể làm rõ giúp tôi xem chính sách thuế mới sẽ ảnh hưởng như thế nào đến các doanh nghiệp nhỏ không?"
+  },
+  {
+   "t": 93.64,
+   "d": 4.88,
+   "phrase": "be glued to something",
+   "ipa": "/biː ɡluːd tuː ˈsʌm.θɪŋ/",
+   "quote": "want to be constantly glued to [music]",
+   "meaning_vi": "dán mắt vào cái gì",
+   "usage_vi": "Dùng để mô tả ai đó dành quá nhiều thời gian nhìn chăm chăm vào màn hình điện thoại, tivi hoặc máy tính.",
+   "example_en": "Children shouldn't be glued to screens all day during their summer vacation.",
+   "example_vi": "Trẻ em không nên dán mắt vào màn hình cả ngày trong kỳ nghỉ hè."
+  },
+  {
+   "t": 137.16,
+   "d": 4.6,
+   "phrase": "go an awfully long way",
+   "ipa": "/ɡoʊ ən ˈɑː.fəl.i lɑːŋ weɪ/",
+   "quote": "200k. Goes an awfully long way and it's",
+   "meaning_vi": "giúp ích rất nhiều, đóng góp to lớn",
+   "usage_vi": "Cụm từ rất hay trong bài thi IELTS Speaking để nói về hiệu quả lớn của một hành động nhỏ.",
+   "example_en": "A simple word of encouragement can go an awfully long way in boosting a student's confidence.",
+   "example_vi": "Một lời động viên đơn giản có thể giúp ích rất nhiều trong việc củng cố sự tự tin của học sinh."
+  },
+  {
+   "t": 172.56,
+   "d": 4.16,
+   "phrase": "doom-scrolling",
+   "ipa": "/ˈduːmˌskroʊ.lɪŋ/",
+   "quote": "connectivity and a fair bit of doom scrolling as well. Unless you are glued",
+   "meaning_vi": "lướt mạng liên tục xem tin tiêu cực",
+   "usage_vi": "Từ vựng hiện đại nói về thói quen lướt mạng xã hội liên tục dù nội dung toàn là tin tức tiêu cực hay gây xao nhãng.",
+   "example_en": "Late-night doom-scrolling before sleep can seriously disrupt your mental health.",
+   "example_vi": "Thói quen lướt mạng xem tin tiêu cực nửa đêm trước khi ngủ có thể ảnh hưởng nghiêm trọng đến sức khỏe tinh thần của bạn."
+  },
+  {
+   "t": 207.08,
+   "d": 3.12,
+   "phrase": "pleasantly surprised",
+   "ipa": "/ˈplez.ənt.li sɚˈpraɪzd/",
+   "quote": "actually was pleasantly surprised by the",
+   "meaning_vi": "bất ngờ một cách thích thú",
+   "usage_vi": "Diễn tả cảm giác ngạc nhiên vui vẻ khi kết quả thực tế tốt hơn nhiều so với kỳ vọng ban đầu.",
+   "example_en": "I was pleasantly surprised by how comfortable the long flight turned out to be.",
+   "example_vi": "Tôi đã rất bất ngờ và thích thú khi chuyến bay dài lại diễn ra vô cùng thoải mái."
+  },
+  {
+   "t": 297.16,
+   "d": 3.56,
+   "phrase": "it goes without saying",
+   "ipa": "/ɪt ɡoʊz wɪðˈaʊt ˈseɪ.ɪŋ/",
+   "quote": "It goes without saying that if you are a",
+   "meaning_vi": "hiển nhiên là, không cần phải nói",
+   "usage_vi": "Dùng để dẫn dắt một sự thật rõ ràng mà ai cũng biết. Rất hữu ích để nâng điểm Coherence & Lexical Resource trong IELTS.",
+   "example_en": "It goes without saying that regular practice is key to mastering any foreign language.",
+   "example_vi": "Hiển nhiên là việc luyện tập thường xuyên là chìa khóa để thành thạo bất kỳ ngoại ngữ nào."
+  },
+  {
+   "t": 312.0,
+   "d": 4.8,
+   "phrase": "give off a mixed message",
+   "ipa": "/ɡɪv ɑːf ə mɪkst ˈmes.ɪdʒ/",
+   "quote": "gave off a mixed message because it was",
+   "meaning_vi": "phát ra tín hiệu mâu thuẫn",
+   "usage_vi": "Dùng khi một sản phẩm, chiến lược hoặc thái độ của ai đó gây khó hiểu vì chứa đựng các yếu tố trái ngược nhau.",
+   "example_en": "The marketing campaign gave off a mixed message by targeting both luxury buyers and budget shoppers.",
+   "example_vi": "Chiến dịch quảng cáo đã phát ra tín hiệu mâu thuẫn khi nhắm vào cả khách hàng cao cấp lẫn người mua bình dân."
+  },
+  {
+   "t": 355.64,
+   "d": 5.04,
+   "phrase": "astounding value for money",
+   "ipa": "/əˈstaʊn.dɪŋ ˈvæl.juː fɔːr ˈmʌn.i/",
+   "quote": "general are astounding value for money",
+   "meaning_vi": "đáng giá đồng tiền đến kinh ngạc",
+   "usage_vi": "Cụm collocations đánh giá sản phẩm hoặc dịch vụ có chất lượng vượt xa số tiền chi ra.",
+   "example_en": "This budget hotel offers astounding value for money with free breakfast and a rooftop pool.",
+   "example_vi": "Khách sạn giá rẻ này đáng giá đồng tiền đến kinh ngạc với bữa sáng miễn phí và hồ bơi trên sân thượng."
+  },
+  {
+   "t": 441.16,
+   "d": 2.2,
+   "phrase": "a weight off someone's shoulders",
+   "ipa": "/ə weɪt ɑːf ˈsʌm.wʌnz ˈʃoʊl.dɚz/",
+   "quote": "weight off your shoulders. It feels",
+   "meaning_vi": "trút bỏ được gánh nặng",
+   "usage_vi": "Thành ngữ quen thuộc tả cảm giác nhẹ nhõm khi giải quyết xong một vấn đề lo âu hoặc không còn phải mang vác vật nặng.",
+   "example_en": "Finishing the final IELTS exam felt like a huge weight off my shoulders.",
+   "example_vi": "Hoàn thành bài thi IELTS cuối cùng giống như trút bỏ được một gánh nặng lớn khỏi vai tôi."
+  },
+  {
+   "t": 449.32,
+   "d": 4.24,
+   "phrase": "disproportionate amount of",
+   "ipa": "/ˌdɪs.prəˈpɔːr.ʃən.ət əˈmaʊnt ʌv/",
+   "quote": "in the past, [music] a disproportionate amount of hate just because it doesn't",
+   "meaning_vi": "mọt lượng không tương xứng / quá mức",
+   "usage_vi": "Cụm từ C1/C2 dùng trong cả IELTS Writing Task 2 và Speaking khi muốn chỉ sự lệch lạc, quá nhiều so với mức cần thiết.",
+   "example_en": "The project spent a disproportionate amount of time on designing the logo rather than building the product.",
+   "example_vi": "Dự án đã dành một khoảng thời gian quá mức cho việc thiết kế logo thay vì xây dựng sản phẩm."
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "DFJ19MOl9Wk",
+ "created": "2027-01-01",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Đoạn clip tổng hợp các sự kiện thế giới nổi bật bao gồm biến động địa chính trị, khủng hoảng kinh tế, thiên tai và sự phát triển nhanh chóng của trí tuệ nhân tạo. Bên cạnh đó là những khoảnh khắc đáng nhớ trong thể thao, giải trí và bức tranh chính trị toàn cầu đầy biến động.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 20.69,
+   "d": 2.92,
+   "phrase": "in the midst of",
+   "ipa": "/ɪn ðə mɪdst əv/",
+   "quote": "We are in the midst of a rupture, not a transition.",
+   "meaning_vi": "ở giữa / trong tâm điểm của",
+   "usage_vi": "Dùng khi miêu tả một sự việc đang diễn ra ngay giữa bối cảnh khủng hoảng, thay đổi hoặc một sự kiện lớn.",
+   "example_en": "The company managed to innovate even in the midst of a severe financial crisis.",
+   "example_vi": "Công ty đã nỗ lực đổi mới ngay cả trong thời điểm khủng hoảng tài chính gay gắt."
+  },
+  {
+   "t": 70.61,
+   "d": 3.1,
+   "phrase": "alleviate",
+   "ipa": "/əˈliː.vi.eɪt/",
+   "quote": "French authorities are now scrambling to alleviate soaring",
+   "meaning_vi": "xoa dịu, giảm bớt gánh nặng",
+   "usage_vi": "Rất hay dùng trong IELTS Writing Task 2 khi đề xuất giải pháp cho các vấn đề xã hội hay môi trường.",
+   "example_en": "Government subsidies can help alleviate the burden of rising housing costs on young families.",
+   "example_vi": "Trợ cấp của chính phủ có thể giúp giảm bớt gánh nặng chi phí nhà ở đang gia tăng đối với các gia đình trẻ."
+  },
+  {
+   "t": 83.33,
+   "d": 2.21,
+   "phrase": "defy the odds",
+   "ipa": "/dɪˈfaɪ ði ɑːdz/",
+   "quote": "The Odyssey continues to defy the odds.",
+   "meaning_vi": "vượt qua nghịch cảnh / thành công bất chấp khó khăn",
+   "usage_vi": "Dùng trong IELTS Speaking khi kể về tấm gương vượt khó hoặc câu chuyện thành công ngoài mong đợi.",
+   "example_en": "Against all expectations, the underdog team defied the odds and won the championship.",
+   "example_vi": "Bất chấp mọi dự đoán, đội bị đánh giá thấp hơn đã vượt qua nghịch cảnh và giành chức vô địch."
+  },
+  {
+   "t": 110.1,
+   "d": 2.25,
+   "phrase": "take to the streets",
+   "ipa": "/teɪk tuː ðə striːts/",
+   "quote": "Thousands of protesters took to the streets",
+   "meaning_vi": "xuống đường biểu tình",
+   "usage_vi": "Dùng trong chủ đề xã hội hoặc thời sự khi đám đông công khai ra đường thể hiện sự phản đối hay yêu cầu quyền lợi.",
+   "example_en": "Thousands of citizens took to the streets to demand better environmental protection laws.",
+   "example_vi": "Hàng ngàn người dân đã xuống đường đòi hỏi các luật bảo vệ môi trường tốt hơn."
+  },
+  {
+   "t": 161.42,
+   "d": 1.35,
+   "phrase": "on the verge of",
+   "ipa": "/ɑːn ðə vɜːrdʒ əv/",
+   "quote": "on the verge of stardom,",
+   "meaning_vi": "trên bờ vực / sắp sửa đạt được điều gì",
+   "usage_vi": "Dùng để diễn tả một sự kiện quan trọng hoặc một sự thay đổi lớn sắp sửa xảy ra.",
+   "example_en": "The researchers are on the verge of a major breakthrough in renewable energy.",
+   "example_vi": "Các nhà nghiên cứu đang trên đà đạt được một bước tiến lớn trong lĩnh vực năng lượng tái tạo."
+  },
+  {
+   "t": 205.58,
+   "d": 3.63,
+   "phrase": "head start",
+   "ipa": "/ˈhed stɑːrt/",
+   "quote": "Google is warning that AI is giving hackers a dangerous head start.",
+   "meaning_vi": "lợi thế xuất phát sớm",
+   "usage_vi": "Dùng khi nói về việc có ưu thế đi trước người khác trong kinh doanh, học tập hay công nghệ.",
+   "example_en": "Learning a second language early in childhood gives students a significant head start in school.",
+   "example_vi": "Học ngôn ngữ thứ hai từ khi còn nhỏ mang lại cho học sinh một lợi thế xuất phát sớm đáng kể ở trường."
+  },
+  {
+   "t": 225.6,
+   "d": 5.13,
+   "phrase": "wage war",
+   "ipa": "/weɪdʒ wɔːr/",
+   "quote": "It is also dramatically changing how war is waged.",
+   "meaning_vi": "tiến hành chiến tranh / chiến dịch",
+   "usage_vi": "Thường đi với 'war' hoặc 'campaign', dùng trong văn phong báo chí và bài viết luận mang tính trang trọng.",
+   "example_en": "Health organizations are waging a global campaign against infectious diseases.",
+   "example_vi": "Các tổ chức y tế đang tiến hành một chiến dịch toàn cầu chống lại các bệnh truyền nhiễm."
+  },
+  {
+   "t": 397.79,
+   "d": 2.54,
+   "phrase": "have a field day",
+   "ipa": "/hæv ə fiːld deɪ/",
+   "quote": "The internet is certainly having a field day at his expense.",
+   "meaning_vi": "thỏa sức bàn tán / châm biếm",
+   "usage_vi": "Dùng khi truyền thông hoặc dư luận tận dụng một sự cố của ai đó để tha hồ đưa tin và giễu cợt.",
+   "example_en": "The tabloids had a field day when the celebrity accidentally leaked her own private pictures.",
+   "example_vi": "Các báo lá cải đã thỏa sức bàn tán khi vị ngôi sao vô tình làm rò rỉ ảnh riêng tư của chính mình."
+  },
+  {
+   "t": 413.68,
+   "d": 6.07,
+   "phrase": "raise red flags",
+   "ipa": "/reɪz red flæɡz/",
+   "quote": "And on top of that, she wants to have sex with you. That didn't raise any red flags?",
+   "meaning_vi": "dấy lên dấu hiệu cảnh báo / sự nghi ngờ",
+   "usage_vi": "Dùng trong công việc hoặc cuộc sống khi thấy dấu hiệu bất thường khiến ta phải cẩn trọng.",
+   "example_en": "Unusual activity in the company's bank accounts raised red flags among auditors.",
+   "example_vi": "Hoạt động bất thường trong tài khoản ngân hàng của công ty đã dấy lên mối lo ngại đối với các kiểm toán viên."
+  },
+  {
+   "t": 434.79,
+   "d": 1.25,
+   "phrase": "close the gap",
+   "ipa": "/kloʊz ðə ɡæp/",
+   "quote": "China closing the gap.",
+   "meaning_vi": "thu hẹp khoảng cách",
+   "usage_vi": "Rất phổ biến trong IELTS khi thảo luận về bình đẳng xã hội, giáo dục hoặc thi đua công nghệ.",
+   "example_en": "Targeted educational policies can help close the gap between rich and poor students.",
+   "example_vi": "Các chính sách giáo dục có mục tiêu có thể giúp thu hẹp khoảng cách giữa học sinh giàu và nghèo."
+  }
+ ]
+}

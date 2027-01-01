@@ -1,0 +1,132 @@
+{
+ "id": "iO3PdfCWiwU",
+ "created": "2027-01-01",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video thuyết minh về dự án tái thiết trị giá hơn 10 tỷ USD của bến xe bus Port Authority tại Manhattan, một công trình từng bị coi là tồi tàn và chướng mắt nhất thành phố. Dự án phức tạp này phải vừa duy trì hoạt động giao thông vừa tiến hành thi công, đòi hỏi sự cân bằng khéo léo giữa tiến độ và chất lượng sống của cư dân.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 5.2,
+   "d": 5.92,
+   "phrase": "an eyesore",
+   "ipa": "/ən ˈaɪsɔːr/",
+   "quote": "as an eyesore - 'It's an ugly building'. 'It is a monstrosity'. - beyond frustrating to navigate -",
+   "meaning_vi": "công trình chướng mắt, xấu xí",
+   "usage_vi": "Dùng khi mô tả một tòa nhà, công trình hoặc vật thể làm xấu cảnh quan chung.",
+   "example_en": "The old abandoned warehouse in the city center has become an eyesore for tourists.",
+   "example_vi": "Khu nhà kho cũ bỏ hoang ở trung tâm thành phố đã trở thành một công trình chướng mắt đối với du khách."
+  },
+  {
+   "t": 65.68,
+   "d": 5.04,
+   "phrase": "see the back of",
+   "ipa": "/siː ðə bæk əv/",
+   "quote": "a lot of noise as well'. You won't find many people who will be sad about finally seeing the back of",
+   "meaning_vi": "vui mừng khi giải thoát hoặc xong xuôi với cái gì/ai đó",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi tống khứ hoặc kết thúc được một sự việc, rắc rối phiền phức.",
+   "example_en": "After weeks of tedious paperwork, I was relieved to finally see the back of it.",
+   "example_vi": "Sau nhiều tuần xử lý giấy tờ phiền phức, tôi thấy nhẹ nhõm khi cuối cùng cũng xong xuôi với nó."
+  },
+  {
+   "t": 181.44,
+   "d": 7.84,
+   "phrase": "break ground",
+   "ipa": "/breɪk ɡraʊnd/",
+   "quote": "from New Jersey. The building broke ground in 1949 and over the next two years used 9,000 tons",
+   "meaning_vi": "động thổ, khởi công xây dựng",
+   "usage_vi": "Cụm từ chuyên dùng trong quy hoạch đô thị, bất động sản và quản lý dự án.",
+   "example_en": "The developer is scheduled to break ground on the new hospital early next spring.",
+   "example_vi": "Nhà phát triển dự kiến sẽ khởi công bệnh viện mới vào đầu mùa xuân tới."
+  },
+  {
+   "t": 283.6,
+   "d": 5.92,
+   "phrase": "go downhill",
+   "ipa": "/ɡoʊ ˌdaʊnˈhɪl/",
+   "quote": "just entered the 1960s, and, spoiler alert, things are about to go downhill for the Port Authority",
+   "meaning_vi": "xuống dốc, trở nên xấu đi",
+   "usage_vi": "Dùng để miêu tả chất lượng dịch vụ, tình trạng sức khỏe hoặc tiêu chuẩn của một cơ sở đang suy giảm.",
+   "example_en": "The quality of public transport in the area has gone downhill over the last decade.",
+   "example_vi": "Chất lượng giao thông công cộng trong khu vực đã xuống dốc trong thập kỷ qua."
+  },
+  {
+   "t": 330.96,
+   "d": 6.64,
+   "phrase": "teeter dangerously close to",
+   "ipa": "/ˈtiːtər ˈdeɪndʒərəsli kloʊs tuː/",
+   "quote": "running out of money for policing. It teetered dangerously close to outright bankruptcy in 1975.",
+   "meaning_vi": "chao đảo trên bờ vực (sụp đổ, phá sản)",
+   "usage_vi": "Cấu trúc nâng cao thích hợp cho IELTS Writing Task 2 khi thảo luận về rủi ro tài chính hoặc khủng hoảng.",
+   "example_en": "Several local businesses teetered dangerously close to bankruptcy during the economic crisis.",
+   "example_vi": "Nhiều doanh nghiệp địa phương đã chao đảo trên bờ vực phá sản trong đợt khủng hoảng kinh tế."
+  },
+  {
+   "t": 380.8,
+   "d": 4.88,
+   "phrase": "set one's sights higher",
+   "ipa": "/sɛt wʌnz saɪts ˈhaɪər/",
+   "quote": "to refurbish what's already there. But teams here have decided to set their sights a little higher",
+   "meaning_vi": "đặt mục tiêu cao hơn",
+   "usage_vi": "Dùng khi khuyến khích hoặc thể hiện tham vọng hướng tới những thành tựu lớn hơn.",
+   "example_en": "Rather than focusing on minor improvements, the city decided to set its sights higher and rebuild the transit system completely.",
+   "example_vi": "Thay vì tập trung vào những cải thiện nhỏ, thành phố quyết định đặt mục tiêu cao hơn và xây dựng lại toàn bộ hệ thống giao thông."
+  },
+  {
+   "t": 482.96,
+   "d": 5.12,
+   "phrase": "future-proofing",
+   "ipa": "/ˈfjuːtʃər pruːfɪŋ/",
+   "quote": "also a huge emphasis here on future proofing. The Port Authority doesn't want this building to end",
+   "meaning_vi": "việc thiết kế để không bị lạc hậu trong tương lai",
+   "usage_vi": "Thuật ngữ hiện đại rất được đánh giá cao trong IELTS speaking/writing về chủ đề công nghệ và kiến trúc.",
+   "example_en": "Future-proofing new buildings requires installing energy-efficient systems and flexible spaces.",
+   "example_vi": "Việc chuẩn bị cho tương lai của các tòa nhà mới đòi hỏi phải lắp đặt hệ thống tiết kiệm năng lượng và không gian linh hoạt."
+  },
+  {
+   "t": 552.16,
+   "d": 7.2,
+   "phrase": "pull something off",
+   "ipa": "/pʊl ˈsʌmθɪŋ ɒf/",
+   "quote": "busiest cities. So, how the hell are they going to pull this off? Well, it's happening in two phases.",
+   "meaning_vi": "thực hiện thành công một việc rất khó",
+   "usage_vi": "Phrasal verb tự nhiên dùng khi hoàn thành một nhiệm vụ đầy thách thức hoặc không tưởng.",
+   "example_en": "Despite the tight budget and logistical constraints, the engineers managed to pull off the mega project.",
+   "example_vi": "Bất chấp ngân sách hạn hẹp và những hạn chế về vận hành, các kỹ sư đã hoàn thành thành công siêu dự án này."
+  },
+  {
+   "t": 769.52,
+   "d": 6.0,
+   "phrase": "mitigate delays",
+   "ipa": "/ˈmɪtɪɡeɪt dɪˈleɪz/",
+   "quote": "are doing their best to mitigate delays, but it is an ongoing issue. Then there's the noise. The",
+   "meaning_vi": "giảm thiểu sự chậm trễ",
+   "usage_vi": "Collocation trang trọng thích hợp dùng trong môi trường làm việc hoặc bài thi IELTS về quản lý thời gian/giao thông.",
+   "example_en": "The construction company introduced night shifts to mitigate delays caused by rain.",
+   "example_vi": "Công ty xây dựng đã áp dụng các ca làm việc ban đêm để giảm thiểu sự chậm trễ do mưa bão."
+  },
+  {
+   "t": 870.8,
+   "d": 7.12,
+   "phrase": "be cognisant of",
+   "ipa": "/biː ˈkɑːɡnɪzənt əv/",
+   "quote": "'We're cognisant that, you know, there will be um impacts, you know, as it relates to streets and",
+   "meaning_vi": "nhận thức rõ, ý thức rõ về điều gì",
+   "usage_vi": "Cụm từ trang trọng (C1/C2) thay thế cho 'be aware of', làm tăng điểm Lexical Resource.",
+   "example_en": "Urban planners must be cognisant of the needs of elderly residents when redesigning streets.",
+   "example_vi": "Các nhà quy hoạch đô thị phải nhận thức rõ nhu cầu của cư dân cao tuổi khi thiết kế lại các con phố."
+  },
+  {
+   "t": 940.88,
+   "d": 5.44,
+   "phrase": "a balancing act",
+   "ipa": "/ə ˈbælənsɪŋ ækt/",
+   "quote": "long time. Like nearly all construction projects, it's a balancing act all the way up until that last",
+   "meaning_vi": "sự cân bằng giữa các yếu tố xung đột",
+   "usage_vi": "Idiom tự nhiên dùng khi giải thích việc phải dung hòa giữa hai hoặc nhiều yêu cầu trái ngược.",
+   "example_en": "City officials face a delicate balancing act between economic development and environmental preservation.",
+   "example_vi": "Các quan chức thành phố đối mặt với bài toán cân bằng tinh tế giữa phát triển kinh tế và bảo tồn môi trường."
+  }
+ ]
+}

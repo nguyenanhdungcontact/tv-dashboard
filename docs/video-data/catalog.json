@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "rows": [
   {
    "id": "travel",
@@ -1937,6 +1937,138 @@
    "published": "2026-12-16",
    "level": "C1",
    "n": 12
+  },
+  {
+   "id": "ReO9KD4QM_I",
+   "row": "biz",
+   "title": "5 things I learned from my early twenties (i moved to nyc!!)",
+   "channel": "harshibar",
+   "dur": "8:33",
+   "added": "2027-01-01",
+   "published": "2023-02-28",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "BydWNvvUuqA",
+   "row": "ted",
+   "title": "How to Build a Reputation That Gets You Job Referrals | Stephen Oommen | TED",
+   "channel": "TED",
+   "dur": "16:48",
+   "added": "2027-01-01",
+   "published": "2026-12-31",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "DFJ19MOl9Wk",
+   "row": "world",
+   "title": "2026, in 7 minutes",
+   "channel": "Vox",
+   "dur": "7:39",
+   "added": "2027-01-01",
+   "published": "2026-12-30",
+   "level": "C1",
+   "n": 10
+  },
+  {
+   "id": "LnyEUabe7Jg",
+   "row": "learn",
+   "title": "Notion's new Dashboards: Everything you need to know",
+   "channel": "Thomas Frank Explains",
+   "dur": "16:45",
+   "added": "2027-01-01",
+   "published": "2026-03-17",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "IWTMnTrfXqE",
+   "row": "talk",
+   "title": "Did the Narcissist Permanently Change You?",
+   "channel": "DoctorRamani",
+   "dur": "7:08",
+   "added": "2027-01-01",
+   "published": "2026-12-28",
+   "level": "C1",
+   "n": 10
+  },
+  {
+   "id": "lYRP6ub7Kao",
+   "row": "travel",
+   "title": "Top 20 Construction Projects of 2027",
+   "channel": "The B1M",
+   "dur": "16:53",
+   "added": "2027-01-01",
+   "published": "2026-12-30",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "iO3PdfCWiwU",
+   "row": "travel",
+   "title": "Inside the $11BN Plan to Transform 'The Worst Place on Earth'",
+   "channel": "The B1M",
+   "dur": "16:31",
+   "added": "2027-01-01",
+   "published": "2026-12-14",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "3Eahomv10xk",
+   "row": "travel",
+   "title": "MADAGASCAR TRAVEL TIPS (2026) | 10 Things To Know Before You Go To Madagascar",
+   "channel": "World Wild Hearts",
+   "dur": "13:52",
+   "added": "2027-01-01",
+   "published": "2026-08-22",
+   "level": "B2",
+   "n": 12
+  },
+  {
+   "id": "eMXr7PWnxvY",
+   "row": "tech",
+   "title": "I can't believe they stopped making these.",
+   "channel": "Ryan-Thomas",
+   "dur": "8:10",
+   "added": "2027-01-01",
+   "published": "2026-10-10",
+   "level": "C1",
+   "n": 12
+  },
+  {
+   "id": "S6m9xg7OyOc",
+   "row": "tech",
+   "title": "The smartwatch *everyone* needs to worry about.",
+   "channel": "Ryan-Thomas",
+   "dur": "9:00",
+   "added": "2027-01-01",
+   "published": "2026-10-03",
+   "level": "C1",
+   "n": 11
+  },
+  {
+   "id": "Cmw1EhNga2k",
+   "row": "life",
+   "title": "The biggest self-help lie",
+   "channel": "Matt D'Avella",
+   "dur": "11:57",
+   "added": "2027-01-01",
+   "published": "2026-02-27",
+   "level": "C1",
+   "n": 10
+  },
+  {
+   "id": "Qga_JnRWTjk",
+   "row": "biz",
+   "title": "What do Product Managers Actually Do?",
+   "channel": "harshibar",
+   "dur": "8:56",
+   "added": "2027-01-01",
+   "published": "2022-06-21",
+   "level": "B2",
+   "n": 10
   }
  ]
 }

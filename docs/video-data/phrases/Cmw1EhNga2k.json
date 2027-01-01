@@ -1,0 +1,121 @@
+{
+ "id": "Cmw1EhNga2k",
+ "created": "2027-01-01",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video phản biện quan điểm phát triển bản thân thần thánh hóa tư duy tích cực và khẳng định rằng môi trường cùng nguồn lực thực tế mới đóng vai trò quyết định. Tác giả đề xuất phương pháp lạc quan thực tế (pragmatic optimism), nơi con người đặt ra mục tiêu cao nhưng luôn chủ động lập kế hoạch đối phó với các rào cản thực tế.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 48.12,
+   "d": 3.32,
+   "phrase": "make something out to be",
+   "ipa": "/meɪk ˈsʌmθɪŋ aʊt tə bi/",
+   "quote": "not as simple as so many people make it out to be. So, I want to share an",
+   "meaning_vi": "thêu dệt / miêu tả điều gì theo một cách nào đó",
+   "usage_vi": "Thường dùng trong câu phủ định để chỉ việc ai đó làm trầm trọng hóa hoặc thổi phồng vấn đề so với thực tế.",
+   "example_en": "The exam was not as difficult as my classmates made it out to be.",
+   "example_vi": "Bài thi không khó đến mức như các bạn cùng lớp tôi đã thổi phồng lên."
+  },
+  {
+   "t": 55.28,
+   "d": 3.88,
+   "phrase": "fall short",
+   "ipa": "/fɔl ʃɔrt/",
+   "quote": "down the reasons why this advice falls short. This video is sponsored by",
+   "meaning_vi": "không đạt kỳ vọng / thất bại trong việc đạt mục tiêu",
+   "usage_vi": "Thường đi với giới từ 'of' (fall short of expectations/targets). Rất phù hợp cho IELTS Writing Task 2 khi đánh giá hiệu quả giải pháp.",
+   "example_en": "The government's new policy fell short of reducing environmental pollution.",
+   "example_vi": "Chính sách mới của chính phủ đã không đạt được mục tiêu giảm ô nhiễm môi trường."
+  },
+  {
+   "t": 61.2,
+   "d": 5.56,
+   "phrase": "bearer of bad news",
+   "ipa": "/ˈbɛrər əv bæd nuz/",
+   "quote": "First, and I am sorry to be the bearer of bad news, but no, you can't do",
+   "meaning_vi": "người mang tin xấu",
+   "usage_vi": "Dùng trong cụm 'be the bearer of bad news' như một lời nói xã giao lịch sự trước khi thông báo điều bất lợi cho ai đó.",
+   "example_en": "I hate to be the bearer of bad news, but your flight has been canceled.",
+   "example_vi": "Tôi rất tiếc phải là người báo tin buồn, nhưng chuyến bay của bạn đã bị hủy."
+  },
+  {
+   "t": 152.92,
+   "d": 4.0,
+   "phrase": "mental bandwidth",
+   "ipa": "/ˈmɛntəl ˈbændˌwɪdθ/",
+   "quote": "conditions of scarcity, their mental bandwidth shrinks. Cognitive capacity",
+   "meaning_vi": "dung lượng trí óc / khả năng xử lý của tâm trí",
+   "usage_vi": "Thuật ngữ hiện đại mô tả mức độ tỉnh táo và khả năng tập trung giải quyết công việc khi bị căng thẳng hoặc quá tải.",
+   "example_en": "After working ten hours straight, I simply don't have the mental bandwidth to plan our trip tonight.",
+   "example_vi": "Sau khi làm việc mười tiếng liên tục, tôi thực sự không còn sức lực trí óc để lên kế hoạch cho chuyến đi tối nay."
+  },
+  {
+   "t": 277.44,
+   "d": 3.92,
+   "phrase": "pull someone out of a rut",
+   "ipa": "/pʊl ˈsʌmwʌn aʊt əv ə rʌt/",
+   "quote": "pull them out of a rut. For others, what",
+   "meaning_vi": "kéo ai đó thoát khỏi lối mòn / sự bế tắc",
+   "usage_vi": "'In a rut' chỉ trạng thái bế tắc chán nản; cụm từ này dùng khi đề cập đến giải pháp giúp ai đó đổi mới cuộc sống hoặc công việc.",
+   "example_en": "Taking a spontaneous solo trip helped pull her out of a creative rut.",
+   "example_vi": "Thực hiện một chuyến du lịch độc hành ngẫu hứng đã giúp cô ấy thoát khỏi lối mòn bế tắc trong sáng tạo."
+  },
+  {
+   "t": 427.04,
+   "d": 5.08,
+   "phrase": "delusions of grandeur",
+   "ipa": "/dɪˈluʒənz əv ˈɡrændʒər/",
+   "quote": "mindset not only creates delusions of grandeur, it can also backfire and lead",
+   "meaning_vi": "ảo tưởng sức mạnh / ảo tưởng về sự vĩ đại",
+   "usage_vi": "Cụm danh từ dùng để phê bình ai đó có niềm tin phi thực tế về tài năng, địa vị hoặc khả năng của bản thân.",
+   "example_en": "He has delusions of grandeur about becoming a millionaire overnight without any hard work.",
+   "example_vi": "Anh ta ảo tưởng sức mạnh về việc trở thành triệu phú sau một đêm mà không cần làm việc chăm chỉ."
+  },
+  {
+   "t": 447.28,
+   "d": 5.88,
+   "phrase": "backfire",
+   "ipa": "/ˈbækˌfaɪər/",
+   "quote": "positive visualization often backfires.",
+   "meaning_vi": "phản tác dụng",
+   "usage_vi": "Động từ chỉ việc một hành động hay kế hoạch mang lại kết quả ngược lại hoàn toàn so với mong đợi ban đầu.",
+   "example_en": "Strictly banning phone usage in class might backfire and cause students to become more rebellious.",
+   "example_vi": "Việc cấm triệt để dùng điện thoại trong lớp có thể phản tác dụng và khiến học sinh trở nên chống đối hơn."
+  },
+  {
+   "t": 562.44,
+   "d": 3.72,
+   "phrase": "steep learning curve",
+   "ipa": "/stip ˈlɜrnɪŋ kɜrv/",
+   "quote": "the steep learning curve of how to build",
+   "meaning_vi": "tiến trình học hỏi gian nan (phải nỗ lực nhiều trong thời gian ngắn)",
+   "usage_vi": "Rất phổ biến trong môi trường làm việc hoặc công nghệ khi mô tả thử thách khi tiếp thu kiến thức/kỹ năng hoàn toàn mới.",
+   "example_en": "Switching to software development involves a steep learning curve for non-tech professionals.",
+   "example_vi": "Chuyển sang làm phát triển phần mềm đòi hỏi một quá trình học hỏi rất gian nan đối với những người không chuyên về công nghệ."
+  },
+  {
+   "t": 586.92,
+   "d": 3.96,
+   "phrase": "good old-fashioned grit",
+   "ipa": "/ɡʊd oʊld ˈfæʃənd ɡrɪt/",
+   "quote": "how to tackle each. Because of some good old-fashioned grit, fortunate timing,",
+   "meaning_vi": "sự kiên trì, chí bền kiểu truyền thống",
+   "usage_vi": "'Grit' chỉ lòng kiên cường vượt khó; thêm 'good old-fashioned' để nhấn mạnh giá trị thực tế của sự nỗ lực thay vì đường tắt.",
+   "example_en": "Talent alone won't get you to the top; it takes good old-fashioned grit.",
+   "example_vi": "Chỉ riêng tài năng sẽ không đưa bạn đến đỉnh cao; điều đó cần sự kiên trì bền bỉ thực sự."
+  },
+  {
+   "t": 678.16,
+   "d": 4.8,
+   "phrase": "ground something in reality",
+   "ipa": "/ɡraʊnd ˈsʌmθɪŋ ɪn riˈælət̮i/",
+   "quote": "while grounding your efforts in reality.",
+   "meaning_vi": "đặt điều gì dựa trên thực tế",
+   "usage_vi": "Cụm động từ dùng khi muốn nhắc nhở rằng suy nghĩ, kế hoạch hoặc ước mơ cần phải bám sát điều kiện thực tế.",
+   "example_en": "It is great to set ambitious business goals, but you must ground them in reality.",
+   "example_vi": "Đặt ra các mục tiêu kinh doanh tham vọng thì rất tốt, nhưng bạn phải dựa chúng trên thực tế."
+  }
+ ]
+}

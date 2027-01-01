@@ -1,0 +1,143 @@
+{
+ "id": "3Eahomv10xk",
+ "created": "2027-01-01",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ 10 lưu ý quan trọng về an toàn, sức khỏe, di chuyển và tài chính cho du khách trước khi đến trải nghiệm tại Madagascar. Qua đó, người xem hiểu rõ hơn về thực tế hạ tầng cũng như văn hóa địa phương để chuẩn bị chu đáo cho chuyến đi.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 34.12,
+   "d": 5.72,
+   "phrase": "embark on a journey",
+   "ipa": "/ɪmˈbɑːrk ɑːn ə ˈdʒɜːrni/",
+   "quote": "embarked on our 3-week journey. This is the third video in our Madagascar series and you might have",
+   "meaning_vi": "bắt đầu một hành trình mới",
+   "usage_vi": "Dùng khi nói về việc khởi đầu một chuyến đi, một sự nghiệp hoặc dự án lớn đòi hỏi sự chuẩn bị.",
+   "example_en": "Before embarking on a career in international business, she decided to learn two foreign languages.",
+   "example_vi": "Trước khi bắt đầu sự nghiệp trong ngành kinh doanh quốc tế, cô ấy quyết định học hai ngoại ngữ."
+  },
+  {
+   "t": 44.68,
+   "d": 5.16,
+   "phrase": "a piece of the puzzle",
+   "ipa": "/ə piːs əv ðə ˈpʌzl̩/",
+   "quote": "head out there's one last piece of the puzzle. In this video, we're breaking down 10 things",
+   "meaning_vi": "một phần của bức tranh toàn cảnh / mẩu thông tin quan trọng",
+   "usage_vi": "Dùng để chỉ một yếu tố giúp làm rõ hoặc giải quyết một vấn đề lớn, phức tạp.",
+   "example_en": "Understanding local consumer behavior is just one piece of the puzzle in global expansion.",
+   "example_vi": "Hiểu được hành vi người tiêu dùng địa phương chỉ là một phần trong bức tranh toàn cảnh của việc mở rộng toàn cầu."
+  },
+  {
+   "t": 85.52,
+   "d": 5.2,
+   "phrase": "calibrate one's expectations",
+   "ipa": "/ˈkælɪbreɪt wʌnz ˌɛkspɛkˈteɪʃənz/",
+   "quote": "nations in the world and it's essential to arrive with your expectations calibrated accordingly.",
+   "meaning_vi": "điều chỉnh kỳ vọng cho phù hợp với thực tế",
+   "usage_vi": "Cụm từ trang trọng, rất ghi điểm trong IELTS khi thảo luận về tâm lý hòa nhập hoặc thích nghi với môi trường mới.",
+   "example_en": "Travelers should calibrate their expectations when visiting remote rural villages with limited facilities.",
+   "example_vi": "Du khách nên điều chỉnh kỳ vọng của mình khi đến thăm các ngôi làng nông thôn hẻo lánh với tiện nghi hạn chế."
+  },
+  {
+   "t": 131.96,
+   "d": 4.56,
+   "phrase": "be inextricably linked to",
+   "ipa": "/bi ˌɪnɪkˈstrɪkəbli lɪŋkt tuː/",
+   "quote": "This is also a deeply traditional nation where life is inextricably linked to the land.",
+   "meaning_vi": "gắn kết chặt chẽ / không thể tách rời với",
+   "usage_vi": "Cụm từ C1/C2 dùng trong thảo luận IELTS Writing/Speaking về mối quan hệ giữa văn hóa, xã hội và kinh tế.",
+   "example_en": "Economic development is inextricably linked to the quality of a country's education system.",
+   "example_vi": "Phát triển kinh tế gắn kết chặt chẽ với chất lượng hệ thống giáo dục của một quốc gia."
+  },
+  {
+   "t": 183.8,
+   "d": 6.6,
+   "phrase": "exercise precautions",
+   "ipa": "/ˈɛksərsaɪz prɪˈkɔːʃənz/",
+   "quote": "it comes to personal security, exercise standard precautions. Petty crime, such as pickpocketing,",
+   "meaning_vi": "thực hiện các biện pháp phòng ngừa / cẩn trọng",
+   "usage_vi": "Thường dùng trong lời khuyên du lịch hoặc hướng dẫn an toàn mang tính trang trọng.",
+   "example_en": "Tourists are advised to exercise precautions when carrying large amounts of cash in busy markets.",
+   "example_vi": "Du khách được khuyên nên cẩn trọng khi mang theo nhiều tiền mặt ở các khu chợ đông đúc."
+  },
+  {
+   "t": 231.92,
+   "d": 3.64,
+   "phrase": "peace of mind",
+   "ipa": "/piːs əv maɪnd/",
+   "quote": "For better peace of mind on the road, ensure you have reliable communication.",
+   "meaning_vi": "sự an tâm / cảm giác yên tâm",
+   "usage_vi": "Dùng khi thảo luận về các biện pháp giúp giảm lo âu như bảo hiểm, an ninh hoặc sự chuẩn bị kỹ.",
+   "example_en": "Purchasing comprehensive travel insurance gives you peace of mind during your trip.",
+   "example_vi": "Mua bảo hiểm du lịch toàn diện mang lại cho bạn sự an tâm trong suốt chuyến đi."
+  },
+  {
+   "t": 319.8,
+   "d": 5.88,
+   "phrase": "timing is everything",
+   "ipa": "/ˈtaɪmɪŋ ɪz ˈɛvriθɪŋ/",
+   "quote": "When planning your trip to this country, timing is everything. The ideal window for exploration",
+   "meaning_vi": "thời điểm quyết định tất cả",
+   "usage_vi": "Thành ngữ nhấn mạnh tầm quan trọng của việc chọn đúng thời điểm để đạt hiệu quả tối ưu.",
+   "example_en": "When it comes to outdoor photography, timing is everything to catch the best natural light.",
+   "example_vi": "Khi nói đến nhiếp ảnh ngoài trời, thời điểm là tất cả để bắt được ánh sáng tự nhiên đẹp nhất."
+  },
+  {
+   "t": 377.2,
+   "d": 3.12,
+   "phrase": "in transit",
+   "ipa": "/ɪn ˈtrænsɪt/",
+   "quote": "This will ensure you aren't spending your entire holiday in transit.",
+   "meaning_vi": "đang trong quá trình di chuyển / quá cảnh",
+   "usage_vi": "Dùng khi miêu tả người hoặc hàng hóa đang trên đường di chuyển từ địa điểm này sang địa điểm khác.",
+   "example_en": "We lost our internet connection while in transit between the two coastal towns.",
+   "example_vi": "Chúng tôi mất kết nối internet khi đang di chuyển giữa hai thị trấn ven biển."
+  },
+  {
+   "t": 411.44,
+   "d": 4.88,
+   "phrase": "a full-day commitment",
+   "ipa": "/ə fʊl deɪ kəˈmɪtmənt/",
+   "quote": "Madagascar as a full-day commitment, and your journey will be significantly less stressful.",
+   "meaning_vi": "hành trình / hoạt động chiếm trọn cả ngày",
+   "usage_vi": "Dùng để diễn tả một hoạt động đòi hỏi toàn bộ thời gian trong ngày mới hoàn thành.",
+   "example_en": "Driving through the mountainous pass is a full-day commitment due to poor road conditions.",
+   "example_vi": "Lái xe qua đèo núi là một hành trình mất cả ngày do điều kiện đường xá kém."
+  },
+  {
+   "t": 576.88,
+   "d": 5.4,
+   "phrase": "cash is king",
+   "ipa": "/kæʃ ɪz kɪŋ/",
+   "quote": "is king here. Card acceptance is extremely limited, and because cash machines often",
+   "meaning_vi": "tiền mặt là ưu tiên hàng đầu",
+   "usage_vi": "Thành ngữ dùng để chỉ những khu vực hoặc hoàn cảnh mà tiền mặt là phương thức thanh toán chính hoặc duy nhất.",
+   "example_en": "In small traditional villages, cash is king because credit cards are rarely accepted.",
+   "example_vi": "Tại các ngôi làng nhỏ truyền thống, tiền mặt là quan trọng nhất vì thẻ tín dụng hiếm khi được chấp nhận."
+  },
+  {
+   "t": 654.8,
+   "d": 6.76,
+   "phrase": "add up",
+   "ipa": "/æd ʌp/",
+   "quote": "the cost of a 4x4 rental, mandatory park fees, and guide services for each activity really add up.",
+   "meaning_vi": "cộng dồn lại thành số tiền lớn",
+   "usage_vi": "Phrasal verb miêu tả việc các chi phí nhỏ dồn lại dần thành một khoản đáng kể.",
+   "example_en": "Small daily expenses like bottled water and snacks can quickly add up over a month of traveling.",
+   "example_vi": "Các chi phí nhỏ hàng ngày như nước đóng chai và đồ ăn nhẹ có thể nhanh chóng tích tụ thành khoản lớn sau một tháng du lịch."
+  },
+  {
+   "t": 697.44,
+   "d": 3.88,
+   "phrase": "gain insights into",
+   "ipa": "/ɡeɪn ˈɪnsaɪts ˈɪntuː/",
+   "quote": "It's a great way to support the local economy and gain deeper insights into",
+   "meaning_vi": "có được cái nhìn sâu sắc / hiểu biết về",
+   "usage_vi": "Cụm từ ghi điểm cao trong IELTS khi thể hiện sự tiếp thu tri thức, văn hóa hoặc trải nghiệm mới.",
+   "example_en": "Hiring a knowledgeable local guide helped us gain deeper insights into the region's rich history.",
+   "example_vi": "Thuê một hướng dẫn viên địa phương am hiểu đã giúp chúng tôi có được cái nhìn sâu sắc hơn về lịch sử phong phú của vùng."
+  }
+ ]
+}

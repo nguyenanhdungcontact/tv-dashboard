@@ -1,0 +1,121 @@
+{
+ "id": "Qga_JnRWTjk",
+ "created": "2027-01-01",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích vai trò thực tế của Giám đốc sản phẩm (Product Manager), từ việc ra quyết định phát triển tính năng đến việc sử dụng dữ liệu để đảm bảo sản phẩm thành công. Tác giả nhấn mạnh rằng dù PM không bắt buộc phải biết lập trình chuyên sâu, nhưng sở hữu kỹ năng phân tích dữ liệu cơ bản như SQL sẽ đem lại lợi thế rất lớn trong công việc và phỏng vấn.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 18.8,
+   "d": 3.36,
+   "phrase": "be in the same boat",
+   "ipa": "/bi ɪn ðə seɪm boʊt/",
+   "quote": "you are on the same boat so in today's",
+   "meaning_vi": "cùng chung cảnh ngộ",
+   "usage_vi": "Dùng để đồng cảm khi ai đó đang gặp phải cùng một khó khăn hoặc tình huống như mình.",
+   "example_en": "Don't worry if you find this software tricky; all the new employees are in the same boat.",
+   "example_vi": "Đừng lo nếu bạn thấy phần mềm này khó dùng; tất cả nhân viên mới đều cùng chung cảnh ngộ mà."
+  },
+  {
+   "t": 32.56,
+   "d": 4.92,
+   "phrase": "at the end of the day",
+   "ipa": "/æt ði ɛnd əv ðə deɪ/",
+   "quote": "it now at the end of the day product",
+   "meaning_vi": "sau cùng thì, xét cho cùng",
+   "usage_vi": "Dùng để tóm tắt hoặc đưa ra kết luận quan trọng nhất sau khi đã xem xét mọi khía cạnh.",
+   "example_en": "At the end of the day, customer satisfaction is what matters most for our business.",
+   "example_vi": "Xét cho cùng, sự hài lòng của khách hàng mới là điều quan trọng nhất đối với doanh nghiệp của chúng tôi."
+  },
+  {
+   "t": 106.2,
+   "d": 5.36,
+   "phrase": "take into account",
+   "ipa": "/teɪk ˈɪntu əˈkaʊnt/",
+   "quote": "$2500 then taking into account time to",
+   "meaning_vi": "tính đến, cân nhắc đến",
+   "usage_vi": "Dùng trong văn viết và nói trang trọng (rất tốt cho IELTS) khi xem xét các yếu tố ảnh hưởng đến quyết định.",
+   "example_en": "When planning your budget, you should take unexpected medical expenses into account.",
+   "example_vi": "Khi lập ngân sách, bạn nên tính đến những khoản chi phí y tế phát sinh ngoài dự kiến."
+  },
+  {
+   "t": 228.72,
+   "d": 6.08,
+   "phrase": "snowball into",
+   "ipa": "/ˈsnoʊˌbɔl ˈɪntu/",
+   "quote": "can snowball into literally millions of",
+   "meaning_vi": "tăng tốc/phát triển dồn dập thành (mức độ lớn hơn)",
+   "usage_vi": "Dùng để mô tả một vấn đề nhỏ hoặc hành động ban đầu dần trở nên lớn hoặc nghiêm trọng hơn nhiều.",
+   "example_en": "A minor disagreement between the partners quickly snowballed into a major legal dispute.",
+   "example_vi": "Một bất đồng nhỏ giữa các đối tác đã nhanh chóng leo thang thành một vụ tranh chấp pháp lý lớn."
+  },
+  {
+   "t": 238.84,
+   "d": 5.4,
+   "phrase": "pay off",
+   "ipa": "/peɪ ˈɔf/",
+   "quote": "YouTube will paid themselves off like a",
+   "meaning_vi": "mang lại kết quả tốt, đền đáp công sức",
+   "usage_vi": "Dùng khi một sự đầu tư, nỗ lực hoặc sự kiên trì sau một thời gian đã gặt hái thành công.",
+   "example_en": "All those late nights studying for the IELTS exam finally paid off when she got an 8.0.",
+   "example_vi": "Tất cả những đêm thức khuya học luyện thi IELTS cuối cùng đã được đền đáp khi cô ấy đạt 8.0."
+  },
+  {
+   "t": 329.2,
+   "d": 4.52,
+   "phrase": "give someone a leg up",
+   "ipa": "/ɡɪv ˈsʌmwʌn ə lɛɡ ʌp/",
+   "quote": "some basic technical chops can give you a big leg up both in job interviews and",
+   "meaning_vi": "tạo lợi thế, giúp ai đó vượt lên",
+   "usage_vi": "Dùng để nói về việc hỗ trợ hoặc tạo ra cơ hội giúp ai đó dễ thành công hơn trong công việc hay học tập.",
+   "example_en": "Having strong communication skills will give you a leg up in job interviews.",
+   "example_vi": "Có kỹ năng giao tiếp tốt sẽ tạo cho bạn lợi thế lớn trong các buổi phỏng vấn xin việc."
+  },
+  {
+   "t": 345.28,
+   "d": 4.88,
+   "phrase": "get one's hands dirty",
+   "ipa": "/ɡɛt wʌnz hændz ˈdɜrti/",
+   "quote": "want to get your hands diry and learn",
+   "meaning_vi": "bắt tay vào làm việc thực tế",
+   "usage_vi": "Dùng khi ai đó trực tiếp thực hành, trải nghiệm công việc thực tế thay vì chỉ nắm lý thuyết hay quản lý.",
+   "example_en": "Instead of just managing the project, the director decided to get his hands dirty and write some code.",
+   "example_vi": "Thay vì chỉ quản lý dự án, vị giám đốc quyết định bắt tay vào làm việc thực tế và tự viết code."
+  },
+  {
+   "t": 382.32,
+   "d": 4.48,
+   "phrase": "brush up on",
+   "ipa": "/brʌʃ ʌp ɑn/",
+   "quote": "brush up on my data structures I love",
+   "meaning_vi": "ôn lại, trau dồi lại (kỹ năng/kiến thức)",
+   "usage_vi": "Dùng khi bạn muốn ôn lại một kỹ năng hoặc kiến thức đã từng học nhưng lâu không sử dụng.",
+   "example_en": "I need to brush up on my conversational French before travelling to Paris next month.",
+   "example_vi": "Tôi cần ôn lại kỹ năng giao tiếp tiếng Pháp trước khi đi du lịch Paris vào tháng tới."
+  },
+  {
+   "t": 424.52,
+   "d": 4.88,
+   "phrase": "spoiler alert",
+   "ipa": "/ˈspɔɪlər əˈlɜrt/",
+   "quote": "at work and spoiler alert it actually",
+   "meaning_vi": "cảnh báo tiết lộ trước kết quả",
+   "usage_vi": "Thường dùng trong giao tiếp tự nhiên trước khi nói ra kết quả hay kết luận của một câu chuyện.",
+   "example_en": "Spoiler alert: the hard work was completely worth it in the end.",
+   "example_vi": "Cảnh báo trước kết quả nhé: mọi sự nỗ lực làm việc vất vả cuối cùng hoàn toàn xứng đáng."
+  },
+  {
+   "t": 478.4,
+   "d": 5.12,
+   "phrase": "go a long way",
+   "ipa": "/ɡoʊ ə lɔŋ weɪ/",
+   "quote": "long way and especially if you're early",
+   "meaning_vi": "giúp ích rất nhiều, phát huy tác dụng lớn",
+   "usage_vi": "Dùng trong IELTS Speaking/Writing để nhấn mạnh một hành động nhỏ nhưng mang lại hiệu quả lâu dài.",
+   "example_en": "A simple smile and a polite attitude can go a long way in resolving customer complaints.",
+   "example_vi": "Một nụ cười đơn giản và thái độ lịch sự có thể giúp ích rất nhiều trong việc giải quyết khiếu nại của khách hàng."
+  }
+ ]
+}
