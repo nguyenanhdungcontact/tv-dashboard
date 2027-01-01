@@ -55,6 +55,8 @@ def texts():
             # Cụm quá dài không hiện trên thẻ của app
             if len(p.get("phrase", "")) <= 26 and len(p.get("example_en", "")) <= 80:
                 rows += [p["phrase"], p["example_en"]]
+    # Câu ví dụ thứ hai và các cụm từ cũ chỉ còn trong app
+    rows += load(os.path.join(ROOT, "scripts", "voice_extra.json"))
     out = {}
     for t in rows:
         t = t.strip() if isinstance(t, str) else ""
@@ -105,7 +107,9 @@ def make(missing, model):
 
 
 if __name__ == "__main__":
-    todo = [t for t in texts() if not os.path.exists(path(t))]
+    # VOICE_PART=2/12: chỉ làm phần thứ 2 trong 12 phần, để chia cho nhiều máy
+    part, parts = map(int, os.environ.get("VOICE_PART", "0/1").split("/"))
+    todo = [t for t in texts() if int(name(t), 16) % parts == part and not os.path.exists(path(t))]
     print(f"{len(todo)} câu chưa có giọng.")
     if "--make" in sys.argv:
         make(todo[:MAX_PER_RUN], sys.argv[-1])
