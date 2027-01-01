@@ -1,0 +1,165 @@
+{
+ "id": "WXRJ4l-QRH4",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video giới thiệu lộ trình 7 cấp độ để tự học làm các dự án ESP32 kết hợp với AI coding agent, bắt đầu từ mạch đèn LED nhấp nháy đơn giản đến hệ thống tưới cây tự động gửi thông báo về điện thoại. Tác giả nhấn mạnh rằng dù AI có thể viết phần lớn mã nguồn, người học vẫn cần nắm vững phần cứng, biết cách đo đạc, kiểm chứng thực tế và gỡ lỗi đúng quy trình.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 51.02,
+   "d": 4.28,
+   "phrase": "at some point",
+   "ipa": "/æt sʌm pɔɪnt/",
+   "quote": "point, something won't. And you don't",
+   "meaning_vi": "vào một lúc nào đó",
+   "usage_vi": "Dùng để nói về một thời điểm chưa xác định nhưng chắc chắn sẽ xảy ra; rất tự nhiên trong cả IELTS Speaking lẫn Writing.",
+   "example_en": "Every traveler gets lost in a new city at some point, and it often leads to the best discoveries.",
+   "example_vi": "Du khách nào rồi cũng có lúc bị lạc ở một thành phố mới, và điều đó thường dẫn đến những khám phá tuyệt vời nhất."
+  },
+  {
+   "t": 60.98,
+   "d": 5.64,
+   "phrase": "tick something off",
+   "ipa": "/ˈtɪk ˈsʌmθɪŋ ɔːf/",
+   "quote": "tick things off as you go. So first,",
+   "meaning_vi": "đánh dấu hoàn thành (một mục trong danh sách hoặc kế hoạch).",
+   "usage_vi": "Cụm động từ tách được, phổ biến khi nói về quản lý công việc, chuẩn bị du lịch hoặc theo dõi tiến độ học tập (tiếng Anh-Mỹ hay dùng check off).",
+   "example_en": "Before we leave for the airport, let's tick the essential items off our packing list.",
+   "example_vi": "Trước khi ra sân bay, hãy đánh dấu những món đồ thiết yếu đã xong trong danh sách hành lý nhé."
+  },
+  {
+   "t": 87.3,
+   "d": 4.72,
+   "phrase": "pretty much",
+   "ipa": "/ˈprɪti mʌtʃ/",
+   "quote": "with them in pretty much the same way.",
+   "meaning_vi": "hầu như, gần như",
+   "usage_vi": "Cách diễn đạt tự nhiên giúp câu nói nghe mềm mại hơn trong IELTS Speaking; nên thay bằng almost hoặc virtually trong bài Writing trang trọng.",
+   "example_en": "Public transport in Tokyo is pretty much always on time, even during rush hour.",
+   "example_vi": "Phương tiện công cộng ở Tokyo hầu như luôn đúng giờ, ngay cả vào giờ cao điểm."
+  },
+  {
+   "t": 107.14,
+   "d": 5.04,
+   "phrase": "leave something out",
+   "ipa": "/liːv ˈsʌmθɪŋ aʊt/",
+   "quote": "to test it. Leave one of those out and",
+   "meaning_vi": "bỏ sót, loại bỏ (một chi tiết hay thông tin).",
+   "usage_vi": "Cụm động từ rất hữu ích khi bàn về công việc, giao tiếp hoặc quy trình viết báo cáo.",
+   "example_en": "The report was clear, though you accidentally left out the budget estimate for next quarter.",
+   "example_vi": "Bản báo cáo rất rõ ràng, nhưng bạn vô tình bỏ sót phần dự toán ngân sách cho quý tới."
+  },
+  {
+   "t": 217.17,
+   "d": 4.12,
+   "phrase": "get stuck on something",
+   "ipa": "/ɡɛt stʌk ɑːn ˈsʌmθɪŋ/",
+   "quote": "charge. And if the upload gets stuck on",
+   "meaning_vi": "bị kẹt, gặp bế tắc ở một bước hay vấn đề nào đó",
+   "usage_vi": "Cụm từ thông dụng trong đời sống, học tập và công nghệ khi mô tả tình huống không tiến triển tiếp được.",
+   "example_en": "I got stuck on the last slide of my presentation because I couldn't find the right chart.",
+   "example_vi": "Tôi bị kẹt ở trang trình chiếu cuối cùng vì không tìm được biểu đồ phù hợp."
+  },
+  {
+   "t": 361.57,
+   "d": 4.4,
+   "phrase": "the catch",
+   "ipa": "/ðə kætʃ/",
+   "quote": "stop it from booting. And And the catch.",
+   "meaning_vi": "mặt trái, điểm bất lợi ẩn giấu",
+   "usage_vi": "Thường dùng để chỉ một điều kiện hoặc rủi ro đi kèm sau khi ai đó nêu ra một ưu điểm nghe rất hấp dẫn; ghi điểm từ vựng tự nhiên trong Speaking.",
+   "example_en": "The hotel offers free airport transfers, but the catch is that you have to book three nights minimum.",
+   "example_vi": "Khách sạn có dịch vụ đưa đón sân bay miễn phí, nhưng điều kiện đi kèm là bạn phải đặt tối thiểu ba đêm."
+  },
+  {
+   "t": 370.5,
+   "d": 3.4,
+   "phrase": "check something against something",
+   "ipa": "/ˈtʃɛk ˈsʌmθɪŋ əˈɡɛnst ˈsʌmθɪŋ/",
+   "quote": "pins, but always check them against the",
+   "meaning_vi": "đối chiếu cái gì với cái gì",
+   "usage_vi": "Cấu trúc chuẩn xác để nói về việc kiểm tra thông tin với tài liệu gốc nhằm tránh sai sót, dùng tốt trong cả công việc và IELTS.",
+   "example_en": "Always check your flight details against your visa dates before you confirm the booking.",
+   "example_vi": "Hãy luôn đối chiếu thông tin chuyến bay với ngày trên thị thực trước khi xác nhận đặt vé."
+  },
+  {
+   "t": 630.54,
+   "d": 4.8,
+   "phrase": "from memory",
+   "ipa": "/frəm ˈmɛməri/",
+   "quote": "memory with the diode and the shared",
+   "meaning_vi": "theo trí nhớ (không nhìn tài liệu hay ghi chú).",
+   "usage_vi": "Thường đi với các động từ như do, write, cook, draw, recite để chỉ khả năng nhớ thuần thục.",
+   "example_en": "My grandmother can still cook that traditional family dish completely from memory without measuring anything.",
+   "example_vi": "Bà tôi vẫn có thể nấu món ăn truyền thống của gia đình hoàn toàn theo trí nhớ mà không cần đong đo gì cả."
+  },
+  {
+   "t": 643.42,
+   "d": 4.88,
+   "phrase": "in the first place",
+   "ipa": "/ɪn ðə fɜːrst pleɪs/",
+   "quote": "ESP32 in the first place. Your project",
+   "meaning_vi": "ngay từ đầu",
+   "usage_vi": "Từ nối nhấn mạnh lý do gốc rễ khiến một việc bắt đầu hoặc dùng khi bày tỏ sự tiếc nuối về một quyết định ban đầu.",
+   "example_en": "We shouldn't have rushed to sign the lease in the first place without inspecting the apartment carefully.",
+   "example_vi": "Ngay từ đầu chúng ta không nên vội vàng ký hợp đồng thuê nhà khi chưa kiểm tra căn hộ kỹ lưỡng."
+  },
+  {
+   "t": 769.62,
+   "d": 5.34,
+   "phrase": "whatever you do",
+   "ipa": "/ˌwʌtˈɛvər juː duː/",
+   "quote": "SPI. The link is above. Now, whatever you do, don't ask for the whole project",
+   "meaning_vi": "dù có làm gì đi nữa",
+   "usage_vi": "Cụm từ mở đầu câu rất tự nhiên trong văn nói để nhấn mạnh một lời khuyên hoặc cảnh báo quan trọng.",
+   "example_en": "Whatever you do, don't forget to back up your photos to the cloud before resetting your phone.",
+   "example_vi": "Dù làm gì đi nữa, đừng quên sao lưu ảnh lên đám mây trước khi đặt lại điện thoại nhé."
+  },
+  {
+   "t": 842.08,
+   "d": 3.96,
+   "phrase": "corrode",
+   "ipa": "/ˈkəˈroʊd/",
+   "quote": "legs can corrode quite quickly. Then",
+   "meaning_vi": "bị ăn mòn, gỉ sét",
+   "usage_vi": "Từ vựng chủ đề khoa học, vật liệu và môi trường ở mức B2-C1, rất hữu ích khi mô tả hư hại do nước, muối hoặc hóa chất.",
+   "example_en": "Salty sea air can corrode outdoor metal fixtures surprisingly fast if they are not properly coated.",
+   "example_vi": "Không khí biển mặn có thể ăn mòn các thiết bị kim loại ngoài trời nhanh đến bất ngờ nếu chúng không được phủ lớp bảo vệ đúng cách."
+  },
+  {
+   "t": 852.16,
+   "d": 3.48,
+   "phrase": "treat something as something",
+   "ipa": "/triːt ˈsʌmθɪŋ æz ˈsʌmθɪŋ/",
+   "quote": "treat them as an example. Now, here's",
+   "meaning_vi": "coi hoặc xem cái gì như là cái gì",
+   "usage_vi": "Cụm từ mang tính học thuật và trang trọng vừa phải, rất phù hợp để diễn đạt quan điểm trong IELTS Writing Task 2.",
+   "example_en": "In many workplaces, people treat flexible hours as a sign of trust rather than a perk.",
+   "example_vi": "Ở nhiều nơi làm việc, người ta xem giờ giấc linh hoạt là dấu hiệu của sự tin tưởng hơn là một đặc quyền."
+  },
+  {
+   "t": 905.54,
+   "d": 4.8,
+   "phrase": "sooner or later",
+   "ipa": "/ˈsuːnər ɔːr ˈleɪtər/",
+   "quote": "sooner or later, a wire comes loose.",
+   "meaning_vi": "sớm hay muộn (chắc chắn sẽ xảy ra).",
+   "usage_vi": "Thành ngữ quen thuộc để nhấn mạnh một hệ quả tất yếu nếu một điều kiện cứ tiếp diễn.",
+   "example_en": "If you ignore regular maintenance on your laptop, it will start slowing down sooner or later.",
+   "example_vi": "Nếu bạn bỏ qua việc bảo trì máy tính xách tay định kỳ, sớm hay muộn nó cũng sẽ bắt đầu chạy chậm lại."
+  },
+  {
+   "t": 960.34,
+   "d": 4.32,
+   "phrase": "likely cause",
+   "ipa": "/ˈlaɪkli kɔːz/",
+   "quote": "the likely causes and a test for each",
+   "meaning_vi": "nguyên nhân có khả năng cao",
+   "usage_vi": "Cụm danh từ học thuật rất mạnh khi phân tích nguyên nhân - kết quả trong bài viết IELTS hoặc báo cáo công việc.",
+   "example_en": "Lack of quality sleep is often the most likely cause of poor concentration at work.",
+   "example_vi": "Thiếu ngủ chất lượng thường là nguyên nhân có khả năng cao nhất dẫn đến việc kém tập trung ở nơi làm việc."
+  }
+ ]
+}
