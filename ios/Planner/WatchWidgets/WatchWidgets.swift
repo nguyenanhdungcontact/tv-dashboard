@@ -50,7 +50,7 @@ struct AddWidgetView: View {
         switch family {
         case .accessoryInline: Label("Thêm việc", systemImage: "mic.fill")
         case .accessoryCorner:
-            Image(systemName: "mic.fill").font(.title2).foregroundStyle(Color.accent).widgetAccentable().widgetLabel("Thêm việc")
+            CornerIcon(name: "mic.fill").widgetLabel("Thêm việc")
         case .accessoryRectangular:
             HStack(spacing: 10) {
                 Image(systemName: "mic.circle.fill").font(.system(size: 38)).foregroundStyle(Color.accent).widgetAccentable()
@@ -91,7 +91,7 @@ struct DayWidgetView: View {
         switch family {
         case .accessoryInline: Text(open.isEmpty ? "Xong việc hôm nay" : "\(open.count) việc hôm nay")
         case .accessoryCorner:
-            Text("\(open.count)").font(.title2).widgetLabel { Gauge(value: progress) { Text("việc") }.tint(Color.accent) }
+            Text("\(open.count)").font(.system(size: 24, weight: .medium)).widgetCurvesContent().widgetLabel { Gauge(value: progress) { Text("việc") }.tint(Color.accent) }
         case .accessoryRectangular:
             VStack(alignment: .leading, spacing: 1) {
                 Text(entry.data == nil ? "Mở Planner một lần" : open.isEmpty ? "Hôm nay hết việc" : "\(open.count) việc hôm nay")
@@ -128,7 +128,7 @@ struct CountdownWidgetView: View {
             switch family {
             case .accessoryInline: Text("\(hero.title) · \(hero.when)")
             case .accessoryCorner:
-                Text(number).font(.title2).minimumScaleFactor(0.6).foregroundStyle(Color.accent).widgetAccentable()
+                Text(number).font(.system(size: 24, weight: .medium)).widgetCurvesContent().foregroundStyle(Color.accent).widgetAccentable()
                     .widgetLabel(hero.title)
             case .accessoryRectangular:
                 HStack(spacing: 10) {

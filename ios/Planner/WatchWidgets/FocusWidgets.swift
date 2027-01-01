@@ -55,12 +55,23 @@ struct FocusStartView: View {
     @Environment(\.widgetFamily) private var family
     var body: some View {
         if family == .accessoryCorner {
-            Image(systemName: "play.fill").font(.title2).foregroundStyle(Color.accent).widgetAccentable().widgetLabel("Tập trung")
+            CornerIcon(name: "play.fill").widgetLabel("Tập trung")
         } else {
             ZStack {
                 AccessoryWidgetBackground()
                 Image(systemName: "play.fill").font(.title2).foregroundStyle(Color.accent).widgetAccentable()
             }
+        }
+    }
+}
+
+/// An icon filling the round spot in a corner.
+struct CornerIcon: View {
+    let name: String
+    var body: some View {
+        ZStack {
+            AccessoryWidgetBackground()
+            Image(systemName: name).resizable().scaledToFit().padding(9).foregroundStyle(Color.accent).widgetAccentable()
         }
     }
 }
@@ -79,7 +90,7 @@ struct FocusWidgetView: View {
             if let span { Text("Tập trung ") + Text(timerInterval: span, countsDown: true) }
             else { Label(timer.idle ? "Tập trung" : "Tạm dừng \(still)", systemImage: "timer") }
         case .accessoryCorner:
-            time.font(.system(size: 18, weight: .medium)).minimumScaleFactor(0.5)
+            time.font(.system(size: 24, weight: .medium)).widgetCurvesContent()
                 .foregroundStyle(Color.accent).widgetAccentable()
                 .widgetLabel {
                     if let span { ProgressView(timerInterval: span, countsDown: true) { } currentValueLabel: { }.tint(Color.accent) }
