@@ -1,0 +1,143 @@
+{
+ "id": "ez97DW5yZEg",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video chia sẻ 5 chiến lược thực tế về chủ nghĩa tối giản kỹ thuật số nhằm giúp người xem lấy lại sự tập trung và giảm bớt phụ thuộc vào điện thoại thông minh. Thông qua việc thiết lập ranh giới không gian, thời gian và nuôi dưỡng sở thích ngoại tuyến, chúng ta có thể làm chủ công nghệ thay vì để nó kiểm soát cuộc sống.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 2.56,
+   "d": 3.52,
+   "phrase": "at one's fingertips",
+   "ipa": "/æt wʌnz ˈfɪŋɡərˌtɪps/",
+   "quote": "at our fingertips. But because of that",
+   "meaning_vi": "sẵn có ngay trong tầm tay, rất dễ tiếp cận",
+   "usage_vi": "Dùng khi nói về thông tin, dữ liệu hoặc công cụ luôn có sẵn và sử dụng được ngay lập tức mà không mất công tìm kiếm; rất hợp cho IELTS Writing Task 2 chủ đề Technology.",
+   "example_en": "With modern smartphones, vast amounts of knowledge are readily available at our fingertips.",
+   "example_vi": "Với điện thoại thông minh hiện đại, kho tàng tri thức khổng lồ luôn sẵn sàng ngay trong tầm tay chúng ta."
+  },
+  {
+   "t": 17.52,
+   "d": 3.44,
+   "phrase": "coincide with",
+   "ipa": "/ˌkoʊɪnˈsaɪd wɪð/",
+   "quote": "This shift has also coincided with",
+   "meaning_vi": "trùng hợp với, diễn ra cùng lúc với",
+   "usage_vi": "Dùng khi hai sự kiện, xu hướng xảy ra đồng thời; thường dùng trong IELTS Writing và Speaking để liên kết nguyên nhân - hệ quả hoặc so sánh các mốc thời gian.",
+   "example_en": "The sudden rise in remote work coincided with a boom in video conferencing software.",
+   "example_vi": "Sự gia tăng đột ngột của làm việc từ xa diễn ra cùng lúc với sự bùng nổ của phần mềm họp trực tuyến."
+  },
+  {
+   "t": 41.84,
+   "d": 4.0,
+   "phrase": "reclaim one's attention",
+   "ipa": "/rɪˈkleɪm wʌnz əˈtɛnʃən/",
+   "quote": "to reclaim my attention and ditch",
+   "meaning_vi": "giành lại sự chú ý, lấy lại sự tập trung",
+   "usage_vi": "Cụm từ trang trọng (collocation cao cấp), rất phù hợp khi viết hoặc nói về các chủ đề năng suất, sức khỏe tâm thần và lối sống số.",
+   "example_en": "Turning off unnecessary push notifications is the first step to reclaim your attention.",
+   "example_vi": "Tắt các thông báo đẩy không cần thiết là bước đầu tiên để bạn giành lại sự tập trung của mình."
+  },
+  {
+   "t": 159.76,
+   "d": 3.36,
+   "phrase": "break the hold of",
+   "ipa": "/breɪk ðə hoʊld əv/",
+   "quote": "tool for distraction. So, to break the hold of your smartphone, I recommend",
+   "meaning_vi": "phá vỡ sự kiểm soát hoặc kìm kẹp của ai/cái gì",
+   "usage_vi": "Dùng khi muốn diễn đạt việc thoát khỏi một thói quen xấu, một chất gây nghiện hoặc sự chi phối mãnh liệt của một thế lực nào đó.",
+   "example_en": "It takes consistent discipline to break the hold of social media addiction.",
+   "example_vi": "Cần có sự kỷ luật kiên định mới có thể phá vỡ được sự chi phối của cơn nghiện mạng xã hội."
+  },
+  {
+   "t": 176.96,
+   "d": 3.92,
+   "phrase": "rack up",
+   "ipa": "/ræk ʌp/",
+   "quote": "racks up the screen time. So, deleting",
+   "meaning_vi": "tích lũy, làm tăng vọt lên (thời gian, điểm số, hóa đơn)",
+   "usage_vi": "Phrasal verb tự nhiên trong văn nói lẫn văn viết thân mật; thường dùng với các danh từ như screen time, debts, bills, points.",
+   "example_en": "Mindlessly scrolling through short videos quickly racks up hours of screen time each day.",
+   "example_vi": "Việc lướt video ngắn một cách vô thức sẽ nhanh chóng làm tăng vọt số giờ dùng màn hình mỗi ngày."
+  },
+  {
+   "t": 240.24,
+   "d": 3.44,
+   "phrase": "wind down",
+   "ipa": "/waɪnd daʊn/",
+   "quote": "to wind down before going to sleep.",
+   "meaning_vi": "thư giãn dần để nghỉ ngơi, chuẩn bị đi ngủ",
+   "usage_vi": "Rất phổ biến trong đời sống hàng ngày và IELTS Speaking Part 1 khi nói về thói quen buổi tối (evening routines) hoặc xả stress sau giờ làm việc.",
+   "example_en": "I usually sip some herbal tea and listen to soft music to wind down before bed.",
+   "example_vi": "Tôi thường nhâm nhi một tách trà thảo mộc và nghe nhạc nhẹ để thư giãn trước khi đi ngủ."
+  },
+  {
+   "t": 271.36,
+   "d": 3.52,
+   "phrase": "the odd time",
+   "ipa": "/ði ɑːd taɪm/",
+   "quote": "phone in the bedroom except for the odd time where I need a backup alarm because",
+   "meaning_vi": "thỉnh thoảng, đôi khi (tương đương occasionally)",
+   "usage_vi": "Cụm từ đắt giá của người bản xứ giúp câu nói nghe tự nhiên hơn so với việc lặp đi lặp lại từ 'sometimes' hay 'occasionally'.",
+   "example_en": "I mostly cook at home during the week, except for the odd time I order takeout.",
+   "example_vi": "Tôi chủ yếu nấu ăn ở nhà trong tuần, ngoại trừ đôi lần gọi đồ ăn về nhà."
+  },
+  {
+   "t": 301.12,
+   "d": 2.56,
+   "phrase": "at length",
+   "ipa": "/æt lɛŋθ/",
+   "quote": "something I've talked about at length on",
+   "meaning_vi": "một cách chi tiết, trong thời gian dài",
+   "usage_vi": "Dùng sau các động từ như discuss, speak, talk để nhấn mạnh rằng một vấn đề được bàn luận kỹ lưỡng, sâu sắc; điểm cộng lớn cho IELTS Speaking và Writing.",
+   "example_en": "The committee discussed the environmental impact of the project at length.",
+   "example_vi": "Ủy ban đã thảo luận rất kỹ lưỡng và chi tiết về tác động môi trường của dự án."
+  },
+  {
+   "t": 311.92,
+   "d": 3.52,
+   "phrase": "antidote to",
+   "ipa": "/ˈæntɪdoʊt tuː/",
+   "quote": "antidote to the distraction of an",
+   "meaning_vi": "liều thuốc giải độc, biện pháp khắc phục hữu hiệu cho",
+   "usage_vi": "Thường dùng theo nghĩa bóng để chỉ một giải pháp, hoạt động xoa dịu hoặc chữa lành một tình trạng tiêu cực (antidote to stress, boredom, loneliness).",
+   "example_en": "Spending a weekend camping in nature proved to be the perfect antidote to my burnout.",
+   "example_vi": "Dành một kỳ nghỉ cuối tuần cắm trại giữa thiên nhiên hóa ra lại là liều thuốc chữa lành hoàn hảo cho sự kiệt sức của tôi."
+  },
+  {
+   "t": 320.48,
+   "d": 3.6,
+   "phrase": "pull sb down a rabbit hole",
+   "ipa": "/pʊl ˈsʌmwʌn daʊn ə ˈræbɪt hoʊl/",
+   "quote": "notification waiting for me to pull me down a rabbit hole or any other feature",
+   "meaning_vi": "cuốn ai đó vào một chuỗi thông tin lan man không hồi kết",
+   "usage_vi": "Idiom bắt nguồn từ truyện Alice ở xứ sở thần tiên; dùng cực kỳ phổ biến trong ngữ cảnh bị mạng xã hội hoặc YouTube lôi cuốn từ video này sang video khác.",
+   "example_en": "I only intended to check a recipe, but the algorithm pulled me down a rabbit hole of cooking hacks.",
+   "example_vi": "Tôi chỉ định xem một công thức nấu ăn, nhưng thuật toán đã cuốn tôi vào một chuỗi mẹo làm bếp không dứt."
+  },
+  {
+   "t": 337.04,
+   "d": 3.28,
+   "phrase": "go all in",
+   "ipa": "/ɡoʊ ɔːl ɪn/",
+   "quote": "But don't feel like you have to go allin",
+   "meaning_vi": "dốc hết sức, cam kết triệt để vào việc gì",
+   "usage_vi": "Bắt nguồn từ bài Poker nhưng nay dùng rộng rãi để nói về việc quyết tâm theo đuổi một mục tiêu hay dự án bằng toàn bộ năng lượng và tài nguyên.",
+   "example_en": "You do not need to go all in immediately; small gradual changes are much easier to sustain.",
+   "example_vi": "Bạn không cần phải dốc hết sức làm triệt để ngay lập tức; những thay đổi nhỏ tăng dần sẽ dễ duy trì hơn nhiều."
+  },
+  {
+   "t": 368.08,
+   "d": 3.84,
+   "phrase": "factor in",
+   "ipa": "/ˈfæktər ɪn/",
+   "quote": "phones and even more when we factor in",
+   "meaning_vi": "tính đến, đưa vào tính toán/xem xét",
+   "usage_vi": "Phrasal verb mang tính học thuật và thực tiễn cao, dùng khi lên kế hoạch, tính toán chi phí, thời gian hoặc đánh giá quyết định trong IELTS Task 2.",
+   "example_en": "Remember to factor in travel time during rush hour when planning your morning schedule.",
+   "example_vi": "Hãy nhớ tính cả thời gian di chuyển vào giờ cao điểm khi lên lịch trình buổi sáng của bạn."
+  }
+ ]
+}

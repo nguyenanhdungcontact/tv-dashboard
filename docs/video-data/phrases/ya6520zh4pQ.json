@@ -1,0 +1,143 @@
+{
+ "id": "ya6520zh4pQ",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video cảnh báo về hiện tượng \"vibe coding\" - việc lập trình viên phụ thuộc hoàn toàn vào trí tuệ nhân tạo để viết mã mà không thực sự hiểu bản chất, dẫn đến những sự cố nghiêm trọng khi hệ thống vận hành thực tế. Tác giả khuyên người học nên coi AI như một công cụ hỗ trợ chiến lược và kiên trì rèn luyện tư duy cốt lõi để không bị tụt hậu và thay thế trong tương lai.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 10.76,
+   "d": 3.36,
+   "phrase": "build something on quicksand",
+   "ipa": "/bɪld ˈsʌmθɪŋ ɑːn ˈkwɪksænd/",
+   "quote": "building your career on quicksand. If",
+   "meaning_vi": "xây dựng trên nền tảng bấp bênh, thiếu vững chắc",
+   "usage_vi": "Dùng để phê bình một kế hoạch, sự nghiệp hoặc kỹ năng phát triển mà thiếu đi kiến thức nền tảng vững vàng.",
+   "example_en": "Relying purely on speculative investments means you are building your financial future on quicksand.",
+   "example_vi": "Chỉ dựa vào các khoản đầu tư đầu cơ đồng nghĩa với việc bạn đang xây dựng tương lai tài chính của mình trên cát lún."
+  },
+  {
+   "t": 17.6,
+   "d": 3.88,
+   "phrase": "see something from a mile away",
+   "ipa": "/siː ˈsʌmθɪŋ frəm ə maɪl əˈweɪ/",
+   "quote": "a trap that senior developers see from a mile away. Look, I get it. You just",
+   "meaning_vi": "nhìn thấu điều gì từ rất xa, đoán trước mười mươi",
+   "usage_vi": "Dùng khi một sai lầm, nguy cơ hoặc dấu hiệu quá rõ ràng, ai có kinh nghiệm cũng dễ dàng nhận ra.",
+   "example_en": "His excuses were so flimsy that the manager could see the lie from a mile away.",
+   "example_vi": "Những lời bao biện của anh ấy vụng về đến mức người quản lý có thể nhìn thấu lời nói dối ngay lập tức."
+  },
+  {
+   "t": 133.4,
+   "d": 3.96,
+   "phrase": "edge case",
+   "ipa": "/ˈɛdʒ keɪs/",
+   "quote": "then you spend 90 minutes debugging edge cases the AI didn't consider. Another",
+   "meaning_vi": "trường hợp biên, tình huống hiếm gặp",
+   "usage_vi": "Dùng trong công nghệ và giải quyết vấn đề để chỉ tình huống bất thường ít xảy ra nhưng rất dễ gây lỗi nghiêm trọng.",
+   "example_en": "Although this edge case rarely occurs, we must address it before launching the app.",
+   "example_vi": "Dù trường hợp ngoại lệ này hiếm khi xảy ra, chúng ta vẫn phải xử lý nó trước khi phát hành ứng dụng."
+  },
+  {
+   "t": 154.88,
+   "d": 2.96,
+   "phrase": "mental model",
+   "ipa": "/ˈmɛntəl ˈmɑːdəl/",
+   "quote": "Because they built a complete mental model while writing it. They know",
+   "meaning_vi": "mô hình tư duy, bức tranh toàn cảnh trong tâm trí",
+   "usage_vi": "Dùng khi nói về cách bộ não xâu chuỗi thông tin để hiểu sâu bản chất và cơ chế hoạt động của một hệ thống.",
+   "example_en": "Reading widely helps you build a strong mental model for understanding economic trends.",
+   "example_vi": "Đọc rộng giúp bạn xây dựng một mô hình tư duy vững chắc để thấu hiểu các xu hướng kinh tế."
+  },
+  {
+   "t": 160.36,
+   "d": 3.96,
+   "phrase": "trial and error",
+   "ipa": "/ˌtraɪəl ənd ˈɛrər/",
+   "quote": "the other hand, are stuck running trial and error. Prompting AI again and again",
+   "meaning_vi": "phương pháp thử và sai",
+   "usage_vi": "Dùng để diễn tả quá trình mày mò thử nghiệm nhiều cách khác nhau và rút kinh nghiệm cho đến khi tìm ra giải pháp.",
+   "example_en": "Many great scientific discoveries were achieved through years of trial and error.",
+   "example_vi": "Nhiều phát minh khoa học vĩ đại đã đạt được thông qua nhiều năm kiên trì thử và sai."
+  },
+  {
+   "t": 188.24,
+   "d": 3.2,
+   "phrase": "think through",
+   "ipa": "/θɪŋk θruː/",
+   "quote": "first instead of thinking through",
+   "meaning_vi": "suy nghĩ thấu đáo, cân nhắc mọi khía cạnh",
+   "usage_vi": "Cụm động từ tự nhiên khuyên ai đó tính toán kỹ các bước tiếp theo hoặc hệ quả trước khi hành động.",
+   "example_en": "You need to think through the long-term consequences before signing that contract.",
+   "example_vi": "Bạn cần phải suy nghĩ thấu đáo về các hậu quả lâu dài trước khi ký hợp đồng đó."
+  },
+  {
+   "t": 192.88,
+   "d": 4.2,
+   "phrase": "atrophy",
+   "ipa": "/ˈætrəfi/",
+   "quote": "skills have atrophied. This brings us to",
+   "meaning_vi": "mai một, teo biến dần (do không sử dụng)",
+   "usage_vi": "Từ vựng C1 diễn tả sự suy giảm tự nhiên về thể chất, trí nhớ hoặc kỹ năng khi không được rèn luyện thường xuyên.",
+   "example_en": "If you stop speaking English for a year, your fluency will inevitably atrophy.",
+   "example_vi": "Nếu bạn không nói tiếng Anh trong vòng một năm, sự lưu loát của bạn chắc chắn sẽ bị mai một."
+  },
+  {
+   "t": 233.96,
+   "d": 3.44,
+   "phrase": "in isolation",
+   "ipa": "/ɪn ˌaɪsəˈleɪʃən/",
+   "quote": "working code in isolation, but it can't",
+   "meaning_vi": "đơn lẻ, tách biệt khỏi bức tranh tổng thể",
+   "usage_vi": "Rất hữu ích cho IELTS Writing Task 2 khi lập luận rằng không thể đánh giá một yếu tố mà bỏ qua bối cảnh xung quanh.",
+   "example_en": "These environmental policies cannot succeed if they are implemented in isolation.",
+   "example_vi": "Những chính sách môi trường này không thể thành công nếu chúng được thực hiện một cách riêng lẻ, thiếu đồng bộ."
+  },
+  {
+   "t": 290.64,
+   "d": 2.92,
+   "phrase": "review critically",
+   "ipa": "/rɪˈvjuː ˈkrɪtɪkli/",
+   "quote": "implementation. But always review critically [music] and ensure you can",
+   "meaning_vi": "đánh giá một cách phản biện",
+   "usage_vi": "Collocation mang tính học thuật cao, nhấn mạnh việc xem xét cẩn trọng dưới nhiều góc độ chứ không tin tưởng tuyệt đối.",
+   "example_en": "Students should review critically all sources before citing them in their essays.",
+   "example_vi": "Sinh viên nên đánh giá phản biện tất cả các nguồn tài liệu trước khi trích dẫn vào bài luận."
+  },
+  {
+   "t": 311.24,
+   "d": 5.12,
+   "phrase": "use something as a crutch",
+   "ipa": "/juːz ˈsʌmθɪŋ æz ə krʌtʃ/",
+   "quote": "less. Path two, use AI as a tool, not a crutch, build deep understanding, get",
+   "meaning_vi": "lạm dụng cái gì như một chỗ dựa / chiếc nạng",
+   "usage_vi": "Cách nói ẩn dụ cảnh báo việc phụ thuộc quá mức vào công cụ hỗ trợ khiến năng lực tự thân bị suy yếu.",
+   "example_en": "Using translation apps as a crutch will hinder your ability to think in a foreign language.",
+   "example_vi": "Việc dựa dẫm vào ứng dụng dịch thuật như một chiếc nạng sẽ cản trở khả năng tư duy bằng ngoại ngữ của bạn."
+  },
+  {
+   "t": 322.08,
+   "d": 3.76,
+   "phrase": "immediate gratification",
+   "ipa": "/ɪˈmiːdiət ˌɡrætɪfɪˈkeɪʃən/",
+   "quote": "easier, more immediate gratification,",
+   "meaning_vi": "sự thỏa mãn tức thì",
+   "usage_vi": "Cụm danh từ chỉ cảm giác hài lòng tức thời, thường đối lập với những mục tiêu dài hạn đòi hỏi nỗ lực bền bỉ.",
+   "example_en": "Social media trains our minds to seek immediate gratification rather than deep focus.",
+   "example_vi": "Mạng xã hội tập cho tâm trí chúng ta tìm kiếm sự thỏa mãn tức thì thay vì rèn luyện sự tập trung sâu."
+  },
+  {
+   "t": 329.24,
+   "d": 4.28,
+   "phrase": "from scratch",
+   "ipa": "/frəm skrætʃ/",
+   "quote": "rebuild it from scratch. No AI, just",
+   "meaning_vi": "từ đầu, từ con số không",
+   "usage_vi": "Thành ngữ rất phổ biến dùng khi tự mình làm một việc gì đó từ giai đoạn sơ khai mà không mượn sẵn kết quả cũ.",
+   "example_en": "She taught herself coding and built an entire e-commerce website from scratch.",
+   "example_vi": "Cô ấy tự học lập trình và đã tự tay xây dựng toàn bộ trang web thương mại điện tử từ con số không."
+  }
+ ]
+}
