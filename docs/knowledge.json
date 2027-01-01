@@ -1,36 +1,36 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "model": "gemini-flash-lite-latest",
  "items": [
   {
-   "topic": "Lịch sử thế giới",
-   "title": "Gương mặt nguyên thủy của tượng Nữ thần Tự do",
-   "body": "Ít ai biết rằng tượng Nữ thần Tự do ban đầu được thiết kế theo hình mẫu một người phụ nữ nông dân Ai Cập mặc trang phục truyền thống, chứ không phải biểu tượng Hy Lạp như hiện nay."
-  },
-  {
    "topic": "Động vật",
-   "title": "Loài sinh vật duy nhất không bao giờ bị ung thư",
-   "body": "Chuột chũi trụi lông có khả năng kháng ung thư tuyệt đối nhờ vào các chất sinh học đặc biệt trong cơ thể. Các nhà khoa học đang nghiên cứu loài này để tìm ra phương pháp chữa bệnh cho con người."
-  },
-  {
-   "topic": "Ẩm thực",
-   "title": "Nguồn gốc thực sự bất ngờ của khoai tây chiên",
-   "body": "Khoai tây chiên nổi tiếng của Pháp thực chất lại bắt nguồn từ Bỉ. Người dân vùng này đã cắt khoai tây thành hình những con cá nhỏ để chiên khi mặt sông đóng băng không thể đánh bắt."
+   "title": "Loài chim có khả năng bay lùi độc nhất",
+   "body": "Chim ruồi là loài chim duy nhất trên thế giới có cấu trúc xương cánh cho phép chúng bay tiến, lùi, sang hai bên và thậm chí lơ lửng tại chỗ như trực thăng. Để duy trì khả năng kỳ diệu này, chúng phải đập cánh với tốc độ cực kỳ nhanh, lên tới hàng chục lần mỗi giây."
   },
   {
    "topic": "Công nghệ",
-   "title": "Bức ảnh đầu tiên được đăng lên internet có gì?",
-   "body": "Bức ảnh đầu tiên từng được đưa lên mạng vào năm 1992 không phải phong cảnh hay con người, mà là hình ảnh một ban nhạc hài hước gồm các nữ nhân viên của viện nghiên cứu CERN."
+   "title": "Lịch sử bất ngờ đằng sau thuật ngữ Bug máy tính",
+   "body": "Lỗi phần mềm được gọi là bug vì vào năm 1947, các kỹ sư phát hiện một con thiêu thân bị mắc kẹt bên trong rơ-le của máy tính Mark II. Họ đã gắp con côn trùng ra, dán vào sổ ghi chép và ghi chú lại sự cố là lỗi côn trùng, từ đó khai sinh ra thuật ngữ bug trong ngành công nghệ."
   },
   {
-   "topic": "Tâm lý học",
-   "title": "Hiệu ứng tâm lý khiến bạn luôn chọn sản phẩm ở giữa",
-   "body": "Khi được xếp ba món đồ giống nhau trên kệ, con người có xu hướng chọn món ở chính giữa dù chất lượng hoàn toàn như nhau. Các nhà quảng cáo thường tận dụng điều này để bán hàng."
+   "topic": "Địa lý",
+   "title": "Thành phố nằm trên hai châu lục Á và Âu",
+   "body": "Istanbul của Thổ Nhĩ Kỳ là thành phố lớn duy nhất trên thế giới tọa lạc trên hai lục địa Á và Âu cùng lúc. Thành phố này bị chia cắt bởi eo biển Bosphorus, tạo nên một sự giao thoa văn hóa và kiến trúc độc đáo hiếm có giữa phương Đông và phương Tây."
+  },
+  {
+   "topic": "Lịch sử thế giới",
+   "title": "Nguồn gốc thú vị của chiếc nĩa ăn uống",
+   "body": "Vào thế kỷ 11, chiếc nĩa khi mới xuất hiện ở châu Âu từng bị coi là báng bổ thần linh và mang tính nữ quyền quá mức. Phải mất vài thế kỷ sau, dụng cụ này mới dần được chấp nhận rộng rãi tại Ý rồi lan sang các nước phương Tây nhờ sự thay đổi trong quan niệm vệ sinh."
+  },
+  {
+   "topic": "Cơ thể người",
+   "title": "Bộ phận duy nhất trên cơ thể không thể tự chữa lành",
+   "body": "Răng là bộ phận duy nhất trên cơ thể con người không chứa mô sống có khả năng tự tái tạo hoặc phục hồi sau khi bị tổn thương. Khi men răng bị mòn hoặc nứt vỡ, cơ thể không thể tự sản sinh lớp men mới, buộc con người phải nhờ đến nha khoa."
   },
   {
    "topic": "Khoa học",
-   "title": "Âm thanh kỳ lạ phát ra từ các hạt cát trên sa mạc",
-   "body": "Một số sa mạc trên thế giới có hiện tượng phát ra âm thanh giống như tiếng đàn ống hoặc tiếng máy bay phản lực khi gió thổi qua các đồn cát. Hiện tượng này vẫn chứa nhiều điều chưa được giải đáp."
+   "title": "Loài thực vật phát ra âm thanh khi thiếu nước",
+   "body": "Các nhà khoa học phát hiện ra rằng cây cối thực sự phát ra những âm thanh lách cách tần số cao khi chúng bị khát nước hoặc thân cây bị cắt đứt. Tuy tai người không nghe được, nhưng âm thanh này có thể được ghi lại bằng các thiết bị chuyên dụng ở khoảng cách nhất định."
   }
  ]
 }
