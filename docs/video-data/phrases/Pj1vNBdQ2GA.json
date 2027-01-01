@@ -1,0 +1,143 @@
+{
+ "id": "Pj1vNBdQ2GA",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video phân tích nguyên nhân những bực bội trong đời sống đô thị hiện đại bắt nguồn từ sai lầm trong việc quy hoạch đất đai và chiến lược phụ thuộc quá mức vào xe hơi. Qua những ví dụ đối lập giữa các thành phố thất bại và thành công như Copenhagen hay Tokyo, tác giả chỉ ra tầm quan trọng của việc quy hoạch lấy con người làm trung tâm thay vì phục vụ lợi ích ngắn hạn.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 11.44,
+   "d": 6.32,
+   "phrase": "go wrong",
+   "ipa": "/ɡoʊ rɔːŋ/",
+   "quote": "wasn't an accident. It was strategic planning gone wrong. Let's start with the biggest villain:",
+   "meaning_vi": "đi chệch hướng, hỏng bét ngoài dự tính",
+   "usage_vi": "Dùng khi một kế hoạch, tình huống hoặc hệ thống diễn biến xấu và không đạt được kết quả mong đợi.",
+   "example_en": "Despite months of preparation, their product launch went wrong due to a sudden server crash.",
+   "example_vi": "Dù chuẩn bị suốt nhiều tháng, buổi ra mắt sản phẩm của họ vẫn hỏng bét vì máy chủ đột ngột sập."
+  },
+  {
+   "t": 41.84,
+   "d": 5.04,
+   "phrase": "nail something",
+   "ipa": "/neɪl ˈsʌmθɪŋ/",
+   "quote": "considering how neighborhoods actually evolve or what residents genuinely need. Copenhagen nailed",
+   "meaning_vi": "làm rất xuất sắc, xử lý hoàn hảo",
+   "usage_vi": "Cụm từ thân mật nhưng rất tự nhiên, thường dùng trong Speaking để khen ngợi việc ai đó hoàn thành nhiệm vụ mỹ mãn.",
+   "example_en": "My sister completely nailed her presentation and received a standing ovation from the board.",
+   "example_vi": "Em gái tôi đã thuyết trình cực kỳ xuất sắc và nhận được tràng pháo tay đứng từ ban giám đốc."
+  },
+  {
+   "t": 96.96,
+   "d": 5.84,
+   "phrase": "car dependency",
+   "ipa": "/kɑːr dɪˈpɛndənsi/",
+   "quote": "cities by forcing car dependency. Compare that to Tokyo's mixed-use approach. Restaurants, homes,",
+   "meaning_vi": "sự phụ thuộc vào xe hơi",
+   "usage_vi": "Cụm danh từ học thuật rất giá trị trong IELTS Writing và Speaking chủ đề Giao thông, Môi trường hoặc Đô thị hóa.",
+   "example_en": "Investing in reliable mass transit is essential to reduce urban car dependency.",
+   "example_vi": "Đầu tư vào giao thông công cộng đáng tin cậy là điều thiết yếu để giảm sự phụ thuộc vào ô tô ở đô thị."
+  },
+  {
+   "t": 179.6,
+   "d": 4.64,
+   "phrase": "with no regard for",
+   "ipa": "/wɪð noʊ rɪˈɡɑːrd fɔːr/",
+   "quote": "Highways cutting through neighborhoods with no regard for community cohesion. Industrial zones",
+   "meaning_vi": "không màng đến, bất chấp",
+   "usage_vi": "Dùng để chỉ trích hành động bỏ qua hoặc xem nhẹ quyền lợi, an toàn hoặc cảm xúc của người khác.",
+   "example_en": "The factory dumped untreated chemical waste into the river with no regard for public health.",
+   "example_vi": "Nhà máy đã xả chất thải hóa học chưa qua xử lý ra sông mà chẳng màng gì đến sức khỏe cộng đồng."
+  },
+  {
+   "t": 243.84,
+   "d": 4.88,
+   "phrase": "address root causes",
+   "ipa": "/əˈdrɛs rut ˈkɔːzɪz/",
+   "quote": "treats symptoms with flashy projects; the other addresses root causes by investing in people.",
+   "meaning_vi": "giải quyết tận gốc nguyên nhân",
+   "usage_vi": "Collocation ghi điểm cao trong phần giải pháp của bài luận IELTS Task 2 khi nói về các vấn đề xã hội sâu xa.",
+   "example_en": "Subsidies can offer temporary relief, but policy makers must address root causes like poverty and unemployment.",
+   "example_vi": "Các khoản trợ cấp chỉ đem lại giải pháp tạm thời, nhưng giới hoạch định chính sách phải giải quyết nguyên nhân gốc rễ như nghèo đói và thất nghiệp."
+  },
+  {
+   "t": 258.96,
+   "d": 4.88,
+   "phrase": "create resentment",
+   "ipa": "/kriˈeɪt rɪˈzɛntmənt/",
+   "quote": "while ignoring existing communities. Then they wonder why revitalization creates resentment",
+   "meaning_vi": "gây ra sự bất bình, oán giận",
+   "usage_vi": "Dùng để miêu tả phản ứng tức giận và cay đắng của một nhóm người trước các quyết định bất công.",
+   "example_en": "Giving large tax cuts only to multinational firms created bitter resentment among local shopkeepers.",
+   "example_vi": "Việc chỉ giảm thuế cho các tập đoàn đa quốc gia đã gây ra sự bất bình cay đắng trong giới tiểu thương địa phương."
+  },
+  {
+   "t": 273.84,
+   "d": 5.36,
+   "phrase": "red tape",
+   "ipa": "/rɛd teɪp/",
+   "quote": "billion-dollar tax break while small businesses struggle with red tape. Singapore mastered this",
+   "meaning_vi": "thủ tục hành chính rườm rà, tệ quan liêu",
+   "usage_vi": "Idiom rất thông dụng khi thảo luận về trở ngại kinh doanh, giấy phép đầu tư hay thủ tục công quyền.",
+   "example_en": "Many promising startups relocate abroad simply to escape excessive government red tape.",
+   "example_vi": "Nhiều công ty khởi nghiệp đầy hứa hẹn đã chuyển ra nước ngoài chỉ để thoát khỏi các thủ tục hành chính quan liêu rườm rà."
+  },
+  {
+   "t": 316.32,
+   "d": 4.8,
+   "phrase": "a race to the bottom",
+   "ipa": "/ə reɪs tə ðə ˈbɑːtəm/",
+   "quote": "against each other with tax incentives, creating a race to the bottom that benefits corporations",
+   "meaning_vi": "cuộc chạy đua xuống đáy",
+   "usage_vi": "Thuật ngữ kinh tế - chính trị dùng để phê phán việc cạnh tranh bằng cách hạ thấp tiêu chuẩn, tiền lương hoặc mức thuế.",
+   "example_en": "Lowering environmental standards just to lure manufacturers triggers a dangerous race to the bottom.",
+   "example_vi": "Việc hạ thấp tiêu chuẩn môi trường chỉ để thu hút các nhà sản xuất sẽ châm ngòi cho một cuộc chạy đua xuống đáy đầy nguy hiểm."
+  },
+  {
+   "t": 331.04,
+   "d": 4.64,
+   "phrase": "an afterthought",
+   "ipa": "/ən ˈæftərθɔːt/",
+   "quote": "like an expensive afterthought that can be delayed indefinitely. You know those heat",
+   "meaning_vi": "điều nghĩ ra sau cùng, phần bổ sung muộn màng",
+   "usage_vi": "Dùng khi một khía cạnh quan trọng bị xem nhẹ từ ban đầu và chỉ được thêm vào qua loa vào phút chót.",
+   "example_en": "In many budget smartphone models, camera quality feels like a mere afterthought.",
+   "example_vi": "Ở nhiều mẫu điện thoại thông minh giá rẻ, chất lượng máy ảnh tạo cảm giác như chỉ là một chi tiết bổ sung qua loa."
+  },
+  {
+   "t": 390.32,
+   "d": 4.88,
+   "phrase": "catastrophic",
+   "ipa": "/ˌkætəˈstrɑːfɪk/",
+   "quote": "catastrophic when it fails, and expensive either way. Remember when Texas's power grid",
+   "meaning_vi": "thảm khốc, gây tổn thất nặng nề",
+   "usage_vi": "Tính từ cấp độ C1/C2 dùng để nhấn mạnh mức độ tàn phá cực kỳ nghiêm trọng của thiên tai hoặc sự cố kỹ thuật.",
+   "example_en": "A complete failure of the flood barrier system would have catastrophic consequences for the entire province.",
+   "example_vi": "Việc hệ thống đê ngăn lũ sụp đổ hoàn toàn sẽ để lại những hậu quả thảm khốc cho cả tỉnh."
+  },
+  {
+   "t": 460.64,
+   "d": 5.12,
+   "phrase": "designed for lingering",
+   "ipa": "/dɪˈzaɪnd fɔːr ˈlɪŋɡərɪŋ/",
+   "quote": "safe for eight-year-olds. Places to sit every hundred feet. Streets designed for lingering,",
+   "meaning_vi": "được thiết kế để nấn ná, thư thái dừng chân",
+   "usage_vi": "Cụm diễn đạt tự nhiên khi miêu tả quán xá, công viên hay quảng trường chào đón người ta ở lại trò chuyện, thư giãn.",
+   "example_en": "With plenty of shaded benches and street musicians, this park was clearly designed for lingering.",
+   "example_vi": "Với nhiều ghế đá dưới bóng râm và các nghệ sĩ đường phố, công viên này rõ ràng được thiết kế để mọi người thư thái nấn ná dừng chân."
+  },
+  {
+   "t": 539.6,
+   "d": 4.8,
+   "phrase": "prioritize people over profits",
+   "ipa": "/praɪˈɔːrətaɪz ˈpiːpəl ˈoʊvər ˈprɑːfɪts/",
+   "quote": "demand better planning decisions that prioritize people over profits. What is the worst planning",
+   "meaning_vi": "ưu tiên con người hơn lợi nhuận",
+   "usage_vi": "Cấu trúc 'prioritize A over B' rất hữu ích để bày tỏ quan điểm xã hội, đạo đức doanh nghiệp và chính sách công.",
+   "example_en": "Ethical healthcare systems ought to prioritize people over profits in every medical decision.",
+   "example_vi": "Hệ thống y tế có đạo đức phải ưu tiên con người hơn lợi nhuận trong mọi quyết định điều trị."
+  }
+ ]
+}

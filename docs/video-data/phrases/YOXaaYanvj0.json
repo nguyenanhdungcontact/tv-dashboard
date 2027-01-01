@@ -1,0 +1,143 @@
+{
+ "id": "YOXaaYanvj0",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video phân tích cấu trúc tường thuật kinh điển của thể loại phim hài lãng mạn (rom-com) và cách nghệ thuật thị giác sử dụng chiếc xe Ford Ikon màu đỏ làm biểu tượng chủ đạo. Qua hình ảnh ẩn dụ này, người xem hiểu sâu hơn về khoảng cách thế hệ, xung đột nội tâm và hành trình gỡ bỏ rào cản cảm xúc của hai nhân vật chính.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 28.72,
+   "d": 3.92,
+   "phrase": "take something by storm",
+   "ipa": "/teɪk ˈsʌmθɪŋ baɪ stɔːrm/",
+   "quote": "same. It has taken the worldwide box office by storm. It has crossed I think",
+   "meaning_vi": "làm mưa làm gió, nhanh chóng chinh phục và gặt hái thành công vang dội",
+   "usage_vi": "Thường dùng khi một tác phẩm nghệ thuật, sản phẩm mới hoặc người nào đó bất ngờ trở nên vô cùng nổi tiếng và thành công trên diện rộng.",
+   "example_en": "The indie game took the international gaming community by storm within just a few weeks of its release.",
+   "example_vi": "Trò chơi độc lập này đã làm mưa làm gió trong cộng đồng game thủ quốc tế chỉ sau vài tuần ra mắt."
+  },
+  {
+   "t": 73.44,
+   "d": 4.4,
+   "phrase": "sense of belonging",
+   "ipa": "/sɛns əv bɪˈlɔːŋɪŋ/",
+   "quote": "and is clearly missing that sense of belonging at the new house. Justin is",
+   "meaning_vi": "cảm giác thuộc về một nơi chốn hoặc một tập thể",
+   "usage_vi": "Cụm danh từ học thuật rất giá trị trong IELTS Speaking/Writing khi bàn về văn hóa, nơi làm việc hoặc việc hòa nhập xã hội của người nhập cư.",
+   "example_en": "Joining local volunteer clubs helped her develop a true sense of belonging in the new city.",
+   "example_vi": "Việc tham gia các câu lạc bộ tình nguyện địa phương đã giúp cô ấy tìm thấy cảm giác thực sự thuộc về thành phố mới."
+  },
+  {
+   "t": 134.96,
+   "d": 3.25,
+   "phrase": "moment of epiphany",
+   "ipa": "/ˈmoʊmənt əv ɪˈpɪfəni/",
+   "quote": "Then they arrive at a moment of epiphany",
+   "meaning_vi": "khoảnh khắc ngộ ra một chân lý hoặc thấu suốt một điều quan trọng",
+   "usage_vi": "Dùng trong văn phong nâng cao để diễn tả giây phút bất ngờ nhận thức rõ điều cốt lõi sau chuỗi ngày bế tắc hoặc trăn trở.",
+   "example_en": "While walking home late at night, he had a sudden moment of epiphany about what career path to pursue.",
+   "example_vi": "Khi đi bộ về nhà lúc đêm muộn, anh ấy bất ngờ có một khoảnh khắc giác ngộ về con đường sự nghiệp mình muốn theo đuổi."
+  },
+  {
+   "t": 174.08,
+   "d": 4.72,
+   "phrase": "tangible manifestation",
+   "ipa": "/ˈtændʒəbəl ˌmænəfɛˈsteɪʃən/",
+   "quote": "that are tangible manifestations of",
+   "meaning_vi": "biểu hiện cụ thể, minh chứng hữu hình",
+   "usage_vi": "Cụm từ C1/C2 nâng cao rất đắt giá cho IELTS Writing Task 2, dùng khi nói một vật thể hay hành động đại diện rõ ràng cho một ý niệm trừu tượng.",
+   "example_en": "The modern skyscraper stands as a tangible manifestation of the country's rapid economic growth.",
+   "example_vi": "Tòa nhà chọc trời hiện đại sừng sững như một minh chứng hữu hình cho sự phát triển kinh tế nhanh chóng của đất nước."
+  },
+  {
+   "t": 455.2,
+   "d": 4.64,
+   "phrase": "an iota of doubt",
+   "ipa": "/ən aɪˈoʊtə əv daʊt/",
+   "quote": "uh there's not even an iota of doubt in",
+   "meaning_vi": "một chút mảy may nghi ngờ",
+   "usage_vi": "Thường dùng trong câu phủ định (not even an iota of doubt / without an iota of doubt) để nhấn mạnh sự tin tưởng hoặc chắc chắn tuyệt đối.",
+   "example_en": "There was not an iota of doubt in her voice when she presented the research findings.",
+   "example_vi": "Không có một chút mảy may nghi ngờ nào trong giọng nói của cô ấy khi trình bày kết quả nghiên cứu."
+  },
+  {
+   "t": 547.2,
+   "d": 5.04,
+   "phrase": "generational friction",
+   "ipa": "/ˌdʒɛnəˈreɪʃənl ˈfrɪkʃən/",
+   "quote": "visually reinforce the generational friction between him and Ashley and",
+   "meaning_vi": "sự bất đồng hoặc va chạm quan điểm giữa các thế hệ",
+   "usage_vi": "Collocation cực tốt cho IELTS chủ đề Family & Society, chỉ xung đột do khác biệt về tư duy, phong cách sống giữa người trẻ và người lớn tuổi.",
+   "example_en": "Open communication within families can significantly reduce generational friction regarding career choices.",
+   "example_vi": "Giao tiếp cởi mở trong gia đình có thể làm giảm đáng kể sự bất đồng thế hệ liên quan đến các lựa chọn nghề nghiệp."
+  },
+  {
+   "t": 790.48,
+   "d": 3.84,
+   "phrase": "leave no stone unturned",
+   "ipa": "/liːv noʊ stoʊn ʌnˈtɜːrnd/",
+   "quote": "around them, they leave no stone unturned and pull the strings to",
+   "meaning_vi": "làm mọi cách có thể, không bỏ sót bất kỳ khả năng nào để đạt mục đích",
+   "usage_vi": "Thành ngữ rất phổ biến và tự nhiên, phù hợp dùng trong IELTS Speaking Part 2 và Part 3 khi kể về nỗ lực giải quyết vấn đề khó khăn.",
+   "example_en": "The detectives promised to leave no stone unturned until they discovered the real cause of the fire.",
+   "example_vi": "Các thám tử đã hứa sẽ tìm mọi cách có thể cho đến khi phát hiện ra nguyên nhân thực sự của vụ hỏa hoạn."
+  },
+  {
+   "t": 807.68,
+   "d": 4.96,
+   "phrase": "entwined with",
+   "ipa": "/ɪnˈtwaɪnd wɪð/",
+   "quote": "become deeply entwined with that of",
+   "meaning_vi": "gắn bó chặt chẽ, đan xen khăng khít với",
+   "usage_vi": "Thường dùng ở thể bị động để miêu tả số phận, mối quan hệ, văn hóa hay lịch sử của hai chủ thể gắn liền không thể tách rời.",
+   "example_en": "The cultural identity of this island is deeply entwined with the maritime traditions of its ancestors.",
+   "example_vi": "Bản sắc văn hóa của hòn đảo này gắn liền khăng khít với truyền thống hàng hải của tổ tiên họ."
+  },
+  {
+   "t": 832.88,
+   "d": 5.6,
+   "phrase": "role reversal",
+   "ipa": "/roʊl rɪˈvɜːrsəl/",
+   "quote": "complete role reversal. For the first",
+   "meaning_vi": "sự đảo ngược vai trò",
+   "usage_vi": "Dùng khi hai người hoặc hai bên hoán đổi vị trí, trách nhiệm hay hành vi vốn có cho nhau (ví dụ: cha mẹ và con cái, sếp và nhân viên).",
+   "example_en": "Taking care of his elderly parents felt like an emotional role reversal after decades of depending on them.",
+   "example_vi": "Việc chăm sóc cha mẹ già cho anh cảm giác như một sự đảo ngược vai trò đầy xúc động sau nhiều thập kỷ nương tựa vào họ."
+  },
+  {
+   "t": 868.0,
+   "d": 5.14,
+   "phrase": "far-fetched",
+   "ipa": "/ˌfɑːrˈfɛtʃt/",
+   "quote": "like a complete idiot. Very far-fetched,",
+   "meaning_vi": "gượng gạo, viển vông, khó tin",
+   "usage_vi": "Tính từ dùng để nhận xét một giả thuyết, lời giải thích hay cốt truyện nghe thiếu thực tế hoặc khó có khả năng xảy ra.",
+   "example_en": "At first, her conspiracy theory sounded completely far-fetched to everyone in the room.",
+   "example_vi": "Ban đầu, thuyết âm mưu của cô ấy nghe có vẻ hoàn toàn viển vông đối với tất cả mọi người trong phòng."
+  },
+  {
+   "t": 951.92,
+   "d": 4.56,
+   "phrase": "take a trip down memory lane",
+   "ipa": "/teɪk ə trɪp daʊn ˈmɛməri leɪn/",
+   "quote": "taking a trip down the memory lane",
+   "meaning_vi": "hồi tưởng lại những kỷ niệm đẹp trong quá khứ",
+   "usage_vi": "Thành ngữ ấm áp và quen thuộc, cực kỳ lý tưởng cho IELTS Speaking Part 1 và 2 khi nói về tuổi thơ, bạn bè cũ hoặc thăm lại chốn xưa.",
+   "example_en": "Looking at our high school graduation photos was a wonderful trip down memory lane.",
+   "example_vi": "Ngắm lại những bức ảnh tốt nghiệp cấp ba là một chuyến trở về miền ký ức thật tuyệt vời."
+  },
+  {
+   "t": 1016.16,
+   "d": 5.28,
+   "phrase": "rock bottom",
+   "ipa": "/ˌrɑːk ˈbɑːtəm/",
+   "quote": "moment of rock bottom despair does not",
+   "meaning_vi": "điểm đáy cùng cực, giai đoạn tồi tệ nhất",
+   "usage_vi": "Thường đi kèm các động từ như 'hit rock bottom' hoặc dùng như tính từ đứng trước danh từ (rock-bottom despair/prices) để chỉ đáy của sự suy sụp hoặc mức thấp nhất.",
+   "example_en": "Losing his business made him hit rock bottom, but it ultimately forced him to rebuild his life with more resilience.",
+   "example_vi": "Việc mất đi cơ nghiệp đã đẩy anh ấy xuống đáy vực sâu, nhưng cuối cùng điều đó lại buộc anh phải gây dựng lại cuộc đời một cách kiên cường hơn."
+  }
+ ]
+}

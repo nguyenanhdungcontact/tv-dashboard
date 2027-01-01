@@ -1,0 +1,143 @@
+{
+ "id": "0h8vAGCiRX0",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video giải thích câu chuyện đằng sau chiếc bàn trà Lack trứ danh của IKEA và cách hãng cách mạng hóa ngành nội thất thông qua đóng gói phẳng cùng cấu trúc giấy tổ ong. Nhờ không ngừng tìm tòi giải pháp kỹ thuật và tối ưu hóa trải nghiệm bán lẻ, IKEA đã duy trì được mức giá siêu rẻ cho người tiêu dùng trong suốt nhiều thập kỷ.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 23.08,
+   "d": 3.12,
+   "phrase": "blow someone/something out of the water",
+   "ipa": "/bloʊ ... aʊt əv ðə ˈwɔːtər/",
+   "quote": "blowing the cheapest alternatives out of the water.",
+   "meaning_vi": "đánh bại hoặc vượt trội hoàn toàn so với đối thủ",
+   "usage_vi": "Thành ngữ giàu tính hình ảnh, rất phù hợp khi nói về sự cạnh tranh thị trường hoặc một màn thể hiện vượt bậc trong IELTS Speaking.",
+   "example_en": "Their new electric car blew all rival models out of the water in terms of battery life.",
+   "example_vi": "Mẫu xe điện mới của họ đã vượt trội hoàn toàn so với các mẫu xe đối thủ về thời lượng pin."
+  },
+  {
+   "t": 35.83,
+   "d": 3.17,
+   "phrase": "pull something off",
+   "ipa": "/pʊl ˈsʌmθɪŋ ɔːf/",
+   "quote": "In order to pull this off, IKEA had to get creative,",
+   "meaning_vi": "thành công làm được một việc rất khó khăn",
+   "usage_vi": "Cụm động từ tự nhiên dùng khi muốn nhấn mạnh việc hoàn thành một mục tiêu tưởng chừng bất khả thi.",
+   "example_en": "Nobody thought the startup could secure the contract, but they managed to pull it off.",
+   "example_vi": "Không ai nghĩ công ty khởi nghiệp đó có thể giành được hợp đồng, nhưng họ đã làm được một cách ngoạn mục."
+  },
+  {
+   "t": 51.7,
+   "d": 4.5,
+   "phrase": "chances are",
+   "ipa": "/ˈtʃænsəz ɑːr/",
+   "quote": "If you're over a certain age, chances are you've assembled IKEA furniture.",
+   "meaning_vi": "rất có khả năng là",
+   "usage_vi": "Cụm từ cố định đứng đầu câu dùng thay cho 'it is likely that', giúp câu nói tự nhiên và gần gũi hơn.",
+   "example_en": "If you spend too much time on social media, chances are you will struggle to concentrate on work.",
+   "example_vi": "Nếu bạn dành quá nhiều thời gian cho mạng xã hội, rất có khả năng bạn sẽ khó tập trung vào công việc."
+  },
+  {
+   "t": 110.82,
+   "d": 1.78,
+   "phrase": "click",
+   "ipa": "/klɪk/",
+   "quote": "That's when it clicked.",
+   "meaning_vi": "bất ngờ hiểu ra hoặc nảy ra ý tưởng thông suốt",
+   "usage_vi": "Dùng như nội động từ (thường ở thì quá khứ 'it clicked') khi mọi việc đột nhiên trở nên rõ ràng trong đầu.",
+   "example_en": "I struggled with advanced grammar for months until one day everything just clicked.",
+   "example_vi": "Tôi đã vật lộn với ngữ pháp nâng cao suốt nhiều tháng cho đến một ngày mọi thứ bỗng nhiên trở nên sáng tỏ."
+  },
+  {
+   "t": 131.44,
+   "d": 5.32,
+   "phrase": "pass the burden on to someone",
+   "ipa": "/pæs ðə ˈbɜːrdn ɑːn tuː ˈsʌmwʌn/",
+   "quote": "but it allowed IKEA to pass the burden of delivery and assembly on to the customer.",
+   "meaning_vi": "đùn đẩy gánh nặng hoặc trách nhiệm sang cho ai",
+   "usage_vi": "Collocation xuất sắc cho IELTS Writing Task 2 khi bàn về các vấn đề kinh tế, chi phí hay thuế má đè lên người tiêu dùng.",
+   "example_en": "Many airlines pass the burden of fuel price hikes on to passengers by raising ticket fares.",
+   "example_vi": "Nhiều hãng hàng không đùn đẩy gánh nặng giá nhiên liệu tăng sang cho hành khách bằng cách tăng giá vé."
+  },
+  {
+   "t": 265.51,
+   "d": 3.4,
+   "phrase": "get around something",
+   "ipa": "/ɡɛt əˈraʊnd ˈsʌmθɪŋ/",
+   "quote": "To get around this, IKEA started working with factories in Poland",
+   "meaning_vi": "tìm cách vượt qua hoặc lách một rào cản, khó khăn",
+   "usage_vi": "Phù hợp để nói về việc tìm kiếm giải pháp thông minh thay vì đối đầu trực diện với chướng ngại vật hay quy định khắt khe.",
+   "example_en": "The team managed to get around the budget restrictions by utilizing open-source software.",
+   "example_vi": "Nhóm đã tìm cách vượt qua những hạn chế về ngân sách bằng cách tận dụng phần mềm mã nguồn mở."
+  },
+  {
+   "t": 346.69,
+   "d": 1.66,
+   "phrase": "be on a roll",
+   "ipa": "/bi ɑːn ə roʊl/",
+   "quote": "IKEA was on a roll,",
+   "meaning_vi": "đang trên đà thắng lợi, liên tiếp gặt hái thành công",
+   "usage_vi": "Thành ngữ quen thuộc miêu tả giai đoạn mà mọi kế hoạch, nỗ lực đều diễn ra cực kỳ suôn sẻ và thuận lợi.",
+   "example_en": "After winning three major contracts in a row, our marketing team is clearly on a roll.",
+   "example_vi": "Sau khi giành được ba hợp đồng lớn liên tiếp, đội ngũ tiếp thị của chúng tôi rõ ràng đang trên đà thắng lợi."
+  },
+  {
+   "t": 390.64,
+   "d": 3.66,
+   "phrase": "impulse purchase",
+   "ipa": "/ˈɪmpʌls ˌpɜːrtʃəs/",
+   "quote": "and they became more open to impulse purchases.",
+   "meaning_vi": "việc mua sắm bốc đồng, ngẫu hứng ngoài kế hoạch",
+   "usage_vi": "Thuật ngữ đắt giá trong chủ đề Consumerism (tiêu dùng) và Psychology (tâm lý học) cho cả Speaking và Writing.",
+   "example_en": "Supermarkets strategically place candies near checkouts to encourage impulse purchases.",
+   "example_vi": "Các siêu thị khéo léo bố trí kẹo gần quầy thu ngân để kích thích việc mua sắm ngẫu hứng."
+  },
+  {
+   "t": 410.72,
+   "d": 2.94,
+   "phrase": "lean into something",
+   "ipa": "/liːn ˈɪntuː ˈsʌmθɪŋ/",
+   "quote": "leaning in to its maze-like layout.",
+   "meaning_vi": "chủ động đón nhận và tận dụng triệt để một xu hướng",
+   "usage_vi": "Cụm từ rất thời thượng trong giới kinh doanh và truyền thông, chỉ thái độ không ngại ngùng mà khai thác tối đa lợi thế của một điều gì đó.",
+   "example_en": "Instead of fearing artificial intelligence, many creators lean into these new digital tools.",
+   "example_vi": "Thay vì lo sợ trí tuệ nhân tạo, nhiều nhà sáng tạo nội dung chủ động tận dụng triệt để những công cụ số mới này."
+  },
+  {
+   "t": 425.57,
+   "d": 3.57,
+   "phrase": "in a tough spot",
+   "ipa": "/ɪn ə tʌf spɑːt/",
+   "quote": "it put IKEA's already cheap products in a tough spot.",
+   "meaning_vi": "ở vào tình thế khó khăn, tiến thoái lưỡng nan",
+   "usage_vi": "Cụm từ tự nhiên mô tả hoàn cảnh bí bách về tài chính hoặc khó đưa ra quyết định trong đời sống hằng ngày.",
+   "example_en": "When their primary investor suddenly withdrew funding, the firm found itself in a tough spot.",
+   "example_vi": "Khi nhà đầu tư chính bất ngờ rút vốn, công ty nhận thấy mình rơi vào một tình thế hết sức khó khăn."
+  },
+  {
+   "t": 439.79,
+   "d": 2.51,
+   "phrase": "come close to doing something",
+   "ipa": "/kʌm kloʊs tuː ˈduːɪŋ ˈsʌmθɪŋ/",
+   "quote": "could even come close to matching.",
+   "meaning_vi": "tiệm cận, có thể sánh bằng hoặc suýt làm được điều gì",
+   "usage_vi": "Thường dùng ở dạng phủ định (can't come close to...) để nhấn mạnh không ai hoặc không thứ gì có thể sánh kịp.",
+   "example_en": "In terms of efficiency, few transit systems come close to matching Tokyo's subway network.",
+   "example_vi": "Về mức độ hiệu quả, hiếm có hệ thống giao thông công cộng nào sánh kịp với mạng lưới tàu điện ngầm của Tokyo."
+  },
+  {
+   "t": 512.45,
+   "d": 2.95,
+   "phrase": "at scale",
+   "ipa": "/æt skeɪl/",
+   "quote": "recycled materials could be used at scale.",
+   "meaning_vi": "ở quy mô lớn, trên diện rộng",
+   "usage_vi": "Cụm giới từ nâng cao, rất phổ biến trong môi trường học thuật, công nghệ và phân tích chiến lược sản xuất kinh doanh.",
+   "example_en": "Renewable energy technologies must be adopted at scale to significantly lower carbon emissions.",
+   "example_vi": "Các công nghệ năng lượng tái tạo phải được áp dụng trên diện rộng để giảm đáng kể lượng khí thải carbon."
+  }
+ ]
+}
