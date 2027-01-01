@@ -1,0 +1,132 @@
+{
+ "id": "EcbgbKtOELY",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.5-flash-lite",
+ "summary_vi": "Video này hướng dẫn các nguyên tắc cơ bản và quan trọng nhất trong thiết kế UI/UX như phân cấp thị giác, lưới, kiểu chữ, màu sắc và tương tác nhỏ. Đây là tài liệu hữu ích giúp người học nắm bắt các thuật ngữ chuyên ngành và cách áp dụng chúng vào thực tế thiết kế giao diện.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 2.48,
+   "d": 4.52,
+   "phrase": "start with the basics",
+   "ipa": "/stɑːrt wɪð ðə ˈbeɪsɪks/",
+   "quote": "you got to start with the basics. So,",
+   "meaning_vi": "bắt đầu từ những điều cơ bản",
+   "usage_vi": "Dùng khi muốn nói đến việc học hoặc làm một môn gì đó từ nền tảng vỡ lòng trước khi nâng cao.",
+   "example_en": "Before writing complex code, you need to start with the basics of programming.",
+   "example_vi": "Trước khi viết mã phức tạp, bạn cần bắt đầu từ những kiến thức lập trình cơ bản nhất."
+  },
+  {
+   "t": 55.72,
+   "d": 3.56,
+   "phrase": "give something hierarchy",
+   "ipa": "/ɡɪv ˈsʌmθɪŋ ˈhaɪərɑːrki/",
+   "quote": "let's give it some hierarchy, which is",
+   "meaning_vi": "tạo phân cấp cho cái gì đó",
+   "usage_vi": "Dùng trong thiết kế, quản lý hoặc tổ chức thông tin để sắp xếp tầm quan trọng từ lớn đến nhỏ.",
+   "example_en": "A well-structured essay should give hierarchy to its main arguments and supporting details.",
+   "example_vi": "Một bài luận được cấu trúc tốt nên tạo sự phân cấp rõ ràng giữa các luận điểm chính và chi tiết hỗ trợ."
+  },
+  {
+   "t": 62.72,
+   "d": 4.32,
+   "phrase": "add a pop of color",
+   "ipa": "/æd ə pɑːp əv ˈkʌlər/",
+   "quote": "image always adds a great pop of color",
+   "meaning_vi": "thêm chút màu sắc nổi bật",
+   "usage_vi": "Dùng khi muốn làm cho một tổng thể nhạt nhòa trở nên sinh động và thu hút hơn bằng một điểm nhấn màu sắc.",
+   "example_en": "Wearing a bright red scarf can add a nice pop of color to a neutral winter outfit.",
+   "example_vi": "Đeo một chiếc khăn màu đỏ tươi có thể thêm chút điểm nhấn màu sắc cho bộ trang phục mùa đông trung tính."
+  },
+  {
+   "t": 101.28,
+   "d": 3.92,
+   "phrase": "with that said",
+   "ipa": "/wɪð ðæt sɛd/",
+   "quote": "Now, with that said, it's not an exact",
+   "meaning_vi": "mặc dù vậy, tuy nhiên",
+   "usage_vi": "Dùng như một cụm chuyển ý khi bạn muốn đưa ra một ý kiến bổ sung hoặc trái ngược nhẹ với điều vừa nói trước đó.",
+   "example_en": "The weather forecast predicted rain; with that said, we should still plan our outdoor picnic.",
+   "example_vi": "Dự báo thời tiết báo có mưa; tuy nhiên, chúng ta vẫn nên lên kế hoạch cho buổi dã ngoại ngoài trời."
+  },
+  {
+   "t": 138.12,
+   "d": 4.2,
+   "phrase": "not uncommon",
+   "ipa": "/nɑːt ʌnˈkɑːmən/",
+   "quote": "and that's not uncommon, especially for",
+   "meaning_vi": "không hiếm, khá phổ biến",
+   "usage_vi": "Dùng để diễn tả một sự việc xảy ra thường xuyên hơn mọi người vẫn tưởng (cách nói giảm nói tránh trang trọng).",
+   "example_en": "It is not uncommon for employees to work remotely in the post-pandemic era.",
+   "example_vi": "Việc nhân viên làm việc từ xa trong kỷ nguyên hậu đại dịch là điều không hiếm."
+  },
+  {
+   "t": 211.6,
+   "d": 3.9,
+   "phrase": "stick to",
+   "ipa": "/stɪk tuː/",
+   "quote": "and stick to it. Over the last seven",
+   "meaning_vi": "bám sát, kiên trì với",
+   "usage_vi": "Dùng khi khuyên ai đó không nên thay đổi ý định, kế hoạch hay công cụ mà hãy tiếp tục sử dụng nó.",
+   "example_en": "If you want to achieve your fitness goals, you must stick to your workout schedule.",
+   "example_vi": "Nếu bạn muốn đạt được các mục tiêu thể hình của mình, bạn phải bám sát lịch tập luyện."
+  },
+  {
+   "t": 220.52,
+   "d": 4.76,
+   "phrase": "a big fan of",
+   "ipa": "/ə bɪɡ fæn əv/",
+   "quote": "not a big fan of calling any design",
+   "meaning_vi": "rất thích, rất ủng hộ cái gì",
+   "usage_vi": "Dùng trong cả văn nói và văn viết trang trọng vừa phải để thể hiện sự yêu thích hoặc đánh giá cao một xu hướng, sự vật.",
+   "example_en": "I am a big fan of using minimalist design principles in modern web development.",
+   "example_vi": "Tôi rất thích áp dụng các nguyên tắc thiết kế tối giản trong phát triển web hiện đại."
+  },
+  {
+   "t": 229.04,
+   "d": 5.0,
+   "phrase": "tighten up",
+   "ipa": "/ˈtaɪtn ʌp/",
+   "quote": "loose. If you tighten up the letter",
+   "meaning_vi": "làm cho chặt hơn, thu hẹp lại",
+   "usage_vi": "Dùng khi nói về việc giảm khoảng cách, thời gian hoặc siết chặt quy trình nào đó.",
+   "example_en": "The management decided to tighten up security measures after the recent incident.",
+   "example_vi": "Ban quản lý quyết định thắt chặt các biện pháp an ninh sau sự cố gần đây."
+  },
+  {
+   "t": 308.8,
+   "d": 3.8,
+   "phrase": "incorporate",
+   "ipa": "/ɪnˈkɔːrpəreɪt/",
+   "quote": "Both good ways to incorporate subtle",
+   "meaning_vi": "kết hợp, dung hợp",
+   "usage_vi": "Dùng khi muốn nói đến việc đưa một yếu tố, tính năng hay ý tưởng mới vào một tổng thể sẵn có.",
+   "example_en": "We should incorporate more green spaces into urban city planning.",
+   "example_vi": "Chúng ta nên kết hợp nhiều không gian xanh hơn vào quy hoạch đô thị."
+  },
+  {
+   "t": 451.04,
+   "d": 4.04,
+   "phrase": "a good rule of thumb",
+   "ipa": "/ə ɡʊd ruːl əv θʌm/",
+   "quote": "A good rule of design is when a user",
+   "meaning_vi": "nguyên tắc kinh nghiệm hữu ích",
+   "usage_vi": "Dùng khi đưa ra một quy tắc chung hoặc mẹo thực tế được đúc kết từ kinh nghiệm chứ không phải công thức cứng nhắc.",
+   "example_en": "A good rule of thumb is to drink at least eight glasses of water a day.",
+   "example_vi": "Một quy tắc kinh nghiệm tốt là uống ít nhất tám cốc nước mỗi ngày."
+  },
+  {
+   "t": 503.64,
+   "d": 4.44,
+   "phrase": "slide up",
+   "ipa": "/slaɪd ʌp/",
+   "quote": "Instead, if we have this chip slide up,",
+   "meaning_vi": "trượt lên",
+   "usage_vi": "Dùng để mô tả chuyển động trượt theo chiều dọc lên trên của một đối tượng trên màn hình hoặc trong thực tế.",
+   "example_en": "A notification will slide up from the bottom of the screen when you receive a message.",
+   "example_vi": "Một thông báo sẽ trượt lên từ cuối màn hình khi bạn nhận được tin nhắn."
+  }
+ ]
+}

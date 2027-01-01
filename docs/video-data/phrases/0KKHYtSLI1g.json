@@ -1,0 +1,143 @@
+{
+ "id": "0KKHYtSLI1g",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.5-flash-lite",
+ "summary_vi": "Video này khám phá kỹ thuật đằng sau tàu lặn sâu Trieste, phương tiện đầu tiên chở con người chạm đáy vực thẳm Challenger Deep vào năm 1960. Chương trình cũng phác thảo hành trình đi sâu vào lòng đại dương và sự tiến bộ của công nghệ thám hiểm biển.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 50.6,
+   "d": 3.8,
+   "phrase": "up against",
+   "ipa": "/ʌp əˈɡɛnst/",
+   "quote": "see what it was up against.",
+   "meaning_vi": "đối mặt với, chống lại",
+   "usage_vi": "Dùng khi nói về việc phải đối đầu với khó khăn, thử thách hoặc đối thủ nào đó.",
+   "example_en": "When starting a new business, you are up against fierce competition from established brands.",
+   "example_vi": "Khi bắt đầu kinh doanh mới, bạn phải đối mặt với sự cạnh tranh khốc liệt từ các thương hiệu lâu đời."
+  },
+  {
+   "t": 161.99,
+   "d": 5.5,
+   "phrase": "level out",
+   "ipa": "/ˈlɛvəl aʊt/",
+   "quote": "Descending further, the slope levels out",
+   "meaning_vi": "trở nên bằng phẳng, ổn định",
+   "usage_vi": "Dùng để mô tả địa hình trở nên bằng phẳng hoặc một xu hướng, con số ngừng tăng giảm mà ổn định lại.",
+   "example_en": "After climbing steeply, the hiking trail finally leveled out as we reached the plateau.",
+   "example_vi": "Sau khi leo dốc cao, con đường mòn cuối cùng cũng thoải dần khi chúng tôi lên tới cao nguyên."
+  },
+  {
+   "t": 194.59,
+   "d": 6.1,
+   "phrase": "sparse",
+   "ipa": "/spɑːrs/",
+   "quote": "4,000 and 6,000 m deep. Life is sparse",
+   "meaning_vi": "thưa thớt, rải rác",
+   "usage_vi": "Dùng để miêu tả số lượng hoặc mật độ của thứ gì đó rất ít và không dày đặc.",
+   "example_en": "Vegetation is extremely sparse in the desert due to the lack of rainfall.",
+   "example_vi": "Thực vật cực kỳ thưa thớt ở sa mạc do thiếu lượng mưa."
+  },
+  {
+   "t": 285.79,
+   "d": 5.3,
+   "phrase": "stand unchallenged",
+   "ipa": "/stænd ʌnˈtʃælɪndʒd/",
+   "quote": "stood unchallenged for nearly 60 years,",
+   "meaning_vi": "vẫn giữ vững vị thế, chưa có ai vượt qua",
+   "usage_vi": "Dùng khi nói về một kỷ lục, thành tích hoặc lý thuyết chưa từng bị đánh bại hay tranh chấp.",
+   "example_en": "Her world record in the 100-meter sprint has stood unchallenged for over a decade.",
+   "example_vi": "Kỷ lục thế giới của cô ấy trong môn chạy nước rút 100 mét vẫn giữ vững chưa bị phá vỡ trong hơn một thập kỷ."
+  },
+  {
+   "t": 296.89,
+   "d": 4.8,
+   "phrase": "endure",
+   "ipa": "/ɪnˈdʊr/",
+   "quote": "How was the vessel built to endure the",
+   "meaning_vi": "chịu đựng, kéo dài",
+   "usage_vi": "Dùng khi nói về việc trải qua và chịu đựng những điều kiện khắc nghiệt hoặc khó khăn trong thời gian dài.",
+   "example_en": "Ancient stone buildings must endure harsh weather conditions over centuries.",
+   "example_vi": "Các tòa nhà bằng đá cổ phải chịu đựng các điều kiện thời tiết khắc nghiệt qua nhiều thế kỷ."
+  },
+  {
+   "t": 361.09,
+   "d": 4.9,
+   "phrase": "evenly",
+   "ipa": "/ˈiːvənli/",
+   "quote": "pressure evenly, and the shape makes the",
+   "meaning_vi": "đồng đều, đều đặn",
+   "usage_vi": "Dùng để mô tả cách phân bổ, chia sẻ hoặc trải rộng một cách cân bằng.",
+   "example_en": "Make sure the fertilizer is spread evenly across the lawn for the best growth.",
+   "example_vi": "Hãy đảm bảo phân bón được rải đều khắp bãi cỏ để cây phát triển tốt nhất."
+  },
+  {
+   "t": 406.39,
+   "d": 2.9,
+   "phrase": "turn one's attention to",
+   "ipa": "/tɜːrn wʌnz əˈtɛnʃən tuː/",
+   "quote": "turning his attention to the ocean's",
+   "meaning_vi": "chuyển sự chú ý sang, hướng sự quan tâm đến",
+   "usage_vi": "Dùng trong văn nói và viết khi muốn bắt đầu tập trung nghiên cứu hoặc làm một việc mới.",
+   "example_en": "After finishing the physics report, she turned her attention to her chemistry assignment.",
+   "example_vi": "Sau khi hoàn thành báo cáo vật lý, cô ấy chuyển sự chú ý sang bài tập hóa học."
+  },
+  {
+   "t": 559.4,
+   "d": 4.6,
+   "phrase": "absorb",
+   "ipa": "/əbˈzɔːrb/",
+   "quote": "descent and absorbed part of the impact",
+   "meaning_vi": "hấp thụ, giảm bớt tác động",
+   "usage_vi": "Dùng để chỉ việc tiếp thu chất lỏng, ánh sáng hoặc giảm nhẹ lực va chạm.",
+   "example_en": "Modern running shoes are designed to absorb the impact of running on hard surfaces.",
+   "example_vi": "Giày chạy bộ hiện đại được thiết kế để hấp thụ lực tác động khi chạy trên bề mặt cứng."
+  },
+  {
+   "t": 656.8,
+   "d": 4.0,
+   "phrase": "jettison",
+   "ipa": "/ˈdʒɛtɪsən/",
+   "quote": "instantly jettisoning the tubs. The",
+   "meaning_vi": "vứt bỏ (để giảm trọng lượng)",
+   "usage_vi": "Dùng khi cần loại bỏ bớt đồ đạc nặng, hàng hóa hoặc ý tưởng không cần thiết để cứu vãn tình thế.",
+   "example_en": "The aircraft had to jettison extra fuel to make an emergency landing safely.",
+   "example_vi": "Máy bay đã phải thả bớt nhiên liệu thừa để hạ cánh khẩn cấp an toàn."
+  },
+  {
+   "t": 774.5,
+   "d": 5.5,
+   "phrase": "equalize",
+   "ipa": "/ˈiːkwəlaɪz/",
+   "quote": "equalize the pressure inside the float.",
+   "meaning_vi": "làm cân bằng, cân bằng hóa",
+   "usage_vi": "Dùng trong ngữ cảnh kỹ thuật, thể thao hoặc khoa học khi làm cho áp suất, điểm số hoặc cơ hội ngang bằng nhau.",
+   "example_en": "Scuba divers must constantly equalize the pressure in their ears as they descend.",
+   "example_vi": "Thợ lặn scuba phải liên tục cân bằng áp suất trong tai khi họ lặn xuống."
+  },
+  {
+   "t": 866.1,
+   "d": 4.7,
+   "phrase": "in favor of",
+   "ipa": "/ɪn ˈfeɪvər ʌv/",
+   "quote": "gasoline float in favor of pressure",
+   "meaning_vi": "ủng hộ, thay vì chọn",
+   "usage_vi": "Dùng khi từ bỏ phương án cũ để chuyển sang lựa chọn hoặc ưa chuộng một phương án mới tốt hơn.",
+   "example_en": "Many people are abandoning traditional cable TV in favor of streaming services.",
+   "example_vi": "Nhiều người đang từ bỏ truyền hình cáp truyền thống để chuyển sang các dịch vụ phát trực tuyến."
+  },
+  {
+   "t": 902.9,
+   "d": 5.2,
+   "phrase": "just shy of",
+   "ipa": "/dʒʌst ʃaɪ ʌv/",
+   "quote": "m was just shy of Trieste's record, the",
+   "meaning_vi": "suýt đạt tới, kém một chút so với",
+   "usage_vi": "Dùng để diễn tả một con số hoặc mục tiêu gần đạt được nhưng thiếu một chút xíu.",
+   "example_en": "The company's annual revenue finished just shy of the one billion dollar mark.",
+   "example_vi": "Doanh thu hàng năm của công ty chỉ đạt mức suýt soát chạm mốc một tỷ đô la."
+  }
+ ]
+}

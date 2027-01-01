@@ -2381,6 +2381,39 @@
    "published": "2025-12-23",
    "n": 12,
    "level": "C1"
+  },
+  {
+   "id": "0KKHYtSLI1g",
+   "row": "mine",
+   "title": "Inside the Sub That Reached Earth's Deepest Point | Bathyscaphe Trieste",
+   "channel": "Deconstructed",
+   "dur": "15:55",
+   "added": "2027-01-02",
+   "published": "2025-10-04",
+   "n": 12,
+   "level": "C1"
+  },
+  {
+   "id": "qXGUPco-F-Q",
+   "row": "mine",
+   "title": "Building a Digital Memory: Pocket AI in My Workflow",
+   "channel": "Quiet Tech",
+   "dur": "4:42",
+   "added": "2027-01-02",
+   "published": "2026-06-30",
+   "n": 12,
+   "level": "B2"
+  },
+  {
+   "id": "EcbgbKtOELY",
+   "row": "mine",
+   "title": "Every UI/UX Concept Explained in Under 10 Minutes",
+   "channel": "Kole Jain",
+   "dur": "9:23",
+   "added": "2027-01-02",
+   "published": "2026-03-14",
+   "n": 11,
+   "level": "B2"
   }
  ]
 }

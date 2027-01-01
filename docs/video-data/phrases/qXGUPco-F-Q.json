@@ -1,0 +1,143 @@
+{
+ "id": "qXGUPco-F-Q",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video chia sẻ trải nghiệm thực tế khi sử dụng thiết bị Pocket AI - một máy ghi âm tối giản không màn hình giúp nắm bắt và tóm tắt suy nghĩ hàng ngày. Tác giả đánh giá cao sự tiện lợi, liền mạch của thiết bị khi kết hợp cùng ứng dụng ghi chép để tạo nên một hệ thống lưu trữ ý tưởng cá nhân hiệu quả.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 10.64,
+   "d": 4.12,
+   "phrase": "slow things down",
+   "ipa": "/sloʊ θɪŋz daʊn/",
+   "quote": "I want to slow things down",
+   "meaning_vi": "làm mọi việc chậm lại, sống chậm lại",
+   "usage_vi": "Dùng khi muốn tạm dừng nhịp sống bận rộn để quan sát, suy ngẫm hoặc chăm sóc bản thân kỹ hơn.",
+   "example_en": "During weekends, I try to slow things down by turning off work notifications and reading a book.",
+   "example_vi": "Vào cuối tuần, tôi cố gắng sống chậm lại bằng cách tắt thông báo công việc và đọc sách."
+  },
+  {
+   "t": 26.24,
+   "d": 3.88,
+   "phrase": "to the point of",
+   "ipa": "/tu ðə pɔɪnt əv/",
+   "quote": "Almost to the point of disappearing,",
+   "meaning_vi": "đến mức, đến độ",
+   "usage_vi": "Cụm giới từ nâng cao diễn tả mức độ cực đoan của một trạng thái hoặc hành động nào đó.",
+   "example_en": "The interface is simple to the point of lacking essential navigation buttons.",
+   "example_vi": "Giao diện đơn giản đến mức thiếu cả các nút điều hướng cơ bản."
+  },
+  {
+   "t": 54.64,
+   "d": 5.68,
+   "phrase": "come alive",
+   "ipa": "/kʌm əˈlaɪv/",
+   "quote": "about 5 seconds and it comes alive with",
+   "meaning_vi": "bừng sáng, bắt đầu hoạt động, trở nên sống động",
+   "usage_vi": "Dùng để miêu tả thiết bị khởi động hoặc một không gian, con người trở nên tràn đầy năng lượng.",
+   "example_en": "The old town really comes alive at night when street performers arrive.",
+   "example_vi": "Khu phố cổ thực sự trở nên sống động vào ban đêm khi các nghệ sĩ đường phố xuất hiện."
+  },
+  {
+   "t": 89.64,
+   "d": 4.36,
+   "phrase": "out of the box",
+   "ipa": "/aʊt əv ðə bɑːks/",
+   "quote": "out of the box. I wanted to test it in a",
+   "meaning_vi": "sẵn sàng dùng ngay khi mới mở hộp",
+   "usage_vi": "Thuật ngữ phổ biến trong công nghệ để chỉ thiết bị hoặc phần mềm hoạt động ngay mà không cần cấu hình phức tạp.",
+   "example_en": "The new smartphone worked seamlessly out of the box without any setup needed.",
+   "example_vi": "Chiếc điện thoại thông minh mới hoạt động trơn tru ngay khi mở hộp mà không cần cài đặt gì."
+  },
+  {
+   "t": 107.68,
+   "d": 4.56,
+   "phrase": "do one's thing",
+   "ipa": "/duː wʌnz θɪŋ/",
+   "quote": "Just letting it do its thing.",
+   "meaning_vi": "tự do làm việc quen thuộc hoặc việc mình thích",
+   "usage_vi": "Cách nói khẩu ngữ tự nhiên chỉ hành động để ai đó hoặc vật gì đó tự động vận hành mà không can thiệp.",
+   "example_en": "I just plug in the robotic vacuum cleaner and let it do its thing while I cook.",
+   "example_vi": "Tôi chỉ cần cắm máy hút bụi tự động rồi để nó tự làm việc trong khi tôi nấu ăn."
+  },
+  {
+   "t": 113.8,
+   "d": 4.0,
+   "phrase": "spot-on",
+   "ipa": "/ˌspɑːt ˈɑːn/",
+   "quote": "it was spot-on.",
+   "meaning_vi": "hoàn toàn chính xác, chuẩn xác",
+   "usage_vi": "Tính từ tự nhiên rất hay dùng trong IELTS Speaking để nhận xét dự đoán, ý kiến hoặc tóm tắt chuẩn xác.",
+   "example_en": "Her analysis of the market trends was absolutely spot-on.",
+   "example_vi": "Phân tích của cô ấy về xu hướng thị trường hoàn toàn chuẩn xác."
+  },
+  {
+   "t": 119.56,
+   "d": 3.72,
+   "phrase": "capture the essence of",
+   "ipa": "/ˈkæptʃər ði ˈɛsns əv/",
+   "quote": "and the essence of what was said better",
+   "meaning_vi": "nắm bắt được bản chất cốt lõi của",
+   "usage_vi": "Collocation cao cấp hữu ích cho Writing Task 2 và Speaking Part 3 khi nói về tác phẩm nghệ thuật, bài phát biểu hoặc văn hóa.",
+   "example_en": "The documentary managed to capture the essence of traditional Vietnamese hospitality.",
+   "example_vi": "Bộ phim tài liệu đã nắm bắt trọn vẹn bản chất hiếu khách truyền thống của người Việt Nam."
+  },
+  {
+   "t": 197.04,
+   "d": 2.76,
+   "phrase": "frictionless",
+   "ipa": "/ˈfrɪkʃənləs/",
+   "quote": "frictionless.",
+   "meaning_vi": "mượt mà, liền mạch, không có rào cản",
+   "usage_vi": "Từ vựng công nghệ hiện đại mô tả quy trình thao tác cực kỳ tiện lợi và không gặp trở ngại.",
+   "example_en": "Digital banking has made online payments nearly frictionless for everyday consumers.",
+   "example_vi": "Ngân hàng số đã giúp việc thanh toán trực tuyến trở nên gần như hoàn toàn liền mạch đối với người tiêu dùng hàng ngày."
+  },
+  {
+   "t": 202.2,
+   "d": 4.0,
+   "phrase": "aside from",
+   "ipa": "/əˈsaɪd frʌm/",
+   "quote": "just sitting in my pocket, but aside",
+   "meaning_vi": "ngoại trừ, ngoài ra",
+   "usage_vi": "Cụm liên kết dùng để nêu ra một ngoại lệ nhỏ trước khi khẳng định bức tranh toàn cảnh.",
+   "example_en": "Aside from a minor delay at the airport, our family trip was wonderful.",
+   "example_vi": "Ngoại trừ một sự chậm trễ nhỏ ở sân bay, chuyến đi của gia đình chúng tôi diễn ra rất tuyệt vời."
+  },
+  {
+   "t": 231.12,
+   "d": 5.04,
+   "phrase": "continuous stream",
+   "ipa": "/kənˈtɪnjuəs striːm/",
+   "quote": "just a continuous stream from thought to",
+   "meaning_vi": "một dòng chảy liên tục",
+   "usage_vi": "Collocation tốt để nói về dữ liệu, thông tin, suy nghĩ hoặc lượng khách hàng diễn ra không ngừng nghỉ.",
+   "example_en": "Social media exposes young users to a continuous stream of information every day.",
+   "example_vi": "Mạng xã hội khiến người dùng trẻ tiếp xúc với một dòng chảy thông tin liên tục mỗi ngày."
+  },
+  {
+   "t": 268.72,
+   "d": 5.72,
+   "phrase": "in progress",
+   "ipa": "/ɪn ˈprɑːɡres/",
+   "quote": "system. It's something in progress. A",
+   "meaning_vi": "đang trong quá trình tiến hành, chưa hoàn thành",
+   "usage_vi": "Cụm trạng ngữ thông dụng để chỉ dự án, kế hoạch hoặc công việc đang diễn ra và cần hoàn thiện thêm.",
+   "example_en": "Please excuse the mess in the living room; our home renovation is still in progress.",
+   "example_vi": "Xin thông cảm cho sự bừa bộn trong phòng khách; việc sửa nhà của chúng tôi vẫn đang được tiến hành."
+  },
+  {
+   "t": 276.68,
+   "d": 3.76,
+   "phrase": "subtle",
+   "ipa": "/ˈsʌtl/",
+   "quote": "it's doing something subtle but",
+   "meaning_vi": "tinh tế, khó nhận biết, nhẹ nhàng",
+   "usage_vi": "Tính từ C1 chỉ những thay đổi hoặc tác động nhỏ, kín đáo nhưng có chiều sâu chứ không phô trương.",
+   "example_en": "There is a subtle difference in flavor between these two regional coffee beans.",
+   "example_vi": "Có một sự khác biệt tinh tế trong hương vị giữa hai loại hạt cà phê vùng miền này."
+  }
+ ]
+}
