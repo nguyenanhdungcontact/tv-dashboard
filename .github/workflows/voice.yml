@@ -1,0 +1,69 @@
+name: Voice (American voice for new words)
+
+on:
+  schedule:
+    - cron: "17 * * * *"    # mỗi giờ; không có từ mới thì dừng ngay sau vài giây
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Nhóm riêng: nếu dùng chung "repo-commit", lượt chạy mỗi giờ có thể hủy lượt cập nhật hằng ngày đang chờ.
+concurrency:
+  group: voice
+  cancel-in-progress: false
+
+env:
+  MODEL: kokoro-en-v0_19
+  MODEL_SHA256: 912804855a04745fa77a30be545b3f9a5d15c4d66db00b88cbcd4921df605ac7
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Có từ nào chưa có giọng không
+        id: check
+        run: python scripts/voice.py --list
+
+      - name: Giọng Kokoro trong bộ nhớ đệm
+        if: steps.check.outputs.missing != '0'
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/voice-model
+          key: ${{ env.MODEL }}
+
+      - name: Tải giọng Kokoro
+        if: steps.check.outputs.missing != '0' && steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p .cache/voice-model
+          curl -sSfL --retry 3 -o /tmp/model.tar.bz2 "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$MODEL.tar.bz2"
+          echo "$MODEL_SHA256  /tmp/model.tar.bz2" | sha256sum -c
+          tar -xjf /tmp/model.tar.bz2 -C .cache/voice-model
+
+      - name: Tạo giọng
+        if: steps.check.outputs.missing != '0'
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q "sherpa-onnx==1.13.8" "numpy<3"
+          python scripts/voice.py --make ".cache/voice-model/$MODEL"
+
+      - name: Lưu vào repo
+        if: steps.check.outputs.missing != '0'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/voice
+          if git diff --cached --quiet; then
+            echo "Không có gì mới."
+            exit 0
+          fi
+          git commit -q -m "Giọng đọc cho từ mới $(date -u +%Y-%m-%d)"
+          bash scripts/git_sync.sh
