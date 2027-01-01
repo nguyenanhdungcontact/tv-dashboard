@@ -14,6 +14,7 @@ final class Store {
     var tab = FocusTimer.current.idle ? Tab.day : .focus
     enum Tab { case day, focus }
     @ObservationIgnored private var edits = 0
+    @ObservationIgnored private let stayOpen = StayOpen()
     @ObservationIgnored private var offered: [String] = []
 
     var waiting: Int { _ = data; return TaskInbox.unsent }
@@ -108,6 +109,8 @@ final class Store {
         withAnimation { finished = nil }
     }
 
+    func keepOpen() { stayOpen.update(running: timer.running) }
+
     /// Logs a session whose time is up. The watch face may have logged it already; then only the screen catches up.
     func settleFocus() {
         let before = timer
@@ -115,6 +118,7 @@ final class Store {
         timer = .current
         guard let end = before.end, end <= .now, !timer.running else { return }
         withAnimation { finished = before }
+        keepOpen()
         if Date.now.timeIntervalSince(end) < 5, WKApplication.shared().applicationState == .active {
             WKInterfaceDevice.current().play(.notification)
         }
@@ -126,6 +130,7 @@ final class Store {
         edit(&next)
         FocusTimer.current = next
         withAnimation { timer = next }
+        keepOpen()
         WidgetCenter.shared.reloadTimelines(ofKind: "focus")
     }
 

@@ -31,9 +31,10 @@ struct PlannerWatchApp: App {
                     try? await Task.sleep(for: .seconds(20))
                 }
             }
-            .task(id: [phase == .active ? store.timer.end : nil, phase == .active ? .distantPast : nil]) {
+            .task(id: [store.timer.end, phase == .active ? .distantPast : nil]) {
                 store.settleFocus()
-                guard phase == .active, let end = store.timer.end else { return }
+                store.keepOpen()
+                guard let end = store.timer.end else { return }
                 try? await Task.sleep(for: .seconds(max(0, end.timeIntervalSinceNow) + 0.05))
                 if !Task.isCancelled { store.settleFocus() }
             }

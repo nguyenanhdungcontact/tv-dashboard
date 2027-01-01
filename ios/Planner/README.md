@@ -20,6 +20,8 @@ sync and YouTube behave as in Safari. It adds haptics and a notification when a 
 - Focus on the watch (`Watch/FocusView.swift`, `Shared/FocusTimer.swift`) is its own countdown. Only finished sessions are
   written to `flog` in the synced data, by the app or by the watch face widget when the app is closed, so they count in
   the garden and the heroes. A running timer is not shared, because every open page would log it again.
+- `Watch/StayOpen.swift` keeps the countdown on screen with the wrist down, using a "mindfulness" extended runtime session
+  (`Config/Watch-Info.plist`). watchOS allows an hour at a time; a longer session renews it when the watch is next used.
 - To test sync without touching real data, launch a simulator build with
   `PLANNER_TEST_STORE=planner-test-<random>`, then delete that store. Later launches keep using it until the app is
   removed, and simulator builds never write to any other store. Reinstall the watch app to give it a new test store.
