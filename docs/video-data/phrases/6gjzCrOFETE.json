@@ -1,0 +1,143 @@
+{
+ "id": "6gjzCrOFETE",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video chia sẻ tường tận quy trình nghiên cứu học thuật từ một nhà nghiên cứu sau tiến sĩ, từ bước xác định câu hỏi nghiên cứu, truy vết tài liệu cho đến cách đánh giá nguồn tin có phê phán. Tác giả nhấn mạnh phương pháp học chủ động và hệ thống hóa ghi chú để biến những thông tin rời rạc thành kiến thức sâu sắc, có tính ứng dụng cao.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 11.6,
+   "d": 3.72,
+   "phrase": "the exception and not the norm",
+   "ipa": "/ði ɪkˈsɛpʃən ænd nɑt ðə nɔrm/",
+   "quote": "of research might seem the exception and not the norm. However, there's something",
+   "meaning_vi": "ngoại lệ chứ không phải là điều phổ biến",
+   "usage_vi": "Dùng khi muốn nhấn mạnh một hiện tượng hay hành vi nào đó là hiếm thấy, khác biệt so với tiêu chuẩn thông thường.",
+   "example_en": "In many fast-paced tech startups, leaving work at 5 PM is the exception and not the norm.",
+   "example_vi": "Ở nhiều công ty khởi nghiệp công nghệ có nhịp độ dồn dập, tan làm lúc 5 giờ chiều là ngoại lệ chứ không phải điều bình thường."
+  },
+  {
+   "t": 32.72,
+   "d": 4.0,
+   "phrase": "lift the veil",
+   "ipa": "/lɪft ðə veɪl/",
+   "quote": "kind of want to lift the veil of how",
+   "meaning_vi": "vén màn bí mật, hé lộ sự thật ít ai biết",
+   "usage_vi": "Dùng thành ngữ này khi muốn làm sáng tỏ hoặc giải thích cặn kẽ một quy trình phức tạp hay một điều vốn bị che giấu.",
+   "example_en": "The documentary aims to lift the veil on how modern algorithms influence our daily decisions.",
+   "example_vi": "Bộ phim tài liệu nhằm mục đích vén màn bí mật về cách các thuật toán hiện đại chi phối quyết định hàng ngày của chúng ta."
+  },
+  {
+   "t": 53.16,
+   "d": 4.84,
+   "phrase": "deep dive into",
+   "ipa": "/ˈdip ˌdaɪv ˈɪntu/",
+   "quote": "I would deep dive into specific topics",
+   "meaning_vi": "đào sâu tìm hiểu, nghiên cứu kỹ lưỡng",
+   "usage_vi": "Dùng rất phổ biến trong môi trường làm việc và học thuật khi phân tích chi tiết, thấu đáo một vấn đề cụ thể.",
+   "example_en": "Before launching the marketing campaign, the team conducted a deep dive into customer behavior.",
+   "example_vi": "Trước khi tung ra chiến dịch tiếp thị, nhóm đã tiến hành nghiên cứu sâu sắc về hành vi khách hàng."
+  },
+  {
+   "t": 108.12,
+   "d": 4.28,
+   "phrase": "narrow down",
+   "ipa": "/ˈnæroʊ daʊn/",
+   "quote": ">> you might want to narrow it down to the",
+   "meaning_vi": "thu hẹp (phạm vi, lựa chọn)",
+   "usage_vi": "Cụm động từ quen thuộc trong IELTS khi nói về việc giới hạn đề tài nghiên cứu hoặc giảm bớt các phương án lựa chọn.",
+   "example_en": "We managed to narrow down the list of potential holiday destinations to just two cities.",
+   "example_vi": "Chúng tôi đã thu hẹp được danh sách các điểm đến tiềm năng cho kỳ nghỉ xuống chỉ còn hai thành phố."
+  },
+  {
+   "t": 241.16,
+   "d": 4.68,
+   "phrase": "peer-reviewed",
+   "ipa": "/ˈpɪr rɪˌvjud/",
+   "quote": "peer reviewed but most of the reputable",
+   "meaning_vi": "được bình duyệt (bởi các chuyên gia cùng ngành)",
+   "usage_vi": "Tính từ học thuật chuẩn mực để mô tả tài liệu, tạp chí đã qua quy trình kiểm tra tính chính xác và chất lượng bởi giới chuyên môn.",
+   "example_en": "You should cite peer-reviewed studies to make your academic essay more credible.",
+   "example_vi": "Bạn nên trích dẫn các nghiên cứu đã qua bình duyệt để làm cho bài luận học thuật của mình đáng tin cậy hơn."
+  },
+  {
+   "t": 280.36,
+   "d": 4.44,
+   "phrase": "a goldmine of information",
+   "ipa": "/ə ˈɡoʊldˌmaɪn əv ˌɪnfərˈmeɪʃən/",
+   "quote": "already have a goldmine of information.",
+   "meaning_vi": "một mỏ vàng thông tin, kho dữ liệu vô giá",
+   "usage_vi": "Dùng để miêu tả một cuốn sách, trang web hoặc cá nhân sở hữu lượng kiến thức đồ sộ và cực kỳ hữu ích.",
+   "example_en": "The university library archives proved to be a goldmine of information for her historical research.",
+   "example_vi": "Khu lưu trữ của thư viện trường đại học hóa ra lại là một mỏ vàng thông tin cho nghiên cứu lịch sử của cô ấy."
+  },
+  {
+   "t": 319.88,
+   "d": 3.92,
+   "phrase": "connect the dots",
+   "ipa": "/kəˈnɛkt ðə dɑts/",
+   "quote": "it, connecting the dots and turning",
+   "meaning_vi": "xâu chuỗi các dữ kiện/thông tin để nhìn ra bức tranh toàn cảnh",
+   "usage_vi": "Dùng khi liên kết các mẩu thông tin hoặc trải nghiệm rời rạc lại để hiểu được nguyên nhân hoặc bản chất vấn đề.",
+   "example_en": "Once the investigator connected the dots, the financial fraud scheme became completely obvious.",
+   "example_vi": "Một khi điều tra viên đã xâu chuỗi được các dữ kiện, thủ đoạn gian lận tài chính đã trở nên hoàn toàn rõ ràng."
+  },
+  {
+   "t": 375.68,
+   "d": 3.52,
+   "phrase": "from the ground up",
+   "ipa": "/frəm ðə ɡraʊnd ʌp/",
+   "quote": "patterns from the ground up, the same",
+   "meaning_vi": "từ đầu, từ nền tảng gốc rễ",
+   "usage_vi": "Dùng khi nói về việc xây dựng sự nghiệp, học hỏi kỹ năng mới hoặc tái thiết một hệ thống hoàn toàn từ những bước cơ bản nhất.",
+   "example_en": "He taught himself programming and built a profitable online business from the ground up.",
+   "example_vi": "Anh ấy tự học lập trình và xây dựng một doanh nghiệp trực tuyến có lãi từ con số không."
+  },
+  {
+   "t": 502.04,
+   "d": 3.88,
+   "phrase": "keep in the back of one's mind",
+   "ipa": "/kip ɪn ðə bæk əv wʌnz maɪnd/",
+   "quote": "resources and you also want to keep in the back of your mind always what is",
+   "meaning_vi": "luôn ghi nhớ trong tâm trí, để tâm tới",
+   "usage_vi": "Dùng khi muốn nhắc nhở giữ lại một ý nghĩ, cảnh báo hay dữ kiện để cân nhắc dù chưa cần xử lý ngay lập tức.",
+   "example_en": "While writing Task 2, keep in the back of your mind that coherence is just as important as grammar.",
+   "example_vi": "Khi viết Task 2, hãy luôn ghi nhớ trong đầu rằng tính mạch lạc cũng quan trọng chẳng kém gì ngữ pháp."
+  },
+  {
+   "t": 616.92,
+   "d": 4.0,
+   "phrase": "correlation versus causation",
+   "ipa": "/ˌkɔrəˈleɪʃən ˈvɜrsəs kɔˈzeɪʃən/",
+   "quote": "something to keep in mind is correlation versus causation. So, in most",
+   "meaning_vi": "tương quan so với nhân quả",
+   "usage_vi": "Khái niệm tư duy phản biện đắt giá cho IELTS Writing/Speaking, dùng để phân biệt giữa hai hiện tượng xảy ra cùng lúc và quan hệ nguyên nhân - kết quả.",
+   "example_en": "Just because ice cream sales and sunburns increase together does not mean one causes the other; this is classic correlation versus causation.",
+   "example_vi": "Chỉ vì doanh số kem và số ca cháy nắng cùng tăng không có nghĩa là cái này gây ra cái kia; đây là ví dụ kinh điển về tương quan so với nhân quả."
+  },
+  {
+   "t": 841.72,
+   "d": 4.44,
+   "phrase": "consolidate",
+   "ipa": "/kənˈsɑləˌdeɪt/",
+   "quote": "to consolidate it. And just passively",
+   "meaning_vi": "củng cố, làm cho vững chắc",
+   "usage_vi": "Động từ C1 rất hay dùng khi nói về việc làm sâu sắc thêm kiến thức (consolidate knowledge) hoặc vị thế, mối quan hệ.",
+   "example_en": "Explaining a new concept to someone else is the most effective way to consolidate your own understanding.",
+   "example_vi": "Giải thích một khái niệm mới cho người khác là cách hiệu quả nhất để củng cố sự hiểu biết của chính bạn."
+  },
+  {
+   "t": 922.88,
+   "d": 5.08,
+   "phrase": "build momentum",
+   "ipa": "/bɪld moʊˈmɛntəm/",
+   "quote": "over time this really builds momentum.",
+   "meaning_vi": "tạo đà tiến bộ, tích lũy đà phát triển",
+   "usage_vi": "Collocation tự nhiên dùng cho thói quen làm việc, học tập hoặc kinh doanh nhằm miêu tả giai đoạn tạo đà để việc sau suôn sẻ hơn việc trước.",
+   "example_en": "Completing a couple of easy tasks early in the morning helps build momentum for a productive day.",
+   "example_vi": "Hoàn thành vài đầu việc nhẹ nhàng vào đầu buổi sáng giúp tạo đà tích cực cho cả một ngày làm việc hiệu quả."
+  }
+ ]
+}

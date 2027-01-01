@@ -1,0 +1,121 @@
+{
+ "id": "R4fXtYsS3lc",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.5-flash-lite",
+ "summary_vi": "Video này kể về hành trình phát triển của thương hiệu thời trang Coach từ một xưởng da gia đình nhỏ thành biểu tượng di sản toàn cầu. Nhờ kiên trì với chất lượng bền bỉ, khai thác di sản thiết kế và đón đầu xu hướng kinh tế tuần hoàn, thương hiệu đã lấy lại được vị thế cao cấp.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 17.2,
+   "d": 5.76,
+   "phrase": "well-worn",
+   "ipa": "/ˌwel ˈwɔːrn/",
+   "quote": "powerful. He studied a well-worn",
+   "meaning_vi": "đã cũ, mòn theo thời gian (nhưng thường mang ý nghĩa bền bỉ, gắn bó)",
+   "usage_vi": "Dùng để miêu tả các đồ vật, trang phục được sử dụng nhiều nhưng vẫn giữ được chất lượng tốt.",
+   "example_en": "He still reads his father's well-worn leather notebook every single morning.",
+   "example_vi": "Anh ấy vẫn đọc cuốn sổ tay bằng da đã cũ của người cha mỗi buổi sáng."
+  },
+  {
+   "t": 41.6,
+   "d": 4.8,
+   "phrase": "age well",
+   "ipa": "/eɪdʒ wel/",
+   "quote": "designed [music] to age well. Not just",
+   "meaning_vi": "cũ đi theo chiều hướng đẹp hơn, bền vững theo thời gian",
+   "usage_vi": "Thường dùng khi nói về đồ da, rượu vang, thiết kế hoặc thậm chí là phong cách cá nhân.",
+   "example_en": "Good architecture and classic furniture are designed to age well over decades.",
+   "example_vi": "Kiến trúc tốt và đồ nội thất cổ điển được thiết kế để trở nên đẹp hơn theo năm tháng."
+  },
+  {
+   "t": 68.4,
+   "d": 5.68,
+   "phrase": "restrict",
+   "ipa": "/rɪˈstrɪkt/",
+   "quote": "move with you, not restrict you. She",
+   "meaning_vi": "hạn chế, gò bó",
+   "usage_vi": "Dùng để diễn tả việc làm giảm sự tự do di chuyển hoặc hành động của ai đó.",
+   "example_en": "Wear comfortable shoes that do not restrict your movement during long walks.",
+   "example_vi": "Hãy đi giày thoải mái để không gò bó chuyển động của bạn trong những chuyến đi bộ dài."
+  },
+  {
+   "t": 98.4,
+   "d": 7.04,
+   "phrase": "leave an imprint",
+   "ipa": "/liːv ən ˈɪmprɪnt/",
+   "quote": "Bonnie Cashian left such an imprint that",
+   "meaning_vi": "để lại dấu ấn sâu đậm",
+   "usage_vi": "Dùng trong văn phong trang trọng hoặc IELTS khi nói về ảnh hưởng lâu dài của một cá nhân hay sự kiện.",
+   "example_en": "Great teachers always leave a lasting imprint on their students' lives.",
+   "example_vi": "Những giáo viên vĩ đại luôn để lại dấu ấn sâu sắc trong cuộc đời học sinh của họ."
+  },
+  {
+   "t": 114.48,
+   "d": 4.88,
+   "phrase": "saturate the market",
+   "ipa": "/ˈsætʃəreɪt ðə ˈmɑːrkɪt/",
+   "quote": "double C monogram saturated the market.",
+   "meaning_vi": "bão hòa thị trường",
+   "usage_vi": "Dùng trong kinh tế và thương mại khi có quá nhiều sản phẩm xuất hiện khiến cung vượt quá cầu.",
+   "example_en": "When too many brands launch similar smartphones, they quickly saturate the market.",
+   "example_vi": "Khi quá nhiều thương hiệu tung ra các mẫu điện thoại thông minh tương tự, họ nhanh chóng làm bão hòa thị trường."
+  },
+  {
+   "t": 135.76,
+   "d": 5.44,
+   "phrase": "chase trends",
+   "ipa": "/tʃeɪs trendz/",
+   "quote": "instead of chasing trends, he went",
+   "meaning_vi": "chạy theo xu hướng",
+   "usage_vi": "Thường mang hàm ý chê bai việc liên tục thay đổi để bắt kịp trào lưu nhất thời mà đánh mất bản sắc.",
+   "example_en": "Instead of chasing short-lived trends, the company focuses on timeless quality.",
+   "example_vi": "Thay vì chạy theo những xu hướng ngắn hạn, công ty tập trung vào chất lượng vượt thời gian."
+  },
+  {
+   "t": 177.52,
+   "d": 6.16,
+   "phrase": "withstand the test of time",
+   "ipa": "/wɪðˈstænd ðə test əv taɪm/",
+   "quote": "test of time. A bag that you could have",
+   "meaning_vi": "vượt qua thử thách của thời gian",
+   "usage_vi": "Thành ngữ tuyệt vời cho IELTS Writing/Speaking để khen ngợi giá trị lâu bền của nghệ thuật, sản phẩm hay mối quan hệ.",
+   "example_en": "True friendship can easily withstand the test of time and distance.",
+   "example_vi": "Tình bạn chân chính có thể dễ dàng vượt qua thử thách của thời gian và khoảng cách."
+  },
+  {
+   "t": 193.92,
+   "d": 7.04,
+   "phrase": "embrace",
+   "ipa": "/ɪmˈbreɪs/",
+   "quote": "the secondhand market, they embraced it.",
+   "meaning_vi": "đón nhận nồng nhiệt, tận dụng",
+   "usage_vi": "Dùng khi chấp nhận một xu hướng, ý tưởng hoặc thay đổi mới một cách tích cực.",
+   "example_en": "Modern businesses must embrace digital transformation to remain competitive.",
+   "example_vi": "Các doanh nghiệp hiện đại phải đón nhận chuyển đổi số để duy trì tính cạnh tranh."
+  },
+  {
+   "t": 259.44,
+   "d": 5.76,
+   "phrase": "reinvent oneself",
+   "ipa": "/ˌriːɪnˈvent wʌnˈself/",
+   "quote": "brand wasn't reinventing itself. It was",
+   "meaning_vi": "tự đổi mới bản thân",
+   "usage_vi": "Dùng để nói về cá nhân hoặc thương hiệu thay đổi hình ảnh để thích nghi với hoàn cảnh mới.",
+   "example_en": "The artist successfully reinvented herself by shifting from pop music to jazz.",
+   "example_vi": "Nữ nghệ sĩ đã tự đổi mới bản thân thành công bằng cách chuyển từ nhạc pop sang jazz."
+  },
+  {
+   "t": 304.48,
+   "d": 5.2,
+   "phrase": "come and go",
+   "ipa": "/kʌm ənd ɡoʊ/",
+   "quote": "and vintage trends come and go, the",
+   "meaning_vi": "đến rồi đi nhanh chóng (mau qua đi)",
+   "usage_vi": "Dùng để miêu tả những thứ mang tính tạm thời, ngắn hạn như mốt thời trang hoặc cảm xúc nhất thời.",
+   "example_en": "Popular slang words often come and go within a single year.",
+   "example_vi": "Các từ lóng phổ biến thường đến rồi đi chỉ trong vòng một năm."
+  }
+ ]
+}

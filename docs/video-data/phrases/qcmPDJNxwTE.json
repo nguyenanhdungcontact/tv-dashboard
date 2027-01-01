@@ -1,0 +1,132 @@
+{
+ "id": "qcmPDJNxwTE",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.5-flash-lite",
+ "summary_vi": "Video thảo luận về việc công nghệ hiện đại thay vì giúp cuộc sống dễ thở hơn lại mang đến sự phức tạp, bận rộn và kiệt sức. Tác giả đề xuất lối sống tối giản công nghệ, chọn lọc và thiết lập giới hạn thay vì tìm kiếm những giải pháp cai nghiện tạm thời.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 0.08,
+   "d": 5.44,
+   "phrase": "obsessed with",
+   "ipa": "/əbˈsɛst wɪð/",
+   "quote": "Our world is obsessed with technology. Lightning fast computers, fiber optic internet,",
+   "meaning_vi": "ám ảnh với, quá mức tập trung vào",
+   "usage_vi": "Dùng khi muốn mô tả sự quan tâm hoặc lệ thuộc thái quá vào cái gì đó, rất tốt cho IELTS Writing khi bàn về mạng xã hội hoặc công nghệ.",
+   "example_en": "Many teenagers today are obsessed with accumulating online followers.",
+   "example_vi": "Nhiều thiếu niên ngày nay đang ám ảnh với việc tích lũy người theo dõi trực tuyến."
+  },
+  {
+   "t": 26.48,
+   "d": 5.76,
+   "phrase": "deliver on a promise",
+   "ipa": "/dɪˈlɪvər ɒn ə ˈprɒmɪs/",
+   "quote": "delivered on its promise and people are starting to notice. This has led to a group of people",
+   "meaning_vi": "giữ lời hứa, thực hiện đúng cam kết",
+   "usage_vi": "Dùng để đánh giá xem một sản phẩm, dịch vụ hoặc chính sách có làm được như những gì họ đã quảng cáo hay không.",
+   "example_en": "The new transit system failed to deliver on its promise of reducing traffic congestion.",
+   "example_vi": "Hệ thống giao thông mới đã không thực hiện được cam kết giảm thiểu ùn tắc giao thông."
+  },
+  {
+   "t": 129.04,
+   "d": 5.28,
+   "phrase": "get ahead of",
+   "ipa": "/ɡɛt əˈhɛd ʌv/",
+   "quote": "would have spurts of energy where I would surge ahead trying to get ahead of the noise only to",
+   "meaning_vi": "vượt lên trước, kiểm soát tình hình trước khi quá muộn",
+   "usage_vi": "Thường dùng trong văn cảnh công việc hoặc học tập khi bạn muốn chủ động đối phó với khối lượng công việc lớn.",
+   "example_en": "She started working on the project early to get ahead of the holiday rush.",
+   "example_vi": "Cô ấy bắt đầu làm dự án sớm để đi trước thời điểm cao trào dịp lễ."
+  },
+  {
+   "t": 134.32,
+   "d": 6.8,
+   "phrase": "fight fire with fire",
+   "ipa": "/faɪt ˈfaɪər wɪð ˈfaɪər/",
+   "quote": "swing back into long bouts of exhaustion. I had to realize I was fighting fire with fire,",
+   "meaning_vi": "lấy độc trị độc, dùng cùng một thủ đoạn/phương pháp để chống lại vấn đề",
+   "usage_vi": "Thành ngữ dùng khi bạn áp dụng chính loại phương pháp đang gây rắc rối để giải quyết nó.",
+   "example_en": "Trying to cure my phone addiction by downloading another productivity app was just fighting fire with fire.",
+   "example_vi": "Cố gắng chữa bệnh nghiện điện thoại bằng cách tải thêm một ứng dụng quản lý thời gian hóa ra chỉ là lấy độc trị độc."
+  },
+  {
+   "t": 178.24,
+   "d": 7.68,
+   "phrase": "churn and burn",
+   "ipa": "/tʃɜːrn ænd bɜːrn/",
+   "quote": "see how it could help me step out of this cycle of churn and burn. One of the most common responses",
+   "meaning_vi": "guồng quay làm việc vắt kiệt sức lực",
+   "usage_vi": "Dùng để mô tả môi trường làm việc hoặc nhịp sống áp lực cao khiến con người nhanh chóng kiệt quệ.",
+   "example_en": "Employees often burn out quickly in such a high-pressure, churn-and-burn corporate culture.",
+   "example_vi": "Nhân viên thường kiệt sức rất nhanh trong một văn hóa doanh nghiệp áp lực và vắt kiệt sức lao động như vậy."
+  },
+  {
+   "t": 456.72,
+   "d": 7.2,
+   "phrase": "mental bandwidth",
+   "ipa": "/ˈmɛntəl ˈbændwɪdθ/",
+   "quote": "your mental bandwidth. Worse yet, it's completely normal to keep adding to the list. In fact,",
+   "meaning_vi": "dung lượng tinh thần, năng lực nhận thức để xử lý vấn đề",
+   "usage_vi": "Cụm từ hay trong tâm lý học và đời sống hiện đại để chỉ năng lượng não bộ có hạn trong một thời điểm.",
+   "example_en": "Between work deadlines and family issues, I simply don't have the mental bandwidth to learn a new language right now.",
+   "example_vi": "Giữa các hạn chót công việc và vấn đề gia đình, tôi hoàn toàn không có đủ năng lượng tinh thần để học một ngôn ngữ mới lúc này."
+  },
+  {
+   "t": 542.56,
+   "d": 4.48,
+   "phrase": "learning curve",
+   "ipa": "/ˈlɜːrnɪŋ kɜːrv/",
+   "quote": "maintenance. I'd love for you to have a product right now, but endless learning curves. Again,",
+   "meaning_vi": "đường cong học tập, mức độ khó khăn khi bắt đầu học kỹ năng mới",
+   "usage_vi": "Dùng khi nói về khoảng thời gian cần thiết để làm quen và thành thạo một công cụ hoặc công việc mới.",
+   "example_en": "There is a steep learning curve when you switch from Windows to Mac OS.",
+   "example_vi": "Có một thử thách lớn khi bạn chuyển từ hệ điều hành Windows sang Mac OS."
+  },
+  {
+   "t": 605.2,
+   "d": 7.2,
+   "phrase": "challenge the status quo",
+   "ipa": "/ˈtʃælɪndʒ ðə ˈsteɪtəs kwwoʊ/",
+   "quote": "form of challenging the status quo to see how eliminating something affects our lives and if",
+   "meaning_vi": "thách thức hiện trạng, phá vỡ lối mòn cũ",
+   "usage_vi": "Cụm từ ăn điểm cao trong IELTS Writing Task 2 khi nói về sự đổi mới, tư duy phản biện và phát triển.",
+   "example_en": "Entrepreneurs are always looking for ways to challenge the status quo in traditional industries.",
+   "example_vi": "Các doanh nhân luôn tìm kiếm cách để phá vỡ lối mòn trong các ngành công nghiệp truyền thống."
+  },
+  {
+   "t": 652.0,
+   "d": 6.16,
+   "phrase": "fly in the face of",
+   "ipa": "/flaɪ ɪn ðə feɪs ʌv/",
+   "quote": "approach flies in the face of mostly what we hear on the internet, which is that we need to do more,",
+   "meaning_vi": "đi ngược lại, bất chấp hoặc phớt lờ những quan niệm thông thường",
+   "usage_vi": "Dùng khi một hành động hoặc quan điểm hoàn toàn trái ngược với suy nghĩ số đông.",
+   "example_en": "His decision to quit a stable job to travel the world flies in the face of conventional wisdom.",
+   "example_vi": "Quyết định từ bỏ công việc ổn định để du lịch vòng quanh thế giới của anh ấy đi ngược lại với quan niệm thông thường."
+  },
+  {
+   "t": 692.16,
+   "d": 7.76,
+   "phrase": "lean into",
+   "ipa": "/liːn ˈɪntuː/",
+   "quote": "trying to do everything in one place, and instead I started leaning into the particular strengths of",
+   "meaning_vi": "tận dụng, dấn thân vào, khai thác tối đa điểm mạnh",
+   "usage_vi": "Diễn tả thái độ chủ động đón nhận, dựa vào thế mạnh hoặc xu hướng thay vì né tránh.",
+   "example_en": "Instead of hiding her unique artistic style, she decided to lean into it.",
+   "example_vi": "Thay vì che giấu phong cách nghệ thuật độc đáo của mình, cô ấy quyết định tận dụng nó."
+  },
+  {
+   "t": 755.04,
+   "d": 6.96,
+   "phrase": "keystone element",
+   "ipa": "/ˈkiːstoʊn ˈɛləmənt/",
+   "quote": "identify what it is you want. That was the keystone element for me in designing the clarity",
+   "meaning_vi": "yếu tố then chốt, nhân tố quyết định thành công",
+   "usage_vi": "Dùng trong văn phong trang trọng khi phân tích nguyên nhân cốt lõi của một hệ thống hay vấn đề.",
+   "example_en": "Trust is the keystone element of any healthy relationship.",
+   "example_vi": "Niềm tin là yếu tố then chốt của bất kỳ mối quan hệ lành mạnh nào."
+  }
+ ]
+}
