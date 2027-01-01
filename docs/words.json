@@ -6208,5 +6208,135 @@
       "slight tweak"
     ],
     "added": "2027-01-01"
+  },
+  {
+    "w": "baseline",
+    "ipa": "/ˈbeɪslaɪn/",
+    "pos": "noun",
+    "vi": "mốc so sánh ban đầu, đường cơ sở",
+    "ex": "Let’s establish a baseline before launching the new Google Ads campaign.",
+    "col": [
+      "set a baseline",
+      "baseline metric",
+      "above the baseline"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "drop-off",
+    "ipa": "/ˈdrɒp ɒf/",
+    "pos": "noun",
+    "vi": "sự sụt giảm mạnh, tỷ lệ rời bỏ",
+    "ex": "There’s a sharp drop-off between the landing page and checkout.",
+    "col": [
+      "sharp drop-off",
+      "drop-off rate",
+      "sudden drop-off"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "endearing",
+    "ipa": "/ɪnˈdɪərɪŋ/",
+    "pos": "adjective",
+    "vi": "đáng mến, dễ thương, khiến người khác quý",
+    "ex": "His awkward little jokes are actually quite endearing once you know him.",
+    "col": [
+      "endearing quality",
+      "endearing smile",
+      "deeply endearing"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "extrapolate",
+    "ipa": "/ɪkˈstræpəleɪt/",
+    "pos": "verb",
+    "vi": "ngoại suy, suy rộng từ dữ liệu sẵn có",
+    "ex": "You shouldn’t extrapolate yearly revenue from just one week’s data.",
+    "col": [
+      "extrapolate from data",
+      "extrapolate trends",
+      "extrapolate results"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "friction",
+    "ipa": "/ˈfrɪkʃən/",
+    "pos": "noun",
+    "vi": "sự cản trở, rào cản trải nghiệm; xích mích",
+    "ex": "Removing extra form fields reduced friction and lifted our conversion rate.",
+    "col": [
+      "reduce friction",
+      "friction point",
+      "cause friction"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "gracious",
+    "ipa": "/ˈɡreɪʃəs/",
+    "pos": "adjective",
+    "vi": "nhã nhặn, tử tế, độ lượng",
+    "ex": "She was gracious in defeat and congratulated the winning team warmly.",
+    "col": [
+      "gracious host",
+      "gracious in defeat",
+      "gracious gesture"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "petty",
+    "ipa": "/ˈpeti/",
+    "pos": "adjective",
+    "vi": "nhỏ nhen, vụn vặt, chấp nhặt",
+    "ex": "Don’t waste energy arguing over petty things that won’t matter tomorrow.",
+    "col": [
+      "petty argument",
+      "petty jealousy",
+      "seem petty"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "share of voice",
+    "ipa": "/ˌʃeər əv ˈvɔɪs/",
+    "pos": "noun",
+    "vi": "thị phần hiển thị truyền thông của thương hiệu",
+    "ex": "Boosting video ads helped increase our share of voice this quarter.",
+    "col": [
+      "increase share of voice",
+      "capture share of voice",
+      "lose share of voice"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "take a toll on",
+    "ipa": "/ˌteɪk ə ˈtəʊl ɒn/",
+    "pos": "verb phrase",
+    "vi": "gây ảnh hưởng nặng nề, bào mòn dần",
+    "ex": "Working late every night is starting to take a toll on her.",
+    "col": [
+      "take a toll on your health",
+      "take a heavy toll on",
+      "take a toll on relationships"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "upfront",
+    "ipa": "/ˌʌpˈfrʌnt/",
+    "pos": "adjective",
+    "vi": "thẳng thắn, rõ ràng từ đầu; (trả tiền) trước",
+    "ex": "Be upfront with the client about the budget needed for testing.",
+    "col": [
+      "be upfront with someone",
+      "upfront cost",
+      "upfront payment"
+    ],
+    "added": "2027-01-01"
   }
 ]
