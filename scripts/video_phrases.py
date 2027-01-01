@@ -12,8 +12,7 @@ Soạn cụm từ tiếng Anh cho từng video, dùng phụ đề có sẵn trê
 Biến môi trường:
   AI_PROVIDER        gemini (mặc định) hoặc claude
   GEMINI_API_KEY     cần khi AI_PROVIDER=gemini
-  GEMINI_MODEL       mặc định gemini-helium
-  GEMINI_BACKUP      dùng khi model trên bận hoặc hết lượt miễn phí, mặc định gemini-3.6-flash
+  GEMINI_MODELS      các model thử lần lượt, cách nhau bằng dấu phẩy
   ANTHROPIC_API_KEY  cần khi AI_PROVIDER=claude
   CLAUDE_MODEL       mặc định claude-haiku-5-5
   MAX_PER_RUN        số video tối đa mỗi lần chạy, mặc định 10
@@ -23,6 +22,7 @@ import os
 import pathlib
 import re
 import sys
+import threading
 import time
 
 import requests
@@ -38,10 +38,11 @@ CACHE_DIR = ROOT / ".cache" / "transcripts"
 
 PROVIDER = (os.environ.get("AI_PROVIDER") or "gemini").strip().lower()
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-helium").strip()
+# Miễn phí: mỗi model 20 lượt một ngày (làm mới lúc 15:00 giờ VN), bản Lite nhiều hơn. Tốt nhất đứng trước.
+GEMINI_MODELS = (os.environ.get("GEMINI_MODELS") or os.environ.get("GEMINI_MODEL")
+                 or "gemini-helium,gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite").replace(" ", "").split(",")
 CLAUDE_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 CLAUDE_MODEL = (os.environ.get("CLAUDE_MODEL") or "claude-haiku-5-5").strip()
-GEMINI_BACKUP = (os.environ.get("GEMINI_BACKUP") or "gemini-3.6-flash").strip()
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN") or 10)
 EN_CODES = ["en", "en-US", "en-GB", "en-AU", "en-CA", "en-IN", "en-IE", "en-NZ"]
 
@@ -160,10 +161,28 @@ def ask_gemini(prompt: str) -> dict:
     })
 
 
-def call_gemini(body: dict):
-    """Thử GEMINI_MODEL trước; bận, hết lượt miễn phí hoặc quá lâu thì chuyển sang GEMINI_BACKUP."""
+RESTING = CACHE_DIR.parent / "gemini.json"          # model nào hết lượt miễn phí hôm nay, và tới khi nào
+
+
+def _resting() -> dict:
+    try:
+        return {m: t for m, t in json.loads(RESTING.read_text()).items() if t > time.time()}
+    except Exception:
+        return {}
+
+
+def out_of_turns() -> bool:
+    """Mọi model đều đã hết lượt miễn phí của hôm nay."""
+    return all(m in _resting() for m in GEMINI_MODELS)
+
+
+def call_gemini(body: dict, light=False):
+    """Lần lượt thử các model trong GEMINI_MODELS; model bận, quá lâu hoặc hết lượt thì sang model sau.
+    light: việc nhẹ (từ khoá tìm kiếm), dùng model nhẹ trước để dành lượt của model tốt cho cụm từ."""
     last = ""
-    for model in dict.fromkeys([GEMINI_MODEL, GEMINI_BACKUP]):
+    for model in (GEMINI_MODELS[::-1] if light else GEMINI_MODELS):
+        if model in _resting():
+            continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         for attempt in range(2):
             try:
@@ -178,17 +197,25 @@ def call_gemini(body: dict):
                 except (KeyError, IndexError, json.JSONDecodeError):
                     last = f"{model}: kết quả lạ ({cand.get('finishReason')})"
                     break
-                call_gemini.used = model
+                USED.model = model
                 return out
             last = f"{model}: HTTP {r.status_code}"
-            if r.status_code not in (500, 502, 503, 504) or attempt:
+            if r.status_code == 429 and "PerDay" in r.text:
+                wait = re.search(r'"retryDelay":\s*"(\d+)', r.text)
+                rest = _resting()
+                rest[model] = time.time() + (int(wait.group(1)) if wait else 3600)
+                RESTING.parent.mkdir(parents=True, exist_ok=True)
+                RESTING.write_text(json.dumps(rest))
+                print(f"    {model}: hết lượt miễn phí hôm nay", flush=True)
+                break
+            if r.status_code not in (429, 500, 502, 503, 504) or attempt:
                 print(f"    {last} {r.text[:160]!r}", flush=True)
                 break
             time.sleep(15)
-    raise Temporary(f"Gemini chưa trả lời được ({last})")
+    raise Temporary(f"Gemini chưa trả lời được ({last or 'hết lượt miễn phí hôm nay'})")
 
 
-call_gemini.used = GEMINI_MODEL
+USED = threading.local()
 
 
 def ask_claude(prompt: str) -> dict:
@@ -278,7 +305,7 @@ def build(video_id: str, tr: dict) -> dict:
     return {
         "id": video_id, "created": time.strftime("%Y-%m-%d"),
         "source": f"youtube-{tr['kind']}", "language": tr["language"],
-        "ai": call_gemini.used if PROVIDER == "gemini" else CLAUDE_MODEL,
+        "ai": USED.model if PROVIDER == "gemini" else CLAUDE_MODEL,
         "summary_vi": result.get("summary_vi", ""), "level": result.get("level", ""),
         "phrases": phrases,
     }

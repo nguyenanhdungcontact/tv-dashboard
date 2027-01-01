@@ -279,6 +279,7 @@ def main(cfg=None) -> int:
         else:
             print(f"Tìm video mới (cần thêm {target} video hôm nay)…", flush=True)
             cands = find_candidates(cfg, set(by_id) | set(rejected))
+            main.found = len(cands)
             info = details([c[0] for c in cands][:300])
             rows_by_id = {r["id"]: r for r in cfg["rows"]}
             per = {}
@@ -361,6 +362,9 @@ def main(cfg=None) -> int:
     if stop:
         print(f"Dừng sớm: {stop}.")
     return 0
+
+
+main.found = None        # số ứng viên của lượt vừa chạy; 0 nghĩa là mất mạng, không phải hết video
 
 
 if __name__ == "__main__":
