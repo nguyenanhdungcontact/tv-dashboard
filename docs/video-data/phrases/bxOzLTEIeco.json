@@ -1,0 +1,143 @@
+{
+ "id": "bxOzLTEIeco",
+ "created": "2026-12-12",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đưa khán giả khám phá thành phố ven biển Vlora của Albania qua góc nhìn 360 độ, giải thích lịch sử từ thời Ottoman đến khoảnh khắc nơi đây trở thành thủ đô đầu tiên của quốc gia độc lập năm 1912. Tác giả nhấn mạnh ý nghĩa của việc sống chậm, trân trọng di sản lịch sử và gìn giữ bản sắc văn hóa trước những làn sóng đô thị hóa hiện đại.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 45.18,
+   "d": 1.47,
+   "phrase": "whirlwind tour",
+   "ipa": "/ˈwɜːrlwɪnd tʊr/",
+   "quote": "I didn't book a whirlwind tour of Albania.",
+   "meaning_vi": "chuyến du lịch cấp tốc",
+   "usage_vi": "Dùng để chỉ một chuyến đi ngắn nhưng di chuyển rất nhanh và ghé qua nhiều nơi trong thời gian ngắn.",
+   "example_en": "Instead of booking a whirlwind tour of Europe, we decided to spend two weeks exploring rural Italy.",
+   "example_vi": "Thay vì đặt một chuyến du lịch cấp tốc quanh châu Âu, chúng tôi quyết định dành hai tuần để khám phá vùng nông thôn nước Ý."
+  },
+  {
+   "t": 49.38,
+   "d": 1.2,
+   "phrase": "slow down",
+   "ipa": "/sloʊ daʊn/",
+   "quote": "to slow down,",
+   "meaning_vi": "sống chậm lại, giảm nhịp sống",
+   "usage_vi": "Rất thích hợp cho bài nói IELTS về lối sống, du lịch nghỉ dưỡng hoặc giảm bớt căng thẳng.",
+   "example_en": "Moving to a coastal town allowed her to slow down and enjoy the simple pleasures of daily life.",
+   "example_vi": "Việc chuyển đến một thị trấn ven biển đã giúp cô ấy sống chậm lại và tận hưởng những niềm vui đơn sơ của cuộc sống hàng ngày."
+  },
+  {
+   "t": 146.38,
+   "d": 1.97,
+   "phrase": "miss the point",
+   "ipa": "/mɪs ðə pɔɪnt/",
+   "quote": "I think that misses the point.",
+   "meaning_vi": "hiểu sai bản chất, không nắm được điểm mấu chốt",
+   "usage_vi": "Dùng trong tranh luận hoặc thảo luận (IELTS Speaking/Writing) khi tranh cãi về quan điểm của ai đó.",
+   "example_en": "Critics who focus only on the project cost are completely missing the point of its long-term social benefits.",
+   "example_vi": "Những nhà phê bình chỉ tập trung vào chi phí dự án đã hoàn toàn không hiểu được tầm quan trọng về lợi ích xã hội lâu dài của nó."
+  },
+  {
+   "t": 157.56,
+   "d": 1.77,
+   "phrase": "that's not nothing",
+   "ipa": "/ðæts nɑːt ˈnʌθɪŋ/",
+   "quote": "That's not nothing.",
+   "meaning_vi": "đó là một kết quả đáng ghi nhận",
+   "usage_vi": "Dùng để nhấn mạnh một thành tích hoặc nỗ lực dù có vẻ nhỏ nhưng vẫn mang giá trị nhất định.",
+   "example_en": "They managed to reduce their energy consumption by ten percent, and that's not nothing.",
+   "example_vi": "Họ đã cắt giảm được 10% lượng tiêu thụ năng lượng, và đó là một kết quả không hề nhỏ."
+  },
+  {
+   "t": 320.25,
+   "d": 1.33,
+   "phrase": "carve up",
+   "ipa": "/kɑːrv ʌp/",
+   "quote": "carved up by neighbors",
+   "meaning_vi": "chia cắt, xới tung (lãnh thổ, thị trường)",
+   "usage_vi": "Dùng trong ngữ cảnh lịch sử, chính trị hoặc kinh doanh khi một thực thể bị chia nhỏ cho các bên khác nhau.",
+   "example_en": "The historic region was carved up by surrounding powers after the empire collapsed.",
+   "example_vi": "Vùng đất lịch sử này đã bị các thế lực xung quanh chia cắt sau khi đế chế sụp đổ."
+  },
+  {
+   "t": 341.41,
+   "d": 0.9,
+   "phrase": "gauge",
+   "ipa": "/ɡeɪdʒ/",
+   "quote": "trying to gauge",
+   "meaning_vi": "đo lường, đánh giá (thái độ, cảm xúc, phản ứng)",
+   "usage_vi": "Từ vựng C1 tuyệt vời cho IELTS để thay thế cho 'measure' hoặc 'assess' khi nói về ý kiến/tâm lý công chúng.",
+   "example_en": "Researchers conducted interviews across the country to gauge public support for the new policy.",
+   "example_vi": "Các nhà nghiên cứu đã tiến hành phỏng vấn trên toàn quốc để đánh giá sự ủng hộ của công chính đối với chính sách mới."
+  },
+  {
+   "t": 442.61,
+   "d": 1.47,
+   "phrase": "cradle of",
+   "ipa": "/ˈkreɪdl əv/",
+   "quote": "the cradle of the nation.",
+   "meaning_vi": "nôi của (văn minh, phong trào)",
+   "usage_vi": "Dùng để chỉ nơi phát tích, khởi nguồn của một nền văn hóa, triết học hoặc quốc gia.",
+   "example_en": "Greece is widely recognized as the cradle of Western philosophy and democracy.",
+   "example_vi": "Hy Lạp được công nhận rộng rãi là chiếc nôi của triết học và nền dân chủ phương Tây."
+  },
+  {
+   "t": 484.95,
+   "d": 1.77,
+   "phrase": "decline",
+   "ipa": "/dɪˈklaɪn/",
+   "quote": "has been declining for years",
+   "meaning_vi": "suy giảm (dân số, chỉ số, nền kinh tế)",
+   "usage_vi": "Từ vựng ăn điểm cho IELTS Writing Task 1 và Task 2 khi phân tích xu hướng giảm.",
+   "example_en": "The young population in many rural areas has been declining rapidly as people move to big cities.",
+   "example_vi": "Dân số trẻ ở nhiều vùng nông thôn đang suy giảm nhanh chóng do người dân chuyển đến các thành phố lớn."
+  },
+  {
+   "t": 615.78,
+   "d": 1.94,
+   "phrase": "sweet spot",
+   "ipa": "/swiːt spɑːt/",
+   "quote": "But June is the sweet spot.",
+   "meaning_vi": "thời điểm lý tưởng, trạng thái tối ưu",
+   "usage_vi": "Dùng để miêu tả thời điểm hoặc vị trí đạt sự cân bằng hoàn hảo nhất cho một trải nghiệm hay kế hoạch.",
+   "example_en": "Early autumn is the sweet spot for visiting the Mediterranean because the weather is pleasant and the crowds have left.",
+   "example_vi": "Đầu mùa thu là thời điểm lý tưởng nhất để ghé thăm Địa Trung Hải vì thời tiết dễ chịu và du khách đã rút bớt."
+  },
+  {
+   "t": 738.61,
+   "d": 1.3,
+   "phrase": "hold on to",
+   "ipa": "/hoʊld ɑːn tuː/",
+   "quote": "hold on to their own story",
+   "meaning_vi": "gìn giữ, bám giữ (bản sắc, truyền thống)",
+   "usage_vi": "Dùng trong chủ đề Văn hóa/Xã hội của IELTS khi bàn về bảo tồn di sản hoặc giá trị tinh thần.",
+   "example_en": "Despite rapid urban development, the local community still holds on to its traditional customs.",
+   "example_vi": "Bất chấp sự phát triển đô thị nhanh chóng, cộng đồng địa phương vẫn gìn giữ các phong tục truyền thống của mình."
+  },
+  {
+   "t": 768.7,
+   "d": 1.64,
+   "phrase": "fly over",
+   "ipa": "/flaɪ ˈoʊvər/",
+   "quote": "most travel channels fly over on the way to Croatia.",
+   "meaning_vi": "bay lướt qua, bỏ qua điểm dừng",
+   "usage_vi": "Dùng khi miêu tả việc du khách bỏ qua một vùng đất trên hành trình đến nơi khác.",
+   "example_en": "Many travelers fly over this peaceful province without realizing how much rich history it possesses.",
+   "example_vi": "Nhiều du khách chỉ bay lướt qua tỉnh lỵ yên bình này mà không nhận ra nơi đây sở hữu một lịch sử phong phú đến nhường nào."
+  },
+  {
+   "t": 795.83,
+   "d": 1.8,
+   "phrase": "cast a long shadow",
+   "ipa": "/kæst ə lɔːŋ ˈʃædoʊ/",
+   "quote": "is casting a long shadow,",
+   "meaning_vi": "tạo ra ảnh hưởng sâu rộng / phủ bóng",
+   "usage_vi": "Mang nghĩa bóng chỉ ảnh hưởng kéo dài của một sự kiện/nhân vật lịch sử; hoặc nghĩa đen là bóng đổ dài lúc hoàng hôn.",
+   "example_en": "The economic crisis of the past decade continues to cast a long shadow over the nation's housing market.",
+   "example_vi": "Cuộc khủng hoảng kinh tế từ thập kỷ trước tiếp tục phủ bóng sâu rộng lên thị trường bất động sản của quốc gia."
+  }
+ ]
+}

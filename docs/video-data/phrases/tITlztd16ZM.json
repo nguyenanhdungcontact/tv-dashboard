@@ -1,0 +1,110 @@
+{
+ "id": "tITlztd16ZM",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Đoạn video ghi lại hành trình du lịch châu Âu đầy thú vị của vlogger qua các chợ Giáng sinh thơ mộng, công trình kiến trúc cổ kính và ẩm thực đặc sắc tại Prague cùng Đức. Qua những trải nghiệm thực tế từ di chuyển, thưởng thức món ăn cho đến xử lý sự cố hoãn tàu, người xem học được nhiều cụm từ tiếng Anh tự nhiên và hữu ích.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 50.3,
+   "d": 3.96,
+   "phrase": "hearty meal",
+   "ipa": "/ˈhɑːrti miːl/",
+   "quote": "traditional Czech meal and a big beer, and it was just like so hearty and",
+   "meaning_vi": "bữa ăn no nê, giàu năng lượng",
+   "usage_vi": "Dùng khi mô tả món ăn ấm áp, nhiều dinh dưỡng và giúp no lâu, rất phù hợp cho IELTS Speaking Part 1 & 2 chủ đề Food.",
+   "example_en": "After a long hike in the cold weather, a hearty meal of beef stew is exactly what we need.",
+   "example_vi": "Sau một chuyến đi bộ đường dài trong thời tiết lạnh, một bữa ăn no nê với món bò hầm chính là điều chúng tôi cần."
+  },
+  {
+   "t": 154.17,
+   "d": 3.56,
+   "phrase": "get around",
+   "ipa": "/ɡɛt əˈraʊnd/",
+   "quote": "figuring out how to get around. And I",
+   "meaning_vi": "di chuyển, đi lại quanh một vùng/thành phố",
+   "usage_vi": "Cụm động từ tự nhiên dùng để nói về phương tiện hoặc cách thức đi lại khi đi du lịch, rất thích hợp cho IELTS Speaking Part 1 (Travel/Transport).",
+   "example_en": "Using the underground subway system is the most efficient way to get around Tokyo.",
+   "example_vi": "Sử dụng hệ thống tàu điện ngầm là cách hiệu quả nhất để di chuyển quanh Tokyo."
+  },
+  {
+   "t": 227.43,
+   "d": 4.5,
+   "phrase": "put back in motion",
+   "ipa": "/pʊt bæk ɪn ˈmoʊʃən/",
+   "quote": "restored and put back in motion. What?",
+   "meaning_vi": "khôi phục hoạt động, đưa vào vận hành lại",
+   "usage_vi": "Dùng khi nói về việc khởi động lại một cỗ máy, quy trình hoặc kế hoạch đã bị tạm dừng trước đó.",
+   "example_en": "After a thorough safety inspection, the factory machines were put back in motion.",
+   "example_vi": "Sau khi kiểm tra an toàn kỹ lưỡng, các máy móc trong nhà máy đã được đưa vào hoạt động trở lại."
+  },
+  {
+   "t": 490.3,
+   "d": 4.88,
+   "phrase": "kill the vibe",
+   "ipa": "/kɪl ðə vaɪb/",
+   "quote": "actually the one thing killing the vibe",
+   "meaning_vi": "làm mất cuộc vui, phá hỏng bầu không khí",
+   "usage_vi": "Thành ngữ giao tiếp thân mật dùng để chỉ yếu tố nào đó làm hỏng cảm xúc vui vẻ của mọi người xung quanh.",
+   "example_en": "Playing depressing songs at a birthday party can easily kill the vibe.",
+   "example_vi": "Mở những bài nhạc u sầu tại một bữa tiệc sinh nhật có thể dễ dàng làm hỏng bầu không khí."
+  },
+  {
+   "t": 718.78,
+   "d": 2.28,
+   "phrase": "can't go wrong",
+   "ipa": "/kænt ɡoʊ rɔːŋ/",
+   "quote": ">> Once you got a haircut, you can't go wrong, I think.",
+   "meaning_vi": "không thể sai/nhầm được, luôn là lựa chọn tốt",
+   "usage_vi": "Dùng khi muốn khuyên ai đó chọn một phương án an toàn, đáng tin cậy và chắc chắn mang lại kết quả hài lòng.",
+   "example_en": "If you want a comfortable outfit for flying, you can't go wrong with a classic hoodie and sweatpants.",
+   "example_vi": "Nếu bạn muốn một bộ đồ thoải mái để đi máy bay, một chiếc áo hoodie cổ điển cùng quần thun dài luôn là lựa chọn tuyệt vời."
+  },
+  {
+   "t": 822.16,
+   "d": 4.4,
+   "phrase": "next level",
+   "ipa": "/nɛkst ˈlɛvəl/",
+   "quote": "next level beautiful. You have to think",
+   "meaning_vi": "ở tầm cao mới, cực kỳ xuất sắc",
+   "usage_vi": "Cụm từ miêu tả chất lượng, vẻ đẹp hoặc trải nghiệm vượt trội hơn hẳn mức bình thường.",
+   "example_en": "The customer service at this five-star hotel is truly next level.",
+   "example_vi": "Dịch vụ khách hàng tại khách sạn năm sao này thực sự ở một tầm cao mới."
+  },
+  {
+   "t": 891.62,
+   "d": 4.4,
+   "phrase": "sop up",
+   "ipa": "/sɑːp ʌp/",
+   "quote": "Sop up the sauce [snorts] on that.",
+   "meaning_vi": "thấm/vét sạch (nước sốt, chất lỏng)",
+   "usage_vi": "Thường dùng trong ngữ cảnh ăn uống khi dùng bánh mì để quét sạch phần nước sốt đậm đà còn lại trên đĩa.",
+   "example_en": "He used a piece of fresh crusty bread to sop up the remaining garlic sauce.",
+   "example_vi": "Anh ấy dùng một miếng bánh mì giòn tươi để vét sạch phần sốt bơ tỏi còn lại."
+  },
+  {
+   "t": 1159.12,
+   "d": 4.64,
+   "phrase": "take the edge off",
+   "ipa": "/teɪk ði ɛdʒ ɒf/",
+   "quote": "are you going to take the edge off?",
+   "meaning_vi": "giảm bớt căng thẳng, mệt mỏi hoặc khó chịu",
+   "usage_vi": "Thành ngữ tự nhiên miêu tả việc làm dịu đi cảm giác tiêu cực (như đau đớn, mệt mỏi, áp lực) bằng một hành động nhỏ.",
+   "example_en": "Drinking a warm cup of herbal tea before bed helps take the edge off after a stressful workday.",
+   "example_vi": "Uống một tách trà thảo mộc ấm trước khi ngủ giúp giảm bớt căng thẳng sau một ngày làm việc mệt mỏi."
+  },
+  {
+   "t": 1449.75,
+   "d": 6.2,
+   "phrase": "turn into a fiasco",
+   "ipa": "/tɜːrn ˈɪntuː ə fiˈæskoʊ/",
+   "quote": "Germany turned into a fiasco because our",
+   "meaning_vi": "biến thành sự hỗn loạn, thất bại thảm hại",
+   "usage_vi": "Dùng để miêu tả một sự kiện hoặc kế hoạch bị hỏng bét hoàn toàn ngoài dự kiến. Cực kỳ ghi điểm trong IELTS Speaking/Writing khi mô tả rắc rối chuyến đi.",
+   "example_en": "Due to sudden flight cancellations and lost luggage, their vacation quickly turned into a fiasco.",
+   "example_vi": "Do các chuyến bay bị hủy đột ngột và hành lý bị thất lạc, kỳ nghỉ của họ đã nhanh chóng biến thành một sự rối loạn thảm hại."
+  }
+ ]
+}

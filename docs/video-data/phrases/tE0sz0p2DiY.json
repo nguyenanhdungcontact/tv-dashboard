@@ -1,0 +1,132 @@
+{
+ "id": "tE0sz0p2DiY",
+ "created": "2026-12-13",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video khám phá sự trở lại của ngành khai thác khoáng sản tại Cornwall (Anh) thông qua dự án chiết xuất lithium phục vụ sản xuất pin cho xe điện và thiết bị công nghệ. Qua cuộc trao đổi với các chuyên gia và kỹ sư, video phân tích quy trình kỹ thuật phức tạp cũng như những thách thức về mặt kinh tế khi đưa mô hình thử nghiệm lên quy mô công nghiệp.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 95.52,
+   "d": 3.6,
+   "phrase": "repurpose",
+   "ipa": "/ˈriːpɜːrpəs/",
+   "quote": "We’re repurposing what was essentially a brownfield site.",
+   "meaning_vi": "tái sử dụng cho mục đích mới",
+   "usage_vi": "Dùng khi cải tạo đất đai, nhà xưởng cũ hoặc đồ dùng sang một công năng hoàn toàn mới.",
+   "example_en": "The city decided to repurpose the abandoned factory into a community arts center.",
+   "example_vi": "Thành phố đã quyết định cải tạo nhà máy bỏ hoang thành một trung tâm nghệ thuật cộng đồng."
+  },
+  {
+   "t": 248.48,
+   "d": 2.84,
+   "phrase": "economically viable",
+   "ipa": "/ˌiːkəˈnɑːmɪkli ˈvaɪəbl/",
+   "quote": "That’s the reason this might be economically viable now.",
+   "meaning_vi": "khả thi về mặt kinh tế",
+   "usage_vi": "Rất hữu ích cho IELTS Speaking/Writing khi đánh giá khả năng sinh lời hoặc tính thực tế của một dự án.",
+   "example_en": "Renewable energy technologies have become much more economically viable in recent years.",
+   "example_vi": "Các công nghệ năng lượng tái tạo đã trở nên khả thi hơn nhiều về mặt kinh tế trong những năm gần đây."
+  },
+  {
+   "t": 259.84,
+   "d": 4.6,
+   "phrase": "come online",
+   "ipa": "/kʌm ˈɑːnlaɪn/",
+   "quote": "there was a 95 megawatt-hour battery storage plant about to come online.",
+   "meaning_vi": "đi vào hoạt động, bắt đầu vận hành",
+   "usage_vi": "Dùng cho nhà máy, trạm phát điện, thiết bị hoặc hệ thống máy tính chính thức khởi chạy.",
+   "example_en": "The new solar farm is expected to come online early next year.",
+   "example_vi": "Trang trại điện mặt trời mới dự kiến sẽ đi vào hoạt động vào đầu năm tới."
+  },
+  {
+   "t": 548.6,
+   "d": 5.24,
+   "phrase": "suffice to say",
+   "ipa": "/səˈfaɪs tə seɪ/",
+   "quote": "But suffice to say they use a bath of hot sulfuric acid for 24 hours or so.",
+   "meaning_vi": "chỉ cần nói rằng, tóm lại là",
+   "usage_vi": "Cụm từ nối trang trọng (discourse marker) giúp tóm tắt kết quả mà không cần giải thích quá chi tiết.",
+   "example_en": "Suffice to say, the project was a massive success despite the initial delays.",
+   "example_vi": "Chỉ cần nói rằng dự án đã thành công rực rỡ dù gặp phải những trì hoãn ban đầu."
+  },
+  {
+   "t": 621.72,
+   "d": 2.2,
+   "phrase": "dial in",
+   "ipa": "/ˈdaɪəl ɪn/",
+   "quote": "is to dial in the process... -Yeah.",
+   "meaning_vi": "tinh chỉnh, điều chỉnh chính xác",
+   "usage_vi": "Dùng khi điều chỉnh thiết bị, thông số hoặc kỹ năng cho đến khi đạt độ hoàn hảo mong muốn.",
+   "example_en": "Engineers spent weeks trying to dial in the settings for maximum efficiency.",
+   "example_vi": "Các kỹ sư đã mất nhiều tuần để tinh chỉnh các cài đặt nhằm đạt hiệu suất tối đa."
+  },
+  {
+   "t": 688.24,
+   "d": 4.36,
+   "phrase": "at scale",
+   "ipa": "/æt skeɪl/",
+   "quote": "It’s about proving can it be done at scale well enough, cheap enough?",
+   "meaning_vi": "ở quy mô lớn, trên quy mô rộng",
+   "usage_vi": "Thuật ngữ phổ biến trong kinh doanh và công nghệ khi mở rộng sản xuất từ thử nghiệm sang thương mại.",
+   "example_en": "Producing hydrogen fuel at scale remains a major technical challenge.",
+   "example_vi": "Sản xuất nhiên liệu hydro ở quy mô lớn vẫn là một thách thức kỹ thuật lớn."
+  },
+  {
+   "t": 716.28,
+   "d": 3.2,
+   "phrase": "tempt fate",
+   "ipa": "/tempt feɪt/",
+   "quote": "So once…again, I don’t want to tempt fate here,",
+   "meaning_vi": "thử vận may, làm điều liều lĩnh",
+   "usage_vi": "Thành ngữ dùng khi ai đó hành động chủ quan, dễ dẫn đến rủi ro hoặc tai hoạ.",
+   "example_en": "Driving at high speed in heavy rain is really tempting fate.",
+   "example_vi": "Lái xe tốc độ cao trong mưa lớn thực sự là đang thử vận may với tử thần."
+  },
+  {
+   "t": 727.88,
+   "d": 1.92,
+   "phrase": "give the green light",
+   "ipa": "/ɡɪv ðə ɡriːn laɪt/",
+   "quote": "...you have the green light, given investment, to go,",
+   "meaning_vi": "bật đèn xanh, cấp phép thông qua",
+   "usage_vi": "Dùng trong công việc hoặc cuộc sống khi cấp có thẩm quyền cho phép tiến hành một kế hoạch.",
+   "example_en": "The board finally gave the green light to construct the new headquarters.",
+   "example_vi": "Hội đồng quản trị cuối cùng đã bật đèn xanh cho việc xây dựng trụ sở mới."
+  },
+  {
+   "t": 732.68,
+   "d": 3.8,
+   "phrase": "to all intents and purposes",
+   "ipa": "/tuː ɔːl ɪnˈtents ænd ˈpɜːrpəsəz/",
+   "quote": "This is, to all intents and purposes, a mimic of the real thing, alright,",
+   "meaning_vi": "hầu như, về mọi khía cạnh thực tế",
+   "usage_vi": "Thành ngữ nhấn mạnh rằng thực tế tình huống diễn ra đúng như vậy, dù trên lý thuyết có chút khác biệt.",
+   "example_en": "To all intents and purposes, the two products are identical in quality.",
+   "example_vi": "Về mọi khía cạnh thực tế, hai sản phẩm này hoàn toàn giống nhau về chất lượng."
+  },
+  {
+   "t": 764.04,
+   "d": 2.52,
+   "phrase": "reach a milestone",
+   "ipa": "/riːtʃ ə ˈmaɪlstəʊn/",
+   "quote": "Yeah, and last week was a proper milestone for us.",
+   "meaning_vi": "đạt được một cột mốc quan trọng",
+   "usage_vi": "Dùng khi nói về giai đoạn phát triển trọng đại trong sự nghiệp, học tập hoặc dự án.",
+   "example_en": "The startup reached a major milestone after securing its first million users.",
+   "example_vi": "Công ty khởi nghiệp đã đạt được cột mốc quan trọng sau khi thu hút được một triệu người dùng đầu tiên."
+  },
+  {
+   "t": 877.08,
+   "d": 4.12,
+   "phrase": "price fluctuation",
+   "ipa": "/praɪs ˌflʌktʃuˈeɪʃn/",
+   "quote": "Industries like this cannot respond very quickly to price fluctuations.",
+   "meaning_vi": "sự biến động giá cả",
+   "usage_vi": "Collocation tài chính - kinh tế rất chuộng trong IELTS Writing Task 1 và Task 2.",
+   "example_en": "Farmers often struggle to deal with unpredictable price fluctuations in agricultural goods.",
+   "example_vi": "Nông dân thường gặp khó khăn khi đối mặt với sự biến động giá cả bất ngờ của nông sản."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "eO3MCeMcelY",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video so sánh trải nghiệm thực tế giữa thiết bị gập đắt đỏ iPhone Duo với bộ kết hợp giá rẻ hơn gồm iPhone 18 Pro và iPad Mini. Sau một tuần trải nghiệm, tác giả kết luận bộ đôi iPhone Pro và iPad Mini mang lại giá trị sử dụng và hiệu suất công việc vượt trội hơn.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 29.6,
+   "d": 4.76,
+   "phrase": "get real work done",
+   "ipa": "/ɡet rɪəl wɜːrk dʌn/",
+   "quote": "support to get real work done. So for",
+   "meaning_vi": "hoàn thành công việc thực sự hiệu quả",
+   "usage_vi": "Dùng khi nhấn mạnh việc tập trung làm công việc chuyên sâu, nghiêm túc thay vì chỉ giải trí đơn thuần.",
+   "example_en": "Laptops are still essential if you need to get real work done while traveling.",
+   "example_vi": "Máy tính xách tay vẫn là thiết bị thiết yếu nếu bạn cần giải quyết công việc thực sự khi đi du lịch."
+  },
+  {
+   "t": 69.72,
+   "d": 3.88,
+   "phrase": "fluid",
+   "ipa": "/ˈfluːɪd/",
+   "quote": "It's very fluid and stuff like that.",
+   "meaning_vi": "mượt mà, trơn tru",
+   "usage_vi": "Dùng để mô tả chuyển động, giao diện phần mềm hoặc phong cách giao tiếp tự nhiên và không giật lag.",
+   "example_en": "The new operating system offers extremely fluid animations and fast app switching.",
+   "example_vi": "Hệ điều hành mới mang lại hiệu ứng chuyển động cực kỳ mượt mà và chuyển đổi ứng dụng nhanh chóng."
+  },
+  {
+   "t": 135.89,
+   "d": 5.92,
+   "phrase": "utilize fully",
+   "ipa": "/ˈjuːtələɪz ˈfʊli/",
+   "quote": "in Tab S12 Ultra. I utilize them fully",
+   "meaning_vi": "tận dụng tối đa / triệt để",
+   "usage_vi": "Cụm từ trang trọng rất tốt cho IELTS Speaking và Writing khi nói về việc khai thác tài nguyên, thời gian hoặc thiết bị.",
+   "example_en": "Students should utilize fully the online learning materials provided by the university.",
+   "example_vi": "Sinh viên nên tận dụng tối đa các tài liệu học trực tuyến do trường đại học cung cấp."
+  },
+  {
+   "t": 264.49,
+   "d": 4.2,
+   "phrase": "admin work",
+   "ipa": "/ˈædmɪn wɜːrk/",
+   "quote": "As I was getting basic [music] admin work done on the iPad Mini, I just",
+   "meaning_vi": "công việc hành chính, quản lý giấy tờ",
+   "usage_vi": "Dùng để chỉ các công việc văn phòng thường nhật như gửi email, sắp xếp lịch trình hay lập bảng biểu.",
+   "example_en": "I usually spend the first hour of my workday clearing routine admin work.",
+   "example_vi": "Tôi thường dành giờ đầu tiên của ngày làm việc để giải quyết các công việc hành chính thường nhật."
+  },
+  {
+   "t": 405.81,
+   "d": 3.32,
+   "phrase": "at a glance",
+   "ipa": "/æt ə ɡlæns/",
+   "quote": "charging status at a glance and a few",
+   "meaning_vi": "liếc nhìn qua là thấy / hiểu ngay",
+   "usage_vi": "Dùng khi thông tin được trình bày trực quan đến mức chỉ cần nhìn nhanh là nắm được toàn bộ tình hình.",
+   "example_en": "The dashboard displays key performance metrics so managers can assess progress at a glance.",
+   "example_vi": "Bảng điều khiển hiển thị các chỉ số hoạt động chính để quản lý có thể đánh giá tiến độ chỉ qua một cái nhìn."
+  },
+  {
+   "t": 440.27,
+   "d": 2.92,
+   "phrase": "give a rat's ass",
+   "ipa": "/ɡɪv ə ræts æs/",
+   "quote": "But some people, who gives a rat's ass?",
+   "meaning_vi": "bận tâm, quan tâm (thường dùng ở dạng phủ định)",
+   "usage_vi": "Thành ngữ thân mật (informal) dùng để diễn tả sự hoàn toàn không bận tâm hay coi trọng điều gì đó.",
+   "example_en": "To be honest, most casual buyers do not give a rat's ass about benchmark scores.",
+   "example_vi": "Thành thật mà nói, hầu hết người mua thông thường chẳng mảy may bận tâm đến điểm số hiệu năng."
+  },
+  {
+   "t": 562.6,
+   "d": 3.04,
+   "phrase": "loaded",
+   "ipa": "/ˈloʊdɪd/",
+   "quote": "bloody loaded out of your ass. You got",
+   "meaning_vi": "cực kỳ giàu có, lắm tiền",
+   "usage_vi": "Từ lóng tự nhiên dùng trong đời sống hàng ngày khi nói về ai đó có điều kiện tài chính dư dả.",
+   "example_en": "Unless you are completely loaded, buying the latest flagship phone every year is unnecessary.",
+   "example_vi": "Trừ khi bạn cực kỳ giàu có, việc mua điện thoại cao cấp mới nhất mỗi năm là không cần thiết."
+  },
+  {
+   "t": 602.14,
+   "d": 3.8,
+   "phrase": "heat dissipation",
+   "ipa": "/hiːt ˌdɪsɪˈpeɪʃn/",
+   "quote": "heat dissipation and all that crap, but",
+   "meaning_vi": "sự tản nhiệt",
+   "usage_vi": "Thuật ngữ kỹ thuật/công nghệ nâng cao giúp tăng điểm Lexical Resource trong bài thi nói hoặc viết về chủ đề Technology.",
+   "example_en": "Aluminum casings are widely favored in modern laptops for superior heat dissipation.",
+   "example_vi": "Vỏ nhôm được ưa chuộng rộng rãi trên máy tính xách tay hiện đại nhờ khả năng tản nhiệt vượt trội."
+  },
+  {
+   "t": 618.24,
+   "d": 6.84,
+   "phrase": "lean towards",
+   "ipa": "/liːn təˈwɔːrdz/",
+   "quote": "actually leaning towards getting the",
+   "meaning_vi": "nghiêng về, thiên về (một quyết định hay lựa chọn)",
+   "usage_vi": "Rất thích hợp dùng trong IELTS Speaking Part 3 khi bạn cần thể hiện xu hướng lựa chọn giữa hai phương án.",
+   "example_en": "When deciding between living in the city or the countryside, I lean towards the suburban areas.",
+   "example_vi": "Khi quyết định giữa sống ở thành phố hay nông thôn, tôi thiên về khu vực ngoại ô."
+  },
+  {
+   "t": 660.3,
+   "d": 5.92,
+   "phrase": "final verdict",
+   "ipa": "/ˈfaɪnl ˈvɜːrdɪkt/",
+   "quote": "um talk about our final verdict. The",
+   "meaning_vi": "kết luận / phán quyết cuối cùng",
+   "usage_vi": "Dùng khi tổng kết đánh giá sau một quá trình thử nghiệm, so sánh hoặc cân nhắc kĩ lưỡng.",
+   "example_en": "After testing both cameras for two weeks, my final verdict is that the cheaper model offers better value.",
+   "example_vi": "Sau khi dùng thử cả hai máy ảnh trong hai tuần, kết luận cuối cùng của tôi là mẫu máy rẻ hơn mang lại giá trị tốt hơn."
+  },
+  {
+   "t": 756.42,
+   "d": 4.6,
+   "phrase": "daily drive",
+   "ipa": "/ˈdeɪli draɪv/",
+   "quote": "daily driving the iPhone Duo since",
+   "meaning_vi": "dùng làm thiết bị/vật dụng chính mỗi ngày",
+   "usage_vi": "Thuật ngữ thông dụng trong giới công nghệ và đời sống để chỉ thiết bị hoặc xe cộ mà bạn sử dụng thường xuyên nhất.",
+   "example_en": "Although I own several gadgets, this compact tablet is the one I daily drive.",
+   "example_vi": "Mặc dù tôi sở hữu vài thiết bị công nghệ, chiếc máy tính bảng nhỏ gọn này mới là thứ tôi sử dụng hàng ngày."
+  }
+ ]
+}

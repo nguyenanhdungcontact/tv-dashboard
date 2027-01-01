@@ -1,0 +1,121 @@
+{
+ "id": "xoSTrPCEYvQ",
+ "created": "2026-12-13",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video phân tích tâm lý của những người sếp có tính cách vị kỷ và cách họ tự bào chữa cho hành vi độc hại của mình dưới danh nghĩa thiên tài công việc. Qua đó, người nói chỉ ra hậu quả nặng nề đối với sức khỏe tinh thần của nhân viên và khẳng định sự sáng tạo không nhất thiết phải đi kèm với sự tàn nhẫn.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 53.4,
+   "d": 3.5,
+   "phrase": "back in the day",
+   "ipa": "/ˈbæk ɪn ðə deɪ/",
+   "quote": "them. Think about it. Back in the day",
+   "meaning_vi": "ngày trước, thời đó",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên hoặc IELTS Speaking Part 1/2 khi kể lại trải nghiệm trong quá khứ.",
+   "example_en": "Back in the day, people used to write handwritten letters instead of sending quick emails.",
+   "example_vi": "Thời đó, mọi người thường viết thư tay thay vì gửi email nhanh chóng."
+  },
+  {
+   "t": 80.8,
+   "d": 4.0,
+   "phrase": "embolden",
+   "ipa": "/ɪmˈboʊl.dən/",
+   "quote": "surprisingly, all enabled and emboldened",
+   "meaning_vi": "tiếp thêm dũng khí, làm cho táo tợn hơn",
+   "usage_vi": "Từ vựng C1/C2 nâng cao, thích hợp dùng trong IELTS Writing Task 2 khi nói về tác động của chính sách hoặc thái độ xã hội lên hành vi.",
+   "example_en": "The lack of strict regulations emboldened dishonest traders to raise prices.",
+   "example_vi": "Việc thiếu các quy định nghiêm ngặt đã làm những kẻ buôn bán không trung thực táo tợn tăng giá."
+  },
+  {
+   "t": 98.0,
+   "d": 4.8,
+   "phrase": "get away with",
+   "ipa": "/ɡɛt əˈweɪ wɪð/",
+   "quote": "amazing how much a person can get away",
+   "meaning_vi": "thoát tội, không bị trừng phạt",
+   "usage_vi": "Cụm động từ rất phổ biến khi nói về việc ai đó làm sai nhưng không phải nhận hậu quả.",
+   "example_en": "He thought he could get away with cheating on the exam, but the teacher caught him.",
+   "example_vi": "Anh ấy nghĩ mình có thể gian lận trong kỳ thi mà không bị phát hiện, nhưng giáo viên đã bắt quả tang."
+  },
+  {
+   "t": 193.29,
+   "d": 3.9,
+   "phrase": "right out the gate",
+   "ipa": "/raɪt aʊt ðə ɡeɪt/",
+   "quote": "I found that right out the gate to be a",
+   "meaning_vi": "ngay từ đầu, ngay lập tức",
+   "usage_vi": "Thành ngữ thân mật dùng trong Speaking khi miêu tả một sự việc diễn ra ngay từ khoảnh khắc bắt đầu.",
+   "example_en": "Right out the gate, the new product achieved impressive sales numbers.",
+   "example_vi": "Ngay từ đầu, sản phẩm mới đã đạt được doanh số ấn tượng."
+  },
+  {
+   "t": 255.19,
+   "d": 4.6,
+   "phrase": "track record",
+   "ipa": "/ˈtræk ˌrɛk.ɚd/",
+   "quote": "than other people and his track record",
+   "meaning_vi": "lịch sử thành tích, hồ sơ năng lực",
+   "usage_vi": "Dùng trong môi trường công sở, phỏng vấn xin việc hoặc IELTS Writing/Speaking bàn về năng lực cá nhân hay công ty.",
+   "example_en": "She has an outstanding track record of managing international projects successfully.",
+   "example_vi": "Cô ấy có một lịch sử thành tích xuất sắc trong việc quản lý thành công các dự án quốc tế."
+  },
+  {
+   "t": 307.79,
+   "d": 3.2,
+   "phrase": "hold back",
+   "ipa": "/hoʊld bæk/",
+   "quote": "is holding them back from saying or",
+   "meaning_vi": "kìm hãm, ngần ngại, giữ lại",
+   "usage_vi": "Dùng để nói về việc cản trở sự phát triển hoặc tự ngăn mình bộc lộ cảm xúc/hành động.",
+   "example_en": "Fear of failure should not hold you back from pursuing your dreams.",
+   "example_vi": "Nỗi sợ thất bại không nên kìm hãm bạn theo đuổi giấc mơ của mình."
+  },
+  {
+   "t": 401.1,
+   "d": 5.2,
+   "phrase": "take a toll on",
+   "ipa": "/teɪk ə toʊl ɑːn/",
+   "quote": "be in the job took too vast a toll on",
+   "meaning_vi": "gây hại, gây ảnh hưởng tiêu cực kéo dài",
+   "usage_vi": "Cụm từ ghi điểm rất cao trong IELTS Writing và Speaking khi thảo luận về sức khỏe, áp lực công việc hoặc ô nhiễm môi trường.",
+   "example_en": "Working late night hours regularly will eventually take a toll on your health.",
+   "example_vi": "Làm việc muộn ban đêm thường xuyên cuối cùng sẽ gây hại cho sức khỏe của bạn."
+  },
+  {
+   "t": 489.9,
+   "d": 4.0,
+   "phrase": "vindictive",
+   "ipa": "/vɪnˈdɪk.tɪv/",
+   "quote": "vindictive.",
+   "meaning_vi": "hằn học, hay trả thù",
+   "usage_vi": "Tính từ nâng cao (C2) mô tả tính cách con người, rất hiệu quả trong bài thi viết hoặc miêu tả nhân vật.",
+   "example_en": "He became vindictive after being fired and leaked confidential company files.",
+   "example_vi": "Anh ta trở nên hằn học sau khi bị sa thải và đã làm rò rỉ các tài liệu bảo mật của công ty."
+  },
+  {
+   "t": 559.9,
+   "d": 2.9,
+   "phrase": "do whatever it takes",
+   "ipa": "/duː wətˈɛv.ɚ ɪt teɪks/",
+   "quote": "and I'm going to do whatever it takes to",
+   "meaning_vi": "làm bất cứ giá nào để đạt mục đích",
+   "usage_vi": "Diễn đạt quyết tâm cao độ hoặc thái độ bất chấp trong công việc và cuộc sống.",
+   "example_en": "The team was determined to do whatever it takes to meet the deadline.",
+   "example_vi": "Cả đội quyết tâm làm bất cứ giá nào để kịp thời hạn."
+  },
+  {
+   "t": 596.2,
+   "d": 3.3,
+   "phrase": "opportunity cost",
+   "ipa": "/ˌɑː.pɚˈtuː.nə.t̬i kɑːst/",
+   "quote": "feels like an acceptable opportunity cost,",
+   "meaning_vi": "chi phí cơ hội",
+   "usage_vi": "Thuật ngữ kinh tế và đời sống, dùng trong IELTS Writing Task 2 khi so sánh giữa các lựa chọn đầu tư thời gian, tiền bạc.",
+   "example_en": "Choosing to study abroad has an opportunity cost of missing out on early local job market experience.",
+   "example_vi": "Lựa chọn đi du học có chi phí cơ hội là bỏ lỡ trải nghiệm sớm ở thị trường lao động trong nước."
+  }
+ ]
+}

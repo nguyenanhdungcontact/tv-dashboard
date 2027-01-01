@@ -12,7 +12,8 @@ Soạn cụm từ tiếng Anh cho từng video, dùng phụ đề có sẵn trê
 Biến môi trường:
   AI_PROVIDER        gemini (mặc định) hoặc claude
   GEMINI_API_KEY     cần khi AI_PROVIDER=gemini
-  GEMINI_MODEL       mặc định gemini-3.6-flash (có thể đổi sang bản Flash-Lite)
+  GEMINI_MODEL       mặc định gemini-helium
+  GEMINI_BACKUP      dùng khi model trên bận hoặc hết lượt miễn phí, mặc định gemini-3.6-flash
   ANTHROPIC_API_KEY  cần khi AI_PROVIDER=claude
   CLAUDE_MODEL       mặc định claude-haiku-5-5
   MAX_PER_RUN        số video tối đa mỗi lần chạy, mặc định 10
@@ -37,9 +38,10 @@ CACHE_DIR = ROOT / ".cache" / "transcripts"
 
 PROVIDER = (os.environ.get("AI_PROVIDER") or "gemini").strip().lower()
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-3.6-flash").strip()
+GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-helium").strip()
 CLAUDE_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 CLAUDE_MODEL = (os.environ.get("CLAUDE_MODEL") or "claude-haiku-5-5").strip()
+GEMINI_BACKUP = (os.environ.get("GEMINI_BACKUP") or "gemini-3.6-flash").strip()
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN") or 10)
 EN_CODES = ["en", "en-US", "en-GB", "en-AU", "en-CA", "en-IN", "en-IE", "en-NZ"]
 
@@ -152,26 +154,41 @@ def _schema(upper: bool) -> dict:
 
 
 def ask_gemini(prompt: str) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
-    body = {
+    return call_gemini({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json", "responseSchema": _schema(True)},
-    }
-    for attempt in range(3):
-        r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=body, timeout=300)
-        if r.status_code in (429, 500, 502, 503, 504):
-            time.sleep(20 * (attempt + 1))
-            continue
-        break
-    else:
-        raise Temporary(f"Gemini bận ({r.status_code})")
-    if r.status_code != 200:
-        raise RuntimeError(f"Gemini HTTP {r.status_code}: {r.text[:400]}")
-    cand = (r.json().get("candidates") or [{}])[0]
-    try:
-        return json.loads(cand["content"]["parts"][0]["text"])
-    except (KeyError, IndexError, json.JSONDecodeError):
-        raise RuntimeError(f"Gemini trả kết quả lạ: finishReason={cand.get('finishReason')}")
+    })
+
+
+def call_gemini(body: dict):
+    """Thử GEMINI_MODEL trước; bận, hết lượt miễn phí hoặc quá lâu thì chuyển sang GEMINI_BACKUP."""
+    last = ""
+    for model in dict.fromkeys([GEMINI_MODEL, GEMINI_BACKUP]):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(2):
+            try:
+                r = requests.post(url, headers={"x-goog-api-key": GEMINI_KEY}, json=body, timeout=150)
+            except requests.exceptions.RequestException as e:
+                last = f"{model}: {type(e).__name__}"
+                break
+            if r.status_code == 200:
+                cand = (r.json().get("candidates") or [{}])[0]
+                try:
+                    out = json.loads("".join(p.get("text", "") for p in cand["content"]["parts"] if not p.get("thought")))
+                except (KeyError, IndexError, json.JSONDecodeError):
+                    last = f"{model}: kết quả lạ ({cand.get('finishReason')})"
+                    break
+                call_gemini.used = model
+                return out
+            last = f"{model}: HTTP {r.status_code}"
+            if r.status_code not in (500, 502, 503, 504) or attempt:
+                print(f"    {last} {r.text[:160]!r}", flush=True)
+                break
+            time.sleep(15)
+    raise Temporary(f"Gemini chưa trả lời được ({last})")
+
+
+call_gemini.used = GEMINI_MODEL
 
 
 def ask_claude(prompt: str) -> dict:
@@ -261,7 +278,7 @@ def build(video_id: str, tr: dict) -> dict:
     return {
         "id": video_id, "created": time.strftime("%Y-%m-%d"),
         "source": f"youtube-{tr['kind']}", "language": tr["language"],
-        "ai": GEMINI_MODEL if PROVIDER == "gemini" else CLAUDE_MODEL,
+        "ai": call_gemini.used if PROVIDER == "gemini" else CLAUDE_MODEL,
         "summary_vi": result.get("summary_vi", ""), "level": result.get("level", ""),
         "phrases": phrases,
     }

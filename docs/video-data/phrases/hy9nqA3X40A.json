@@ -1,0 +1,121 @@
+{
+ "id": "hy9nqA3X40A",
+ "created": "2026-12-12",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đưa người xem theo chân hai vợ chồng khám phá thị trấn cổ Zons ven sông Rhine với những bức tường thành lịch sử, tháp canh và cối xay gió lâu đời. Qua từng góc phố và di tích, chuyến đi tái hiện nhịp sống bình yên cùng những câu chuyện lịch sử thú vị của vùng đất này.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 29.92,
+   "d": 6.6,
+   "phrase": "take the lead",
+   "ipa": "/teɪk ðə lid/",
+   "quote": "taking the lead. That's my cue. She's ready to go, and I'm still filming the gate.",
+   "meaning_vi": "dẫn đầu, chủ động đi trước",
+   "usage_vi": "Dùng khi nói về việc ai đó tiên phong dẫn đường hoặc nắm thế chủ động trong chuyến đi hay công việc.",
+   "example_en": "She decided to take the lead in organizing the group trip to Japan.",
+   "example_vi": "Cô ấy quyết định chủ động đứng ra tổ chức chuyến đi nhóm đến Nhật Bản."
+  },
+  {
+   "t": 157.65,
+   "d": 5.96,
+   "phrase": "catch someone's eye",
+   "ipa": "/kætʃ ˈsʌmwʌnz aɪ/",
+   "quote": "facade. But the doorway that caught my eye had little green lanterns and pumpkins on the step. Someone had taken the trouble to arrange them…",
+   "meaning_vi": "thu hút sự chú ý của ai",
+   "usage_vi": "Dùng khi miêu tả đồ vật, cảnh vật hoặc chi tiết thiết kế gây ấn tượng ngay khi nhìn thấy.",
+   "example_en": "A vibrant yellow painting caught my eye as soon as I entered the gallery.",
+   "example_vi": "Một bức tranh màu vàng rực rỡ đã thu hút sự chú ý của tôi ngay khi tôi bước vào phòng triển lãm."
+  },
+  {
+   "t": 165.27,
+   "d": 3.8,
+   "phrase": "take the trouble to",
+   "ipa": "/teɪk ðə ˈtrʌbəl tu/",
+   "quote": "Someone had taken the trouble to arrange them for anybody passing by.",
+   "meaning_vi": "bỏ công sức, chịu khó làm việc gì",
+   "usage_vi": "Dùng khi khen ngợi hoặc ghi nhận việc ai đó tốn thời gian và công sức để làm một hành động chỉn chu.",
+   "example_en": "Our landlord took the trouble to prepare a detailed guide for international guests.",
+   "example_vi": "Chủ nhà của chúng tôi đã chịu khó chuẩn bị một bản hướng dẫn chi tiết cho khách quốc tế."
+  },
+  {
+   "t": 194.55,
+   "d": 4.16,
+   "phrase": "within calling distance",
+   "ipa": "/wɪˈðɪn ˈkɔlɪŋ ˈdɪstəns/",
+   "quote": "almost within calling distance, someone could have been standing watch over the river.",
+   "meaning_vi": "ở khoảng cách đủ gần để gọi nhau nghe thấy",
+   "usage_vi": "Cụm từ miêu tả khoảng cách địa lý ngắn, rất thích hợp dùng trong bài thi Speaking phần mô tả không gian.",
+   "example_en": "The children played on the beach, remaining well within calling distance.",
+   "example_vi": "Bọn trẻ chơi đùa trên bờ biển và luôn ở trong khoảng cách đủ gần để nghe thấy tiếng gọi."
+  },
+  {
+   "t": 412.16,
+   "d": 5.76,
+   "phrase": "give something away",
+   "ipa": "/ɡɪv ˈsʌmθɪŋ əˈweɪ/",
+   "quote": "11 meters down. There's very little in this cheerful square to give that away.",
+   "meaning_vi": "bộc lộ, tiết lộ bí mật hoặc sự thật ẩn giấu",
+   "usage_vi": "Dùng khi một biểu cảm hay dấu hiệu bề ngoài làm tiết lộ thông tin hoặc cảm xúc giấu kín.",
+   "example_en": "His calm expression gave nothing away about the stress he was feeling inside.",
+   "example_vi": "Vẻ mặt điềm tĩnh của anh ấy không bộc lộ bất kỳ dấu hiệu nào về sự căng thẳng bên trong."
+  },
+  {
+   "t": 471.3,
+   "d": 6.92,
+   "phrase": "fall into disrepair",
+   "ipa": "/fɔl ˈɪntu ˌdɪsrɪˈpɛr/",
+   "quote": "was completed in 1878. It replaced a church that had become too small and was falling into disrepair. But the story of getting to church…",
+   "meaning_vi": "rơi vào tình trạng xuống cấp, hư hỏng",
+   "usage_vi": "Diễn đạt C1 rất hay trong IELTS khi nói về kiến trúc cổ, di tích lịch sử hoặc cơ sở hạ tầng bị bỏ bê.",
+   "example_en": "The historic manor had fallen into disrepair after being abandoned for decades.",
+   "example_vi": "Tòa dinh thự lịch sử đã rơi vào tình trạng xuống cấp sau khi bị bỏ hoang nhiều thập kỷ."
+  },
+  {
+   "t": 502.1,
+   "d": 6.0,
+   "phrase": "change course",
+   "ipa": "/tʃeɪndʒ kɔrs/",
+   "quote": "Then the Rhine changed course. Imagine your church staying exactly where it was while",
+   "meaning_vi": "đổi dòng, chuyển hướng",
+   "usage_vi": "Dùng cho cả nghĩa đen (dòng sông, con tàu đổi hướng) và nghĩa bóng (thay đổi chính sách, kế hoạch cuộc sống).",
+   "example_en": "The government decided to change course after encountering strong public opposition.",
+   "example_vi": "Chính phủ quyết định chuyển hướng sau khi gặp phải sự phản đối gay gắt từ công chúng."
+  },
+  {
+   "t": 627.24,
+   "d": 6.28,
+   "phrase": "in the aftermath of",
+   "ipa": "/ɪn ðə ˈæftərˌmæθ ʌv/",
+   "quote": "them are photographs of the aftermath. Imagine standing in your own doorway,",
+   "meaning_vi": "trong giai đoạn hậu quả / dư hại của sự cố",
+   "usage_vi": "Từ vựng nâng cao (C1) thích hợp cho IELTS khi thảo luận về hậu quả thiên tai, khủng hoảng hoặc biến cố.",
+   "example_en": "In the aftermath of the flood, local volunteers worked together to rebuild damaged homes.",
+   "example_vi": "Trong giai đoạn hậu quả sau trận lũ, các tình nguyện viên địa phương đã cùng nhau dựng lại những ngôi nhà bị hư hại."
+  },
+  {
+   "t": 702.86,
+   "d": 5.54,
+   "phrase": "take care to",
+   "ipa": "/teɪk kɛr tu/",
+   "quote": "a section needed repairs, the team took care to preserve places where rare species lived.",
+   "meaning_vi": "cẩn trọng, chú ý làm việc gì",
+   "usage_vi": "Dùng khi miêu tả thái độ làm việc cẩn thận, tỉ mỉ nhằm bảo vệ điều gì hoặc tránh sai sót.",
+   "example_en": "Architects took care to preserve the original facade while renovating the museum.",
+   "example_vi": "Các kiến trúc sư đã cẩn trọng giữ gìn mặt tiền nguyên bản trong quá trình trùng tu bảo tàng."
+  },
+  {
+   "t": 756.3,
+   "d": 5.1,
+   "phrase": "quarrel over",
+   "ipa": "/ˈkwɔrəl ˈoʊvər/",
+   "quote": "In 1575, the archbishop and the cathedral authorities quarreled over who should collect it. The archbishop's soldiers took 50 pigs from the town pasture.",
+   "meaning_vi": "tranh cãi, bất đồng về việc gì",
+   "usage_vi": "Dùng để nói về các cuộc tranh chấp giữa hai hay nhiều bên về quyền lợi, tài sản hoặc thẩm quyền.",
+   "example_en": "The two neighboring countries quarrelled over the control of the border trade route.",
+   "example_vi": "Hai quốc gia láng giềng đã tranh cãi về quyền kiểm soát tuyến đường thương mại biên giới."
+  }
+ ]
+}

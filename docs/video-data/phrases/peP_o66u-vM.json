@@ -1,0 +1,143 @@
+{
+ "id": "peP_o66u-vM",
+ "created": "2026-12-13",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn cách sử dụng công cụ AI (như ChatGPT, Claude, Gemini) kết hợp với quy tắc quản lý file để tự động hóa việc đổi tên và sắp xếp dữ liệu trên máy tính cũng như đám mây. Nhờ thiết lập bộ quy tắc ban đầu, người dùng có thể tiết kiệm nhiều thời gian và công sức trong việc quản lý tài liệu hàng ngày.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 15.88,
+   "d": 4.52,
+   "phrase": "without fail",
+   "ipa": "/wɪðˈaʊt feɪl/",
+   "quote": "doing this every day without fail for",
+   "meaning_vi": "luôn luôn, không bao giờ bỏ sót",
+   "usage_vi": "Dùng để nhấn mạnh sự đều đặn, tin cậy tuyệt đối của một hành động hoặc thói quen.",
+   "example_en": "She goes for a morning run every single day without fail.",
+   "example_vi": "Cô ấy đi chạy bộ mỗi sáng không bỏ sót ngày nào."
+  },
+  {
+   "t": 20.4,
+   "d": 4.28,
+   "phrase": "too good to be true",
+   "ipa": "/tuː ɡʊd tuː biː truː/",
+   "quote": "that sounds too good to be true, there",
+   "meaning_vi": "quá tốt đến mức khó tin",
+   "usage_vi": "Dùng khi một cơ hội, tin tức hoặc dịch vụ nghe có vẻ quá hoàn hảo khiến bạn phải hoài nghi.",
+   "example_en": "The job offer seemed too good to be true, so I decided to research the company carefully.",
+   "example_vi": "Lời mời làm việc có vẻ quá tốt đến mức khó tin, nên tôi quyết định tìm hiểu kỹ về công ty."
+  },
+  {
+   "t": 24.68,
+   "d": 5.2,
+   "phrase": "up front",
+   "ipa": "/ʌp frʌnt/",
+   "quote": "minutes up front creating a rulebook to",
+   "meaning_vi": "ngay từ đầu (về thời gian, công sức hoặc chi phí)",
+   "usage_vi": "Dùng khi đề cập đến việc đầu tư thời gian, nỗ lực hoặc tiền bạc trước khi thu lại kết quả.",
+   "example_en": "You need to invest a bit of effort up front to save hours of work later.",
+   "example_vi": "Bạn cần bỏ ra một chút nỗ lực ngay từ đầu để tiết kiệm hàng giờ làm việc sau này."
+  },
+  {
+   "t": 91.04,
+   "d": 4.36,
+   "phrase": "grunt work",
+   "ipa": "/ɡrʌnt wɜːrk/",
+   "quote": "the grunt work of renaming and filing",
+   "meaning_vi": "công việc chân tay/tác vụ lặp đi lặp lại nhàm chán",
+   "usage_vi": "Dùng trong công sở để chỉ những việc tốn sức, lặp đi lặp lại nhưng ít đòi hỏi tư duy sáng tạo.",
+   "example_en": "Automation tools can handle the grunt work so employees can focus on strategic tasks.",
+   "example_vi": "Các công cụ tự động hóa có thể xử lý các công việc nhàm chán lặp đi lặp lại để nhân viên tập trung vào các nhiệm vụ chiến lược."
+  },
+  {
+   "t": 187.04,
+   "d": 4.56,
+   "phrase": "as a rule of thumb",
+   "ipa": "/æz ə ruːl əv θʌm/",
+   "quote": "make files easier to find. So, as a rule of thumb, use a consistent pattern based",
+   "meaning_vi": "theo kinh nghiệm thực tế, theo quy tắc chung",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking để đưa ra nguyên tắc chung dựa trên thực tiễn thay vì lý thuyết cứng nhắc.",
+   "example_en": "As a rule of thumb, you should save at least twenty percent of your monthly income.",
+   "example_vi": "Theo quy tắc chung, bạn nên tiết kiệm ít nhất 20% thu nhập hàng tháng."
+  },
+  {
+   "t": 226.68,
+   "d": 3.28,
+   "phrase": "run into",
+   "ipa": "/rʌn ˈɪntuː/",
+   "quote": "tells the AI what to do when it runs",
+   "meaning_vi": "gặp phải (vấn đề, trở ngại)",
+   "usage_vi": "Phrasal verb tự nhiên dùng khi vô tình gặp trục trặc hoặc tình huống không lường trước.",
+   "example_en": "We ran into a few technical glitches during the product launch.",
+   "example_vi": "Chúng tôi đã gặp phải một vài sự cố kỹ thuật trong đợt ra mắt sản phẩm."
+  },
+  {
+   "t": 302.88,
+   "d": 4.08,
+   "phrase": "bottom line",
+   "ipa": "/ˈbɑːtəm laɪn/",
+   "quote": "us the bottom line up front, followed by",
+   "meaning_vi": "điểm cốt lõi, kết luận quan trọng nhất",
+   "usage_vi": "Dùng trong giao tiếp công việc để tóm tắt ngay thông điệp chính mà không dài dòng.",
+   "example_en": "The bottom line is that we need to boost sales before the quarter ends.",
+   "example_vi": "Điểm cốt lõi là chúng ta cần thúc đẩy doanh số trước khi quý này kết thúc."
+  },
+  {
+   "t": 615.96,
+   "d": 3.84,
+   "phrase": "go against",
+   "ipa": "/ɡoʊ əˈɡɛnst/",
+   "quote": "which goes against my own framework.",
+   "meaning_vi": "đi ngược lại, trái với (nguyên tắc, chính sách)",
+   "usage_vi": "Dùng khi một hành động không phù hợp hoặc vi phạm định hướng, quy định sẵn có.",
+   "example_en": "Sharing confidential client data goes against our company policy.",
+   "example_vi": "Việc chia sẻ dữ liệu bảo mật của khách hàng đi ngược lại chính sách công ty chúng tôi."
+  },
+  {
+   "t": 669.4,
+   "d": 4.0,
+   "phrase": "in the interest of time",
+   "ipa": "/ɪn ðə ˈɪntrəst əv taɪm/",
+   "quote": "skipping these in the interest of time,",
+   "meaning_vi": "vì lý do tiết kiệm thời gian",
+   "usage_vi": "Cụm từ trang trọng dùng làm cụm chuyển ý trong thuyết trình hoặc họp hành khi muốn qua phần khác.",
+   "example_en": "In the interest of time, let's skip the introductions and jump straight to the main topic.",
+   "example_vi": "Vì lý do tiết kiệm thời gian, chúng ta hãy bỏ qua phần giới thiệu và đi thẳng vào chủ đề chính."
+  },
+  {
+   "t": 726.32,
+   "d": 5.2,
+   "phrase": "from scratch",
+   "ipa": "/frəm skrætʃ/",
+   "quote": "scratch, create a legacy folder at the",
+   "meaning_vi": "từ con số 0, từ đầu",
+   "usage_vi": "Thành ngữ phổ biến chỉ việc làm cái gì đó hoàn toàn mới mà không dựa trên nền tảng có sẵn.",
+   "example_en": "After the file got corrupted, he had to rebuild the presentation from scratch.",
+   "example_vi": "Sau khi tệp bị hỏng, anh ấy đã phải xây dựng lại bài thuyết trình từ con số 0."
+  },
+  {
+   "t": 834.28,
+   "d": 4.44,
+   "phrase": "minimal input",
+   "ipa": "/ˈmɪnɪməl ˈɪnpʊt/",
+   "quote": "around 95% accurate with minimal input",
+   "meaning_vi": "sự can thiệp/đóng góp tối thiểu",
+   "usage_vi": "Collocation hay cho IELTS Speaking/Writing khi nói về các hệ thống vận hành tự động hiệu quả.",
+   "example_en": "The new software operates smoothly with minimal input from the user.",
+   "example_vi": "Phần mềm mới vận hành mượt mà với sự can thiệp tối thiểu từ người dùng."
+  },
+  {
+   "t": 847.96,
+   "d": 3.32,
+   "phrase": "as a quick recap",
+   "ipa": "/æz ə kwɪk ˈriːkæp/",
+   "quote": "quick recap, your day-to-day workflow",
+   "meaning_vi": "để điểm lại/tóm tắt nhanh",
+   "usage_vi": "Discourse marker rất tự nhiên dùng ở phần kết bài nói hoặc bài thuyết trình.",
+   "example_en": "As a quick recap, we discussed three main ways to optimize your daily workflow.",
+   "example_vi": "Để điểm lại nhanh, chúng ta đã thảo luận ba cách chính để tối ưu hóa quy trình làm việc hàng ngày."
+  }
+ ]
+}

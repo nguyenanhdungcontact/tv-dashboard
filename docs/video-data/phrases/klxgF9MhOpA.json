@@ -1,0 +1,143 @@
+{
+ "id": "klxgF9MhOpA",
+ "created": "2026-12-20",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích Lý thuyết Giới hạn (Theory of Constraints) và cách thực hiện đánh giá điểm nghẽn hàng tuần để phát triển doanh nghiệp hiệu quả mà không cần gia tăng giờ làm. Tác giả hướng dẫn chi tiết cách xây dựng bản đồ hệ thống và bảng điểm theo dõi chỉ số để xác định đúng yếu tố đang kìm hãm sự tăng trưởng.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 2.12,
+   "d": 3.24,
+   "phrase": "blow up",
+   "ipa": "/bloʊ ʌp/",
+   "quote": "you'll blow up your business. Because if",
+   "meaning_vi": "bùng nổ, tăng trưởng cực nhanh",
+   "usage_vi": "Dùng trong bối cảnh công việc, kinh doanh hoặc truyền thông khi một dự án, tài khoản hoặc công ty phát triển đột biến trong thời gian ngắn.",
+   "example_en": "Her new online bakery blew up on social media after a viral video.",
+   "example_vi": "Tiệm bánh online mới của cô ấy đã bùng nổ trên mạng xã hội sau một video lan truyền."
+  },
+  {
+   "t": 21.64,
+   "d": 2.72,
+   "phrase": "get out of the day-to-day",
+   "ipa": "/ɡɛt aʊt əv ðə ˌdeɪ tə ˈdeɪ/",
+   "quote": "Karen, who got herself out of the day-to-day and doubled her business in",
+   "meaning_vi": "thoát khỏi các công việc vận hành hàng ngày",
+   "usage_vi": "Thường dùng khi chủ doanh nghiệp hoặc quản lý giao bớt việc vặt để tập trung vào chiến lược dài hạn.",
+   "example_en": "Hiring an executive manager helped him get out of the day-to-day operations.",
+   "example_vi": "Tuyển một giám đốc điều hành đã giúp anh ấy thoát khỏi các hoạt động vận hành hàng ngày."
+  },
+  {
+   "t": 117.48,
+   "d": 3.45,
+   "phrase": "in the grand scheme of things",
+   "ipa": "/ɪn ðə ɡrænd skiːm əv θɪŋz/",
+   "quote": "the grand scheme of things in your",
+   "meaning_vi": "xét trong tổng thể / nhìn vào bức tranh toàn cảnh",
+   "usage_vi": "Thành ngữ rất tốt cho IELTS Speaking/Writing Part 3 khi so sánh tầm quan trọng của một chi tiết nhỏ so với toàn bộ vấn đề.",
+   "example_en": "A small delay next week will not matter much in the grand scheme of things.",
+   "example_vi": "Một sự chậm trễ nhỏ vào tuần tới sẽ không ảnh hưởng nhiều nếu xét trong tổng thể bức tranh chung."
+  },
+  {
+   "t": 122.37,
+   "d": 3.64,
+   "phrase": "bottleneck",
+   "ipa": "/ˈbɑːtlnek/",
+   "quote": "actually be the bottleneck is your show",
+   "meaning_vi": "điểm nghẽn, trở ngại chính",
+   "usage_vi": "Dùng để chỉ một khâu trong quy trình làm chậm toàn bộ hệ thống hoặc dự án.",
+   "example_en": "The approval process was the main bottleneck in completing the project on time.",
+   "example_vi": "Quy trình phê duyệt là điểm nghẽn chính trong việc hoàn thành dự án đúng hạn."
+  },
+  {
+   "t": 258.61,
+   "d": 3.24,
+   "phrase": "align with",
+   "ipa": "/əˈlaɪn wɪð/",
+   "quote": "aligns with a goal of a function. Now,",
+   "meaning_vi": "phù hợp với, thống nhất với",
+   "usage_vi": "Dùng trong công việc và IELTS để thể hiện sự tương thích giữa mục tiêu cá nhân, nhiệm vụ với định hướng chung.",
+   "example_en": "Make sure your individual goals align with the team's long-term strategy.",
+   "example_vi": "Hãy đảm bảo rằng các mục tiêu cá nhân của bạn phù hợp với chiến lược dài hạn của nhóm."
+  },
+  {
+   "t": 339.05,
+   "d": 3.08,
+   "phrase": "like herding cats",
+   "ipa": "/laɪk ˈhɜːrdɪŋ kæts/",
+   "quote": "be like herding cats. It can take a bit",
+   "meaning_vi": "rất khó quản lý, rối như tơ vò",
+   "usage_vi": "Thành ngữ tượng hình dùng khi cố gắng sắp xếp hoặc điều phối một nhóm người/nhiệm vụ thiếu trật tự.",
+   "example_en": "Managing a group of creative freelancers can sometimes feel like herding cats.",
+   "example_vi": "Quản lý một nhóm freelancer sáng tạo đôi khi cảm thấy rất khó kiểm soát."
+  },
+  {
+   "t": 655.14,
+   "d": 3.08,
+   "phrase": "month over month",
+   "ipa": "/mʌnθ ˈoʊvər mʌnθ/",
+   "quote": "over month. Now, once you do that for",
+   "meaning_vi": "so với tháng trước / qua từng tháng",
+   "usage_vi": "Cụm từ chỉ chỉ số tài chính/kinh doanh, thích hợp dùng trong IELTS Writing Task 1 hoặc báo cáo công việc.",
+   "example_en": "The application showed a steady increase in active users month over month.",
+   "example_vi": "Ứng dụng ghi nhận sự gia tăng đều đặn về số lượng người dùng hoạt động qua từng tháng."
+  },
+  {
+   "t": 686.26,
+   "d": 3.6,
+   "phrase": "high-level overview",
+   "ipa": "/ˌhaɪ ˈlɛvəl ˈoʊvərˌvjuː/",
+   "quote": "see the high level overview and we can",
+   "meaning_vi": "tóm tắt tổng quan, cái nhìn bao quát",
+   "usage_vi": "Dùng khi bạn trình bày tóm tắt ý chính của một kế hoạch mà chưa đi sâu vào chi tiết nhỏ.",
+   "example_en": "Before diving into the numbers, the CEO gave us a high-level overview of the expansion plan.",
+   "example_vi": "Trước khi đi sâu vào các con số, CEO đã cho chúng tôi một cái nhìn tổng quan về kế hoạch mở rộng."
+  },
+  {
+   "t": 777.04,
+   "d": 4.72,
+   "phrase": "paint with a broad brush",
+   "ipa": "/peɪnt wɪð ə brɔːd brʌʃ/",
+   "quote": "okay? So typically this is a very broad brush to paint with, but typically it is",
+   "meaning_vi": "khái quát hóa, đưa ra nhận định chung",
+   "usage_vi": "Thành ngữ mô tả việc mô tả một vấn đề một cách tổng quát mà không đi vào chi tiết hay trường hợp ngoại lệ.",
+   "example_en": "To paint with a broad brush, most tech startups face similar fundraising challenges.",
+   "example_vi": "Nói một cách khái quát, hầu hết các startup công nghệ đều đối mặt với những thách thức gọi vốn tương tự."
+  },
+  {
+   "t": 1044.18,
+   "d": 4.16,
+   "phrase": "sample size",
+   "ipa": "/ˈsæmpl saɪz/",
+   "quote": "get an accurate sample size to see how",
+   "meaning_vi": "kích thước mẫu khảo sát / quy mô dữ liệu",
+   "usage_vi": "Thuật ngữ phân tích dữ liệu, rất hữu ích cho bài thi IELTS Writing Task 2 hoặc báo cáo nghiên cứu.",
+   "example_en": "We need a larger sample size before drawing any firm conclusions from this survey.",
+   "example_vi": "Chúng ta cần quy mô mẫu lớn hơn trước khi đưa ra bất kỳ kết luận chắc chắn nào từ cuộc khảo sát này."
+  },
+  {
+   "t": 1174.32,
+   "d": 3.8,
+   "phrase": "non-negotiable",
+   "ipa": "/ˌnɑːn nɪˈɡoʊʃiəbl/",
+   "quote": "non-negotiable tasks. You have to do",
+   "meaning_vi": "không thể thương lượng, điều bắt buộc",
+   "usage_vi": "Dùng để nhấn mạnh nguyên tắc, thói quen hoặc điều khoản cực kỳ quan trọng không được bỏ qua.",
+   "example_en": "For our family, having dinner together every evening is completely non-negotiable.",
+   "example_vi": "Đối với gia đình chúng tôi, ăn tối cùng nhau mỗi buổi tối là điều hoàn toàn bắt buộc."
+  },
+  {
+   "t": 1199.56,
+   "d": 3.52,
+   "phrase": "pay dividends",
+   "ipa": "/peɪ ˈdɪvɪdends/",
+   "quote": "pay dividends massively in the future.",
+   "meaning_vi": "mang lại lợi ích lớn trong tương lai",
+   "usage_vi": "Thành ngữ xuất sắc cho IELTS Speaking/Writing khi nói về việc đầu tư thời gian, công sức hoặc giáo dục.",
+   "example_en": "Investing time in learning English now will pay dividends throughout your career.",
+   "example_vi": "Dành thời gian học tiếng Anh bây giờ sẽ mang lại kết quả vô cùng to lớn trong suốt sự nghiệp của bạn."
+  }
+ ]
+}

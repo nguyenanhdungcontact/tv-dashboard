@@ -1,0 +1,132 @@
+{
+ "id": "fAo8NndhFTU",
+ "created": "2026-12-13",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Đoạn video giới thiệu về công việc của tổ chức Mnemonic trong việc thu thập, xác minh và lưu trữ bằng chứng kỹ thuật số từ mạng xã hội để phục vụ công lý. Nhờ ứng dụng công nghệ và phân tích dữ liệu mở, họ giúp bảo tồn lịch sử chính xác và hỗ trợ truy tố các tội phạm chiến tranh.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 12.09,
+   "d": 2.75,
+   "phrase": "turn something into evidence",
+   "ipa": "/tɜrn ˈsʌmθɪŋ ˈɪntu ˈɛvədəns/",
+   "quote": "I work on turning online scattered information into evidence that can be used in courts.",
+   "meaning_vi": "biến cái gì thành bằng chứng",
+   "usage_vi": "Dùng khi thảo luận về điều tra, pháp lý hoặc phân tích dữ liệu số.",
+   "example_en": "Investigators worked tirelessly to turn online video clips into evidence for the trial.",
+   "example_vi": "Các điều tra viên đã làm việc không mệt mỏi để biến các đoạn video trên mạng thành bằng chứng cho phiên tòa."
+  },
+  {
+   "t": 36.78,
+   "d": 3.5,
+   "phrase": "in real time",
+   "ipa": "/ɪn ˈriəl ˌtaɪm/",
+   "quote": "to expose injustices in real time.",
+   "meaning_vi": "ngay thời gian thực, trực tiếp",
+   "usage_vi": "Dùng khi nói về công nghệ, truyền thông trực tuyến hoặc phản ứng tức thì.",
+   "example_en": "Modern apps allow journalists to report breaking news from anywhere in real time.",
+   "example_vi": "Các ứng dụng hiện đại cho phép nhà báo đưa tin tức thời từ bất kỳ đâu ngay thời gian thực."
+  },
+  {
+   "t": 86.92,
+   "d": 5.46,
+   "phrase": "spread of misinformation",
+   "ipa": "/sprɛd ʌv ˌmɪsˌɪnfərˈmeɪʃən/",
+   "quote": "And the spread of misinformation and the manipulation of information",
+   "meaning_vi": "sự lan truyền thông tin sai lệch",
+   "usage_vi": "Rất hữu ích cho IELTS Writing Task 2 và Speaking khi bàn về mạng xã hội và truyền thông.",
+   "example_en": "Educational campaigns are essential to combat the rapid spread of misinformation online.",
+   "example_vi": "Các chiến dịch giáo dục là rất cần thiết để chống lại sự lan truyền nhanh chóng của thông tin sai lệch trên mạng."
+  },
+  {
+   "t": 102.77,
+   "d": 4.67,
+   "phrase": "be at risk of",
+   "ipa": "/bi æt rɪsk ʌv/",
+   "quote": "we are at risk of losing the truth, of losing the history.",
+   "meaning_vi": "có nguy cơ, chịu rủi ro bị làm sao",
+   "usage_vi": "Cấu trúc phổ biến để chỉ khả năng gặp nguy hiểm hoặc mất mát trong học thuật và đời sống.",
+   "example_en": "Many historical documents are at risk of being lost forever if they are not digitized.",
+   "example_vi": "Nhiều tài liệu lịch sử có nguy cơ bị mất vĩnh viễn nếu không được số hóa."
+  },
+  {
+   "t": 121.33,
+   "d": 4.92,
+   "phrase": "bring justice",
+   "ipa": "/brɪŋ ˈʤʌstəs/",
+   "quote": "and then sharing it with actors that can use it to bring justice.",
+   "meaning_vi": "mang lại công lý, thực thi sự công bằng",
+   "usage_vi": "Dùng trong ngữ cảnh pháp lý, xã hội, đấu tranh vì quyền lợi hoặc sự công bằng.",
+   "example_en": "The human rights organization spent years gathering facts to bring justice to the victims.",
+   "example_vi": "Tổ chức nhân quyền đã dành nhiều năm thu thập thực tế để mang lại công lý cho các nạn nhân."
+  },
+  {
+   "t": 159.7,
+   "d": 2.71,
+   "phrase": "remnants of",
+   "ipa": "/ˈrɛmnənts ʌv/",
+   "quote": "Does the video show any remnants of munitions,",
+   "meaning_vi": "tàn tích, những mảnh còn sót lại của cái gì",
+   "usage_vi": "Từ vựng C1 dùng để mô tả dấu vết lịch sử, di tích hoặc mảnh vỡ sau sự cố.",
+   "example_en": "Archeologists discovered the remnants of an ancient wall underneath the modern street.",
+   "example_vi": "Các nhà khảo cổ đã phát hiện tàn tích của một bức tường cổ bên dưới con phố hiện đại."
+  },
+  {
+   "t": 228.43,
+   "d": 4.05,
+   "phrase": "look for inconsistencies",
+   "ipa": "/lʊk fər ˌɪnkənˈsɪstənsiz/",
+   "quote": "The second thing is to really look for any inconsistencies,",
+   "meaning_vi": "tìm kiếm các điểm mâu thuẫn, bất hợp lý",
+   "usage_vi": "Dùng trong công việc kiểm định thông tin, phân tích dữ liệu hoặc kiểm tra tài liệu.",
+   "example_en": "Auditors carefully read the financial report to look for inconsistencies in the numbers.",
+   "example_vi": "Các kiểm toán viên đọc kỹ báo cáo tài chính để tìm kiếm các điểm mâu thuẫn trong các con số."
+  },
+  {
+   "t": 278.15,
+   "d": 4.42,
+   "phrase": "a huge milestone",
+   "ipa": "/ə hjuʤ ˈmaɪlˌstoʊn/",
+   "quote": "This was a huge milestone for justice for survivors",
+   "meaning_vi": "một cột mốc lớn, bước ngoặt quan trọng",
+   "usage_vi": "Cực kỳ thích hợp cho IELTS Speaking khi mô tả thành tựu cá nhân, sự nghiệp hoặc sự phát triển.",
+   "example_en": "Publishing her first research paper was a huge milestone in her academic career.",
+   "example_vi": "Việc xuất bản bài báo nghiên cứu đầu tiên là một cột mốc lớn trong sự nghiệp nghiên cứu của cô ấy."
+  },
+  {
+   "t": 318.27,
+   "d": 5.13,
+   "phrase": "satellite imagery",
+   "ipa": "/ˈsætəˌlaɪt ˈɪməʤri/",
+   "quote": "We collected satellite imagery to see the before and after,",
+   "meaning_vi": "hình ảnh vệ tinh",
+   "usage_vi": "Dùng trong các chủ đề về công nghệ, địa lý, biến đổi khí hậu hoặc quy hoạch.",
+   "example_en": "Environmentalists use satellite imagery to monitor deforestation in the Amazon rainforest.",
+   "example_vi": "Các nhà môi trường học sử dụng hình ảnh vệ tinh để giám sát việc tàn phá rừng ở rừng rậm Amazon."
+  },
+  {
+   "t": 339.0,
+   "d": 4.63,
+   "phrase": "look into",
+   "ipa": "/lʊk ˈɪntu/",
+   "quote": "It is very difficult to look into this footage on a daily basis.",
+   "meaning_vi": "điều tra, xem xét kỹ lưỡng",
+   "usage_vi": "Phrasal verb rất tự nhiên dùng trong công việc và cuộc sống hàng ngày thay cho 'investigate'.",
+   "example_en": "The manager promised to look into the customer's complaint immediately.",
+   "example_vi": "Quản lý hứa sẽ xem xét kỹ lưỡng khiếu nại của khách hàng ngay lập tức."
+  },
+  {
+   "t": 354.52,
+   "d": 4.67,
+   "phrase": "take a step toward",
+   "ipa": "/teɪk ə stɛp təˈwɔrd/",
+   "quote": "then we are taking a very important step toward justice,",
+   "meaning_vi": "thực hiện một bước tiến hướng tới mục tiêu",
+   "usage_vi": "Dùng khi bàn về tiến độ, giải pháp giải quyết vấn đề hoặc đạt được mục tiêu dài hạn.",
+   "example_en": "Learning a foreign language is a great way to take a step toward expanding your career prospects.",
+   "example_vi": "Học một ngoại ngữ là một cách tuyệt vời để tiến một bước tới việc mở rộng triển vọng nghề nghiệp của bạn."
+  }
+ ]
+}

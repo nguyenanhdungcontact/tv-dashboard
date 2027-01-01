@@ -1,0 +1,143 @@
+{
+ "id": "Etdgrwx6Ppk",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Bác sĩ Ramani cùng khách mời Lauren Mack phân tích các bài hát Giáng sinh quen thuộc dưới góc nhìn tâm lý học về những mối quan hệ độc hại. Họ chỉ ra cách nhiều lời ca kinh điển đã lãng mạn hóa sự phụ thuộc cảm xúc, kiểm soát và sự thao túng tâm lý trong tình yêu.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 33.02,
+   "d": 4.8,
+   "phrase": "a lot to navigate",
+   "ipa": "/ə lɑːt tuː ˈnævəˌɡeɪt/",
+   "quote": "it's a lot to navigate.",
+   "meaning_vi": "nhiều thứ phức tạp phải xử lý",
+   "usage_vi": "Dùng khi mô tả một tình huống có nhiều áp lực, cảm xúc hoặc thách thức cùng lúc cần giải quyết.",
+   "example_en": "Starting a new job while moving to a different city is definitely a lot to navigate.",
+   "example_vi": "Bắt đầu công việc mới trong khi chuyển sang một thành phố khác chắc chắn là có rất nhiều thứ phải xử lý."
+  },
+  {
+   "t": 90.34,
+   "d": 6.28,
+   "phrase": "conflate something with something",
+   "ipa": "/kənˈfleɪt ˈsʌmθɪŋ wɪð ˈsʌmθɪŋ/",
+   "quote": "how we conflate emotional dependency and",
+   "meaning_vi": "đánh đồng hai thứ với nhau",
+   "usage_vi": "Thích hợp dùng trong IELTS Speaking/Writing khi muốn chỉ ra sự nhầm lẫn giữa hai khái niệm riêng biệt.",
+   "example_en": "People often conflate wealth with happiness, assuming rich individuals have no problems.",
+   "example_vi": "Mọi người thường đánh đồng sự giàu có với hạnh phúc, giả định rằng người giàu không có vấn đề gì."
+  },
+  {
+   "t": 160.03,
+   "d": 3.52,
+   "phrase": "take stock",
+   "ipa": "/teɪk stɑːk/",
+   "quote": "do a lot of taking stock. We reflect on",
+   "meaning_vi": "dành thời gian nhìn nhận lại tình hình",
+   "usage_vi": "Dùng khi bạn dừng lại để suy ngẫm, đánh giá lại cuộc sống, sự nghiệp hoặc tài chính trước bước đi tiếp theo.",
+   "example_en": "At the end of the year, it is good to take stock of your achievements and set new goals.",
+   "example_vi": "Vào cuối năm, rất tốt nếu bạn nhìn nhận lại những thành tựu của mình và đặt ra các mục tiêu mới."
+  },
+  {
+   "t": 163.55,
+   "d": 3.02,
+   "phrase": "a clean slate",
+   "ipa": "/ə kliːn sleɪt/",
+   "quote": "so-called clean slate of the year that's",
+   "meaning_vi": "một khởi đầu hoàn toàn mới",
+   "usage_vi": "Dùng khi ai đó bỏ qua quá khứ hoặc lỗi lầm cũ để bắt đầu lại một trang mới trong công việc hay đời sống.",
+   "example_en": "Moving to London gave her a clean slate to rebuild her career.",
+   "example_vi": "Chuyển đến London đã cho cô ấy một cơ hội làm lại từ đầu để gây dựng lại sự nghiệp."
+  },
+  {
+   "t": 238.85,
+   "d": 4.52,
+   "phrase": "lift a weight off someone's shoulders",
+   "ipa": "/lɪft ə weɪt ɑːf ˈsʌmwʌnz ˈʃoʊldərz/",
+   "quote": "weight has been lifted off of my shoulders. I really do. Like because the",
+   "meaning_vi": "trút bỏ được gánh nặng tâm lý",
+   "usage_vi": "Thành ngữ phổ biến dùng khi diễn tả cảm giác nhẹ nhõm sau khi trút được nỗi lo âu kéo dài.",
+   "example_en": "Finishing the final exam lifted a huge weight off my shoulders.",
+   "example_vi": "Hoàn thành bài thi học kỳ đã trút bỏ một gánh nặng lớn khỏi vai tôi."
+  },
+  {
+   "t": 311.95,
+   "d": 4.04,
+   "phrase": "that ship has sailed",
+   "ipa": "/ðæt ʃɪp hæz seɪld/",
+   "quote": "on that little happy place. That ship sailed a long time ago. And",
+   "meaning_vi": "cơ hội đó đã qua rồi",
+   "usage_vi": "Dùng để nhấn mạnh rằng một cơ hội đã trôi qua và không thể đảo ngược hay lấy lại được nữa.",
+   "example_en": "I thought about applying for the scholarship, but that ship has sailed.",
+   "example_vi": "Tôi đã nghĩ đến việc nộp đơn xin học bổng, nhưng cơ hội đó đã qua mất rồi."
+  },
+  {
+   "t": 365.74,
+   "d": 3.16,
+   "phrase": "rose-colored lenses",
+   "ipa": "/roʊz ˈkʌlərd ˈlenzəz/",
+   "quote": "rose colored lenses. I thought everybody",
+   "meaning_vi": "lăng kính màu hồng (thiếu thực tế)",
+   "usage_vi": "Thường đi với động từ 'see/view through' để chỉ việc nhìn nhận mọi thứ quá lý tưởng hóa mà bỏ qua khuyết điểm.",
+   "example_en": "When you are in love, it is easy to view your partner through rose-colored lenses.",
+   "example_vi": "Khi bạn đang yêu, rất dễ nhìn nhận đối phương qua lăng kính màu hồng."
+  },
+  {
+   "t": 398.54,
+   "d": 2.68,
+   "phrase": "pay it forward",
+   "ipa": "/peɪ ɪt ˈfɔːrwərd/",
+   "quote": ">> I understand. I think the paying it forward is such an important part of",
+   "meaning_vi": "lan tỏa hành động tốt đẹp",
+   "usage_vi": "Dùng khi bạn nhận được sự giúp đỡ và đáp lại bằng cách đi giúp đỡ những người khác.",
+   "example_en": "She mentored young professionals as a way to pay it forward after receiving support early in her career.",
+   "example_vi": "Cô ấy hướng dẫn các bạn trẻ như một cách lan tỏa điều tốt đẹp sau khi nhận được sự hỗ trợ hồi đầu sự nghiệp."
+  },
+  {
+   "t": 410.04,
+   "d": 5.2,
+   "phrase": "walk on a razor's edge",
+   "ipa": "/wɔːk ɑːn ə ˈreɪzərz edʒ/",
+   "quote": "trying to walk on this razor's edge of,",
+   "meaning_vi": "ở trong tình thế vô cùng bấp bênh/rủi ro",
+   "usage_vi": "Cụm từ nâng cao (C1-C2) miêu tả việc phải duy trì sự cân bằng cẩn trọng giữa hai thái cực nguy hiểm.",
+   "example_en": "Entrepreneurs often walk on a razor's edge between taking big risks and maintaining financial safety.",
+   "example_vi": "Các doanh nhân thường phải đi trên lưỡi dao giữa việc chấp nhận rủi ro lớn và duy trì an toàn tài chính."
+  },
+  {
+   "t": 796.24,
+   "d": 3.56,
+   "phrase": "give something the side-eye",
+   "ipa": "/ɡɪv ˈsʌmθɪŋ ðə saɪd aɪ/",
+   "quote": "now I know more and more people give it the side eye now but anyone who's been",
+   "meaning_vi": "nhìn điều gì với sự ngờ vực/không đồng tình",
+   "usage_vi": "Cụm từ tự nhiên, hiện đại trong văn nói dùng khi tỏ thái độ e ngại hoặc đánh giá tiêu cực một ý tưởng hay hành vi.",
+   "example_en": "Many employees gave the new strict office policy the side-eye.",
+   "example_vi": "Nhiều nhân viên đã nhìn quy định mới nghiêm ngặt của văn phòng bằng ánh mắt nghi ngờ."
+  },
+  {
+   "t": 1049.58,
+   "d": 2.96,
+   "phrase": "walk on eggshells",
+   "ipa": "/wɔːk ɑːn ˈeɡʃelz/",
+   "quote": "people are all walking on eggshells",
+   "meaning_vi": "hành xử cực kỳ thận trọng vì sợ ai đó nổi giận",
+   "usage_vi": "Dùng khi mô tả cảm giác căng thẳng, lo lắng phải dè chừng từng lời nói hành động xung quanh một người dễ cáu nát.",
+   "example_en": "During the company restructuring, everyone was walking on eggshells around the manager.",
+   "example_vi": "Trong đợt tái cấu trúc công ty, mọi người đều phải đi đứng dè chừng xung quanh vị quản lý."
+  },
+  {
+   "t": 1253.9,
+   "d": 4.8,
+   "phrase": "call someone out",
+   "ipa": "/kɔːl ˈsʌmwʌn aʊt/",
+   "quote": ">> Feel like you're calling me out.",
+   "meaning_vi": "chỉ trích/vạch lỗi ai đó một cách thẳng thắn",
+   "usage_vi": "Rất phổ biến trong văn nói và IELTS Speaking khi thảo luận về việc thẳng thắn lên tiếng phản đối hành vi sai trái.",
+   "example_en": "She wasn't afraid to call him out on his rude behavior during the meeting.",
+   "example_vi": "Cô ấy không ngần ngại chỉ trích anh ta vì thái độ bất lịch sự trong cuộc họp."
+  }
+ ]
+}

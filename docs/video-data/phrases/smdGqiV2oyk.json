@@ -1,0 +1,132 @@
+{
+ "id": "smdGqiV2oyk",
+ "created": "2026-12-12",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video theo chân vlogger Tom Scott tham gia khóa huấn luyện sinh tồn trên biển tại RNLI để vượt qua nỗi sợ nước lạnh và sợ độ cao. Qua các bài tập thực hành khắt nghiệt, anh không chỉ học được kỹ năng sinh tồn 'nổi để sống' mà còn chinh phục được rào cản tâm lý của chính mình.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 13.2,
+   "d": 4.2,
+   "phrase": "rational fear",
+   "ipa": "/ˈræʃənəl fɪr/",
+   "quote": "This is a very rational fear: turns out my body’s not good at it.",
+   "meaning_vi": "nỗi sợ hợp lý, có căn cứ",
+   "usage_vi": "Dùng để miêu tả một mối lo ngại hoàn toàn dễ hiểu và mang tính logic chứ không phải do hoang tưởng.",
+   "example_en": "Fearing venomous snakes in the jungle is a rational fear that keeps people cautious.",
+   "example_vi": "Sợ rắn độc trong rừng là một nỗi sợ hợp lý giúp con người giữ sự cẩn trọng."
+  },
+  {
+   "t": 49.64,
+   "d": 2.12,
+   "phrase": "a hell of a way to (do something)",
+   "ipa": "/ə hɛl ʌv ə weɪ tuː/",
+   "quote": "Hell of a way to find out you don’t like skydiving.",
+   "meaning_vi": "một cách cực kỳ ấn tượng/khắc nghiệt để làm gì",
+   "usage_vi": "Dùng để nhấn mạnh tính chất dữ dội, bất ngờ hoặc oái oăm của một trải nghiệm.",
+   "example_en": "Getting caught in a sudden snowstorm was a hell of a way to start our camping trip.",
+   "example_vi": "Bị mắc kẹt trong một trận bão tuyết bất ngờ là một cách thật oái oăm để bắt đầu chuyến dã ngoại của chúng tôi."
+  },
+  {
+   "t": 167.92,
+   "d": 1.28,
+   "phrase": "bear with (someone)",
+   "ipa": "/bɛr wɪð/",
+   "quote": "please do bear with me.",
+   "meaning_vi": "kiên nhẫn/thông cảm cho ai đó",
+   "usage_vi": "Dùng khi lịch sự yêu cầu người nghe kiên nhẫn chờ đợi hoặc bỏ qua cho một sự cố kỹ thuật nhỏ.",
+   "example_en": "Please bear with me for a moment while I pull up the presentation slides.",
+   "example_vi": "Xin vui lòng kiên nhẫn chờ tôi một chút trong lúc tôi mở các trang chiếu thuyết trình."
+  },
+  {
+   "t": 183.76,
+   "d": 2.12,
+   "phrase": "in hindsight",
+   "ipa": "/ɪn ˈhaɪndsaɪt/",
+   "quote": "In hindsight, I guess this is obvious?",
+   "meaning_vi": "nhìn lại thì / sau khi nhìn lại sự việc",
+   "usage_vi": "Rất hữu ích trong IELTS Speaking/Writing khi phân tích một quyết định hoặc sự kiện đã qua trong quá khứ.",
+   "example_en": "In hindsight, we should have booked the flight tickets a few months earlier to save money.",
+   "example_vi": "Nhìn lại thì lẽ ra chúng tôi nên đặt vé máy bay sớm hơn vài tháng để tiết kiệm tiền."
+  },
+  {
+   "t": 422.68,
+   "d": 4.16,
+   "phrase": "on an absolute high",
+   "ipa": "/ɑn æn ˈæbsəluːt haɪ/",
+   "quote": "I always find that everyone seems to leave the course on an absolute high.",
+   "meaning_vi": "vô cùng phấn khích, thăng hoa",
+   "usage_vi": "Dùng để diễn tả trạng thái cảm xúc cực kỳ vui vẻ hoặc tự hào sau khi hoàn thành một mục tiêu lớn.",
+   "example_en": "After passing the difficult exam, the whole class was on an absolute high.",
+   "example_vi": "Sau khi vượt qua kỳ thi khó khăn, cả lớp đều ở trong trạng thái vô cùng phấn khích."
+  },
+  {
+   "t": 434.0,
+   "d": 2.16,
+   "phrase": "face a fear",
+   "ipa": "/feɪs ə fɪr/",
+   "quote": "But I think it’s a really good fear to face.",
+   "meaning_vi": "đối mặt với nỗi sợ hãi",
+   "usage_vi": "Dùng trong ngữ cảnh phát triển bản thân và vượt qua rào cản tâm lý.",
+   "example_en": "Giving a speech in front of hundreds of strangers helped her face her fear of public speaking.",
+   "example_vi": "Bài phát biểu trước hàng trăm người lạ đã giúp cô ấy đối mặt với nỗi sợ nói trước công chúng."
+  },
+  {
+   "t": 502.16,
+   "d": 1.64,
+   "phrase": "play nice with",
+   "ipa": "/pleɪ naɪs wɪð/",
+   "quote": "that don’t usually play nice with each other,",
+   "meaning_vi": "tương thích tốt / hòa thuận với",
+   "usage_vi": "Thường dùng ẩn dụ nói về sự hợp tác giữa người với người hoặc tính tương thích giữa các phần mềm/thiết bị.",
+   "example_en": "This new software update ensures that our application plays nice with older operating systems.",
+   "example_vi": "Bản cập nhật phần mềm mới này đảm bảo ứng dụng của chúng tôi tương thích tốt với các hệ điều hành cũ hơn."
+  },
+  {
+   "t": 614.12,
+   "d": 2.96,
+   "phrase": "stand a chance of (doing something)",
+   "ipa": "/stænd ə tʃæns ʌv/",
+   "quote": "you stand a much better chance of getting out.",
+   "meaning_vi": "có khả năng/cơ hội làm được điều gì",
+   "usage_vi": "Cấu trúc ăn điểm Lexical Resource trong IELTS khi đánh giá khả năng thành công của một giải pháp.",
+   "example_en": "With proper preparation and practice, candidate stand a high chance of scoring band 7.5 or above.",
+   "example_vi": "Nếu chuẩn bị và luyện tập kỹ lưỡng, thí sinh có cơ hội cao đạt điểm từ 7.5 trở lên."
+  },
+  {
+   "t": 669.24,
+   "d": 2.12,
+   "phrase": "get it together",
+   "ipa": "/ɡɛt ɪt təˈɡɛðər/",
+   "quote": "It took me a few seconds to get it together.",
+   "meaning_vi": "lấy lại bình tĩnh, kiểm soát cảm xúc",
+   "usage_vi": "Dùng khi một ai đó lấy lại sự tập trung và ngừng hoảng sợ sau một cú sốc ban đầu.",
+   "example_en": "Take a deep breath, get it together, and walk into the interview room with confidence.",
+   "example_vi": "Hãy hít một hơi thật sâu, lấy lại bình tĩnh và bước vào phòng phỏng vấn một cách tự tin."
+  },
+  {
+   "t": 808.68,
+   "d": 3.16,
+   "phrase": "gnash one's teeth",
+   "ipa": "/næʃ wʌnz tiːθ/",
+   "quote": "I can delay and wait and grumble and gnash my teeth in anguish",
+   "meaning_vi": "dằn vặt, trằn trọc lo âu",
+   "usage_vi": "Thành ngữ hình ảnh diễn tả sự bực bội, dằn vặt hoặc lo lắng quá mức trước một quyết định khó khăn.",
+   "example_en": "Instead of gnashing your teeth over past mistakes, focus on what you can improve tomorrow.",
+   "example_vi": "Thay vì dằn vặt lo âu về những sai lầm trong quá khứ, hãy tập trung vào những gì bạn có thể cải thiện vào ngày mai."
+  },
+  {
+   "t": 862.16,
+   "d": 3.24,
+   "phrase": "without hesitation",
+   "ipa": "/wɪˈðaʊt ˌhɛzəˈteɪʃən/",
+   "quote": "First: that I stepped off without hesitation.",
+   "meaning_vi": "không một chút do dự",
+   "usage_vi": "Cụm trạng ngữ thể hiện sự quyết đoán và dứt khoát khi đưa ra hành động.",
+   "example_en": "When the child fell into the pool, the lifeguard jumped into the water without hesitation.",
+   "example_vi": "Khi đứa trẻ rơi xuống bể bơi, người cứu hộ đã nhảy xuống nước mà không một chút do dự."
+  }
+ ]
+}

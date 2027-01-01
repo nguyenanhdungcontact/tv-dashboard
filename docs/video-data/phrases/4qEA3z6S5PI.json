@@ -1,0 +1,143 @@
+{
+ "id": "4qEA3z6S5PI",
+ "created": "2026-12-11",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video hướng dẫn cách tối ưu hóa việc sử dụng trợ lý AI bằng cách cung cấp thông tin ngữ cảnh, lưu trữ trí nhớ hệ thống và tự động hóa công việc. Tác giả chia sẻ các phương pháp nâng cao hiệu suất làm việc như tạo kỹ năng lặp lại, kiểm thử kết quả và kết nối AI với các công cụ doanh nghiệp.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 12.68,
+   "d": 4.24,
+   "phrase": "coming from someone who",
+   "ipa": "/ˈkʌmɪŋ frəm ˈsʌmwʌn huː/",
+   "quote": "me, coming from someone who is heavily",
+   "meaning_vi": "xét từ kinh nghiệm của một người...",
+   "usage_vi": "Dùng để tạo độ tin cậy khi chia sẻ góc nhìn hoặc lời khuyên cá nhân trong IELTS Speaking Part 1 và Part 3.",
+   "example_en": "Coming from someone who has lived abroad for five years, adjusting to a new culture takes time.",
+   "example_vi": "Xét từ kinh nghiệm của một người đã sống ở nước ngoài 5 năm, việc thích nghi với văn hóa mới cần có thời gian."
+  },
+  {
+   "t": 115.28,
+   "d": 3.44,
+   "phrase": "game changer",
+   "ipa": "/ɡeɪm ˈtʃeɪndʒər/",
+   "quote": "feel like is an absolute game changer.",
+   "meaning_vi": "yếu tố làm thay đổi hoàn toàn cục diện",
+   "usage_vi": "Dùng khi nói về một công nghệ, sự kiện hoặc quyết định làm biến đổi hoàn toàn cách thức hoạt động hay cuộc sống.",
+   "example_en": "The introduction of remote work has been a real game changer for many modern families.",
+   "example_vi": "Việc áp dụng làm việc từ xa thực sự là một yếu tố làm thay đổi cuộc sống của nhiều gia đình hiện đại."
+  },
+  {
+   "t": 159.15,
+   "d": 3.56,
+   "phrase": "get into the weeds",
+   "ipa": "/ɡet ˈɪntə ðə wiːdz/",
+   "quote": "get into the weeds and really make you",
+   "meaning_vi": "đi sâu vào chi tiết phức tạp/tiểu tiết",
+   "usage_vi": "Dùng khi phân tích kỹ lưỡng các chi tiết nhỏ thay vì chỉ nhìn tổng quan.",
+   "example_en": "Before making a final decision on the project, we need to get into the weeds of the budget.",
+   "example_vi": "Trước khi đưa ra quyết định cuối cùng cho dự án, chúng ta cần đi sâu vào chi tiết ngân sách."
+  },
+  {
+   "t": 244.01,
+   "d": 3.76,
+   "phrase": "on the first go",
+   "ipa": "/ɑːn ðə fɜːrst ɡoʊ/",
+   "quote": "get the prompt right on the first go.",
+   "meaning_vi": "ngay ở lần thử đầu tiên",
+   "usage_vi": "Thường dùng trong văn nói tự nhiên khi mô tả việc hoàn thành một tác vụ mà không cần làm lại.",
+   "example_en": "It is completely normal if you don't pass your driving test on the first go.",
+   "example_vi": "Hoàn toàn bình thường nếu bạn không vượt qua kỳ thi lái xe ngay ở lần thử đầu tiên."
+  },
+  {
+   "t": 388.98,
+   "d": 3.4,
+   "phrase": "come into play",
+   "ipa": "/kʌm ˈɪntə pleɪ/",
+   "quote": "This is where skills come into play.",
+   "meaning_vi": "bắt đầu phát huy tác dụng / có ảnh hưởng đến",
+   "usage_vi": "Cụm từ C1 rất tốt cho IELTS Writing và Speaking để miêu tả các yếu tố bắt đầu tác động vào tình huống.",
+   "example_en": "Personal motivation comes into play when students face difficult academic challenges.",
+   "example_vi": "Động lực cá nhân sẽ phát huy tác dụng khi học sinh đối mặt với những thử thách học thuật khó khăn."
+  },
+  {
+   "t": 411.25,
+   "d": 3.28,
+   "phrase": "set out",
+   "ipa": "/set aʊt/",
+   "quote": "can follow everything you set out in the",
+   "meaning_vi": "đề ra, trình bày rõ ràng (quy tắc, kế hoạch)",
+   "usage_vi": "Dùng trong ngữ cảnh học thuật hoặc công việc để nói về việc vạch ra lộ trình, mục tiêu hay quy định.",
+   "example_en": "The agreement sets out clear guidelines for international trade standards.",
+   "example_vi": "Hiệp định đề ra các hướng dẫn rõ ràng cho các tiêu chuẩn thương mại quốc tế."
+  },
+  {
+   "t": 528.82,
+   "d": 4.04,
+   "phrase": "cross-check",
+   "ipa": "/ˈkrɔːs tʃek/",
+   "quote": "the future, it tests and cross checks to",
+   "meaning_vi": "đối chiếu, kiểm tra chéo",
+   "usage_vi": "Dùng trong công việc và nghiên cứu khi so sánh nhiều nguồn thông tin để bảo đảm tính chính xác.",
+   "example_en": "Researchers always cross-check their survey data with official national statistics.",
+   "example_vi": "Các nhà nghiên cứu luôn đối chiếu dữ liệu khảo sát của họ với thống kê chính thức của quốc gia."
+  },
+  {
+   "t": 598.94,
+   "d": 5.4,
+   "phrase": "highly curated",
+   "ipa": "/ˈhaɪli kjʊˈreɪtɪd/",
+   "quote": "It's very highly curated. I'm very picky",
+   "meaning_vi": "được chọn lọc vô cùng kỹ lưỡng",
+   "usage_vi": "Dùng để mô tả danh sách, bộ sưu tập, nội dung hoặc sản phẩm được sàng lọc theo tiêu chuẩn cao.",
+   "example_en": "The museum offers a highly curated selection of contemporary art pieces.",
+   "example_vi": "Bảo tàng trưng bày một bộ sưu tập nghệ thuật đương đại được chọn lọc vô cùng kỹ lưỡng."
+  },
+  {
+   "t": 653.44,
+   "d": 4.04,
+   "phrase": "immensely",
+   "ipa": "/ɪˈmensli/",
+   "quote": "What AI can be immensely, immensely",
+   "meaning_vi": "vô cùng, cực kỳ",
+   "usage_vi": "Trạng từ nâng cao thay thế cho 'very' hoặc 'extremely', giúp tăng điểm Lexical Resource trong IELTS.",
+   "example_en": "Learning a second language can be immensely beneficial for cognitive development.",
+   "example_vi": "Học ngôn ngữ thứ hai có thể cực kỳ có lợi cho sự phát triển trí tuệ."
+  },
+  {
+   "t": 812.04,
+   "d": 4.36,
+   "phrase": "faff",
+   "ipa": "/fæf/",
+   "quote": "faff. This saves so much time. Executer",
+   "meaning_vi": "sự phiền phức, tốn thời gian lặt vặt",
+   "usage_vi": "Từ lóng tự nhiên của Anh-Anh, dùng trong giao tiếp hàng ngày để chỉ những việc rắc rối không đáng có.",
+   "example_en": "Renewing a passport used to be a lot of faff, but now it is done mostly online.",
+   "example_vi": "Gia hạn hộ chiếu từng là một việc rất phiền phức, nhưng giờ đây chủ yếu làm trực tuyến."
+  },
+  {
+   "t": 865.06,
+   "d": 3.32,
+   "phrase": "takeaway",
+   "ipa": "/ˈteɪkəweɪ/",
+   "quote": "feel like there are a few takeaways that",
+   "meaning_vi": "bài học chính, kết luận cốt lõi",
+   "usage_vi": "Dùng để tóm tắt ý quan trọng nhất sau một bài giảng, cuộc họp hay trải nghiệm.",
+   "example_en": "The main takeaway from the seminar was the importance of continuous skill development.",
+   "example_vi": "Bài học chính rút ra từ buổi hội thảo là tầm quan trọng của việc liên tục phát triển kỹ năng."
+  },
+  {
+   "t": 869.78,
+   "d": 3.96,
+   "phrase": "fill in the gap",
+   "ipa": "/fɪl ɪn ðə ɡæp/",
+   "quote": "talk to it so it can fill in the gap.",
+   "meaning_vi": "bổ sung thông tin còn thiếu / lấp khoảng trống",
+   "usage_vi": "Thường dùng trong học tập và công việc khi bù đắp kiến thức hoặc dữ liệu chưa đầy đủ.",
+   "example_en": "Additional research was needed to fill in the gaps in their understanding of the disease.",
+   "example_vi": "Cần có thêm nghiên cứu để lấp đầy những khoảng trống trong hiểu biết của họ về căn bệnh này."
+  }
+ ]
+}

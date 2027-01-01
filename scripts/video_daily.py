@@ -81,7 +81,7 @@ def search(query, days):
 def details(ids):
     out = {}
     for i in range(0, len(ids), 50):
-        data = yt("videos", part="snippet,contentDetails,status,player", maxWidth=1280,
+        data = yt("videos", part="snippet,contentDetails,status,player,statistics", maxWidth=1280,
                   id=",".join(ids[i:i + 50]))
         for it in data.get("items", []):
             out[it["id"]] = it
@@ -139,6 +139,7 @@ def find_candidates(cfg, skip):
     doy = dt.date.today().timetuple().tm_yday
     per_row = {r["id"]: [] for r in cfg["rows"]}
     for row in cfg["rows"]:
+        per_row[row["id"]] += row.get("videos") or []      # do scripts/video_wishes.py đưa vào
         for handle, cid in (row.get("channels") or {}).items():
             try:
                 per_row[row["id"]] += channel_uploads(cid, int(cfg.get("uploads_per_channel", 12)))
@@ -209,8 +210,8 @@ def phrase_info(vid):
     return None
 
 
-def main() -> int:
-    cfg = load(SOURCES, None)
+def main(cfg=None) -> int:
+    cfg = cfg or load(SOURCES, None)
     if not cfg:
         print("Không đọc được video/sources.json")
         return 1

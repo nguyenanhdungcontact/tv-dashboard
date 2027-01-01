@@ -1,0 +1,132 @@
+{
+ "id": "S6m9xg7OyOc",
+ "created": "2027-01-01",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đánh giá chi tiết chiếc đồng hồ thông minh Pixel Watch 5 và so sánh nó với Galaxy Watch Ultra 2 cùng các dòng Garmin chuyên dụng. Dù sở hữu thiết kế chưa quá đột phá, Pixel Watch 5 vẫn chinh phục người dùng nhờ khả năng định vị GPS chính xác, thời lượng pin ấn tượng và tích hợp trí tuệ nhân tạo hỗ trợ tập luyện hiệu quả.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 12.84,
+   "d": 4.44,
+   "phrase": "middle ground",
+   "ipa": "/ˈmɪd.əl ɡraʊnd/",
+   "quote": "a great middle ground. And given they",
+   "meaning_vi": "giải pháp dung hòa, điểm cân bằng",
+   "usage_vi": "Dùng khi nói về một thỏa thuận hoặc sự kết hợp hợp lý giữa hai thái cực khác nhau.",
+   "example_en": "Finding a middle ground between work and personal life is essential for long-term health.",
+   "example_vi": "Tìm kiếm điểm cân bằng giữa công việc và đời sống cá nhân là điều thiết yếu cho sức khỏe lâu dài."
+  },
+  {
+   "t": 57.2,
+   "d": 2.32,
+   "phrase": "turn someone off",
+   "ipa": "/tɝːn ˈsʌm.wʌn ɑːf/",
+   "quote": "completely turn me off any product.",
+   "meaning_vi": "làm ai đó mất hứng, ngán ngẩm",
+   "usage_vi": "Dùng trong giao tiếp tự nhiên khi một yếu tố hoặc hành vi khiến bạn không còn thích một sản phẩm hay đối tượng nào đó.",
+   "example_en": "The steep price tag completely turned me off buying the new flagship smartphone.",
+   "example_vi": "Mức giá quá đắt đỏ đã làm tôi hoàn toàn mất hứng mua chiếc điện thoại thông minh cao cấp mới."
+  },
+  {
+   "t": 81.12,
+   "d": 5.0,
+   "phrase": "a wolf in sheep's clothing",
+   "ipa": "/ə wʊlf ɪn ʃiːps ˈkloʊ.ðɪŋ/",
+   "quote": "a wolf in sheep's clothing. So for much",
+   "meaning_vi": "vỏ bọc đơn giản nhưng ẩn chứa sức mạnh/bản chất bất ngờ bên trong",
+   "usage_vi": "Thành ngữ mô tả thứ gì đó nhìn bên ngoài có vẻ hiền lành, bình thường nhưng thực chất lại rất mạnh mẽ hoặc nguy hiểm.",
+   "example_en": "Although this compact laptop looks basic, its ultra-fast processor makes it a wolf in sheep's clothing.",
+   "example_vi": "Mặc dù chiếc máy tính xách tay nhỏ gọn này trông khá bình thường, bộ vi xử lý cực nhanh khiến nó thực sự là một con sói trong bọc cừu."
+  },
+  {
+   "t": 98.52,
+   "d": 2.35,
+   "phrase": "out of place",
+   "ipa": "/aʊt əv pleɪs/",
+   "quote": "larger one doesn't look miles out of place.",
+   "meaning_vi": "lạc quẻ, không hợp hoàn cảnh",
+   "usage_vi": "Dùng khi mô tả một vật thể hoặc con người không ăn nhập với môi trường hoặc kích thước xung quanh.",
+   "example_en": "Wearing a formal suit to a beach barbecue made him feel completely out of place.",
+   "example_vi": "Mặc một bộ com-plê trang trọng đến tiệc nướng trên bờ biển khiến anh ấy cảm thấy hoàn toàn lạc quẻ."
+  },
+  {
+   "t": 107.6,
+   "d": 3.24,
+   "phrase": "cough up",
+   "ipa": "/kɑːf ʌp/",
+   "quote": "watch, and then you'll have to cough up",
+   "meaning_vi": "miễn cưỡng chi tiền, móc túi trả tiền",
+   "usage_vi": "Cụm động từ thân mật dùng khi phải chi trả một khoản tiền ngoài dự kiến hoặc không mấy tự nguyện.",
+   "example_en": "Subscribers had to cough up an extra monthly fee to access high-definition video streaming.",
+   "example_vi": "Người đăng ký đã phải miễn cưỡng trả thêm một khoản phí hằng tháng để truy cập dịch vụ phát video độ phân giải cao."
+  },
+  {
+   "t": 322.26,
+   "d": 4.9,
+   "phrase": "take something with a grain of salt",
+   "ipa": "/teɪk ˈsʌm.θɪŋ wɪð ə ɡreɪn əv sɑːlt/",
+   "quote": "[music] take what LLMs output with a mountain of salt, and go and verify it,",
+   "meaning_vi": "tiếp nhận thông tin với sự hoài nghi, cần kiểm chứng",
+   "usage_vi": "Rất hữu ích trong IELTS Speaking Part 3 khi thảo luận về tin tức, lời khuyên trực tuyến hoặc quảng cáo.",
+   "example_en": "You should take fitness tips on social media with a grain of salt until you consult a certified trainer.",
+   "example_vi": "Bạn nên tiếp nhận các mẹo thể hình trên mạng xã hội với sự ngờ vực cho đến khi tham khảo ý kiến huấn luyện viên được cấp chứng chỉ."
+  },
+  {
+   "t": 354.2,
+   "d": 3.6,
+   "phrase": "stumbling block",
+   "ipa": "/ˈstʌm.blɪŋ blɑːk/",
+   "quote": "a stumbling block for many people who",
+   "meaning_vi": "chướng ngại vật, rào cản cản trở tiến độ",
+   "usage_vi": "Danh từ ghép rất hay dùng trong cả IELTS Speaking và Writing khi phân tích nguyên nhân của khó khăn.",
+   "example_en": "A lack of confidence is often the main stumbling block when learning to speak a foreign language.",
+   "example_vi": "Thiếu tự tin thường là rào cản chính khi học nói một ngoại ngữ."
+  },
+  {
+   "t": 469.0,
+   "d": 3.24,
+   "phrase": "catch someone off guard",
+   "ipa": "/kætʃ ˈsʌm.wʌn ɑːf ɡɑːrd/",
+   "quote": "completely caught me off guard, and I'm",
+   "meaning_vi": "làm ai đó bất ngờ, không kịp chuẩn bị",
+   "usage_vi": "Dùng khi một sự kiện hoặc tính năng diễn ra bất ngờ vượt khỏi dự đoán của bạn.",
+   "example_en": "The sudden drop in temperature caught the outdoor campers completely off guard.",
+   "example_vi": "Nhiệt độ giảm đột ngột đã khiến những người cắm trại ngoài trời hoàn toàn bị bất ngờ."
+  },
+  {
+   "t": 492.04,
+   "d": 3.48,
+   "phrase": "behind a paywall",
+   "ipa": "/bɪˈhaɪnd ə ˈpeɪ.wɑːl/",
+   "quote": "locking its best feature behind a paywall. [music] So, that was never",
+   "meaning_vi": "bị khóa sau bức tường thu phí",
+   "usage_vi": "Thuật ngữ hiện đại dùng trong chủ đề công nghệ, truyền thông để nói về nội dung/tính năng yêu cầu nộp tiền mới dùng được.",
+   "example_en": "Many in-depth analytical articles are now placed behind a paywall by news agencies.",
+   "example_vi": "Nhiều bài báo phân tích chuyên sâu hiện nay đã bị các cơ quan báo chí đặt sau tường thu phí."
+  },
+  {
+   "t": 514.16,
+   "d": 4.4,
+   "phrase": "say it all",
+   "ipa": "/seɪ ɪt ɑːl/",
+   "quote": "Pixel Watch should say [music] it all,",
+   "meaning_vi": "nói lên tất cả, minh chứng quá rõ ràng",
+   "usage_vi": "Dùng khi một hành động, con số hoặc thực tế tự nó đã minh chứng đầy đủ mà không cần lời giải thích thêm.",
+   "example_en": "The overwhelming number of positive reviews for this restaurant says it all.",
+   "example_vi": "Số lượng đánh giá tích cực áp đảo dành cho nhà hàng này đã nói lên tất cả."
+  },
+  {
+   "t": 535.8,
+   "d": 5.16,
+   "phrase": "have something on one's hands",
+   "ipa": "/hæv ˈsʌm.θɪŋ ɑːn wʌnz hændz/",
+   "quote": "[music] and you might have something seriously special on your hands.",
+   "meaning_vi": "nắm trong tay một sản phẩm/cơ hội đầy tiềm năng",
+   "usage_vi": "Thường đi kèm các tính từ như 'special', 'great' để chỉ việc đang sở hữu một sản phẩm hoặc giải pháp rất hứa hẹn.",
+   "example_en": "If the developers fix these minor software bugs, they will have a truly remarkable product on their hands.",
+   "example_vi": "Nếu các nhà phát triển sửa được những lỗi phần mềm nhỏ này, họ sẽ nắm trong tay một sản phẩm thực sự xuất sắc."
+  }
+ ]
+}

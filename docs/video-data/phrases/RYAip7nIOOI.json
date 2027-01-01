@@ -1,0 +1,132 @@
+{
+ "id": "RYAip7nIOOI",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video đưa người xem theo chân chuyến du lịch một ngày tại Kamakura, khám phá các món ăn đường phố hấp dẫn và ẩm thực địa phương. Bên cạnh đó, du khách còn được tham quan các di tích lịch sử và văn hóa nổi tiếng như Đại Phật, đền Tsurugaoka Hachimangu và chùa Hasedera.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 28.96,
+   "d": 4.4,
+   "phrase": "day trip destination",
+   "ipa": "/deɪ trɪp ˌdɛstəˈneɪʃən/",
+   "quote": "Kamakura is actually quite a popular day trip destination from Tokyo because it only",
+   "meaning_vi": "địa điểm du lịch đi về trong ngày",
+   "usage_vi": "Dùng khi nói về một địa danh thích hợp để đi tham quan và quay về trong ngày, rất hữu ích cho chủ đề Travel trong IELTS Speaking.",
+   "example_en": "Kamakura is an ideal day trip destination for tourists staying in Tokyo.",
+   "example_vi": "Kamakura là một địa điểm du lịch đi về trong ngày lý tưởng cho du khách lưu trú tại Tokyo."
+  },
+  {
+   "t": 64.88,
+   "d": 5.56,
+   "phrase": "have links to",
+   "ipa": "/hæv lɪŋks tu/",
+   "quote": "because it enshrines an ancient emperor and it has links to the founding of the Kamakura government.",
+   "meaning_vi": "có mối liên hệ / kết nối với",
+   "usage_vi": "Dùng để diễn tả mối quan hệ lịch sử, địa lý hoặc tổ chức giữa hai đối tượng; thích hợp dùng trong cả IELTS Speaking và Writing.",
+   "example_en": "The ancient temple has strong links to the founding of the dynasty.",
+   "example_vi": "Ngôi chùa cổ có mối liên hệ sâu sắc với sự thành lập của triều đại."
+  },
+  {
+   "t": 162.68,
+   "d": 3.96,
+   "phrase": "I've got to admit",
+   "ipa": "/aɪv ɡɑt tu ədˈmɪt/",
+   "quote": "And I've got to admit this one does actually smell a lot like a donut.",
+   "meaning_vi": "tôi phải thừa nhận rằng",
+   "usage_vi": "Cụm từ nối (discourse marker) dùng khi đưa ra nhận xét thật thà hoặc thừa nhận một sự thật bất ngờ trong văn nói tự nhiên.",
+   "example_en": "I've got to admit, the local street food exceeded all my expectations.",
+   "example_vi": "Tôi phải thừa nhận rằng món ăn đường phố địa phương đã vượt xa mọi mong đợi của tôi."
+  },
+  {
+   "t": 233.96,
+   "d": 6.68,
+   "phrase": "date back to",
+   "ipa": "/deɪt bæk tu/",
+   "quote": "This statue is made of bronze and it actually dates back to the year 1252",
+   "meaning_vi": "có từ thời / bắt nguồn từ",
+   "usage_vi": "Cụm động từ phổ biến dùng để miêu tả tuổi đời hoặc nguồn gốc thời gian của di tích, công trình kiến trúc hoặc truyền thống.",
+   "example_en": "This wooden structure dates back to the 15th century.",
+   "example_vi": "Công trình kiến trúc bằng gỗ này có từ thế kỷ 15."
+  },
+  {
+   "t": 246.56,
+   "d": 5.76,
+   "phrase": "wash away",
+   "ipa": "/wɑʃ əˈweɪ/",
+   "quote": "was washed away hundreds of years ago in a tsunami. So it just stands out in",
+   "meaning_vi": "cuốn trôi",
+   "usage_vi": "Dùng khi mô tả sức nước (lũ lụt, sóng thần) phá hủy hoặc làm di dời một công trình, vật thể.",
+   "example_en": "The original bridge was washed away during a severe flood.",
+   "example_vi": "Cây cầu ban đầu đã bị cuốn trôi trong một đợt lũ lụt nghiêm trọng."
+  },
+  {
+   "t": 252.32,
+   "d": 4.56,
+   "phrase": "in the open air",
+   "ipa": "/ɪn ðə ˈoʊpən ɛr/",
+   "quote": "the open air now. Buddhist statues often have different characteristics to them",
+   "meaning_vi": "ở ngoài trời",
+   "usage_vi": "Dùng để diễn tả một hoạt động hoặc bức tượng, công trình nằm ở không gian ngoài trời thay vì trong nhà.",
+   "example_en": "They decided to hold the musical concert in the open air.",
+   "example_vi": "Họ quyết định tổ chức buổi hòa nhạc ở ngoài trời."
+  },
+  {
+   "t": 256.88,
+   "d": 4.76,
+   "phrase": "be to do with",
+   "ipa": "/bi tu du wɪð/",
+   "quote": "like their hand positions which are called mudra and this one is to do with rebirth.",
+   "meaning_vi": "liên quan đến",
+   "usage_vi": "Cụm từ tự nhiên trong giao tiếp dùng để giải thích ý nghĩa hoặc sự liên quan của một đặc điểm, biểu tượng.",
+   "example_en": "This symbol is to do with peace and harmony in Buddhist culture.",
+   "example_vi": "Biểu tượng này liên quan đến sự hòa bình và thanh thản trong văn hóa Phật giáo."
+  },
+  {
+   "t": 353.12,
+   "d": 7.59,
+   "phrase": "just in time for",
+   "ipa": "/ʤʌst ɪn taɪm fɔr/",
+   "quote": "We're just in time for the hydrangeas. Look, they're so pretty!",
+   "meaning_vi": "vừa kịp lúc cho",
+   "usage_vi": "Dùng khi đến một vị trí hoặc làm việc gì đúng vào dịp bắt đầu một sự kiện, thời điểm hoa nở hoặc mùa lễ hội.",
+   "example_en": "We arrived at the park just in time for the cherry blossom festival.",
+   "example_vi": "Chúng tôi đến công viên vừa kịp lúc cho lễ hội hoa anh đào."
+  },
+  {
+   "t": 430.16,
+   "d": 6.24,
+   "phrase": "renovate",
+   "ipa": "/ˈrɛnəˌveɪt/",
+   "quote": "but they've renovated it to look very beautifully modern.",
+   "meaning_vi": "cải tạo, tu sửa lại",
+   "usage_vi": "Động từ C1/B2 dùng khi nói về việc trùng tu, sửa sang lại nhà cửa hoặc công trình cổ cho đẹp và hiện đại hơn.",
+   "example_en": "The owners renovated the historic building while keeping its original charm.",
+   "example_vi": "Chủ sở hữu đã cải tạo tòa nhà lịch sử mà vẫn giữ được nét quyến rũ ban đầu."
+  },
+  {
+   "t": 451.0,
+   "d": 2.16,
+   "phrase": "go really well with",
+   "ipa": "/ɡoʊ ˈrɪəli wɛl wɪð/",
+   "quote": "It goes really well with the cheese.",
+   "meaning_vi": "rất hợp với",
+   "usage_vi": "Dùng để miêu tả sự kết hợp ăn ý giữa các thành phần món ăn, hương vị hoặc phong cách thời trang.",
+   "example_en": "The fresh seafood sauce goes really well with handmade noodles.",
+   "example_vi": "Nước sốt hải sản tươi rất hợp với mì làm thủ công."
+  },
+  {
+   "t": 482.12,
+   "d": 5.6,
+   "phrase": "pretty full",
+   "ipa": "/ˈprɪti fʊl/",
+   "quote": "Oh my gosh. Okay, I'm pretty full now. So, let's head back to the station.",
+   "meaning_vi": "khá no",
+   "usage_vi": "Cụm từ quen thuộc trong tiếng Anh giao tiếp hàng ngày dùng sau khi ăn uống nhiều món.",
+   "example_en": "After trying five different food stalls, I am pretty full.",
+   "example_vi": "Sau khi thử năm gian hàng ẩm thực khác nhau, tôi đã khá no rồi."
+  }
+ ]
+}

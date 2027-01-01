@@ -1,0 +1,132 @@
+{
+ "id": "LnyEUabe7Jg",
+ "created": "2027-01-01",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giới thiệu tính năng Dashboards mới của Notion, giải thích cách tính năng này giúp tạo các giao diện quản lý dữ liệu trực quan và đồng bộ thay đổi trên toàn hệ thống một cách hiệu quả. Tác giả cũng làm rõ lý do Notion đưa tính năng này vào gói Business đắt tiền, chủ yếu do chi phí tính toán hệ thống lớn và chiến lược kinh doanh.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 37.4,
+   "d": 4.58,
+   "phrase": "keen-eyed",
+   "ipa": "/ˌkiːn ˈaɪd/",
+   "quote": "The keen-eyed among you will be probably already ahead of me",
+   "meaning_vi": "tinh mắt, tinh ý",
+   "usage_vi": "Dùng để miêu tả người có khả năng quan sát tốt, nhanh chóng nhận ra chi tiết nhỏ hoặc sự thay đổi.",
+   "example_en": "A keen-eyed reviewer quickly noticed the small typo on the official poster.",
+   "example_vi": "Một người đánh giá tinh mắt đã nhanh chóng nhận ra lỗi chính tả nhỏ trên áp phích chính thức."
+  },
+  {
+   "t": 66.12,
+   "d": 3.96,
+   "phrase": "notable exception",
+   "ipa": "/ˈnoʊtəbəl ɪkˈsɛpʃən/",
+   "quote": "new functionality to Notion, uh, with one notable exception that I am going to talk",
+   "meaning_vi": "ngoại lệ đáng chú ý",
+   "usage_vi": "Dùng trong văn viết và nói trang trọng (rất tốt cho IELTS) khi chỉ ra một trường hợp đặc biệt khác hẳn với quy luật chung.",
+   "example_en": "Most staff members work from the office, with the notable exception of the remote design team.",
+   "example_vi": "Hầu hết nhân viên làm việc tại văn phòng, ngoại trừ một ngoại lệ đáng chú ý là đội ngũ thiết kế làm việc từ xa."
+  },
+  {
+   "t": 220.66,
+   "d": 2.24,
+   "phrase": "to one's heart's content",
+   "ipa": "/tu wʌnz hɑːrts kənˈtɛnt/",
+   "quote": "make all the changes that I want to my heart's content.",
+   "meaning_vi": "thỏa thích, làm bao nhiêu tùy thích",
+   "usage_vi": "Thành ngữ tự nhiên dùng trong Speaking khi miêu tả việc bạn được làm điều gì đó hoàn toàn tự do và không bị giới hạn.",
+   "example_en": "Once the exam season was over, we slept and played video games to our heart's content.",
+   "example_vi": "Sau khi mùa thi kết thúc, chúng tôi đã ngủ và chơi điện tử thỏa thích."
+  },
+  {
+   "t": 249.4,
+   "d": 4.96,
+   "phrase": "in real time",
+   "ipa": "/ɪn rɪəl taɪm/",
+   "quote": "can see what I mean, and you can actually see me build it in real time. So here in this",
+   "meaning_vi": "theo thời gian thực, ngay lập tức",
+   "usage_vi": "Cụm từ phổ biến trong công nghệ và công việc để diễn tả sự việc diễn ra đồng thời với lúc thao tác.",
+   "example_en": "The collaborative tool allows team members to edit documents in real time during meetings.",
+   "example_vi": "Công cụ cộng tác cho phép các thành viên trong đội chỉnh sửa tài liệu theo thời gian thực trong cuộc họp."
+  },
+  {
+   "t": 438.06,
+   "d": 5.32,
+   "phrase": "the crux of something",
+   "ipa": "/ðə krʌks əv ˈsʌmθɪŋ/",
+   "quote": "duplicate it if you want, just like that. So that's really the crux of what dashboards are.",
+   "meaning_vi": "mẩu chốt, cốt lõi của vấn đề",
+   "usage_vi": "Cụm từ C1/C2 cao cấp giúp tăng điểm IELTS Speaking Part 3 và Writing khi muốn nêu lên điểm quan trọng nhất của vấn đề.",
+   "example_en": "The crux of the argument is whether artificial intelligence will replace human jobs.",
+   "example_vi": "Mấu chốt của tranh luận là liệu trí tuệ nhân tạo có thay thế công việc của con người hay không."
+  },
+  {
+   "t": 497.46,
+   "d": 4.66,
+   "phrase": "a mouthful",
+   "ipa": "/ə ˈmaʊθfʊl/",
+   "quote": "And you are probably seeing with that mouthful that I just gave you why I saved",
+   "meaning_vi": "cụm từ dài dòng, khó đọc",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi muốn nhận xét một thuật ngữ hay tên gọi quá dài và phức tạp để nói.",
+   "example_en": "The official title of the organization is quite a mouthful, so everyone just uses its acronym.",
+   "example_vi": "Tên chính thức của tổ chức này khá dài dòng và khó đọc, nên mọi người chỉ dùng tên viết tắt."
+  },
+  {
+   "t": 531.56,
+   "d": 4.36,
+   "phrase": "turn something on its head",
+   "ipa": "/tɜːrn ˈsʌmθɪŋ ɑːn ɪts hɛd/",
+   "quote": "Dashboards completely turn that on its head because you can now, and I'm just going to",
+   "meaning_vi": "đảo ngược hoàn toàn, làm thay đổi triệt để",
+   "usage_vi": "Thành ngữ ấn tượng dùng khi một ý tưởng hay công nghệ mới làm thay đổi hoàn toàn cách nghĩ hoặc cách làm truyền thống.",
+   "example_en": "Smartphone technology turned the photography industry completely on its head.",
+   "example_vi": "Công nghệ điện thoại thông minh đã làm thay đổi hoàn toàn ngành công nghiệp nhiếp ảnh."
+  },
+  {
+   "t": 737.53,
+   "d": 3.13,
+   "phrase": "propagate to",
+   "ipa": "/ˈprɑːpəɡeɪt tuː/",
+   "quote": "in the future, those changes are not going to propagate",
+   "meaning_vi": "lan truyền, tự động cập nhật sang",
+   "usage_vi": "Từ vựng chuyên ngành công nghệ/văn phòng diễn tả việc một sự thay đổi ở một nơi tự động áp dụng lên toàn bộ hệ thống.",
+   "example_en": "When you update your primary profile details, the changes will automatically propagate to all connected accounts.",
+   "example_vi": "Khi bạn cập nhật thông tin hồ sơ chính, các thay đổi sẽ tự động cập nhật sang tất cả các tài khoản liên kết."
+  },
+  {
+   "t": 872.94,
+   "d": 4.04,
+   "phrase": "a carrot to dangle",
+   "ipa": "/ə ˈkærət tu ˈdæŋɡəl/",
+   "quote": "It was just yet another sort of carrot to dangle to get people to upgrade.",
+   "meaning_vi": "món mồi nhử, phần thưởng khuyến khích",
+   "usage_vi": "Thành ngữ nói về một quyền lợi được đưa ra để thu hút hoặc thúc đẩy ai đó thực hiện hành động (như nâng cấp dịch vụ, tăng năng suất).",
+   "example_en": "The company offered a year-end bonus as a carrot to dangle to boost employee performance.",
+   "example_vi": "Công ty đã đưa ra khoản tiền thưởng cuối năm như một món mồi nhử để thúc đẩy hiệu suất của nhân viên."
+  },
+  {
+   "t": 888.44,
+   "d": 3.48,
+   "phrase": "computationally expensive",
+   "ipa": "/ˌkɑːmpjəˈteɪʃənəli ɪkˈspɛnsɪv/",
+   "quote": "computationally expensive to run, to say the least.",
+   "meaning_vi": "tốn nhiều năng lực xử lý máy tính",
+   "usage_vi": "Thuật ngữ chuyên ngành công nghệ dùng để tả các tác vụ phần mềm đòi hỏi máy chủ phải tính toán rất nhiều dữ liệu.",
+   "example_en": "Training large language models is computationally expensive and requires high-performance hardware.",
+   "example_vi": "Việc huấn luyện các mô hình ngôn ngữ lớn rất tốn năng lực xử lý máy tính và đòi hỏi phần cứng hiệu năng cao."
+  },
+  {
+   "t": 975.22,
+   "d": 1.7,
+   "phrase": "be incentivized to",
+   "ipa": "/bi ɪnˈsɛntɪvaɪzd tu/",
+   "quote": "people are going to be incentivized to do so.",
+   "meaning_vi": "được khuyến khích / có động lực làm gì",
+   "usage_vi": "Từ vựng trang trọng rất hay dùng trong IELTS Writing Task 2 hoặc môi trường doanh nghiệp khi nói về động lực thực hiện công việc.",
+   "example_en": "Employees are heavily incentivized to reach their targets through monthly reward programs.",
+   "example_vi": "Nhân viên rất được khuyến khích đạt mục tiêu thông qua các chương trình thưởng hàng tháng."
+  }
+ ]
+}

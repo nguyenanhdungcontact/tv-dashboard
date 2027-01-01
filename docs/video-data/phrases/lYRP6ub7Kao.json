@@ -1,0 +1,143 @@
+{
+ "id": "lYRP6ub7Kao",
+ "created": "2027-01-01",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video tổng hợp 20 siêu dự án xây dựng và hạ tầng đáng chú ý nhất trên thế giới dự kiến hoàn thành hoặc đạt mốc quan trọng vào năm 2027. Từ những tòa nhà cao tầng, đường hầm xuyên biển cho đến trạm không gian và trung tâm dữ liệu AI, các công trình thể hiện quy mô ấn tượng bất chấp nhiều thách thức về tiến độ và ngân sách.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 13.64,
+   "d": 4.64,
+   "phrase": "show no signs of",
+   "ipa": "/ʃoʊ noʊ saɪnz ʌv/",
+   "quote": "on the planet, and the world's greatest industry shows no signs of slowing down",
+   "meaning_vi": "không có dấu hiệu dừng lại hoặc giảm bớt",
+   "usage_vi": "Dùng khi mô tả một xu hướng, hiện tượng hoặc hoạt động tiếp tục diễn ra mạnh mẽ.",
+   "example_en": "Despite economic challenges, the demand for green energy shows no signs of slowing down.",
+   "example_vi": "Dù gặp nhiều thách thức kinh tế, nhu cầu về năng lượng xanh vẫn không có dấu hiệu hạ nhiệt."
+  },
+  {
+   "t": 57.2,
+   "d": 6.8,
+   "phrase": "a roller coaster",
+   "ipa": "/ə ˈroʊlər ˌkoʊstər/",
+   "quote": "It has been quite the roller coaster. Construction resumed for what should be the final time in 2025,",
+   "meaning_vi": "trải nghiệm đầy thăng trầm, biến động",
+   "usage_vi": "Dùng hình ảnh chuyến tàu cao tốc để miêu tả quá trình phát triển trồi sụt, gặp nhiều sóng gió.",
+   "example_en": "Managing a startup during the pandemic was a total roller coaster for our team.",
+   "example_vi": "Quản lý một công ty khởi nghiệp trong thời kỳ đại dịch là một trải nghiệm đầy thăng trầm đối với đội ngũ của chúng tôi."
+  },
+  {
+   "t": 194.79,
+   "d": 6.2,
+   "phrase": "ramp up",
+   "ipa": "/ræmp ʌp/",
+   "quote": "some 7 million square ft is going to be dedicated to ramping up production of Tesla's Optimus robot",
+   "meaning_vi": "đẩy mạnh, tăng cường (sản xuất, hoạt động)",
+   "usage_vi": "Rất phổ biến trong môi trường doanh nghiệp hoặc chủ đề IELTS Work/Business khi tăng quy mô sản xuất.",
+   "example_en": "The tech company plans to ramp up production of its new smartphone next quarter.",
+   "example_vi": "Công ty công nghệ dự định đẩy mạnh sản xuất dòng điện thoại thông minh mới trong quý tới."
+  },
+  {
+   "t": 219.35,
+   "d": 5.04,
+   "phrase": "only time will tell",
+   "ipa": "/ˈoʊnli taɪm wɪl tɛl/",
+   "quote": "only time will tell if Tesla's Cyberpunk vision of the future holds up to stress testing.",
+   "meaning_vi": "thời gian mới có thể trả lời / chưa thể nói trước",
+   "usage_vi": "Dùng khi bạn nghi ngờ hoặc chưa thể khẳng định tính hiệu quả của một ý tưởng/chính sách trong tương lai.",
+   "example_en": "Whether this new economic policy will curb inflation, only time will tell.",
+   "example_vi": "Liệu chính sách kinh tế mới này có kiểm soát được lạm phát hay không, chỉ thời gian mới có câu trả lời."
+  },
+  {
+   "t": 271.29,
+   "d": 6.4,
+   "phrase": "be on track to",
+   "ipa": "/bi ɑn træk tu/",
+   "quote": "the centre's big switch-on is still on track to take place in a few months time. Those strong feelings",
+   "meaning_vi": "đang đi đúng hướng / đúng tiến độ để đạt được",
+   "usage_vi": "Dùng trong báo cáo công việc hoặc IELTS Speaking để nói về kế hoạch đang diễn ra thuận lợi.",
+   "example_en": "The infrastructure project is on track to finish before the rainy season starts.",
+   "example_vi": "Dự án hạ tầng đang đúng tiến độ để hoàn thành trước khi mùa mưa bắt đầu."
+  },
+  {
+   "t": 386.84,
+   "d": 5.78,
+   "phrase": "blow through",
+   "ipa": "/bloʊ θru/",
+   "quote": "cities of the state with what would be the fastest rail line in the United States, but it's blown right through the money allocated and…",
+   "meaning_vi": "ngốn hết, tiêu tốn hết (tiền bạc, ngân sách)",
+   "usage_vi": "Dùng trong ngữ cảnh tiêu xài ngân sách cực kỳ nhanh chóng và thường vượt mức cho phép.",
+   "example_en": "The movie production blew through its initial budget within just two months.",
+   "example_vi": "Đoàn làm phim đã ngốn sạch ngân sách ban đầu chỉ trong vòng hai tháng."
+  },
+  {
+   "t": 457.84,
+   "d": 4.84,
+   "phrase": "light at the end of the tunnel",
+   "ipa": "/laɪt æt ðə ɛnd ʌv ðə ˈtʌnəl/",
+   "quote": "it looks like this reset could work, and that there may now be some lights at the end of the rail tunnel. To be fair,…",
+   "meaning_vi": "ánh sáng cuối đường hầm (tín hiệu hy vọng sau khó khăn)",
+   "usage_vi": "Thành ngữ thích hợp cho bài thi nói IELTS khi thảo luận về việc giải quyết khó khăn prolonged.",
+   "example_en": "After months of tough negotiations, we finally see the light at the end of the tunnel.",
+   "example_vi": "Sau nhiều tháng đàm phán căng thẳng, cuối cùng chúng tôi cũng thấy ánh sáng cuối đường hầm."
+  },
+  {
+   "t": 503.26,
+   "d": 6.32,
+   "phrase": "in dire need of",
+   "ipa": "/ɪn daɪər nid ʌv/",
+   "quote": "in dire need of a more convenient metro system. Just kidding, we're only halfway through.",
+   "meaning_vi": "đang rất cần / thiếu hụt nghiêm trọng",
+   "usage_vi": "Cụm từ C1 rất ăn điểm trong IELTS Writing Task 2 khi nói về nhu cầu cấp thiết nâng cấp dịch vụ, hạ tầng.",
+   "example_en": "The public transportation system in this city is in dire need of modernization.",
+   "example_vi": "Hệ thống giao thông công cộng ở thành phố này đang rất cần được hiện đại hóa."
+  },
+  {
+   "t": 607.44,
+   "d": 5.1,
+   "phrase": "contentious",
+   "ipa": "/kənˈtɛnʃəs/",
+   "quote": "even contentious enough to be the subject of a 2011 referendum where locals voted for the state",
+   "meaning_vi": "gây tranh cãi gay gắt",
+   "usage_vi": "Tính từ nâng cao dùng để miêu tả một chính sách, chủ đề hoặc quyết định khiến dư luận chia rẽ.",
+   "example_en": "Housing price control remains a highly contentious issue among lawmakers.",
+   "example_vi": "Việc kiểm soát giá nhà ở vẫn là một vấn đề gây tranh cãi gay gắt giữa các nhà lập pháp."
+  },
+  {
+   "t": 771.98,
+   "d": 5.28,
+   "phrase": "cash to burn",
+   "ipa": "/kæʃ tu bɜrn/",
+   "quote": "So, if you've got cash to burn and no fear of heights, keep an eye on those listings. Over",
+   "meaning_vi": "có rất nhiều tiền để chi tiêu xa xỉ",
+   "usage_vi": "Cụm thành ngữ khẩu ngữ tự nhiên khi mô tả những người giàu có thoải mái vung tiền.",
+   "example_en": "You don't need to have cash to burn to enjoy a memorable vacation abroad.",
+   "example_vi": "Bạn không cần phải có dư dả tiền bạc mới có thể tận hưởng một kỳ nghỉ đáng nhớ ở nước ngoài."
+  },
+  {
+   "t": 809.18,
+   "d": 3.4,
+   "phrase": "rack up",
+   "ipa": "/ræk ʌp/",
+   "quote": "Although, it's probably not going to do much for the stress of being delayed and racking",
+   "meaning_vi": "tích lũy / gánh chịu một lượng lớn (chi phí, nợ nần)",
+   "usage_vi": "Thường đi với nợ (debt), chi phí (costs) hoặc điểm số/thành tích (points/victories).",
+   "example_en": "Delays in construction caused the firm to rack up millions in extra expenses.",
+   "example_vi": "Việc chậm trễ xây dựng khiến công ty phải gánh thêm hàng triệu đô chi phí phát sinh."
+  },
+  {
+   "t": 852.14,
+   "d": 8.84,
+   "phrase": "knock-on effect",
+   "ipa": "/ˈnɑkˌɑn ɪˈfɛkt/",
+   "quote": "date in late 2027, the knock-on effect from COVID delays could push that back to 2028 or even 2029.",
+   "meaning_vi": "hệ lụy dây chuyền / hiệu ứng domino",
+   "usage_vi": "Cụm danh từ ăn điểm cao trong IELTS Writing khi phân tích tác động gián tiếp của một vấn đề.",
+   "example_en": "The strike at the main port had a knock-on effect on supply chains nationwide.",
+   "example_vi": "Cuộc đình công tại cảng chính đã gây ra hệ lụy dây chuyền đến chuỗi cung ứng trên toàn quốc."
+  }
+ ]
+}

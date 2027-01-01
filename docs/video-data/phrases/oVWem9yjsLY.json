@@ -1,0 +1,132 @@
+{
+ "id": "oVWem9yjsLY",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Bài diễn thuyết giải thích lý do điện thoại di động trở thành bàn tay thứ ba tích tụ vi khuẩn, gây ra nguy cơ nhiễm khuẩn nghiêm trọng trong bệnh viện và đời sống. Tác giả kêu gọi một sự thay đổi tư duy về vệ sinh và đề xuất áp dụng rộng rãi các giải pháp khử trùng điện thoại tự động bằng tia UV-C.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 36.44,
+   "d": 4.24,
+   "phrase": "sweep someone's legs out from under them",
+   "ipa": "/swiːp ˈsʌmwʌnz lɛɡz aʊt frəm ˈʌndər ðɛm/",
+   "quote": "I felt like someone had just swept my legs out from under me.",
+   "meaning_vi": "làm ai đó hoàn toàn bàng hoàng, choáng váng",
+   "usage_vi": "Dùng để diễn tả cảm giác sốc hoặc mất phương hướng đột ngột khi gặp một tình huống ngoài dự tính.",
+   "example_en": "The sudden news of the company's closure swept the legs out from under the employees.",
+   "example_vi": "Tin tức đột ngột về việc công ty đóng cửa đã làm toàn bộ nhân viên hoàn toàn bàng hoàng."
+  },
+  {
+   "t": 77.96,
+   "d": 2.72,
+   "phrase": "in someone's defense",
+   "ipa": "/ɪn ˈsʌmwʌnz dɪˈfɛns/",
+   "quote": "In my defense, and I couldn't help it,",
+   "meaning_vi": "để biện hộ cho ai đó",
+   "usage_vi": "Dùng để đưa ra lý do bào chữa nhằm giảm bớt sự trách móc hoặc phán xét dành cho một hành động.",
+   "example_en": "In his defense, he was never trained to handle such complex medical equipment.",
+   "example_vi": "Để biện hộ cho anh ấy, anh ấy chưa bao giờ được đào tạo để vận hành thiết bị y tế phức tạp như vậy."
+  },
+  {
+   "t": 84.0,
+   "d": 2.32,
+   "phrase": "hitch a ride",
+   "ipa": "/hɪtʃ ə raɪd/",
+   "quote": "that had just hitched a ride on those phones",
+   "meaning_vi": "đi nhờ xe; bám theo để di chuyển",
+   "usage_vi": "Dùng theo nghĩa đen là đi quá giang, hoặc nghĩa bóng chỉ vi khuẩn/mầm bệnh bám vào vật khác để di chuyển.",
+   "example_en": "Harmful bacteria can easily hitch a ride on dirty shoes into living areas.",
+   "example_vi": "Vi khuẩn có hại có thể dễ dàng bám theo giày bẩn để đi vào các khu vực sinh hoạt."
+  },
+  {
+   "t": 130.84,
+   "d": 1.72,
+   "phrase": "drop out of mind",
+   "ipa": "/drɑːp aʊt əv maɪnd/",
+   "quote": "it dropped out of mind.",
+   "meaning_vi": "bị quên đi, rơi vào quên lãng",
+   "usage_vi": "Dùng khi một ý nghĩ, sự việc hoặc nỗi lo lắng dần phai nhạt và không còn được chú ý đến nữa.",
+   "example_en": "After the busy holiday season ended, the minor issue simply dropped out of mind.",
+   "example_vi": "Sau khi mùa lễ bận rộn kết thúc, vấn đề nhỏ đó đơn giản là đã bị quên đi."
+  },
+  {
+   "t": 206.28,
+   "d": 2.96,
+   "phrase": "left unchecked",
+   "ipa": "/lɛft ˌʌnˈtʃɛkt/",
+   "quote": "a wonderful tool that, left unchecked,",
+   "meaning_vi": "nếu không được kiểm soát",
+   "usage_vi": "Thường dùng trong văn viết và nói trang trọng (như IELTS) để cảnh báo hậu quả nghiêm trọng nếu không xử lý vấn đề.",
+   "example_en": "Left unchecked, rising levels of air pollution will cause severe public health issues.",
+   "example_vi": "Nếu không được kiểm soát, mức độ ô nhiễm không khí gia tăng sẽ gây ra các vấn đề sức khỏe cộng đồng nghiêm trọng."
+  },
+  {
+   "t": 299.72,
+   "d": 4.36,
+   "phrase": "undo something",
+   "ipa": "/ʌnˈduː ˈsʌmθɪŋ/",
+   "quote": "And it's why a contaminated phone quietly undoes it.",
+   "meaning_vi": "xóa bỏ/phá hỏng nỗ lực hoặc thành quả",
+   "usage_vi": "Dùng khi một sơ suất hay hành động vô tình khiến những công sức đã làm trước đó trở nên vô ích.",
+   "example_en": "Eating unhealthy fast food after working out can quickly undo all your hard work at the gym.",
+   "example_vi": "Ăn thức ăn nhanh không lành mạnh sau khi tập luyện có thể nhanh chóng phá hỏng toàn bộ công sức tập gym của bạn."
+  },
+  {
+   "t": 323.64,
+   "d": 2.08,
+   "phrase": "high-touch surface",
+   "ipa": "/haɪ tʌtʃ ˈsɜːrfəs/",
+   "quote": "It's a high-touch surface,",
+   "meaning_vi": "bề mặt thường xuyên được tiếp xúc",
+   "usage_vi": "Thuật ngữ phổ biến trong chủ đề y tế, sức khỏe và công nghệ chỉ những vật dụng bị chạm vào nhiều lần trong ngày.",
+   "example_en": "Door handles and light switches are high-touch surfaces that require regular sanitization.",
+   "example_vi": "Tay nắm cửa và công tắc đèn là những bề mặt thường xuyên được tiếp xúc cần được khử trùng định kỳ."
+  },
+  {
+   "t": 492.68,
+   "d": 2.64,
+   "phrase": "Trojan horse",
+   "ipa": "/ˈtroʊdʒən hɔːrs/",
+   "quote": "as Trojan horses.",
+   "meaning_vi": "mối đe dọa ẩn nấp bên trong",
+   "usage_vi": "Hình ảnh ẩn dụ dùng để mô tả một vật tưởng như an toàn hoặc tiện ích nhưng lại mang nguy cơ rủi ro lớn.",
+   "example_en": "Unverified software downloads can act as a Trojan horse for malicious computer viruses.",
+   "example_vi": "Các tệp phần tải về không rõ nguồn gốc có thể đóng vai trò như một mối đe dọa ẩn nấp chứa vi-rút độc hại."
+  },
+  {
+   "t": 679.52,
+   "d": 4.24,
+   "phrase": "widespread adoption",
+   "ipa": "/ˈwaɪdsprɛd əˈdɑːpʃən/",
+   "quote": "What's missing is widespread adoption.",
+   "meaning_vi": "sự áp dụng/sử dụng rộng rãi",
+   "usage_vi": "Cụm kết hợp từ rất đắt giá trong IELTS Writing Task 2 khi thảo luận về việc triển khai công nghệ, thói quen hoặc chính sách.",
+   "example_en": "The widespread adoption of electric vehicles requires a substantial investment in charging infrastructure.",
+   "example_vi": "Sự áp dụng rộng rãi xe điện đòi hỏi sự đầu tư đáng kể vào hạ tầng sạc điện."
+  },
+  {
+   "t": 762.44,
+   "d": 5.04,
+   "phrase": "mindset shift",
+   "ipa": "/ˈmaɪndsɛt ʃɪft/",
+   "quote": "Ultimately, this requires a mindset shift.",
+   "meaning_vi": "sự chuyển biến trong tư duy",
+   "usage_vi": "Dùng khi muốn đề xuất hoặc mô tả sự thay đổi căn bản trong cách mọi người suy nghĩ về một vấn đề.",
+   "example_en": "Achieving true sustainability requires a fundamental mindset shift from consumers and corporations alike.",
+   "example_vi": "Đạt được sự bền vững thực sự đòi hỏi một sự chuyển biến tư duy căn bản từ cả người tiêu dùng lẫn các tập đoàn."
+  },
+  {
+   "t": 807.8,
+   "d": 2.56,
+   "phrase": "call for something",
+   "ipa": "/kɔːl fər ˈsʌmθɪŋ/",
+   "quote": "What this really calls for",
+   "meaning_vi": "kêu gọi, đòi hỏi điều gì",
+   "usage_vi": "Động từ ghép trang trọng dùng để đưa ra giải pháp, đề xuất hoặc nhấn mạnh tầm quan trọng của một hành động.",
+   "example_en": "The current economic crisis calls for urgent action from policymakers.",
+   "example_vi": "Cuộc khủng hoảng kinh tế hiện tại đòi hỏi hành động khẩn cấp từ các nhà hoạch định chính sách."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "id": "HdI_aYzgJIg",
+ "created": "2026-12-12",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích sự khác biệt giữa các thế hệ công cụ AI gồm chatbot truyền thống, AI agent tự thiết lập (DIY) và AI agent cá nhân hóa hoạt động chủ động. Tác giả phân tích ưu nhược điểm của từng giải pháp dựa trên khả năng ghi nhớ, sự tiện lợi, tính bảo mật dữ liệu và quyền kiểm soát hệ thống.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 30.32,
+   "d": 3.44,
+   "phrase": "dive into the deep end",
+   "ipa": "/daɪv ˈɪntu ðə dip ɛnd/",
+   "quote": "Instead of diving straight into the deep end, let's start with the AI tools",
+   "meaning_vi": "bắt đầu làm một việc khó hoặc phức tạp ngay lập tức",
+   "usage_vi": "Thích hợp dùng trong giao tiếp hoặc IELTS Speaking khi kể về trải nghiệm thử thách bản thân với điều mới mẻ.",
+   "example_en": "Instead of starting with basic concepts, the teacher had us dive into the deep end of advanced calculus.",
+   "example_vi": "Thay vì bắt đầu với các khái niệm cơ bản, giáo viên đã cho chúng tôi lao ngay vào phần đại số nâng cao đầy thử thách."
+  },
+  {
+   "t": 40.0,
+   "d": 4.96,
+   "phrase": "in a nutshell",
+   "ipa": "/ɪn ə ˈnʌtˌʃɛl/",
+   "quote": "chat. In a nutshell, this category of",
+   "meaning_vi": "tóm lại, nói một cách ngắn gọn",
+   "usage_vi": "Thường dùng để kết luận một ý hoặc tóm tắt thông tin phức tạp trong bài thi IELTS Speaking.",
+   "example_en": "In a nutshell, the new policy aims to reduce carbon emissions by encouraging public transport.",
+   "example_vi": "Nói một cách ngắn gọn, chính sách mới nhằm giảm lượng khí thải carbon bằng cách khuyến khích giao thông công cộng."
+  },
+  {
+   "t": 152.16,
+   "d": 4.36,
+   "phrase": "from scratch",
+   "ipa": "/frʌm skrætʃ/",
+   "quote": "from scratch. Now we arrive at the",
+   "meaning_vi": "bắt đầu từ con số không, làm lại từ đầu",
+   "usage_vi": "Dùng khi nói về việc tự tạo dựng hoặc làm thứ gì đó mà không có khuôn mẫu hay tài nguyên có sẵn.",
+   "example_en": "She built her online business from scratch without any financial help from her parents.",
+   "example_vi": "Cô ấy đã xây dựng doanh nghiệp trực tuyến của mình từ con số không mà không cần sự trợ giúp tài chính nào từ cha mẹ."
+  },
+  {
+   "t": 204.68,
+   "d": 5.32,
+   "phrase": "take a weight off one's mind",
+   "ipa": "/teɪk ə weɪt ɑf wʌnz maɪnd/",
+   "quote": "takes a massive weight off your mind",
+   "meaning_vi": "trút bỏ được gánh nặng tâm lý hay nỗi lo lớn",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking Part 2 khi diễn tả cảm giác nhẹ nhõm sau khi hoàn tất công việc quan trọng.",
+   "example_en": "Passing the IELTS exam really took a huge weight off my mind.",
+   "example_vi": "Vượt qua kỳ thi IELTS thực sự đã trút bỏ một gánh nặng lớn khỏi tâm trí tôi."
+  },
+  {
+   "t": 214.28,
+   "d": 4.48,
+   "phrase": "shift away from",
+   "ipa": "/ʃɪft əˈweɪ frʌm/",
+   "quote": "industry as a whole is shifting away",
+   "meaning_vi": "dần chuyển hướng khỏi, từ bỏ thói quen hay mô hình cũ",
+   "usage_vi": "Rất hữu ích cho IELTS Writing Task 2 & Speaking Part 3 để bình luận về các xu hướng phát triển của xã hội.",
+   "example_en": "Many modern companies are shifting away from traditional office hours toward flexible remote working.",
+   "example_vi": "Nhiều công ty hiện đại đang dần chuyển hướng khỏi giờ làm việc truyền thống sang làm việc từ xa linh hoạt."
+  },
+  {
+   "t": 267.04,
+   "d": 4.92,
+   "phrase": "decision fatigue",
+   "ipa": "/dɪˈsɪʒən fəˈtig/",
+   "quote": "reduces decision fatigue for me. And",
+   "meaning_vi": "sự mệt mỏi do phải đưa ra quá nhiều lựa chọn",
+   "usage_vi": "Cụm từ chủ đề tâm lý và hiệu suất làm việc, nâng cao điểm Lexical Resource trong IELTS.",
+   "example_en": "Making dozens of choices throughout the workday often leads to severe decision fatigue by the evening.",
+   "example_vi": "Việc phải đưa ra hàng tá lựa chọn trong suốt ngày làm việc thường dẫn đến sự mệt mỏi vì quyết định vào buổi tối."
+  },
+  {
+   "t": 321.72,
+   "d": 4.32,
+   "phrase": "do the grunt work",
+   "ipa": "/du ðə ɡrʌnt wɜrk/",
+   "quote": "grunt work of writing, updating, and",
+   "meaning_vi": "làm những công việc chân tay hoặc tẻ nhạt nhưng cần thiết",
+   "usage_vi": "Dùng trong môi trường làm việc hoặc khi thảo luận về phân công công việc và công nghệ tự động hóa.",
+   "example_en": "Interns are often expected to do the grunt work, such as entering data and filing documents.",
+   "example_vi": "Thực tập sinh thường phải làm những công việc tẻ nhạt như nhập dữ liệu và lưu trữ tài liệu."
+  },
+  {
+   "t": 490.48,
+   "d": 5.48,
+   "phrase": "out of the box",
+   "ipa": "/aʊt ʌv ðə bɑks/",
+   "quote": "the ready-out-of-the-box version of DIY",
+   "meaning_vi": "sử dụng được ngay mà không cần cài đặt hay chỉnh sửa nhiều",
+   "usage_vi": "Dùng để mô tả tính năng của phần mềm, thiết bị công nghệ hoặc sản phẩm dịch vụ hoàn thiện sẵn.",
+   "example_en": "This software works great right out of the box without requiring any complex configuration.",
+   "example_vi": "Phần mềm này hoạt động rất tốt ngay sau khi mở hộp mà không cần bất kỳ cấu hình phức tạp nào."
+  },
+  {
+   "t": 681.16,
+   "d": 5.76,
+   "phrase": "far-fetched",
+   "ipa": "/ˌfɑrˈfɛtʃt/",
+   "quote": "far-fetched nowadays, probably. Meaning",
+   "meaning_vi": "xa vời, phi thực tế, khó tin",
+   "usage_vi": "Dùng để nhận xét một ý tưởng, kịch bản hoặc lời giải thích là khó có khả năng xảy ra.",
+   "example_en": "His explanation for being late sounded completely far-fetched to everyone in the meeting.",
+   "example_vi": "Lời giải thích cho việc đến muộn của anh ấy nghe hoàn toàn phi thực tế đối với mọi người trong cuộc họp."
+  },
+  {
+   "t": 717.88,
+   "d": 4.72,
+   "phrase": "around the clock",
+   "ipa": "/əˈraʊnd ðə klɑk/",
+   "quote": "letting them work autonomously around the clock. And so if personal agents",
+   "meaning_vi": "suốt ngày đêm, 24 giờ liên tục không nghỉ",
+   "usage_vi": "Dùng để diễn tả công việc, dịch vụ hoặc hệ thống máy tính hoạt động liên tục không ngừng.",
+   "example_en": "The emergency medical team worked around the clock to save victims of the natural disaster.",
+   "example_vi": "Đội ngũ y tế khẩn cấp đã làm việc suốt ngày đêm để cứu sống các nạn nhân của thảm họa thiên nhiên."
+  },
+  {
+   "t": 752.56,
+   "d": 3.56,
+   "phrase": "the elephant in the room",
+   "ipa": "/ði ˈɛləfənt ɪn ðə rum/",
+   "quote": "elephant in the room, privacy. This is",
+   "meaning_vi": "vấn đề nhạy cảm nổi cộm mà mọi người đều né tránh nhắc đến",
+   "usage_vi": "Thành ngữ C1/C2 ghi điểm cao trong bài thi IELTS Speaking Part 3 hoặc tranh luận công việc.",
+   "example_en": "Budget cuts were the elephant in the room that no one wanted to address during the board meeting.",
+   "example_vi": "Cắt giảm ngân sách là vấn đề nhạy cảm mà không ai muốn đề cập tới trong cuộc họp hội đồng quản trị."
+  },
+  {
+   "t": 756.12,
+   "d": 1.16,
+   "phrase": "die on this hill",
+   "ipa": "/daɪ ɑn ðɪs hɪl/",
+   "quote": "going to die on this hill.",
+   "meaning_vi": "kiên quyết bảo vệ quan điểm đến cùng dù bị phản đối",
+   "usage_vi": "Thành ngữ tự nhiên dùng trong văn nói khi muốn khẳng định niềm tin mạnh mẽ của bản thân.",
+   "example_en": "I know it is an unpopular opinion, but I will die on this hill that remote work is far more productive.",
+   "example_vi": "Tôi biết đó là một ý kiến không mấy phổ biến, nhưng tôi kiên quyết bảo vệ quan điểm rằng làm việc từ xa hiệu quả hơn nhiều."
+  }
+ ]
+}

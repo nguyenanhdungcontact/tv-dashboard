@@ -10,6 +10,14 @@
   "uploads_per_channel": 12,
   "rows": [
     {
+      "id": "mine",
+      "title": "Theo sở thích của bạn",
+      "weight": 3,
+      "channels": {},
+      "queries": [],
+      "max_minutes": 45
+    },
+    {
       "id": "travel",
       "title": "Du lịch, văn hoá & kiến trúc",
       "weight": 3,

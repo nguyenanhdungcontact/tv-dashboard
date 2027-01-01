@@ -1,0 +1,121 @@
+{
+ "id": "2eWGmHeuoa8",
+ "created": "2026-12-13",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video so sánh trải nghiệm du lịch giữa Thái Lan và Việt Nam qua các tiêu chí như bãi biển, thiên nhiên, văn hóa, chi phí, giao thông và ẩm thực. Tác giả đưa ra những gợi ý thực tế giúp người xem lựa chọn điểm đến phù hợp tùy theo phong cách du lịch và ngân sách cá nhân.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 8.08,
+   "d": 5.28,
+   "phrase": "give someone more for their money",
+   "ipa": "/ɡɪv ˈsʌmwʌn mɔːr fər ðɛr ˈmʌni/",
+   "quote": "made some things easier. Vietnam, on the other hand, often gave us more for our money. But there",
+   "meaning_vi": "đem lại giá trị xứng đáng hơn với số tiền bỏ ra",
+   "usage_vi": "Dùng khi so sánh mức độ hời, chất lượng dịch vụ hoặc hàng hóa so với chi phí chi trả (rất thích hợp cho IELTS Speaking Part 3).",
+   "example_en": "Choosing local homestays often gives travelers more for their money than staying in luxury hotels.",
+   "example_vi": "Chọn ở homestay địa phương thường mang lại cho du khách giá trị xứng đáng hơn với số tiền bỏ ra so với ở khách sạn sang trọng."
+  },
+  {
+   "t": 62.48,
+   "d": 5.68,
+   "phrase": "have something in mind",
+   "ipa": "/hæv ˈsʌmθɪŋ ɪn maɪnd/",
+   "quote": "I had in mind. In Vietnam, we only had a little beach time in Da Nang. I enjoyed it, but it felt like a beach…",
+   "meaning_vi": "có sẵn ý định hoặc hình dung trong đầu",
+   "usage_vi": "Dùng khi nói về kế hoạch, mục tiêu hoặc mong đợi đã chuẩn bị sẵn trước một sự kiện/chuyến đi.",
+   "example_en": "What kind of destination did you have in mind when you started planning the trip?",
+   "example_vi": "Bạn đã hình dung điểm đến như thế nào trong đầu khi bắt đầu lên kế hoạch cho chuyến đi?"
+  },
+  {
+   "t": 94.64,
+   "d": 6.16,
+   "phrase": "an experience in itself",
+   "ipa": "/ən ɪkˈspɪriəns ɪn ɪtˈsɛlf/",
+   "quote": "whole trip. Traveling through those mountains was an experience in itself. Then there was Ninh Binh",
+   "meaning_vi": "bản thân điều đó đã là một trải nghiệm đáng nhớ",
+   "usage_vi": "Dùng để nhấn mạnh quá trình hoặc phương tiện thực hiện đã tự nó mang lại giá trị trải nghiệm tuyệt vời.",
+   "example_en": "Taking the sleeper train across the countryside was an experience in itself.",
+   "example_vi": "Đi chuyến tàu đêm qua vùng nông thôn bản thân nó đã là một trải nghiệm đáng nhớ."
+  },
+  {
+   "t": 141.28,
+   "d": 4.88,
+   "phrase": "lean towards",
+   "ipa": "/liːn təˈwɔːrdz/",
+   "quote": "and moving. For the scenery that impressed me most, I'd lean a little bit more towards",
+   "meaning_vi": "nghiêng về, thiên về (lựa chọn hoặc quan điểm)",
+   "usage_vi": "Rất tự nhiên trong IELTS Speaking để đưa ra ý kiến cá nhân khi đứng trước hai hay nhiều lựa chọn.",
+   "example_en": "I lean towards working remotely because it offers much greater flexibility.",
+   "example_vi": "Tôi nghiêng về việc làm việc từ xa vì nó mang lại sự linh hoạt lớn hơn nhiều."
+  },
+  {
+   "t": 198.8,
+   "d": 5.76,
+   "phrase": "stay with someone",
+   "ipa": "/steɪ wɪð ˈsʌmwʌn/",
+   "quote": "part of the story. The museums about Vietnam's recent history stayed with me long after we left.",
+   "meaning_vi": "đọng lại lâu trong tâm trí ai đó",
+   "usage_vi": "Dùng khi mô tả một ký ức, cảm xúc hoặc ấn tượng sâu sắc không bị phai nhòa theo thời gian.",
+   "example_en": "The moving stories told by the local guide stayed with us long after the tour ended.",
+   "example_vi": "Những câu chuyện cảm động do hướng dẫn viên địa phương kể đã đọng lại trong chúng tôi rất lâu sau khi chuyến tham quan kết thúc."
+  },
+  {
+   "t": 266.24,
+   "d": 5.04,
+   "phrase": "a fair comparison",
+   "ipa": "/ə fɛr kəmˈpærɪsn̩/",
+   "quote": "want to visit. A busy Thai island and a rural Vietnamese town won't give you a fair price comparison. Include your main activities and transport…",
+   "meaning_vi": "sự so sánh công bằng/khách quan",
+   "usage_vi": "Dùng trong bài nói hoặc bài viết luận (IELTS Writing Task 2) khi phân tích hai tiêu chí có tương quan thích hợp.",
+   "example_en": "Comparing living costs in a capital city with a small rural town is not a fair comparison.",
+   "example_vi": "So sánh chi phí sinh hoạt ở thủ đô với một thị trấn nông thôn nhỏ không phải là một sự so sánh công bằng."
+  },
+  {
+   "t": 289.84,
+   "d": 5.28,
+   "phrase": "on a budget",
+   "ipa": "/ɑːn ə ˈbʌdʒɪt/",
+   "quote": "sleeper buses were useful for long journeys on a budget, but some arrived at 3:00 or 4:00 in",
+   "meaning_vi": "với ngân sách tiết kiệm, có hạn",
+   "usage_vi": "Cụm từ phổ biến trong chủ đề du lịch và chi tiêu hàng ngày khi bạn muốn tiết kiệm tiền.",
+   "example_en": "Many university students prefer traveling on a budget to stretch their savings.",
+   "example_vi": "Nhiều sinh viên đại học thích đi du lịch tiết kiệm để kéo dài số tiền tiết kiệm của họ."
+  },
+  {
+   "t": 418.56,
+   "d": 5.52,
+   "phrase": "whatever your heart desires",
+   "ipa": "/wətˈɛvər jʊr hɑːrt dɪˈzaɪərz/",
+   "quote": "bargain for clothes, shoes, and anything else your heart desires. We deliberately left most",
+   "meaning_vi": "bất cứ thứ gì bạn mong muốn",
+   "usage_vi": "Cách nói giàu hình ảnh, dùng để nhấn mạnh sự đa dạng của lựa chọn có thể đáp ứng mọi sở thích.",
+   "example_en": "The night market offers local delicacies, handmade crafts, and whatever your heart desires.",
+   "example_vi": "Chợ đêm cung cấp các món ăn ngon địa phương, đồ thủ công mỹ nghệ và bất cứ thứ gì bạn mong muốn."
+  },
+  {
+   "t": 475.36,
+   "d": 5.12,
+   "phrase": "plan around something",
+   "ipa": "/plæn əˈraʊnd ˈsʌmθɪŋ/",
+   "quote": "easier for me to plan around, but check which coast you're visiting. Krabi and Phuket have",
+   "meaning_vi": "lên kế hoạch xoay quanh một yếu tố cụ thể",
+   "usage_vi": "Dùng khi sắp xếp công việc hoặc lịch trình dựa trên một điều kiện cố định (như thời tiết, mùa cao điểm).",
+   "example_en": "We had to plan our itinerary around the rainy season to make sure we got good weather.",
+   "example_vi": "Chúng tôi phải lên hành trình xoay quanh mùa mưa để đảm bảo có được thời tiết tốt."
+  },
+  {
+   "t": 573.36,
+   "d": 4.83,
+   "phrase": "be biased",
+   "ipa": "/bi ˈbaɪəst/",
+   "quote": "a little bit biased, but some of my favorite places from the whole trip were in Vietnam.",
+   "meaning_vi": "thiên vị, có cái nhìn chủ quan",
+   "usage_vi": "Dùng để thừa nhận tính chủ quan của bản thân trong đánh giá (rất tốt khi thảo luận ý kiến trong IELTS Speaking Part 3).",
+   "example_en": "I might be biased because I grew up there, but I still think it is the best city in the country.",
+   "example_vi": "Tôi có thể hơi thiên vị vì tôi lớn lên ở đó, nhưng tôi vẫn nghĩ đó là thành phố tuyệt vời nhất đất nước."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "sZqP5stWABk",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video là hành trình vlogger trải nghiệm văn hóa, kiến trúc và ẩm thực đặc sắc tại thành phố Oaxaca (Mexico) nhân dịp lễ hội Día de Muertos. Qua chuyến đi, cô chia sẻ những cảm nhận chân thật về con người địa phương, cách vượt qua sự lo âu khi du lịch một mình và niềm đam mê khám phá thế giới.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 186.39,
+   "d": 5.44,
+   "phrase": "wow factor",
+   "ipa": "/ˈwaʊ ˌfæktər/",
+   "quote": "does have a very like [music] wow factor. Let's go check it out.",
+   "meaning_vi": "yếu tố gây ấn tượng mạnh",
+   "usage_vi": "Dùng để tả đặc điểm nổi bật, cuốn hút khiến ai đó phải trầm ồ thán phục khi nhìn thấy.",
+   "example_en": "The modern architectural design of the new museum definitely has a wow factor.",
+   "example_vi": "Thiết kế kiến trúc hiện đại của bảo tàng mới chắc chắn có yếu tố gây ấn tượng mạnh."
+  },
+  {
+   "t": 515.66,
+   "d": 4.2,
+   "phrase": "combat social anxiety",
+   "ipa": "/kəmˈbæt ˈsoʊʃəl æŋˈzaɪəti/",
+   "quote": "combat my social anxiety. Don't laugh at",
+   "meaning_vi": "khắc phục sự lo âu khi giao tiếp",
+   "usage_vi": "Dùng trong ngữ cảnh tâm lý, phát triển bản thân khi nói về nỗ lực vượt qua sự e ngại, rụt rè ở nơi đông người.",
+   "example_en": "Planning my itinerary in advance helped me combat social anxiety while traveling alone.",
+   "example_vi": "Lên kế hoạch hành trình trước giúp tôi đối phó với sự lo âu giao tiếp khi đi du lịch một mình."
+  },
+  {
+   "t": 530.62,
+   "d": 4.52,
+   "phrase": "stick out",
+   "ipa": "/stɪk aʊt/",
+   "quote": "obviously sticking out a lot by being",
+   "meaning_vi": "nổi bật, dễ bị chú ý",
+   "usage_vi": "Dùng khi ai đó hoặc cái gì đó khác biệt so với xung quanh nên rất dễ bị phát hiện.",
+   "example_en": "If you wear bright yellow in a formal meeting, you will definitely stick out.",
+   "example_vi": "Nếu bạn mặc đồ màu vàng tươi trong một buổi họp trang trọng, bạn chắc chắn sẽ rất nổi bật."
+  },
+  {
+   "t": 538.54,
+   "d": 3.48,
+   "phrase": "in small doses",
+   "ipa": "/ɪn smɔːl ˈdoʊsəz/",
+   "quote": "experience in small doses instead of",
+   "meaning_vi": "từng chút một, với lượng nhỏ",
+   "usage_vi": "Dùng khi khuyên hoặc miêu tả việc trải nghiệm cái gì từ từ để tránh bị quá tải hay ngợp.",
+   "example_en": "Big cities can be overwhelming, so I prefer to explore them in small doses.",
+   "example_vi": "Các thành phố lớn có thể gây ngợp, vì vậy tôi thích khám phá chúng từng chút một."
+  },
+  {
+   "t": 543.98,
+   "d": 4.12,
+   "phrase": "walk around aimlessly",
+   "ipa": "/wɔːk əˈraʊnd ˈeɪmləsli/",
+   "quote": "like walking around aimlessly to find a",
+   "meaning_vi": "đi dạo lang thang không mục đích",
+   "usage_vi": "Dùng khi miêu tả việc đi lại thư giãn quanh phố xá mà không có điểm đến cụ thể.",
+   "example_en": "On weekends, I love to walk around aimlessly and discover hidden coffee shops.",
+   "example_vi": "Vào cuối tuần, tôi thích đi dạo lang thang không mục đích và khám phá những quán cà phê ẩn mình."
+  },
+  {
+   "t": 701.68,
+   "d": 5.36,
+   "phrase": "get something under one's belt",
+   "ipa": "/ɡɛt ˈsʌmθɪŋ ˈʌndər wʌnz bɛlt/",
+   "quote": "few more phrases under my belt. One is",
+   "meaning_vi": "tích lũy/nắm vững thêm (kỹ năng, trải nghiệm)",
+   "usage_vi": "Dùng khi nói về việc đã đạt được kinh nghiệm, học thêm được kỹ năng mới hoặc thu nạp kiến thức.",
+   "example_en": "After living in Spain for three months, she got basic Spanish conversational skills under her belt.",
+   "example_vi": "Sau ba tháng sống ở Tây Ban Nha, cô ấy đã tích lũy được kỹ năng giao tiếp tiếng Tây Ban Nha cơ bản."
+  },
+  {
+   "t": 1243.7,
+   "d": 5.38,
+   "phrase": "stumble into",
+   "ipa": "/ˈstʌmbəl ˈɪntuː/",
+   "quote": "I've accidentally [music] stumbled into",
+   "meaning_vi": "tình cờ lạc vào, vô tình tìm thấy",
+   "usage_vi": "Dùng khi bất ngờ bắt gặp hoặc bước vào một địa điểm mà không lên kế hoạch trước.",
+   "example_en": "While exploring the alleyways, we stumbled into a charming traditional bakery.",
+   "example_vi": "Trong lúc khám phá các con hẻm, chúng tôi vô tình lạc vào một tiệm bánh truyền thống rất duyên dáng."
+  },
+  {
+   "t": 1252.57,
+   "d": 4.92,
+   "phrase": "peek out",
+   "ipa": "/piːk aʊt/",
+   "quote": "I don't know if you can see it peeking out right above the pink flowers is one",
+   "meaning_vi": "nhô ra, lấp ló xuất hiện",
+   "usage_vi": "Dùng để tả vật thể hoặc cảnh vật chỉ lộ ra một phần từ phía sau vật khác.",
+   "example_en": "You can see the ancient cathedral tower peeking out above the trees.",
+   "example_vi": "Bạn có thể thấy tháp nhà thờ cổ kính lấp ló nhô ra phía trên những ngọn cây."
+  },
+  {
+   "t": 1333.2,
+   "d": 3.8,
+   "phrase": "lend itself to",
+   "ipa": "/lɛnd ɪtˈsɛlf tuː/",
+   "quote": "makes sense why this place would lend itself to something like that because",
+   "meaning_vi": "phù hợp cho, tạo điều kiện cho",
+   "usage_vi": "Cụm từ C1 rất hay trong IELTS Speaking/Writing khi giải thích tại sao một địa điểm hay đối tượng lại hợp với mục đích nào đó.",
+   "example_en": "The historic atmosphere of the old quarter lends itself well to cultural photography.",
+   "example_vi": "Không khí lịch sử của khu phố cổ rất phù hợp cho việc chụp ảnh nghệ thuật văn hóa."
+  },
+  {
+   "t": 1389.03,
+   "d": 3.96,
+   "phrase": "lead up to",
+   "ipa": "/liːd ʌp tuː/",
+   "quote": "during the weeks leading up to Dia de",
+   "meaning_vi": "dẫn tới, diễn ra trước (một sự kiện)",
+   "usage_vi": "Dùng để mô tả quãng thời gian hoặc chuỗi hoạt động chuẩn bị ngay trước một sự kiện lớn.",
+   "example_en": "Street decorations were set up in the weeks leading up to the annual festival.",
+   "example_vi": "Trang trí đường phố đã được dựng lên trong những tuần dẫn tới lễ hội hàng năm."
+  },
+  {
+   "t": 1430.39,
+   "d": 3.12,
+   "phrase": "one's best bet",
+   "ipa": "/wʌnz bɛst bɛt/",
+   "quote": "most of the time your best bet",
+   "meaning_vi": "lựa chọn tối ưu nhất, giải pháp tốt nhất",
+   "usage_vi": "Dùng khi đưa ra lời khuyên hoặc đề xuất phương án hiệu quả nhất cho ai đó.",
+   "example_en": "If you want to avoid traffic jams, taking the subway is your best bet.",
+   "example_vi": "Nếu bạn muốn tránh kẹt xe, đi tàu điện ngầm là lựa chọn tối ưu nhất của bạn."
+  }
+ ]
+}

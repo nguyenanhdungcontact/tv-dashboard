@@ -1,0 +1,121 @@
+{
+ "id": "IWTMnTrfXqE",
+ "created": "2027-01-01",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ bài học hy vọng từ khả năng tự thu nhỏ cơ thể của loài mực Humboldt để sống sót qua giai đoạn môi trường khắc nghiệt và phát triển trở lại khi điều kiện thuận lợi. Qua đó, tác giả nhắn gửi rằng những người từng chịu tổn thương tâm lý hoàn toàn có thể hồi phục và lấy lại vóc dáng, bản ngã vốn có khi ở trong một môi trường an toàn.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 11.12,
+   "d": 7.04,
+   "phrase": "get past",
+   "ipa": "/ɡɛt pæst/",
+   "quote": "But you won't get past the grief.",
+   "meaning_vi": "vượt qua (nỗi đau, trở ngại)",
+   "usage_vi": "Dùng khi nói về việc vượt qua khó khăn, quá khứ hoặc một cảm xúc tiêu cực để tiếp tục sống.",
+   "example_en": "It took her several months to get past the disappointment of failing the speaking test.",
+   "example_vi": "Cô ấy phải mất vài tháng mới vượt qua được sự thất vọng khi trượt bài thi nói."
+  },
+  {
+   "t": 30.28,
+   "d": 4.6,
+   "phrase": "put something aside",
+   "ipa": "/pʊt ˈsʌmθɪŋ əˈsaɪd/",
+   "quote": "squid. Let's put the mean squid part aside for now, right? But these giant",
+   "meaning_vi": "gạt cái gì sang một bên",
+   "usage_vi": "Dùng trong giao tiếp và văn viết để chỉ việc tạm thời bỏ qua một vấn đề hoặc khác biệt để tập trung vào điều quan trọng hơn.",
+   "example_en": "They decided to put their personal differences aside to finish the group project on time.",
+   "example_vi": "Họ quyết định gạt bỏ những bất đồng cá nhân sang một bên để hoàn thành dự án nhóm đúng hạn."
+  },
+  {
+   "t": 73.12,
+   "d": 3.92,
+   "phrase": "almost overnight",
+   "ipa": "/ˈɔlmoʊst ˌoʊvərˈnaɪt/",
+   "quote": "the Humboldt squid disappeared almost overnight from the Sea of Cortez.",
+   "meaning_vi": "gần như chỉ sau một đêm / rất nhanh chóng",
+   "usage_vi": "Cụm trạng từ dùng để mô tả sự thay đổi xảy ra vô cùng nhanh chóng, bất ngờ.",
+   "example_en": "The quiet seaside town transformed into a bustling tourist hub almost overnight.",
+   "example_vi": "Thị trấn ven biển yên bình đã biến thành một trung tâm du lịch sầm uất gần như chỉ sau một đêm."
+  },
+  {
+   "t": 154.56,
+   "d": 6.0,
+   "phrase": "if and when",
+   "ipa": "/ɪf ænd wɛn/",
+   "quote": "if and when the seas would cool down",
+   "meaning_vi": "nếu và khi nào",
+   "usage_vi": "Dùng trong văn nói và viết để nhấn mạnh sự bất định về việc liệu một sự kiện có xảy ra hay không và thời điểm nó diễn ra.",
+   "example_en": "If and when the company decides to expand overseas, we will need to hire more bilingual staff.",
+   "example_vi": "Nếu và khi công ty quyết định mở rộng ra nước ngoài, chúng ta sẽ cần tuyển thêm nhân viên song ngữ."
+  },
+  {
+   "t": 168.88,
+   "d": 4.36,
+   "phrase": "in response to",
+   "ipa": "/ɪn rɪˈspɑns tu/",
+   "quote": "response to an environment, lower sea",
+   "meaning_vi": "nhằm phản ứng / đáp lại cái gì",
+   "usage_vi": "Cụm giới từ rất phổ biến trong IELTS Writing Task 2 để giải thích nguyên nhân và hành động khắc phục.",
+   "example_en": "The city updated its public transport network in response to growing environmental concerns.",
+   "example_vi": "Thành phố đã nâng cấp mạng lưới giao thông công cộng để đáp lại những lo ngại ngày càng tăng về môi trường."
+  },
+  {
+   "t": 218.88,
+   "d": 5.04,
+   "phrase": "a bridge too far",
+   "ipa": "/ə brɪdʒ tu fɑr/",
+   "quote": "Growth would have been too a bridge too far. When you are managing the",
+   "meaning_vi": "một kế hoạch / bước đi quá tầm với",
+   "usage_vi": "Thành ngữ chỉ hành động hoặc tham vọng đi quá xa, vượt khả năng thực hiện thành công.",
+   "example_en": "Expecting a beginner to master advanced data analysis in one week was simply a bridge too far.",
+   "example_vi": "Kỳ vọng một người mới bắt đầu thành thạo phân tích dữ liệu nâng cao trong một tuần đơn giản là điều quá tầm với."
+  },
+  {
+   "t": 270.6,
+   "d": 4.44,
+   "phrase": "disengage",
+   "ipa": "/ˌdɪsɛnˈɡeɪdʒ/",
+   "quote": "You disengage. Whatever changes the",
+   "meaning_vi": "rút lui, tách bản thân ra khỏi",
+   "usage_vi": "Động cơ C1/C2 mô tả việc ngừng tham gia, ngắt kết nối hoặc rút khỏi một mối quan hệ, tranh luận hay tình huống tiêu cực.",
+   "example_en": "It is often healthier to disengage from online arguments that lead nowhere.",
+   "example_vi": "Thường thì việc rút khỏi các cuộc tranh luận trên mạng không đi đến đâu sẽ tốt hơn cho sức khỏe tinh thần."
+  },
+  {
+   "t": 306.4,
+   "d": 5.84,
+   "phrase": "annihilate",
+   "ipa": "/əˈnaɪəˌleɪt/",
+   "quote": "grow, could annihilate us.",
+   "meaning_vi": "tiêu diệt / hủy diệt hoàn toàn",
+   "usage_vi": "Từ vựng nâng cao dùng khi muốn nhấn mạnh mức độ tàn phá nghiêm trọng của một sự việc lên tinh thần hoặc vật chất.",
+   "example_en": "A sudden market crash can annihilate years of hard-earned savings if investment risks are not managed.",
+   "example_vi": "Một sự sụp đổ thị trường đột ngột có thể hủy diệt nhiều năm tiết kiệm vất vả nếu rủi ro đầu tư không được quản lý."
+  },
+  {
+   "t": 331.0,
+   "d": 4.64,
+   "phrase": "make micro-adjustments",
+   "ipa": "/meɪk ˈmaɪkroʊ əˈdʒʌstmənts/",
+   "quote": "you made micro adjustments. Many of us",
+   "meaning_vi": "thực hiện những điều chỉnh nhỏ",
+   "usage_vi": "Cụm từ hay dùng khi thảo luận về tinh chỉnh thói quen, kế hoạch hoặc phản ứng sinh lý/tâm lý một cách linh hoạt.",
+   "example_en": "By making micro-adjustments to your daily schedule, you can save hours of wasted time every week.",
+   "example_vi": "Bằng cách thực hiện những điều chỉnh nhỏ trong thời gian biểu hàng ngày, bạn có thể tiết kiệm hàng giờ lãng phí mỗi tuần."
+  },
+  {
+   "t": 419.04,
+   "d": 4.08,
+   "phrase": "smile ear to ear",
+   "ipa": "/smaɪl ɪr tu ɪr/",
+   "quote": "that article, I was smiling ear to ear",
+   "meaning_vi": "cười rạng rỡ, cười đến tận mang tai",
+   "usage_vi": "Thành ngữ tự nhiên miêu tả niềm vui sướng trọn vẹn, rất thích hợp cho bài thi IELTS Speaking Part 1 và Part 2.",
+   "example_en": "When he finally received the university acceptance letter, he was smiling ear to ear.",
+   "example_vi": "Khi anh ấy cuối cùng nhận được thư nhập học của trường đại học, anh ấy đã cười rạng rỡ đến tận mang tai."
+  }
+ ]
+}

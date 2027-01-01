@@ -1,0 +1,154 @@
+{
+ "id": "hGfsCxFmZtw",
+ "created": "2026-12-11",
+ "source": "youtube-manual",
+ "language": "en-GB",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giải thích quy trình hiện đại hóa cầu cạn Thulba trên tuyến cao tốc A7 của Đức bằng công nghệ đúc bê tông treo VCT tiên tiến nhằm không làm gián đoạn giao thông. Đây là dự án thử nghiệm quan trọng mở màn cho chiến dịch nâng cấp cơ sở hạ tầng trị giá 500 tỷ euro của chính phủ Đức.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 3.36,
+   "d": 6.48,
+   "phrase": "crown jewel",
+   "ipa": "/kraʊn ˈdʒuː.əl/",
+   "quote": "The Autoban is one of the crown jewels of German engineering. Renowned around the world for the",
+   "meaning_vi": "phần tinh túy nhất, thành tựu tự hào nhất",
+   "usage_vi": "Dùng để chỉ tài sản, công trình hoặc thành tựu giá trị và danh giá nhất của một quốc gia hay tổ chức.",
+   "example_en": "The historical center is considered the crown jewel of the city's tourism industry.",
+   "example_vi": "Khu trung tâm lịch sử được coi là phần tinh túy nhất của ngành du lịch thành phố."
+  },
+  {
+   "t": 21.52,
+   "d": 6.16,
+   "phrase": "have in store",
+   "ipa": "/hæv ɪn stɔːr/",
+   "quote": "had in store, with more traffic than ever before coming from endless cars and trucks. Now its bridges are having to live up to the…",
+   "meaning_vi": "dành sẵn, sắp xảy ra trong tương lai",
+   "usage_vi": "Thường dùng với 'what' để nói về những sự kiện hay thử thách mà tương lai mang lại.",
+   "example_en": "No one knows what challenges the next decade will have in store for us.",
+   "example_vi": "Không ai biết thập kỷ tới sẽ dành sẵn những thử thách gì cho chúng ta."
+  },
+  {
+   "t": 27.68,
+   "d": 5.28,
+   "phrase": "live up to",
+   "ipa": "/lɪv ʌp tuː/",
+   "quote": "Now its bridges are having to live up to the demands of a world which gets busier and more",
+   "meaning_vi": "đáp ứng kỳ vọng, đáp ứng tiêu chuẩn",
+   "usage_vi": "Dùng rất phổ biến trong IELTS Speaking/Writing khi thảo luận về hiệu suất, tiêu chuẩn hoặc yêu cầu công việc.",
+   "example_en": "The new smartphone model failed to live up to customer expectations.",
+   "example_vi": "Mẫu điện thoại thông minh mới đã không đáp ứng được kỳ vọng của khách hàng."
+  },
+  {
+   "t": 71.68,
+   "d": 6.8,
+   "phrase": "lofty promise",
+   "ipa": "/ˈlɔːf.ti ˈprɑː.mɪs/",
+   "quote": "to stay in use for much longer than was previously possible. That might sound like a lofty promise,",
+   "meaning_vi": "lời hứa cao xa, tham vọng lớn",
+   "usage_vi": "Dùng để miêu tả những cam kết hoành tráng nhưng thường khó thực hiện hoặc cần kiểm chứng.",
+   "example_en": "The politician made several lofty promises during the campaign.",
+   "example_vi": "Chính trị gia đã đưa ra nhiều lời hứa cao xa trong suốt chiến dịch bầu cử."
+  },
+  {
+   "t": 91.36,
+   "d": 8.24,
+   "phrase": "not insubstantial",
+   "ipa": "/nɑːt ˌɪn.səbˈstæn.ʃəl/",
+   "quote": "The new Tula Viaduct is set to cost Germany a not insubstantial €102 million. But to understand",
+   "meaning_vi": "không hề nhỏ, đáng kể",
+   "usage_vi": "Cấu trúc phủ định kép (litotes) giúp văn phong nói và viết trở nên tinh tế và trang trọng hơn.",
+   "example_en": "Renovating the ancient villa required a not insubstantial investment.",
+   "example_vi": "Việc cải tạo căn biệt thự cổ đòi hỏi một khoản đầu tư không hề nhỏ."
+  },
+  {
+   "t": 99.6,
+   "d": 8.56,
+   "phrase": "worth the price tag",
+   "ipa": "/wɜːrθ ðə ˈpraɪs tæɡ/",
+   "quote": "why it'll be worth the price tag, you first got to appreciate why the old viaduct was so important.",
+   "meaning_vi": "xứng đáng với giá tiền bỏ ra",
+   "usage_vi": "Dùng để nhận xét về một sản phẩm hoặc dịch vụ đắt tiền nhưng chất lượng tương xứng.",
+   "example_en": "Although premium software is costly, its advanced security features make it worth the price tag.",
+   "example_vi": "Mặc dù phần mềm cao cấp đắt tiền, các tính năng bảo mật nâng cao khiến nó hoàn toàn xứng đáng với giá tiền bỏ ra."
+  },
+  {
+   "t": 209.04,
+   "d": 6.64,
+   "phrase": "get back on track",
+   "ipa": "/ɡɛt bæk ɑːn træk/",
+   "quote": "your way back up that side before finally getting back on track. It's not great for modern cars and",
+   "meaning_vi": "trở lại đúng tiến độ, quay lại đúng hướng",
+   "usage_vi": "Rất hữu ích khi nói về dự án, công việc hoặc kế hoạch cá nhân bị gián đoạn nay đã phục hồi.",
+   "example_en": "After a brief delay, the construction team worked extra hours to get back on track.",
+   "example_vi": "Sau một sự trì hoãn ngắn, đội thi công đã làm thêm giờ để trở lại đúng tiến độ."
+  },
+  {
+   "t": 338.48,
+   "d": 5.6,
+   "phrase": "there are no two ways about it",
+   "ipa": "/ðɛr ɑːr noʊ tuː weɪz əˈbaʊt ɪt/",
+   "quote": "bridge like this starts to decay, there's no two ways about it. The whole thing has kind of got to",
+   "meaning_vi": "không còn nghi ngờ gì nữa, rõ ràng là vậy",
+   "usage_vi": "Thành ngữ dùng để khẳng định mạnh mẽ một thực tế không thể chối cãi.",
+   "example_en": "Climate change is a global crisis, and there are no two ways about it.",
+   "example_vi": "Biến đổi khí hậu là một khủng hoảng toàn cầu, không còn nghi ngờ gì nữa."
+  },
+  {
+   "t": 392.32,
+   "d": 6.16,
+   "phrase": "future-proof",
+   "ipa": "/ˈfjuː.tʃɚ.pruːf/",
+   "quote": "directions during the work. And this new viaduct would be a lot more future proof than its",
+   "meaning_vi": "bền vững với thời gian, không lo lạc hậu",
+   "usage_vi": "Dùng làm tính từ hoặc động từ khi nói về thiết kế, công nghệ hoặc chiến lược dài hạn.",
+   "example_en": "Investing in renewable energy is an effective way to future-proof the business.",
+   "example_vi": "Đầu tư vào năng lượng tái tạo là một cách hiệu quả để giúp doanh nghiệp bền vững trong tương lai."
+  },
+  {
+   "t": 405.2,
+   "d": 6.32,
+   "phrase": "tried and tested",
+   "ipa": "/traɪd ænd ˈtɛstəd/",
+   "quote": "Adam Hörnig used tried and tested bridge building methods, including a formwork carriage to pour the",
+   "meaning_vi": "đã qua kiểm chứng, đáng tin cậy",
+   "usage_vi": "Dùng để miêu tả phương pháp, quy trình đã được áp dụng hiệu quả nhiều lần trong thực tế.",
+   "example_en": "The company relies on tried and tested marketing techniques to attract customers.",
+   "example_vi": "Công ty dựa vào các kỹ thuật tiếp thị đã qua kiểm chứng để thu hút khách hàng."
+  },
+  {
+   "t": 450.16,
+   "d": 7.12,
+   "phrase": "get in the way",
+   "ipa": "/ɡɛt ɪn ðə weɪ/",
+   "quote": "who actually have to do it. In simple terms, it gets in the way. So, come 2024, when the old",
+   "meaning_vi": "cản trở, ngáng đường",
+   "usage_vi": "Dùng khi một vật thể, vấn đề hoặc cảm xúc gây vướng víu, ảnh hưởng tới công việc.",
+   "example_en": "Personal biases should never get in the way of objective decision-making.",
+   "example_vi": "Định kiến cá nhân không bao giờ được cản trở việc đưa ra quyết định khách quan."
+  },
+  {
+   "t": 676.0,
+   "d": 5.44,
+   "phrase": "canary in the coal mine",
+   "ipa": "/kəˈnɛr.i ɪn ðə koʊl maɪn/",
+   "quote": "canary in the coal mine for how replacements of these pre-reunification structures can be",
+   "meaning_vi": "dấu hiệu cảnh báo sớm",
+   "usage_vi": "Thành ngữ hình ảnh rất ghi điểm trong IELTS Speaking/Writing dùng chỉ sự kiện báo hiệu rủi ro sắp xảy ra.",
+   "example_en": "The sudden drop in housing sales acted as a canary in the coal mine for the economic downturn.",
+   "example_vi": "Sự sụt giảm đột ngột trong doanh số bán nhà đóng vai trò là dấu hiệu cảnh báo sớm cho sự suy thoái kinh tế."
+  },
+  {
+   "t": 758.16,
+   "d": 9.68,
+   "phrase": "a thing of the past",
+   "ipa": "/ə θɪŋ əv ðə pæst/",
+   "quote": "Who knows, sitting in hours of traffic because of road works might soon be a thing of the past.",
+   "meaning_vi": "điều thuộc về quá khứ, biến mất hoàn toàn",
+   "usage_vi": "Cụm từ quen thuộc dùng khi thảo luận về sự phát triển của công nghệ và sự thay đổi lối sống.",
+   "example_en": "With automated toll booths, long queues at highway exits may soon be a thing of the past.",
+   "example_vi": "Với các trạm thu phí tự động, việc xếp hàng dài ở lối ra đường cao tốc có thể sớm trở thành điều thuộc về quá khứ."
+  }
+ ]
+}

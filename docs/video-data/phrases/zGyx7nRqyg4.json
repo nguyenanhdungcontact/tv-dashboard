@@ -1,0 +1,132 @@
+{
+ "id": "zGyx7nRqyg4",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ hành trình thực tế của tác giả khi chuyển hướng nghề nghiệp thành công sang vị trí Quản lý Sản phẩm (PM) dù khởi đầu có rất ít kinh nghiệm. Cô đưa ra những lời khuyên hữu ích như chủ động nhận dự án nội bộ, biến dự án cá nhân thành sản phẩm thực tế và kiên trì tham gia phỏng vấn giả định.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 10.38,
+   "d": 3.36,
+   "phrase": "career pivot",
+   "ipa": "/kəˈrɪr ˈpɪvət/",
+   "quote": "my fourth career pivot this time to",
+   "meaning_vi": "chuyển hướng nghề nghiệp",
+   "usage_vi": "Dùng khi nói về việc thay đổi ngành nghề hoặc định hướng công việc sang một lĩnh vực hoàn toàn mới.",
+   "example_en": "Making a career pivot into data science requires learning new technical skills.",
+   "example_vi": "Thực hiện chuyển hướng nghề nghiệp sang khoa học dữ liệu đòi hỏi phải học các kỹ năng kỹ thuật mới."
+  },
+  {
+   "t": 13.74,
+   "d": 4.2,
+   "phrase": "have one's eyes set on",
+   "ipa": "/hæv wʌnz aɪz sɛt ɑn/",
+   "quote": "movie hero I had my eyes set out on PM",
+   "meaning_vi": "đặt mục tiêu vào, quyết tâm đạt được",
+   "usage_vi": "Dùng để diễn tả việc tập trung cao độ và quyết tâm theo đuổi một vị trí hoặc mục tiêu cụ thể.",
+   "example_en": "She has had her eyes set on working for a tech giant since high school.",
+   "example_vi": "Cô ấy đã quyết tâm muốn làm việc cho một tập đoàn công nghệ lớn từ hồi cấp ba."
+  },
+  {
+   "t": 17.94,
+   "d": 3.84,
+   "phrase": "uphill battle",
+   "ipa": "/ˈʌpˌhɪl ˈbætəl/",
+   "quote": "seemed like this uphill battle reserved",
+   "meaning_vi": "cuộc chiến gian khổ, nhiệm vụ rất khó khăn",
+   "usage_vi": "Rất hay dùng trong IELTS Speaking và Writing khi mô tả một thử thách lớn đòi hỏi nhiều nỗ lực.",
+   "example_en": "Getting a high IELTS score without formal guidance can be an uphill battle.",
+   "example_vi": "Đạt điểm IELTS cao mà không có sự hướng dẫn bài bản có thể là một cuộc chiến vô cùng gian khổ."
+  },
+  {
+   "t": 59.64,
+   "d": 3.0,
+   "phrase": "foolproof",
+   "ipa": "/ˈfulˌpruf/",
+   "quote": "that the most foolproof most",
+   "meaning_vi": "chắc chắn thành công, không thể sai sót",
+   "usage_vi": "Tính từ miêu tả một phương pháp hoặc kế hoạch an toàn, vô cùng hiệu quả.",
+   "example_en": "Having a well-structured study plan is a foolproof strategy to pass the exam.",
+   "example_vi": "Có một kế hoạch học tập bài bản là chiến lược chắc chắn thành công để vượt qua kỳ thi."
+  },
+  {
+   "t": 73.98,
+   "d": 4.38,
+   "phrase": "fill in the cracks",
+   "ipa": "/fɪl ɪn ðə kræks/",
+   "quote": "that meant that I could fill in the cracks as a mini PM of sorts so it",
+   "meaning_vi": "lấp khoảng trống, hỗ trợ các phần việc còn thiếu",
+   "usage_vi": "Thường dùng trong công việc khi làm những nhiệm vụ phát sinh để đảm bảo dự án chạy trơn tru.",
+   "example_en": "He often fills in the cracks by helping colleagues with administrative tasks.",
+   "example_vi": "Anh ấy thường lấp khoảng trống bằng cách giúp đồng nghiệp hoàn thành các công việc hành chính."
+  },
+  {
+   "t": 186.0,
+   "d": 4.26,
+   "phrase": "crawl back to",
+   "ipa": "/krɔl bæk tu/",
+   "quote": "and so I found myself Crawling Back to",
+   "meaning_vi": "quay trở lại (trong thế miễn cưỡng hoặc đầu hàng)",
+   "usage_vi": "Dùng khi quay lại với công việc hay môi trường cũ sau khi thử sức ở nơi mới nhưng chưa thành công.",
+   "example_en": "After a year of freelancing, she had to crawl back to her corporate job for financial stability.",
+   "example_vi": "Sau một năm làm tự do, cô ấy đành phải quay trở lại công việc văn phòng để có sự ổn định tài chính."
+  },
+  {
+   "t": 211.38,
+   "d": 3.18,
+   "phrase": "be worth a shot",
+   "ipa": "/bi wɜrθ ə ʃɑt/",
+   "quote": "least worth a shot and so I I gave",
+   "meaning_vi": "đáng để thử",
+   "usage_vi": "Dùng trong giao tiếp hằng ngày khi khuyến khích ai đó thử làm điều gì dù chưa chắc chắn kết quả.",
+   "example_en": "Applying for the scholarship is tough, but it is definitely worth a shot.",
+   "example_vi": "Nộp đơn xin học bổng rất khó, nhưng nó chắc chắn rất đáng để thử."
+  },
+  {
+   "t": 212.94,
+   "d": 4.8,
+   "phrase": "polish up",
+   "ipa": "/ˈpɑlɪʃ ʌp/",
+   "quote": "myself a few months to polish up my",
+   "meaning_vi": "trau dồi, làm mới lại",
+   "usage_vi": "Dùng khi cải thiện, chỉnh sửa lại hồ sơ CV, kỹ năng ngoại ngữ hoặc kiến thức đã lâu không dùng.",
+   "example_en": "You should polish up your resume before sending it to potential employers.",
+   "example_vi": "Bạn nên trau dồi lại hồ sơ xin việc trước khi gửi cho các nhà tuyển dụng tiềm năng."
+  },
+  {
+   "t": 294.9,
+   "d": 4.8,
+   "phrase": "a generous amount of",
+   "ipa": "/ə ˈʤɛnərəs əˈmaʊnt ʌv/",
+   "quote": "breakdowns along the way and a generous amount of luck I was able to land my PM",
+   "meaning_vi": "một lượng lớn, dồi dào",
+   "usage_vi": "Dùng để thay thế cho 'a lot of' giúp nâng cấp điểm Lexical Resource trong IELTS.",
+   "example_en": "Achieving fluency requires a generous amount of practice and immersion.",
+   "example_vi": "Đạt được sự lưu khoát đòi hỏi một lượng dồi dào sự luyện tập và đắm mình vào ngôn ngữ."
+  },
+  {
+   "t": 358.02,
+   "d": 3.9,
+   "phrase": "take one step forward, two steps back",
+   "ipa": "/teɪk wʌn stɛp ˈfɔrwərd tu stɛps bæk/",
+   "quote": "every step I took forward I was taking two steps back but I think that's okay",
+   "meaning_vi": "tiến một bước, lùi hai bước",
+   "usage_vi": "Thành ngữ diễn tả cảm giác cố gắng nhưng lại gặp thất bại khiến tiến độ bị gián đoạn hoặc thụt lùi.",
+   "example_en": "Learning a language sometimes feels like taking one step forward and two steps back.",
+   "example_vi": "Học một ngôn ngữ đôi khi tạo cảm giác như tiến một bước nhưng lại lùi hai bước."
+  },
+  {
+   "t": 405.54,
+   "d": 4.86,
+   "phrase": "push oneself out of one's bubble",
+   "ipa": "/pʊʃ wʌnˈsɛlf aʊt ʌv wʌnz ˈbʌbəl/",
+   "quote": "that they forced me to learn and push myself out of my little bubble as an",
+   "meaning_vi": "bước ra khỏi vỏ bọc an toàn của bản thân",
+   "usage_vi": "Tương tự 'push oneself out of one's comfort zone', dùng khi chủ động thử thách bản thân.",
+   "example_en": "Public speaking forced her to push herself out of her comfortable bubble.",
+   "example_vi": "Nói trước công chúng đã buộc cô ấy phải bước ra khỏi vỏ bọc an toàn của mình."
+  }
+ ]
+}

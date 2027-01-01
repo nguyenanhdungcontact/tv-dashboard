@@ -1,0 +1,132 @@
+{
+ "id": "-1Fhry-Mqks",
+ "created": "2026-12-28",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Tác giả chia sẻ hành trình nhận ra rằng việc cố gắng tối ưu hóa từng phút giây và ôm đồm quá nhiều mục tiêu năng suất chỉ khiến con người thêm kiệt sức. Thay vì cố làm tất cả, chìa khóa để tìm thấy sự bình yên là học cách chấp nhận những sự đánh đổi và dũng cảm nói không với cả những thói quen tốt không còn phù hợp.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 0.0,
+   "d": 4.2,
+   "phrase": "obsess over",
+   "ipa": "/əbˈsɛs ˈoʊvər/",
+   "quote": "I've spent thousands of hours obsessing over time management systems trying to",
+   "meaning_vi": "ám ảnh, dành quá nhiều tâm trí cho cái gì",
+   "usage_vi": "Dùng khi ai đó suy nghĩ hoặc lo lắng quá mức về một điều gì đó.",
+   "example_en": "Instead of obsessing over minor flaws, you should focus on your overall progress.",
+   "example_vi": "Thay vì quá ám ảnh về những lỗi nhỏ, bạn nên tập trung vào tiến độ tổng thể của mình."
+  },
+  {
+   "t": 132.52,
+   "d": 3.88,
+   "phrase": "let alone",
+   "ipa": "/lɛt əˈloʊn/",
+   "quote": "life, let alone all the things we're",
+   "meaning_vi": "huống chi là, chưa kể đến",
+   "usage_vi": "Dùng sau một vế phủ định để nhấn mạnh điều tiếp theo còn khó xảy ra hơn nữa.",
+   "example_en": "He can barely afford a secondhand bicycle, let alone a brand new car.",
+   "example_vi": "Anh ấy còn khó mua nổi một chiếc xe đạp cũ, huống chi là một chiếc ô tô mới tinh."
+  },
+  {
+   "t": 232.76,
+   "d": 5.44,
+   "phrase": "come to the realization",
+   "ipa": "/kʌm tu ðə ˌriəlɪˈzeɪʃən/",
+   "quote": "I've come to the realization that the",
+   "meaning_vi": "đi đến nhận thức, nhận ra rằng",
+   "usage_vi": "Cấu trúc nâng cao thay cho 'realize', diễn tả khoảnh khắc sau khi ngẫm nghĩ bạn mới vỡ lẽ một thực tế.",
+   "example_en": "After months of burnout, she came to the realization that her work-life balance was completely broken.",
+   "example_vi": "Sau nhiều tháng kiệt sức, cô ấy đã nhận ra rằng sự cân bằng giữa công việc và cuộc sống của mình đã hoàn toàn đổ vỡ."
+  },
+  {
+   "t": 274.96,
+   "d": 4.36,
+   "phrase": "give away",
+   "ipa": "/ɡɪv əˈweɪ/",
+   "quote": "of the book gives away, most people have",
+   "meaning_vi": "tiết lộ, làm lộ ra (thông tin/kết cục)",
+   "usage_vi": "Dùng khi tiêu đề, cử chỉ hoặc lời nói vô tình làm lộ thông tin lẽ ra nên giữ kín.",
+   "example_en": "Don't look at the article summary if you don't want it to give away the ending of the movie.",
+   "example_vi": "Đừng nhìn vào phần tóm tắt bài viết nếu bạn không muốn nó làm lộ kết phim."
+  },
+  {
+   "t": 292.84,
+   "d": 3.56,
+   "phrase": "take on",
+   "ipa": "/teɪk ɑːn/",
+   "quote": "naturally take on and the less you feel",
+   "meaning_vi": "nhận lấy, gánh vác (trách nhiệm, công việc)",
+   "usage_vi": "Dùng khi đồng ý đảm nhận thêm trách nhiệm, dự án hoặc nhiệm vụ mới.",
+   "example_en": "Be careful not to take on too many commitments at once during your exam preparation.",
+   "example_vi": "Hãy cẩn thận đừng nhận quá nhiều cam kết cùng lúc trong thời gian ôn thi."
+  },
+  {
+   "t": 304.28,
+   "d": 4.4,
+   "phrase": "take off",
+   "ipa": "/teɪk ɒf/",
+   "quote": "economy and self-development have taken off over the past few years, so has",
+   "meaning_vi": "trở nên phổ biến, bùng nổ, thành công nhanh",
+   "usage_vi": "Dùng cho xu hướng, sản phẩm, sự nghiệp hoặc ý tưởng đột nhiên phát triển rực rỡ.",
+   "example_en": "The online learning platform really took off during the global pandemic.",
+   "example_vi": "Nền tảng học trực tuyến đã thực sự bùng nổ trong thời kỳ đại dịch toàn cầu."
+  },
+  {
+   "t": 348.64,
+   "d": 3.92,
+   "phrase": "root cause",
+   "ipa": "/ruːt kɔːz/",
+   "quote": "to do so is the root cause of a lot of",
+   "meaning_vi": "nguyên nhân gốc rễ, căn nguyên",
+   "usage_vi": "Thích hợp dùng trong bài viết IELTS Writing Task 2 hoặc Speaking Part 3 để phân tích bản chất vấn đề.",
+   "example_en": "Lack of clear communication is often the root cause of misunderstandings in remote teams.",
+   "example_vi": "Thiếu giao tiếp rõ ràng thường là nguyên nhân gốc rễ của những hiểu lầm trong các đội ngũ làm việc từ xa."
+  },
+  {
+   "t": 388.28,
+   "d": 4.0,
+   "phrase": "account for",
+   "ipa": "/əˈkaʊnt fɔːr/",
+   "quote": "accounts for the time it takes to fall",
+   "meaning_vi": "chiếm (tỷ lệ/thời gian), giải thích cho",
+   "usage_vi": "Rất hữu ích trong IELTS Writing Task 1 (khi tả số liệu) hoặc Speaking khi giải thích nguyên do.",
+   "example_en": "Commuting back and forth can account for up to two hours of a worker's daily schedule.",
+   "example_vi": "Việc đi lại lượt đi lượt về có thể chiếm tới hai giờ trong lịch trình hàng ngày của một người đi làm."
+  },
+  {
+   "t": 614.0,
+   "d": 5.08,
+   "phrase": "against one's will",
+   "ipa": "/əˈɡɛnst wʌnz wɪl/",
+   "quote": "to say no to these things against my will. And I think that these feelings",
+   "meaning_vi": "trái với ý muốn của ai",
+   "usage_vi": "Dùng để nhấn mạnh việc ai đó bị ép buộc hoặc phải làm điều gì mà họ không hề mong muốn.",
+   "example_en": "No employee should be forced to work overtime against their will without fair compensation.",
+   "example_vi": "Không nhân viên nào nên bị buộc phải làm thêm giờ trái với ý muốn của họ mà không được đền bù thỏa đáng."
+  },
+  {
+   "t": 634.84,
+   "d": 3.56,
+   "phrase": "trade-off",
+   "ipa": "/ˈtreɪd ɔːf/",
+   "quote": "these are the trade-offs of the decision",
+   "meaning_vi": "sự đánh đổi, sự thỏa hiệp",
+   "usage_vi": "Dùng khi cân nhắc mặt lợi và mặt hại của một quyết định quan trọng trong cuộc sống.",
+   "example_en": "Accepting a executive position often involves a trade-off between higher income and personal free time.",
+   "example_vi": "Chấp nhận một vị trí quản lý thường đi kèm sự đánh đổi giữa thu nhập cao hơn và thời gian rảnh cá nhân."
+  },
+  {
+   "t": 648.48,
+   "d": 3.48,
+   "phrase": "on end",
+   "ipa": "/ɑːn ɛnd/",
+   "quote": "my kids for hours on end,",
+   "meaning_vi": "liên tục không ngắt quãng",
+   "usage_vi": "Đặt ngay sau danh từ chỉ thời gian (hours, days, weeks) để nhấn mạnh sự kéo dài liên tục.",
+   "example_en": "During the final stages of the project, the engineers worked for days on end to fix critical bugs.",
+   "example_vi": "Trong giai đoạn cuối của dự án, các kỹ sư đã làm việc nhiều ngày liền để sửa các lỗi nghiêm trọng."
+  }
+ ]
+}

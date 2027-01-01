@@ -1,0 +1,143 @@
+{
+ "id": "BydWNvvUuqA",
+ "created": "2027-01-01",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Diễn giả chỉ ra rằng trong kỷ nguyên AI và tự động hóa, việc tập trung tăng số lượng tiếp cận thô thay vì xây dựng niềm tin cá nhân là một chiến lược sai lầm. Bằng cách rèn luyện 5 phẩm chất cốt lõi (tính cách, sự quả quyết, sự rõ ràng, năng lực và uy tín), mỗi người có thể tạo dựng một danh tiếng mạnh mẽ và mở ra những cơ hội hợp tác chất lượng.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 77.28,
+   "d": 5.72,
+   "phrase": "boil down to",
+   "ipa": "/bɔɪl daʊn tuː/",
+   "quote": "So when I ask why, the answer always boils down to a lack of trust.",
+   "meaning_vi": "chung quy lại là, cốt lõi là ở",
+   "usage_vi": "Dùng khi muốn tóm tắt nguyên nhân cốt lõi hoặc yếu tố quan trọng nhất của một vấn đề phức tạp.",
+   "example_en": "Most conflicts in the workplace boil down to a lack of clear communication.",
+   "example_vi": "Hầu hết các mâu thuẫn nơi công sở chung quy lại là do thiếu sự giao tiếp rõ ràng."
+  },
+  {
+   "t": 86.48,
+   "d": 3.12,
+   "phrase": "let alone",
+   "ipa": "/lɛt əˈloʊn/",
+   "quote": "so how can we like them, let alone trust them?",
+   "meaning_vi": "huống chi là, chưa nói đến",
+   "usage_vi": "Dùng sau một mệnh đề phủ định để nhấn mạnh rằng một việc tiếp theo thậm chí còn khó hơn hoặc bất khả thi hơn.",
+   "example_en": "After walking for five hours, he could barely stand, let alone run a marathon.",
+   "example_vi": "Sau khi đi bộ năm tiếng, anh ấy còn khó đứng vững, huống chi là chạy marathon."
+  },
+  {
+   "t": 118.76,
+   "d": 2.16,
+   "phrase": "be enamored with",
+   "ipa": "/bi ɪˈnæmərd wɪð/",
+   "quote": "we get so enamored with progress",
+   "meaning_vi": "mê mẩn, ham thích quá mức",
+   "usage_vi": "Dùng trong bài viết hoặc nói C1/C2 để chỉ việc ai đó bị cuốn hút mạnh mẽ bởi một xu hướng, ý tưởng hay công nghệ mới.",
+   "example_en": "Many young professionals are enamored with the flexibility of remote work.",
+   "example_vi": "Nhiều người đi làm trẻ tuổi bị mê mẩn bởi sự linh hoạt của việc làm việc từ xa."
+  },
+  {
+   "t": 126.28,
+   "d": 2.68,
+   "phrase": "an either-or proposition",
+   "ipa": "/ən ˈiːðər ɔːr ˌprɑːpəˈzɪʃn̩/",
+   "quote": "It's not an either-or proposition.",
+   "meaning_vi": "sự lựa chọn bắt buộc một trong hai",
+   "usage_vi": "Dùng khi thảo luận về tình huống tưởng như chỉ có 2 lựa chọn loại trừ lẫn nhau, nhưng thực ra có thể dung hòa.",
+   "example_en": "Balancing economic growth and environmental protection is not an either-or proposition.",
+   "example_vi": "Cân bằng giữa phát triển kinh tế và bảo vệ môi trường không phải là sự lựa chọn bắt buộc một trong hai."
+  },
+  {
+   "t": 240.36,
+   "d": 3.12,
+   "phrase": "change the trajectory of",
+   "ipa": "/tʃeɪndʒ ðə trəˈdʒɛktəri ʌv/",
+   "quote": "changed the trajectory of my life.",
+   "meaning_vi": "thay đổi quỹ đạo/hướng đi của",
+   "usage_vi": "Cụm từ rất hay trong IELTS Speaking/Writing khi diễn tả một quyết định, cơ hội hay cố vấn làm chuyển hướng tương lai.",
+   "example_en": "Studying abroad fundamentally changed the trajectory of her career.",
+   "example_vi": "Đi du học đã thay đổi hoàn toàn quỹ đạo sự nghiệp của cô ấy."
+  },
+  {
+   "t": 320.48,
+   "d": 2.56,
+   "phrase": "loneliness epidemic",
+   "ipa": "/ˈloʊnlinəs ˌɛpəˈdɛmɪk/",
+   "quote": "We're going through a loneliness epidemic.",
+   "meaning_vi": "nạn dịch cô đơn",
+   "usage_vi": "Từ vựng chủ đề hiện đại (social issues/technology), thích hợp dùng trong IELTS Writing Task 2 về sức khỏe tinh thần và mạng xã hội.",
+   "example_en": "Social media has paradoxically contributed to a growing loneliness epidemic among teenagers.",
+   "example_vi": "Mạng xã hội trớ trêu thay lại góp phần vào nạn dịch cô đơn đang gia tăng ở giới trẻ."
+  },
+  {
+   "t": 464.76,
+   "d": 3.24,
+   "phrase": "walk into the room before someone does",
+   "ipa": "/wɔːk ˈɪntuː ðə ruːm bɪˈfɔːr wʌn dʌz/",
+   "quote": "walks into the room before you do.",
+   "meaning_vi": "tiếng lành/uy tín đi trước con người",
+   "usage_vi": "Cách nói ẩn dụ giàu hình ảnh để nhấn mạnh rằng danh tiếng của bạn đã được người khác biết đến trước khi bạn xuất hiện.",
+   "example_en": "When you build a strong personal brand, your reputation walks into the room before you do.",
+   "example_vi": "Khi bạn xây dựng được thương hiệu cá nhân mạnh mẽ, danh tiếng của bạn sẽ đi trước bạn."
+  },
+  {
+   "t": 510.52,
+   "d": 4.4,
+   "phrase": "put one's name on the line",
+   "ipa": "/pʊt wʌnz neɪm ɑːn ðə laɪn/",
+   "quote": "It's scary asking someone to put their name on the line for us.",
+   "meaning_vi": "đánh đổi uy tín cá nhân, đứng ra bảo chứng",
+   "usage_vi": "Dùng khi ai đó chấp nhận rủi ro tổn hại danh tiếng của chính mình để giới thiệu hoặc tiến cử một người khác.",
+   "example_en": "I put my name on the line when I recommended him for the managerial position.",
+   "example_vi": "Tôi đã đứng ra đánh đổi uy tín của mình khi tiến cử anh ấy vào vị trí quản lý."
+  },
+  {
+   "t": 605.0,
+   "d": 2.4,
+   "phrase": "an iota of",
+   "ipa": "/ən aɪˈoʊtə ʌv/",
+   "quote": "that if there was even an iota of doubt,",
+   "meaning_vi": "một mảy may, một chút nhỏ nhất",
+   "usage_vi": "Thường dùng trong câu phủ định (not an iota of...) để nhấn mạnh việc hoàn toàn không có một chút nghi ngờ/bằng chứng nào.",
+   "example_en": "The manager showed not an iota of hesitation when making the tough decision.",
+   "example_vi": "Người quản lý không hề có một mảy may do dự nào khi đưa ra quyết định khó khăn đó."
+  },
+  {
+   "t": 735.04,
+   "d": 2.36,
+   "phrase": "a moment of vulnerability",
+   "ipa": "/ə ˈmoʊmənt ʌv ˌvʌlnərəˈbɪləti/",
+   "quote": "So a quick moment of vulnerability.",
+   "meaning_vi": "khoảnh khắc thành thật bộc lộ điểm yếu",
+   "usage_vi": "Dùng khi bắt đầu mở lời chia sẻ một trải nghiệm cá nhân, thất bại hoặc bài học xương máu một cách chân thành.",
+   "example_en": "In a moment of vulnerability, the CEO admitted that he was terrified of failure during the crisis.",
+   "example_vi": "Trong một khoảnh khắc thành thật bộc lộ điểm yếu, vị CEO thừa nhận rằng ông đã rất sợ thất bại trong cuộc khủng hoảng."
+  },
+  {
+   "t": 918.16,
+   "d": 2.32,
+   "phrase": "resonate with",
+   "ipa": "/ˈrɛzəˌneɪt wɪð/",
+   "quote": "And if the reason resonates,",
+   "meaning_vi": "tạo sự đồng cảm, chạm tới",
+   "usage_vi": "Dùng khi một ý tưởng, bài phát biểu hoặc thông điệp khiến người nghe cảm thấy đúng đắn và có sự kết nối sâu sắc.",
+   "example_en": "Her speech on work-life balance deeply resonated with the working parents in the audience.",
+   "example_vi": "Bài phát biểu của cô ấy về sự cân bằng giữa công việc và cuộc sống đã chạm tới sâu sắc các bậc phụ huynh đi làm trong khán phòng."
+  },
+  {
+   "t": 967.6,
+   "d": 2.6,
+   "phrase": "surround oneself with",
+   "ipa": "/səˈraʊnd wʌnˈsɛlf wɪð/",
+   "quote": "surround yourself with amazing people.",
+   "meaning_vi": "vây quanh mình bởi, kết giao với",
+   "usage_vi": "Dùng khi đưa ra lời khuyên hoặc mô tả chiến lược phát triển bản thân bằng cách chọn môi trường và bạn bè tích cực.",
+   "example_en": "If you want to grow as an entrepreneur, surround yourself with people who challenge your ideas.",
+   "example_vi": "Nếu bạn muốn phát triển với tư cách là một nhà khởi nghiệp, hãy kết giao với những người dám thách thức các ý tưởng của bạn."
+  }
+ ]
+}

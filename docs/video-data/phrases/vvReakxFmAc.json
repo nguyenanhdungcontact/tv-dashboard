@@ -1,0 +1,132 @@
+{
+ "id": "vvReakxFmAc",
+ "created": "2026-12-28",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video thuyết trình về lịch sử phát triển của âm thanh từ thời Trái Đất sơ khai, qua quá trình tiến hóa của các loài sinh vật cho đến sự ra đời của ngôn ngữ và âm nhạc loài người. Qua đó, diễn giả cảnh báo về sự ô nhiễm tiếng ồn hiện đại và kêu gọi con người biết chú tâm lắng nghe để khôi phục lại mối liên kết hài hòa với tự nhiên.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 8.34,
+   "d": 2.94,
+   "phrase": "convey a message",
+   "ipa": "/kənˈveɪ ə ˈmɛsɪdʒ/",
+   "quote": "rapidly conveying nuanced messages.",
+   "meaning_vi": "truyền tải một thông điệp",
+   "usage_vi": "Dùng khi muốn nói đến việc biểu đạt tư tưởng, cảm xúc hoặc thông tin tới người khác (rất tốt cho IELTS Writing Task 2 & Speaking Part 3).",
+   "example_en": "Effective leaders use clear visual aids to convey a powerful message to their audience.",
+   "example_vi": "Những nhà lãnh đạo hiệu quả sử dụng các công cụ trực quan rõ ràng để truyền tải một thông điệp mạnh mẽ đến khán giả."
+  },
+  {
+   "t": 244.54,
+   "d": 2.64,
+   "phrase": "catalyze innovation",
+   "ipa": "/ˈkætəlaɪz ˌɪnəˈveɪʃən/",
+   "quote": "Invention catalyzed innovation.",
+   "meaning_vi": "thúc đẩy/kích thích sự đổi mới",
+   "usage_vi": "Dùng trong bối cảnh công nghệ, kinh doanh hoặc xã hội khi một yếu tố giúp đẩy nhanh các phát minh, sáng kiến.",
+   "example_en": "Healthy market competition can catalyze innovation in the tech sector.",
+   "example_vi": "Sự cạnh tranh thị trường lành mạnh có thể thúc đẩy sự đổi mới trong ngành công nghệ."
+  },
+  {
+   "t": 269.3,
+   "d": 3.14,
+   "phrase": "have an incentive to",
+   "ipa": "/hæv ən ɪnˈsɛntɪv tuː/",
+   "quote": "Hungry vertebrate animals now had a great incentive",
+   "meaning_vi": "có động lực/lợi ích để làm gì",
+   "usage_vi": "Thường dùng khi thảo luận về lý do con người hoặc tổ chức thực hiện hành động nào đó (kinh tế, học tập, công việc).",
+   "example_en": "Employees have a strong incentive to work hard when performance bonuses are introduced.",
+   "example_vi": "Nhân viên có động lực mạnh mẽ để làm việc chăm chỉ khi các khoản thưởng theo hiệu suất được áp dụng."
+  },
+  {
+   "t": 320.62,
+   "d": 4.3,
+   "phrase": "primary mediator",
+   "ipa": "/ˈpraɪˌmɛri ˈmidiˌeɪtər/",
+   "quote": "To this day, sound is the primary mediator of social life",
+   "meaning_vi": "yếu tố kết nối/trung gian chính",
+   "usage_vi": "Dùng trong bài viết hoặc nói thuật ngữ khi chỉ ra điều quan trọng nhất giúp kết nối hoặc hòa giải các bên/yếu tố.",
+   "example_en": "Language serves as the primary mediator of culture and social interaction.",
+   "example_vi": "Ngôn ngữ đóng vai trò là yếu tố kết nối chính của văn hóa và giao tiếp xã hội."
+  },
+  {
+   "t": 428.49,
+   "d": 3.77,
+   "phrase": "let loose",
+   "ipa": "/lɛt luːs/",
+   "quote": "and can let loose with trilling, virtuosic speed.",
+   "meaning_vi": "thỏa sức, xả láng, tự do thể hiện",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi mô tả ai đó gạt bỏ sự kiềm chế để bộc lộ hết năng lượng, tài năng hoặc cảm xúc.",
+   "example_en": "After working hard all month, we decided to let loose and enjoy a weekend trip.",
+   "example_vi": "Sau một tháng làm việc vất vả, chúng tôi quyết định xả láng và tận hưởng một chuyến đi cuối tuần."
+  },
+  {
+   "t": 456.49,
+   "d": 3.47,
+   "phrase": "acoustic signature",
+   "ipa": "/əˈkuːstɪk ˈsɪɡnətʃər/",
+   "quote": "Every place has its acoustic signature, too.",
+   "meaning_vi": "dấu ấn âm thanh đặc trưng",
+   "usage_vi": "Cụm từ danh từ nâng cao (collocation) mô tả âm thanh độc bản của một không gian, địa điểm hoặc loài sinh vật.",
+   "example_en": "Every ancient theater has a unique acoustic signature that engineers study today.",
+   "example_vi": "Mỗi nhà hát cổ đại đều có một dấu ấn âm thanh đặc trưng mà các kỹ sư ngày nay nghiên cứu."
+  },
+  {
+   "t": 501.63,
+   "d": 6.91,
+   "phrase": "pinnacle of",
+   "ipa": "/ˈpɪnəkəl ʌv/",
+   "quote": "Human language and music are pinnacles of sonic wonder.",
+   "meaning_vi": "đỉnh cao của cái gì",
+   "usage_vi": "Dùng để mô tả thành tựu lớn nhất, điểm cao nhất trong sự nghiệp, nghệ thuật hay tri thức.",
+   "example_en": "Winning the Olympic gold medal represents the pinnacle of an athlete's career.",
+   "example_vi": "Giành huy chương vàng Olympic đại diện cho đỉnh cao sự nghiệp của một vận động viên."
+  },
+  {
+   "t": 596.29,
+   "d": 3.14,
+   "phrase": "sever connections",
+   "ipa": "/ˈsɛvər kəˈnɛkʃənz/",
+   "quote": "and life-giving social connections are severed.",
+   "meaning_vi": "cắt đứt các mối liên kết/kết nối",
+   "usage_vi": "Từ vựng ăn điểm C1/C2 dùng thay cho 'cut off' hay 'break relationships' trong văn viết và nói trang trọng.",
+   "example_en": "Rapid urbanization can sever social connections among long-term community members.",
+   "example_vi": "Đô thị hóa nhanh chóng có thể cắt đứt các mối liên kết xã hội giữa những cư dân lâu năm trong cộng đồng."
+  },
+  {
+   "t": 613.71,
+   "d": 5.97,
+   "phrase": "unrivaled",
+   "ipa": "/ənˈraɪvəld/",
+   "quote": "Human language and music are unrivaled expressions of evolution's creativity.",
+   "meaning_vi": "không có đối thủ, vô song",
+   "usage_vi": "Tính từ C1 miêu tả thứ gì đó đạt chất lượng cao nhất mà không ai hay thứ gì sánh bằng.",
+   "example_en": "The country is famous for its unrivaled natural beauty and warm hospitality.",
+   "example_vi": "Đất nước này nổi tiếng với vẻ đẹp thiên nhiên vô song và sự hiếu khách ấm áp."
+  },
+  {
+   "t": 645.91,
+   "d": 6.47,
+   "phrase": "listen attentively",
+   "ipa": "/ˈlɪsən əˈtɛntɪvli/",
+   "quote": "As the Earth's most powerful species, we have a duty to listen attentively.",
+   "meaning_vi": "lắng nghe chăm chú/chú tâm",
+   "usage_vi": "Collocation hay hơn nhiều so với 'listen carefully', thể hiện thái độ tôn trọng và tập trung cao độ.",
+   "example_en": "Good managers always listen attentively to their team members' feedback.",
+   "example_vi": "Những người quản lý tốt luôn lắng nghe chăm chú phản hồi từ các thành viên trong nhóm."
+  },
+  {
+   "t": 678.51,
+   "d": 6.87,
+   "phrase": "come back to one's senses",
+   "ipa": "/kʌm bæk tuː wʌnz ˈsɛnsɪz/",
+   "quote": "Coming back to our senses restores part of our agency, our humanity,",
+   "meaning_vi": "trở lại sự tỉnh táo, nhận thức rõ ràng",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi ai đó nhận ra sai lầm hoặc bắt đầu suy nghĩ hợp lý hơn sau một thời gian u mê.",
+   "example_en": "I hope he comes back to his senses before making a reckless investment.",
+   "example_vi": "Tôi hy vọng anh ấy sẽ tỉnh táo trở lại trước khi thực hiện một khoản đầu tư liều lĩnh."
+  }
+ ]
+}
