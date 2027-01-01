@@ -1,0 +1,165 @@
+{
+ "id": "aq-xDUKkIjQ",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video này hướng dẫn chi tiết cách sử dụng đồng hồ Apple Watch Ultra 3 từ phần cứng bên ngoài như các nút bấm, dây đeo, màn hình cho đến thao tác phần mềm như xem thông báo, tùy chỉnh mặt đồng hồ và trung tâm điều khiển. Ngoài ra, người nói còn chia sẻ mẹo thiết lập nút hành động (Action Button), sử dụng ứng dụng Watch trên iPhone và khuyến nghị cập nhật phần mềm để tối ưu trải nghiệm.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 0.0,
+   "d": 4.12,
+   "phrase": "pick up",
+   "ipa": "/pɪk ʌp/",
+   "quote": "Well, everyone, you may have just picked",
+   "meaning_vi": "mua (thường là món đồ nhỏ hoặc mua ngẫu hứng nhất định không quá trang trọng như purchase/buy).",
+   "usage_vi": "Dùng trong giao tiếp hàng ngày thay cho \"buy\" để nghe tự nhiên hơn; thường có thể tách cụm (pick something up).",
+   "example_en": "I picked up a couple of travel adapters at the airport before our flight.",
+   "example_vi": "Tôi đã mua vài cái ổ cắm chuyển đổi du lịch ở sân bay trước chuyến bay."
+  },
+  {
+   "t": 8.12,
+   "d": 3.6,
+   "phrase": "quick breakdown",
+   "ipa": "/bwɪk ˈbreɪkdaʊn/",
+   "quote": "Well, I'll give you a quick breakdown on",
+   "meaning_vi": "bản tóm tắt hoặc phân tích ngắn gọn, rõ ràng",
+   "usage_vi": "Thường đi với \"give someone a quick breakdown of/on\" khi trình bày quy trình, chi phí hoặc mở đầu bài nói trong công việc và IELTS.",
+   "example_en": "Before we approve the budget, could you give us a quick breakdown of the marketing costs?",
+   "example_vi": "Trước khi chúng ta duyệt ngân sách, bạn có thể phân tích nhanh các khoản chi phí tiếp thị không?"
+  },
+  {
+   "t": 9.8,
+   "d": 3.72,
+   "phrase": "from front to back",
+   "ipa": "/frəm frʌnt tə bæk/",
+   "quote": "exactly how to use this watch from front to back. So, by the time you're done",
+   "meaning_vi": "từ đầu đến cuối, toàn bộ",
+   "usage_vi": "Nhấn mạnh việc tìm hiểu, đọc hoặc kiểm tra thứ gì rất kỹ lưỡng; có thể dùng thay cho \"from start to finish\".",
+   "example_en": "I checked the contract from front to back to make sure there were no hidden fees.",
+   "example_vi": "Tôi đã kiểm tra hợp đồng từ đầu đến cuối để chắc chắn không có khoản phí ẩn nào."
+  },
+  {
+   "t": 56.92,
+   "d": 4.4,
+   "phrase": "customizable",
+   "ipa": "/ˌkʌstəˈmaɪzəbəl/",
+   "quote": "button. This is customizable, so you can",
+   "meaning_vi": "có thể tùy chỉnh theo ý thích hoặc nhu cầu",
+   "usage_vi": "Từ vựng chủ đề công nghệ và sản phẩm tiêu dùng, rất hay dùng trong IELTS khi bàn về phần mềm, giao diện hoặc trải nghiệm cá nhân hóa.",
+   "example_en": "Most modern learning apps offer customizable study plans tailored to each user's schedule.",
+   "example_vi": "Hầu hết các ứng dụng học tập hiện đại đều cung cấp lộ trình học có thể tùy chỉnh theo lịch trình của từng người dùng."
+  },
+  {
+   "t": 75.52,
+   "d": 3.96,
+   "phrase": "emit",
+   "ipa": "/ɪˈmɪt/",
+   "quote": "play music from it. It also emits water",
+   "meaning_vi": "phát ra, tỏa ra, thải ra",
+   "usage_vi": "Động từ trang trọng, cực kỳ hữu ích trong IELTS Writing và Speaking khi nói về ánh sáng, âm thanh, nhiệt hoặc khí thải.",
+   "example_en": "Electric vehicles emit far fewer greenhouse gases than traditional petrol cars.",
+   "example_vi": "Xe điện thải ra ít khí nhà kính hơn nhiều so với xe chạy xăng truyền thống."
+  },
+  {
+   "t": 133.8,
+   "d": 3.28,
+   "phrase": "plug and play",
+   "ipa": "/ˌplʌɡ ən ˈpleɪ/",
+   "quote": "plug and play that thing right there,",
+   "meaning_vi": "cắm vào là dùng được ngay (không cần cài đặt phức tạp.)",
+   "usage_vi": "Dùng như tính từ trong công nghệ để khen thiết bị tiện lợi, thân thiện với người dùng.",
+   "example_en": "The new webcam is completely plug and play, so it worked on my laptop within seconds.",
+   "example_vi": "Chiếc webcam mới hoàn toàn cắm vào là dùng ngay nên nó hoạt động trên máy tính xách tay của tôi chỉ trong vài giây."
+  },
+  {
+   "t": 170.2,
+   "d": 3.84,
+   "phrase": "click into place",
+   "ipa": "/blɪk ˈɪntuː pleɪs/",
+   "quote": "click it. And once you click it into place, it won't really go anywhere.",
+   "meaning_vi": "khớp vào đúng vị trí; (nghĩa bóng) mọi thứ trở nên rõ ràng, hợp lý",
+   "usage_vi": "Ngoài nghĩa đen khi lắp ráp đồ vật, người bản xứ rất hay dùng nghĩa bóng khi bỗng hiểu ra một vấn đề hoặc kế hoạch diễn ra trơn tru.",
+   "example_en": "Once I saw the timeline drawn on the board, the whole project suddenly clicked into place.",
+   "example_vi": "Ngay khi tôi thấy tiến độ được vẽ trên bảng, toàn bộ dự án bỗng trở nên rõ ràng và ăn khớp với nhau."
+  },
+  {
+   "t": 176.56,
+   "d": 2.8,
+   "phrase": "a nice touch",
+   "ipa": "/ə naɪs tʌtʃ/",
+   "quote": "actually a very nice touch, you know,",
+   "meaning_vi": "một điểm nhấn hay, chi tiết tinh tế",
+   "usage_vi": "Cụm từ tự nhiên giúp tăng điểm IELTS Speaking khi khen ngợi dịch vụ khách sạn, thiết kế, sự kiện hoặc món ăn.",
+   "example_en": "The hotel left a handwritten welcome note on the pillow, which was a really nice touch.",
+   "example_vi": "Khách sạn để lại một tấm thiệp chào mừng viết tay trên gối, đó thực sự là một chi tiết tinh tế."
+  },
+  {
+   "t": 198.48,
+   "d": 3.72,
+   "phrase": "out of the box",
+   "ipa": "/aʊt əv ðə bɑːks/",
+   "quote": "it's out of the box.",
+   "meaning_vi": "ngay khi mới mở hộp (mặc định, chưa chỉnh sửa.)",
+   "usage_vi": "Khác với \"think outside the box\" (tư duy sáng tạo), cụm này dùng cho sản phẩm mới mua, sẵn sàng hoạt động với cài đặt gốc.",
+   "example_en": "The camera delivers sharp photos straight out of the box without needing complicated adjustments.",
+   "example_vi": "Chiếc máy ảnh cho ra những bức ảnh sắc nét ngay khi mới mở hộp mà không cần chỉnh sửa phức tạp."
+  },
+  {
+   "t": 336.2,
+   "d": 3.64,
+   "phrase": "at a high level",
+   "ipa": "/æt ə haɪ ˈlevəl/",
+   "quote": "your watch at a very high level.",
+   "meaning_vi": "ở góc độ tổng quát (không đi sâu vào chi tiết.)",
+   "usage_vi": "Rất phổ biến trong môi trường công sở, công nghệ và phỏng vấn khi muốn tóm lược ý chính trước khi đi vào kỹ thuật.",
+   "example_en": "Let's discuss the strategy at a high level today and leave the technical details for next week.",
+   "example_vi": "Hôm nay chúng ta hãy thảo luận chiến lược ở góc độ tổng quát và để các chi tiết kỹ thuật sang tuần sau."
+  },
+  {
+   "t": 371.72,
+   "d": 3.04,
+   "phrase": "dismiss",
+   "ipa": "/dɪsˈmɪs/",
+   "quote": "dismiss it by just clicking on the",
+   "meaning_vi": "gạt đi, tắt bỏ; bác bỏ (ý kiến.)",
+   "usage_vi": "Trong công nghệ nghĩa là tắt thông báo; trong IELTS học thuật thường dùng với nghĩa bác bỏ một quan điểm hoặc sa thải nhân viên.",
+   "example_en": "Some critics quickly dismissed the new policy as unrealistic before it was even tested.",
+   "example_vi": "Một số nhà phê bình đã vội bác bỏ chính sách mới vì cho là thiếu thực tế ngay cả trước khi nó được thử nghiệm."
+  },
+  {
+   "t": 401.0,
+   "d": 3.12,
+   "phrase": "mess around with",
+   "ipa": "/bes əˈraʊnd wɪð/",
+   "quote": "So, you can kind of mess around with it,",
+   "meaning_vi": "vọc vạch, nghịch thử, thử nghiệm linh tinh",
+   "usage_vi": "Cụm động từ thân mật dùng trong giao tiếp khi bạn mày mò tính năng mới, chỉnh sửa cài đặt hoặc làm gì đó chưa có mục đích rõ ràng.",
+   "example_en": "I spent Sunday afternoon messing around with a photo-editing app to learn its shortcuts.",
+   "example_vi": "Tôi đã dành cả chiều Chủ nhật để vọc vạch một ứng dụng chỉnh sửa ảnh nhằm học các phím tắt của nó."
+  },
+  {
+   "t": 528.92,
+   "d": 2.72,
+   "phrase": "beyond that",
+   "ipa": "/bɪˈjɑːnd ðæt/",
+   "quote": "Now, beyond that,",
+   "meaning_vi": "ngoài ra, bên cạnh điều đó",
+   "usage_vi": "Từ nối mượt mà giúp chuyển ý trong IELTS Speaking và Writing thay cho \"besides that\" hoặc \"also\".",
+   "example_en": "The apartment is close to the subway; beyond that, the neighborhood is remarkably quiet at night.",
+   "example_vi": "Căn hộ nằm gần ga tàu điện ngầm; ngoài ra, khu phố này cũng đặc biệt yên tĩnh vào ban đêm."
+  },
+  {
+   "t": 574.0,
+   "d": 2.84,
+   "phrase": "be in the market for",
+   "ipa": "/bi ɪn ðə ˈmɑːrkɪt fɔːr/",
+   "quote": "the market, it's a beautiful watch. I'd",
+   "meaning_vi": "đang tìm mua, có ý định mua thứ gì",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi nói về nhu cầu mua sắm lớn như nhà, xe, đồ điện tử; rất hợp với ngữ cảnh đời sống và công việc.",
+   "example_en": "Now that we both work from home, we are in the market for a larger desk.",
+   "example_vi": "Vì cả hai chúng tôi đều làm việc tại nhà nên chúng tôi đang tìm mua một chiếc bàn làm việc lớn hơn."
+  }
+ ]
+}
