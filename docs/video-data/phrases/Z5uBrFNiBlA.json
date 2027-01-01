@@ -1,0 +1,154 @@
+{
+ "id": "Z5uBrFNiBlA",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Trong video này, tác giả thử nghiệm cho công cụ AI Claude Code kết nối với máy phân tích logic để giải mã một thử thách phần cứng vốn được giấu dưới dạng mã Morse mà không đưa ra gợi ý bối cảnh. Nhờ một kỹ năng tùy chỉnh sử dụng Python API, AI đã tự phân tích tín hiệu, điều chỉnh hướng suy luận khi đoán sai và giải mã chính xác thông điệp.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 30.48,
+   "d": 4.32,
+   "phrase": "brush up on",
+   "ipa": "brʌʃ ʌp ɑːn",
+   "quote": "about, you would like to brush up on,",
+   "meaning_vi": "ôn lại, trau dồi lại kiến thức hoặc kỹ năng đã lâu không dùng",
+   "usage_vi": "Dùng với danh từ chỉ môn học, ngôn ngữ hoặc kỹ năng chuyên môn; rất tự nhiên trong IELTS Speaking khi nói về học tập và công việc.",
+   "example_en": "Before my trip to Japan, I spent two weeks brushing up on basic travel phrases.",
+   "example_vi": "Trước chuyến đi Nhật Bản, tôi đã dành hai tuần để ôn lại các câu giao tiếp du lịch cơ bản."
+  },
+  {
+   "t": 116.0,
+   "d": 4.08,
+   "phrase": "play around with",
+   "ipa": "pleɪ əˈraʊnd wɪð",
+   "quote": "the conference. And so, I was playing around with this and thought this would",
+   "meaning_vi": "mày mò, thử nghiệm một cách thoải mái",
+   "usage_vi": "Dùng trong ngữ cảnh thân mật khi nói về việc khám phá phần mềm, công cụ công nghệ hoặc ý tưởng mới mà chưa có kế hoạch cứng nhắc.",
+   "example_en": "She loves playing around with new photo editing apps on her tablet during the weekend.",
+   "example_vi": "Cô ấy rất thích mày mò các ứng dụng chỉnh sửa ảnh mới trên máy tính bảng vào cuối tuần."
+  },
+  {
+   "t": 156.4,
+   "d": 4.72,
+   "phrase": "see something in action",
+   "ipa": "siː ˈsʌmθɪŋ ɪn ˈækʃən",
+   "quote": "and let's let's let's see this in action",
+   "meaning_vi": "chứng kiến thứ gì đó hoạt động thực tế",
+   "usage_vi": "Đặt tân ngữ (thiết bị, hệ thống, con người) ở giữa; phù hợp khi nói về trải nghiệm thực tế thay vì chỉ nghe lý thuyết.",
+   "example_en": "Reading about solar trains is interesting, but seeing one in action is far more impressive.",
+   "example_vi": "Đọc về tàu chạy bằng năng lượng mặt trời khá thú vị, nhưng tận mắt thấy nó hoạt động còn ấn tượng hơn nhiều."
+  },
+  {
+   "t": 257.04,
+   "d": 5.36,
+   "phrase": "by default",
+   "ipa": "baɪ dɪˈfɔːlt",
+   "quote": "training course, you are by default with",
+   "meaning_vi": "mặc định, tự động xảy ra nếu không thay đổi cài đặt",
+   "usage_vi": "Rất phổ biến khi nói về công nghệ, cài đặt thiết bị hoặc thói quen/quy trình chuẩn trong công việc.",
+   "example_en": "Most modern smartphones enable dark mode automatically at night by default.",
+   "example_vi": "Hầu hết điện thoại thông minh hiện đại đều tự động bật chế độ tối vào ban đêm theo mặc định."
+  },
+  {
+   "t": 295.52,
+   "d": 3.92,
+   "phrase": "catch someone's eye",
+   "ipa": "kætʃ ˈsʌmwʌnz aɪ",
+   "quote": "that just kind of catches my eye that",
+   "meaning_vi": "thu hút sự chú ý của ai đó",
+   "usage_vi": "Thành ngữ thông dụng trong IELTS Speaking khi miêu tả địa điểm, món đồ, biển hiệu hoặc chi tiết nổi bật.",
+   "example_en": "A small vintage bookstore tucked away in the alley immediately caught my eye.",
+   "example_vi": "Một hiệu sách cổ nhỏ nằm khuất trong con hẻm lập tức thu hút ánh nhìn của tôi."
+  },
+  {
+   "t": 402.48,
+   "d": 4.08,
+   "phrase": "give something away",
+   "ipa": "ɡɪv ˈsʌmθɪŋ əˈweɪ",
+   "quote": "kind of might I might have given it away, but I'll show you the string that",
+   "meaning_vi": "tiết lộ điều bí mật hoặc đáp án (thường là vô tình hoặc quá sớm); cho đi miễn phí",
+   "usage_vi": "Ở nghĩa tiết lộ, thường dùng với các từ như the secret, the ending, the answer; rất tự nhiên khi kể chuyện hoặc xem phim.",
+   "example_en": "Please do not give away the ending of the movie because I plan to watch it tonight.",
+   "example_vi": "Đừng tiết lộ cái kết của bộ phim nhé vì tôi định tối nay sẽ xem."
+  },
+  {
+   "t": 433.44,
+   "d": 4.4,
+   "phrase": "a wave of excitement",
+   "ipa": "ə weɪv əv ɪkˈsaɪtmənt",
+   "quote": "you know, you feel a wave of excitement",
+   "meaning_vi": "một làn sóng hào hứng, cảm giác phấn khích dâng trào",
+   "usage_vi": "Cụm từ giàu hình ảnh để miêu tả cảm xúc trong IELTS Speaking Part 2; có thể thay excitement bằng relief, nostalgia hoặc panic.",
+   "example_en": "A wave of excitement swept through the crowd as the lights dimmed and the concert began.",
+   "example_vi": "Một làn sóng phấn khích lan tỏa khắp đám đông khi đèn mờ dần và buổi hòa nhạc bắt đầu."
+  },
+  {
+   "t": 528.48,
+   "d": 5.36,
+   "phrase": "be on the right track",
+   "ipa": "biː ɑːn ðə raɪt træk",
+   "quote": "right track and that it is actually",
+   "meaning_vi": "đang đi đúng hướng, suy luận hoặc làm đúng cách",
+   "usage_vi": "Dùng trong công việc, học tập hoặc giải quyết vấn đề; cũng hay dùng dạng phủ định be not on the right track.",
+   "example_en": "Although our prototype still has a few bugs, customer feedback shows we are on the right track.",
+   "example_vi": "Dù bản mẫu của chúng tôi vẫn còn vài lỗi nhỏ, phản hồi từ khách hàng cho thấy chúng tôi đang đi đúng hướng."
+  },
+  {
+   "t": 644.24,
+   "d": 7.44,
+   "phrase": "fire up",
+   "ipa": "ˈfaɪər ʌp",
+   "quote": "that we can do now is first let's fire",
+   "meaning_vi": "khởi động máy tính, phần mềm, động cơ hoặc công cụ",
+   "usage_vi": "Cụm động từ mang sắc thái thân mật và sinh động, hay dùng trong công nghệ, văn phòng và đời sống hằng ngày.",
+   "example_en": "Every morning, the first thing he does at his desk is fire up his laptop and check his schedule.",
+   "example_vi": "Mỗi sáng, việc đầu tiên anh ấy làm tại bàn làm việc là bật laptop lên và kiểm tra lịch trình."
+  },
+  {
+   "t": 888.48,
+   "d": 6.08,
+   "phrase": "pivot",
+   "ipa": "ˈpɪvət",
+   "quote": "it's pivoting.",
+   "meaning_vi": "chuyển hướng, thay đổi chiến lược hoặc cách tiếp cận",
+   "usage_vi": "Từ vựng học thuật và kinh doanh rất hay cho IELTS Writing/Speaking khi bàn về doanh nghiệp, sự nghiệp hoặc công nghệ thích nghi với thay đổi.",
+   "example_en": "After travel restrictions disrupted their income, many local cafes pivoted to online delivery.",
+   "example_vi": "Sau khi các hạn chế đi lại làm gián đoạn thu nhập, nhiều quán cà phê địa phương đã chuyển hướng sang giao hàng trực tuyến."
+  },
+  {
+   "t": 907.04,
+   "d": 3.28,
+   "phrase": "come around to",
+   "ipa": "kʌm əˈraʊnd tuː",
+   "quote": "it comes around to the Morse code",
+   "meaning_vi": "dần đi đến hoặc chấp nhận một ý tưởng, giải pháp hay quan điểm",
+   "usage_vi": "Theo sau là danh từ hoặc V-ing; diễn tả sự thay đổi suy nghĩ sau một quá trình cân nhắc hoặc thử nghiệm.",
+   "example_en": "My parents were skeptical about remote work at first, but they eventually came around to the idea.",
+   "example_vi": "Ban đầu bố mẹ tôi hoài nghi về việc làm từ xa, nhưng cuối cùng họ cũng dần chấp nhận ý tưởng đó."
+  },
+  {
+   "t": 926.0,
+   "d": 5.12,
+   "phrase": "coherent",
+   "ipa": "koʊˈhɪrənt",
+   "quote": "code produces a coherent decode. Let me",
+   "meaning_vi": "mạch lạc, rõ ràng, logic và có nghĩa",
+   "usage_vi": "Tính từ nâng điểm Lexical Resource trong IELTS khi đánh giá bài viết, lập luận, chiến lược hoặc kết quả phân tích.",
+   "example_en": "To score high in the writing exam, you need to organize your ideas into a coherent argument.",
+   "example_vi": "Để đạt điểm cao trong bài thi viết, bạn cần sắp xếp các ý tưởng thành một lập luận mạch lạc."
+  },
+  {
+   "t": 1010.16,
+   "d": 8.24,
+   "phrase": "in the wild",
+   "ipa": "ɪn ðə waɪld",
+   "quote": "wild during my IoT pentest adventures.",
+   "meaning_vi": "trong môi trường thực tế, ngoài đời thực (ngoài phòng thí nghiệm hoặc lý thuyết); ngoài tự nhiên",
+   "usage_vi": "Dân công nghệ rất thích dùng cụm này để chỉ sản phẩm/lỗi/dữ liệu xuất hiện ngoài thực tế, bên cạnh nghĩa gốc về động vật hoang dã.",
+   "example_en": "The chatbot performed well during testing, yet it behaved unpredictably once released in the wild.",
+   "example_vi": "Chatbot hoạt động tốt trong lúc thử nghiệm, nhưng lại phản ứng khó lường khi được đưa ra sử dụng ngoài thực tế."
+  }
+ ]
+}
