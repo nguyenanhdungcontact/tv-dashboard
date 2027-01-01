@@ -1,82 +1,130 @@
 import SwiftUI
 
-/// The countdown: a dial of sixty ticks that burns down around the time left. Everything else stays out of the way.
+/// The countdown: a dial of sixty ticks that burns down around the time left. Before a session it makes room for the
+/// minutes; once started it grows into the exact centre of the screen. The two buttons sit in the corners the dial leaves
+/// free, and show for a moment after a tap or a raised wrist.
 struct FocusView: View {
     let store: Store
     @State private var crown = 1.0
     @State private var picking = false
+    @State private var discarding = false
+    @State private var awake = true
+    /// Changes whenever the buttons should show again, which restarts their time on screen.
+    @State private var wakes = 0
     @Environment(\.isLuminanceReduced) private var dimmed
 
     var body: some View {
         let timer = store.timer
-        VStack(spacing: 6) {
-            if let done = store.finished { finished(done) } else {
-                TimelineView(.periodic(from: timer.end ?? .now, by: timer.running ? 1 : 60)) { time in
-                    dial(timer, left: timer.remaining(at: time.date))
+        GeometryReader { screen in
+            let size = screen.size, full = min(size.width, size.height) - 12, small = full * 0.81
+            ZStack {
+                if !timer.idle { Color.black.onTapGesture { wakes += 1 } }
+                if let done = store.finished { finished(done) } else {
+                    TimelineView(.periodic(from: timer.end ?? .now, by: timer.running ? 1 : 60)) { time in
+                        dial(timer, left: timer.remaining(at: time.date), size: timer.idle ? small : full)
+                    }
+                    .position(x: size.width / 2, y: timer.idle ? 20 + small / 2 : size.height / 2)
+                    if timer.idle {
+                        choices(timer).frame(width: size.width - 4, height: 30).position(x: size.width / 2, y: size.height - 41)
+                            .transition(.opacity.combined(with: .offset(y: 16)))
+                    } else { corners(timer) }
                 }
-                controls(timer)
             }
+            .frame(width: size.width, height: size.height)
         }
-        .padding(.top, 20)  // the dial reaches up beside the clock
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .ignoresSafeArea(edges: .top)
+        .ignoresSafeArea()
+        .animation(.spring(duration: 0.7, bounce: 0.18), value: timer.idle)
+        .animation(.easeInOut(duration: 0.35), value: showsButtons)
         .focusable(timer.idle && store.finished == nil)
         .digitalCrownRotation($crown, from: 0, through: Double(FocusTimer.choices.count - 1), by: 1, sensitivity: .low)
         .onChange(of: crown) { store.pick(minutes: FocusTimer.choices[Int(crown.rounded())]) }
-        .onAppear { crown = Double(FocusTimer.choices.firstIndex(of: timer.minutes) ?? 1) }
+        .onAppear { crown = Double(FocusTimer.choices.firstIndex(of: timer.minutes) ?? 1); wakes += 1 }
+        .onChange(of: dimmed) { if !dimmed { wakes += 1 } }
+        .onChange(of: timer.running) { wakes += 1 }
+        .task(id: wakes) {
+            awake = true
+            try? await Task.sleep(for: .seconds(4))
+            if !Task.isCancelled { awake = false }
+        }
         .sheet(isPresented: $picking) { picker }
+        .confirmationDialog("Bỏ phiên này?", isPresented: $discarding) {
+            Button("Bỏ, không tính", role: .destructive) { store.resetFocus() }
+            Button("Làm tiếp", role: .cancel) {}
+        }
     }
 
-    private func dial(_ timer: FocusTimer, left: Double) -> some View {
-        Button { timer.running ? store.pauseFocus() : store.startFocus() } label: {
+    private var showsButtons: Bool { !dimmed && (awake || store.timer.paused) }
+
+    private func dial(_ timer: FocusTimer, left: Double, size: Double) -> some View {
+        let scale = size / 133
+        return Button {
+            if timer.running, !showsButtons { wakes += 1 } else if timer.running { store.pauseFocus() } else { store.startFocus() }
+        } label: {
             ZStack {
                 Ticks(part: left / timer.total, lit: !timer.idle, dimmed: dimmed)
-                VStack(spacing: 2) {
-                    Text(timer.title ?? "Tập trung").font(.system(size: 11)).foregroundStyle(Color.ink2)
-                        .lineLimit(1).frame(maxWidth: 88)
+                ZStack {
+                    Text(timer.title ?? "Tập trung").font(.system(size: 11 * scale)).foregroundStyle(Color.ink2)
+                        .lineLimit(1).frame(maxWidth: 84 * scale).offset(y: -31 * scale)
                     // With the wrist down the screen updates once a minute, so seconds would be wrong.
                     Text(dimmed && timer.running ? "\(Int((left / 60).rounded(.up)))′" : FocusTimer.clock(left))
-                        .font(.system(size: 38, weight: .light)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                        .font(.system(size: 38 * scale, weight: .light)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
                         .foregroundStyle(timer.paused ? Color.ink2 : .ink).contentTransition(.numericText(countsDown: true))
-                        .frame(maxWidth: 98)
-                    Image(systemName: timer.running ? "pause.fill" : "play.fill").font(.system(size: 13))
-                        .foregroundStyle(timer.running ? Color.ink3 : .accent).opacity(dimmed ? 0 : 1)
+                        .frame(maxWidth: 98 * scale)
+                    Image(systemName: timer.running ? "pause.fill" : "play.fill").font(.system(size: 13 * scale))
+                        .foregroundStyle(timer.running ? Color.ink3 : .accent)
+                        .opacity(timer.idle || showsButtons ? 1 : 0).offset(y: 31 * scale)
                 }
             }
+            .frame(width: size, height: size)
             .contentShape(Circle())
         }
         .buttonStyle(.plain)
-        .accessibilityLabel(timer.running ? "Tạm dừng" : "Bắt đầu")
+        .accessibilityLabel(!timer.running ? "Bắt đầu" : showsButtons ? "Tạm dừng" : "Hiện nút")
         .accessibilityValue(FocusTimer.clock(left))
         .handGestureShortcut(.primaryAction)
     }
 
-    @ViewBuilder private func controls(_ timer: FocusTimer) -> some View {
+    private func corners(_ timer: FocusTimer) -> some View {
+        HStack {
+            corner("xmark", "Bỏ phiên", .ink2) {
+                if store.focusedMinutes > 0 { discarding = true } else { store.resetFocus() }
+            }
+            Spacer()
+            corner("checkmark", "Xong sớm", .accent) { store.finishFocusEarly() }
+        }
+        .padding(.horizontal, 6).padding(.bottom, 6)
+        .frame(maxHeight: .infinity, alignment: .bottom)
+        .opacity(showsButtons ? 1 : 0).scaleEffect(showsButtons ? 1 : 0.9, anchor: .bottom)
+        .allowsHitTesting(showsButtons).accessibilityHidden(!showsButtons)
+        .transition(.opacity)
+    }
+
+    private func corner(_ icon: String, _ name: String, _ color: Color, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: icon).font(.system(size: 15, weight: .semibold)).foregroundStyle(color)
+                .frame(width: 34, height: 34).background(Circle().fill(Color.white.opacity(0.12))).contentShape(Circle())
+        }
+        .buttonStyle(.plain).accessibilityLabel(name)
+    }
+
+    private func choices(_ timer: FocusTimer) -> some View {
         HStack(spacing: 0) {
-            if timer.idle {
-                ForEach(FocusTimer.choices, id: \.self) { minutes in
-                    Button { crown = Double(FocusTimer.choices.firstIndex(of: minutes)!) } label: {
-                        Text("\(minutes)").font(.system(size: 15, weight: timer.minutes == minutes ? .semibold : .regular))
-                            .foregroundStyle(timer.minutes == minutes ? Color.accent : .ink3)
-                            .frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(Rectangle())
-                    }
-                    .accessibilityLabel("\(minutes) phút")
-                }
-                Button { picking = true } label: {
-                    Image(systemName: timer.task == nil ? "scope" : "checklist.checked").font(.system(size: 15))
-                        .foregroundStyle(timer.task == nil ? Color.ink3 : .accent)
+            ForEach(FocusTimer.choices, id: \.self) { minutes in
+                Button { crown = Double(FocusTimer.choices.firstIndex(of: minutes)!) } label: {
+                    Text("\(minutes)").font(.system(size: 15, weight: timer.minutes == minutes ? .semibold : .regular))
+                        .foregroundStyle(timer.minutes == minutes ? Color.accent : .ink3)
                         .frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(Rectangle())
                 }
-                .accessibilityLabel("Chọn việc")
-            } else if timer.paused {
-                Button { store.resetFocus() } label: {
-                    Label("Bỏ phiên này", systemImage: "arrow.counterclockwise").font(.system(size: 13))
-                        .foregroundStyle(Color.ink2).frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(Rectangle())
-                }
+                .accessibilityLabel("\(minutes) phút")
             }
+            Button { picking = true } label: {
+                Image(systemName: timer.task == nil ? "scope" : "checklist.checked").font(.system(size: 15))
+                    .foregroundStyle(timer.task == nil ? Color.ink3 : .accent)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity).contentShape(Rectangle())
+            }
+            .accessibilityLabel("Chọn việc")
         }
         .buttonStyle(.plain)
-        .frame(height: 30)
     }
 
     private func finished(_ done: FocusTimer) -> some View {
@@ -94,8 +142,9 @@ struct FocusView: View {
             }
             .font(.system(size: 14)).lineLimit(1).minimumScaleFactor(0.8)
         }
-        .padding(.top, 14)
-        .padding(.bottom, 12)  // clear of the page dots
+        .padding(.horizontal, 4)
+        .padding(.top, 42)
+        .padding(.bottom, 16)  // clear of the page dots
         .contentShape(Rectangle())
         .onTapGesture { store.dismissFinished() }
     }
@@ -130,7 +179,7 @@ struct Ticks: View {
             let radius = min(size.width, size.height) / 2, count = Int((part * 60).rounded(.up))
             for i in 0..<60 {
                 let angle = Double(i) / 60 * 2 * .pi - .pi / 2, on = lit && i < count, edge = on && i == count - 1
-                let inner = radius - (edge ? 13 : 9)
+                let inner = radius * (edge ? 0.81 : 0.865)
                 var mark = Path()
                 mark.move(to: CGPoint(x: size.width / 2 + cos(angle) * inner, y: size.height / 2 + sin(angle) * inner))
                 mark.addLine(to: CGPoint(x: size.width / 2 + cos(angle) * (radius - 1), y: size.height / 2 + sin(angle) * (radius - 1)))

@@ -83,6 +83,23 @@ final class Store {
         WKInterfaceDevice.current().play(.click)
         announceEnd()
     }
+    /// Whole minutes focused so far in this session.
+    var focusedMinutes: Int { timer.idle ? 0 : Int((timer.total - timer.remaining(at: .now)) / 60) }
+
+    /// Ends the session now and logs the minutes done. Under a minute there is nothing to log.
+    func finishFocusEarly() {
+        settleFocus()
+        guard !timer.idle else { return }
+        var done = timer
+        done.minutes = focusedMinutes
+        resetFocus()
+        guard done.minutes > 0 else { return }
+        TaskInbox.queue(session: .init(day: Day.key(.now), minutes: done.minutes, task: done.task,
+                                       at: Int((Date.now.timeIntervalSince1970 * 1000).rounded())))
+        withAnimation { finished = done }
+        WKInterfaceDevice.current().play(.success)
+        edited()
+    }
     func dismissFinished(taskDone: Bool = false) {
         if taskDone, let id = finished?.task, let item = data?.items.first(where: { $0.id == id }) {
             set(item, done: true)
