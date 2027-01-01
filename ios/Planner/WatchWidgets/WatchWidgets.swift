@@ -4,6 +4,8 @@ import WidgetKit
 @main
 struct PlannerWatchWidgets: WidgetBundle {
     var body: some Widget {
+        FocusWidget()
+        FocusStartWidget()
         AddWidget()
         DayWidget()
         CountdownWidget()

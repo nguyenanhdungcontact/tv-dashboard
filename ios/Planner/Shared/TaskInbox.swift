@@ -4,7 +4,8 @@ import Foundation
 /// ticks them (the watch). The write is conditional: if anything changed since the read, the server refuses it
 /// and we read again, so nothing made on another device can be overwritten. Changes that cannot be sent wait here.
 /// When a ticked task was also edited elsewhere in the meantime, the edit wins and the tick is dropped.
-/// Nothing here ever removes a task.
+/// Nothing here ever removes a task. Focus sessions finished on the watch go the same way. The page keeps only one
+/// side when two devices log a session on the same day, so sent sessions are kept a week and added back if missing.
 enum TaskInbox {
     struct Mark: Codable, Equatable {
         let done: Bool
@@ -13,7 +14,18 @@ enum TaskInbox {
         var seen: String?
     }
 
-    private static let addsKey = "inbox", marksKey = "marks"
+    struct Session: Codable, Equatable {
+        let day: String
+        let minutes: Int
+        let task: String?
+        /// When it ended, in milliseconds. Identifies the session.
+        let at: Int
+        var sent = false
+        /// The minutes were added to the task itself; adding the session back must not add them twice.
+        var credited = false
+    }
+
+    private static let addsKey = "inbox", marksKey = "marks", sessionsKey = "sessions"
     private static let lock = NSLock()
 
     static var waiting: [[String: Any]] {
@@ -22,6 +34,11 @@ enum TaskInbox {
     static var marks: [String: Mark] {
         SharedStore.defaults?.data(forKey: marksKey).flatMap { try? JSONDecoder().decode([String: Mark].self, from: $0) } ?? [:]
     }
+
+    static var sessions: [Session] {
+        SharedStore.defaults?.data(forKey: sessionsKey).flatMap { try? JSONDecoder().decode([Session].self, from: $0) } ?? []
+    }
+    static var unsent: Int { waiting.count + marks.count + sessions.filter { !$0.sent }.count }
 
     /// Returns true once the task is in the synced data, false if it is waiting for a connection.
     static func add(title: String, day: String?, project: String?) async -> Bool {
@@ -45,14 +62,28 @@ enum TaskInbox {
         }
     }
 
+    static func queue(session: Session) {
+        lock.withLock { if !sessions.contains(where: { $0.at == session.at }) { save(sessions + [session]) } }
+    }
+
+    /// Compares with what the server holds now: a session another device's sync dropped is sent again.
+    static func recheck(_ server: PlannerData) {
+        lock.withLock {
+            let old = sessions
+            let new = old.filter { !$0.sent || Double($0.at) > now - 7 * 86_400_000 }.map { session in
+                var session = session
+                if session.sent, !server.sessions(on: session.day).contains(where: { $0.at == session.at }) { session.sent = false }
+                return session
+            }
+            if new != old { save(new) }
+        }
+    }
+
     @discardableResult
     static func send() async -> Bool {
-        let adds = waiting, marks = marks
-        guard !adds.isEmpty || !marks.isEmpty else { return true }
+        let adds = waiting, marks = marks, focus = sessions.filter { !$0.sent }
+        guard !adds.isEmpty || !marks.isEmpty || !focus.isEmpty else { return true }
         guard let url = SharedStore.remote else { return false }
-        #if targetEnvironment(simulator)
-        guard url.path.contains("/planner-test-") else { return false }  // never write to the real data from a test device
-        #endif
         #if targetEnvironment(simulator)
         guard url.path().contains("/sync/planner-test-") else { return false }  // never write to the real data
         #endif
@@ -79,7 +110,22 @@ enum TaskInbox {
                 all[i] = task
                 changed = true
             }
-            if !changed { return settle(adds, marks, all) }
+            var log = root["flog"] as? [String: Any] ?? [:]
+            for session in focus {
+                let day = log[session.day] as? [Any] ?? []
+                guard !day.contains(where: { (($0 as? [String: Any])?["at"] as? NSNumber)?.intValue == session.at }) else { continue }
+                var entry: [String: Any] = ["m": session.minutes, "at": session.at]
+                entry["id"] = session.task
+                log[session.day] = day + [entry]
+                changed = true
+                if !session.credited, let i = all.firstIndex(where: { ($0 as? [String: Any])?["id"] as? String == session.task }),
+                   session.task != nil, var task = all[i] as? [String: Any] {
+                    task["fm"] = ((task["fm"] as? NSNumber)?.intValue ?? 0) + session.minutes
+                    all[i] = task
+                }
+            }
+            if !changed { return settle(adds, marks, focus, all) }
+            if !focus.isEmpty { root["flog"] = log }
             root["tasks"] = all
             let before = (root["updatedAt"] as? NSNumber)?.intValue ?? 0
             root["updatedAt"] = max(Int(now), before + 1)
@@ -94,7 +140,7 @@ enum TaskInbox {
                   let status = (reply as? HTTPURLResponse)?.statusCode else { return false }
             if status == 200 {
                 SharedStore.save(json: String(decoding: body, as: UTF8.self))
-                return settle(adds, marks, all)
+                return settle(adds, marks, focus, all)
             }
             if status != 412 { return false }
         }
@@ -102,8 +148,12 @@ enum TaskInbox {
     }
 
     /// Forgets what was sent. A task ticked again in the meantime keeps its newer mark, now measured against `tasks`.
-    private static func settle(_ adds: [[String: Any]], _ sent: [String: Mark], _ tasks: [Any]) -> Bool {
+    private static func settle(_ adds: [[String: Any]], _ sent: [String: Mark], _ focus: [Session], _ tasks: [Any]) -> Bool {
         lock.withLock {
+            if !focus.isEmpty {
+                let ends = Set(focus.map(\.at))
+                save(sessions.map { var s = $0; if ends.contains(s.at) { s.sent = true; s.credited = true }; return s })
+            }
             let ids = Set(adds.compactMap { $0["id"] as? String })
             SharedStore.defaults?.set(waiting.filter { !ids.contains($0["id"] as? String ?? "") }, forKey: addsKey)
             var left = marks.filter { sent[$0.key] != $0.value }
@@ -131,6 +181,10 @@ enum TaskInbox {
 
     private static func save(_ marks: [String: Mark]) {
         SharedStore.defaults?.set(try? JSONEncoder().encode(marks), forKey: marksKey)
+    }
+
+    private static func save(_ sessions: [Session]) {
+        SharedStore.defaults?.set(try? JSONEncoder().encode(sessions), forKey: sessionsKey)
     }
 
     private static var now: Double { (Date.now.timeIntervalSince1970 * 1000).rounded() }

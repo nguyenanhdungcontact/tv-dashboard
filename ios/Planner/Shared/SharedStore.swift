@@ -32,6 +32,7 @@ enum SharedStore {
                 for: URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 8)),
               (response as? HTTPURLResponse)?.statusCode == 200,
               let theirs = PlannerData(json: data, waiting: TaskInbox.waiting, marks: TaskInbox.marks) else { return mine }
+        TaskInbox.recheck(theirs)
         guard let mine, mine.updatedAt >= theirs.updatedAt else { return theirs }
         return mine
     }

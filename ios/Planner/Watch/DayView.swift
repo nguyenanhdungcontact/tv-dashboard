@@ -7,6 +7,14 @@ struct DayView: View {
         NavigationStack {
             TimelineView(.everyMinute) { time in list(Day.key(time.date)) }
                 .navigationTitle("Hôm nay")
+                .toolbar {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button { withAnimation { store.tab = .focus } } label: {
+                            Image(systemName: "timer").foregroundStyle(store.timer.idle ? Color.ink2 : .accent)
+                        }
+                        .tint(Color.white.opacity(0.15)).accessibilityLabel("Tập trung")
+                    }
+                }
         }
     }
 

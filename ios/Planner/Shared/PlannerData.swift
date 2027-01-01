@@ -21,7 +21,7 @@ struct PlannerData {
     let items: [Item]
     let projects: [(id: String, name: String)]
     private let projectColors: [String: Int]
-    private let focus: [String: Int]
+    private let focus: [String: [(at: Int, minutes: Int)]]
 
     static let palette = [0xff6b2c, 0xe7b75f, 0xe0798a, 0x7fb2e5, 0x8fcfa8, 0xb8a1e6]
     static let tagColors = ["o": 0xff6b2c, "r": 0xf2645f, "b": 0xee7fb0, "g": 0x56c98a]
@@ -52,11 +52,15 @@ struct PlannerData {
                         rep: t["rep"] as? String ?? "", doneAt: mark.map { $0.done ? $0.at : 0 } ?? (t["da"] as? NSNumber)?.doubleValue ?? 0)
         }
         focus = (root["flog"] as? [String: Any] ?? [:]).mapValues { day in
-            (day as? [Any] ?? []).reduce(0) { $0 + ((($1 as? [String: Any])?["m"] as? NSNumber)?.intValue ?? 0) }
+            (day as? [Any] ?? []).compactMap { $0 as? [String: Any] }.map {
+                (($0["at"] as? NSNumber)?.intValue ?? 0, ($0["m"] as? NSNumber)?.intValue ?? 0)
+            }
         }
     }
 
     func color(of item: Item) -> Int? { item.project.flatMap { projectColors[$0] } }
+
+    func sessions(on day: String) -> [(at: Int, minutes: Int)] { focus[day] ?? [] }
 
     // MARK: Tasks
 
@@ -149,7 +153,7 @@ struct PlannerData {
         var streak = 0, day = doneToday ? today : Day.add(today, -1)
         while by[day] != nil { streak += 1; day = Day.add(day, -1) }
         let days = (-6...0).map { Day.add(today, $0) }
-        return (streak, doneToday, days.map { ($0, by[$0] ?? 0) }, days.reduce(0) { $0 + (focus[$1] ?? 0) })
+        return (streak, doneToday, days.map { ($0, by[$0] ?? 0) }, days.reduce(0) { $0 + sessions(on: $1).reduce(0) { $0 + $1.minutes } })
     }
 }
 

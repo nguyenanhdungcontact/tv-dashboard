@@ -17,7 +17,10 @@ sync and YouTube behave as in Safari. It adds haptics and a notification when a 
   watch face buttons. The watch talks to the synced store itself through `TaskInbox`, reading the address once from the published
   page, so it does not follow a custom sync code set on the iPhone. It ships inside the iPhone app; to install it alone, use
   `devicectl` with `Planner.app/Watch/PlannerWatch.app`.
-- To test sync both ways without touching real data, launch a simulator build with
+- Focus on the watch (`Watch/FocusView.swift`, `Shared/FocusTimer.swift`) is its own countdown. Only finished sessions are
+  written to `flog` in the synced data, by the app or by the watch face widget when the app is closed, so they count in
+  the garden and the heroes. A running timer is not shared, because every open page would log it again.
+- To test sync without touching real data, launch a simulator build with
   `PLANNER_TEST_STORE=planner-test-<random>`, then delete that store. Later launches keep using it until the app is
   removed, and simulator builds never write to any other store. Reinstall the watch app to give it a new test store.
 - The countdown widget (`Shared/Countdown.swift`) has a "Milestone" setting on the iPhone. The watch face has no settings

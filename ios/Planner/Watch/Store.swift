@@ -1,4 +1,5 @@
 import SwiftUI
+import UserNotifications
 import WatchKit
 import WidgetKit
 
@@ -7,10 +8,15 @@ import WidgetKit
 final class Store {
     private(set) var data = SharedStore.local()
     private(set) var offline = false
+    private(set) var timer = FocusTimer.current
+    /// The session that just ended, until it is dismissed.
+    private(set) var finished: FocusTimer?
+    var tab = FocusTimer.current.idle ? Tab.day : .focus
+    enum Tab { case day, focus }
     @ObservationIgnored private var edits = 0
     @ObservationIgnored private var offered: [String] = []
 
-    var waiting: Int { _ = data; return TaskInbox.waiting.count + TaskInbox.marks.count }
+    var waiting: Int { _ = data; return TaskInbox.unsent }
 
     func refresh() async {
         let start = edits
@@ -20,8 +26,9 @@ final class Store {
         if let url = SharedStore.remote,
            let (json, response) = try? await URLSession.shared.data(
             for: URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 8)),
-           (response as? HTTPURLResponse)?.statusCode == 200, PlannerData(json: json) != nil {
+           (response as? HTTPURLResponse)?.statusCode == 200, let theirs = PlannerData(json: json) {
             ok = true
+            TaskInbox.recheck(theirs)
             // A tap made while this was loading starts its own refresh; this answer may be older than that tap.
             guard start == edits else { return }
             SharedStore.save(json: String(decoding: json, as: UTF8.self))
@@ -42,6 +49,85 @@ final class Store {
         TaskInbox.queue(title: title, day: Day.key(.now), project: nil)
         WKInterfaceDevice.current().play(.success)
         edited()
+    }
+
+    // MARK: Focus
+
+    /// Minutes and sessions logged today, including ones not sent yet.
+    var focusToday: (count: Int, minutes: Int) {
+        let today = Day.key(.now), synced = data?.sessions(on: today) ?? [], known = Set(synced.map(\.at))
+        let all = synced.map(\.minutes) + TaskInbox.sessions.filter { $0.day == today && !known.contains($0.at) }.map(\.minutes)
+        return (all.count, all.reduce(0, +))
+    }
+
+    func pick(minutes: Int) { if timer.idle, timer.minutes != minutes { change { $0.minutes = minutes } } }
+    func pick(task: PlannerData.Item?) { change { $0.task = task?.id; $0.title = task?.title } }
+
+    func startFocus() {
+        settleFocus()
+        finished = nil
+        guard !timer.running else { return }
+        change { $0.start() }
+        WKInterfaceDevice.current().play(.start)
+        announceEnd()
+    }
+    func pauseFocus() {
+        settleFocus()
+        guard timer.running else { return }
+        change { $0.pause() }
+        WKInterfaceDevice.current().play(.stop)
+        announceEnd()
+    }
+    func resetFocus() {
+        change { $0.reset() }
+        WKInterfaceDevice.current().play(.click)
+        announceEnd()
+    }
+    func dismissFinished(taskDone: Bool = false) {
+        if taskDone, let id = finished?.task, let item = data?.items.first(where: { $0.id == id }) {
+            set(item, done: true)
+            pick(task: nil)
+        }
+        withAnimation { finished = nil }
+    }
+
+    /// Logs a session whose time is up. The watch face may have logged it already; then only the screen catches up.
+    func settleFocus() {
+        let before = timer
+        let logged = FocusTimer.settle() != nil
+        timer = .current
+        guard let end = before.end, end <= .now, !timer.running else { return }
+        withAnimation { finished = before }
+        if Date.now.timeIntervalSince(end) < 5, WKApplication.shared().applicationState == .active {
+            WKInterfaceDevice.current().play(.notification)
+        }
+        if logged { edited() }
+    }
+
+    private func change(_ edit: (inout FocusTimer) -> Void) {
+        var next = FocusTimer.current
+        edit(&next)
+        FocusTimer.current = next
+        withAnimation { timer = next }
+        WidgetCenter.shared.reloadTimelines(ofKind: "focus")
+    }
+
+    /// The system taps the wrist at the end, also when the app is closed.
+    private func announceEnd() {
+        let center = UNUserNotificationCenter.current(), id = "focus-end"
+        center.removePendingNotificationRequests(withIdentifiers: [id])
+        guard let end = timer.end else { return }
+        let content = UNMutableNotificationContent()
+        content.title = "Xong \(timer.minutes) phút tập trung"
+        content.body = timer.title ?? "Nghỉ một chút nhé."
+        content.sound = .default
+        Task {
+            guard (try? await center.requestAuthorization(options: [.alert, .sound])) == true else { return }
+            let seconds = end.timeIntervalSinceNow
+            guard seconds > 0, FocusTimer.current.end == end else { return }
+            try? await center.add(UNNotificationRequest(
+                identifier: id, content: content, trigger: UNTimeIntervalNotificationTrigger(timeInterval: seconds, repeats: false)))
+        }
     }
 
     /// Opens the system's input screen, which starts on dictation when there are no suggestions.
@@ -67,6 +153,7 @@ final class Store {
 
     private func show() {
         withAnimation { data = SharedStore.local() }
+        if timer.idle, let id = timer.task, let data, data.items.first(where: { $0.id == id })?.done ?? true { pick(task: nil) }
         WidgetCenter.shared.reloadAllTimelines()
         // The watch face lists one countdown per milestone, so tell it when they change.
         let now = data?.choices(from: Day.key(.now)).map { $0.id + $0.title } ?? []
