@@ -6078,5 +6078,135 @@
       "heated confrontation"
     ],
     "added": "2026-12-26"
+  },
+  {
+    "w": "blurb",
+    "ipa": "/blɜːb/",
+    "pos": "noun",
+    "vi": "đoạn giới thiệu ngắn",
+    "ex": "We need a catchy blurb for this new ad campaign.",
+    "col": [
+      "write a blurb",
+      "promotional blurb",
+      "short blurb"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "boilerplate",
+    "ipa": "/ˈbɔɪləpleɪt/",
+    "pos": "noun",
+    "vi": "đoạn văn bản mẫu",
+    "ex": "Use this boilerplate text for the client’s terms.",
+    "col": [
+      "boilerplate text",
+      "boilerplate copy",
+      "standard boilerplate"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "facile",
+    "ipa": "/ˈfæsaɪl/",
+    "pos": "adjective",
+    "vi": "hời hợt, quá đơn giản",
+    "ex": "Avoid facile solutions to complex marketing problems.",
+    "col": [
+      "facile answer",
+      "facile argument",
+      "facile assumption"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "fastidious",
+    "ipa": "/fæˈstɪdiəs/",
+    "pos": "adjective",
+    "vi": "quá tỉ mỉ, khó tính",
+    "ex": "She is fastidious about every pixel in the design.",
+    "col": [
+      "fastidious about details",
+      "fastidious attention",
+      "fastidious client"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "placate",
+    "ipa": "/pləˈkeɪt/",
+    "pos": "verb",
+    "vi": "xoa dịu, làm cho bớt giận",
+    "ex": "We offered a discount to placate the unhappy client.",
+    "col": [
+      "placate a customer",
+      "placate stakeholders",
+      "try to placate"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "quibble",
+    "ipa": "/ˈkwɪbl/",
+    "pos": "verb",
+    "vi": "tranh cãi chuyện vụn vặt",
+    "ex": "Let’s not quibble over minor budget details.",
+    "col": [
+      "quibble over price",
+      "quibble about terms",
+      "endless quibble"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "respite",
+    "ipa": "/ˈrespaɪt/",
+    "pos": "noun",
+    "vi": "khoảng nghỉ ngơi, thời gian tạm lắng",
+    "ex": "The weekend offered a welcome respite from busy campaigns.",
+    "col": [
+      "brief respite",
+      "respite from work",
+      "welcome respite"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "salient",
+    "ipa": "/ˈseɪliənt/",
+    "pos": "adjective",
+    "vi": "nổi bật, quan trọng nhất",
+    "ex": "Summarize the salient points of the performance report.",
+    "col": [
+      "salient feature",
+      "salient point",
+      "salient detail"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "spate",
+    "ipa": "/speɪt/",
+    "pos": "noun",
+    "vi": "chuỗi sự việc dồn dập",
+    "ex": "We received a spate of complaints after the update.",
+    "col": [
+      "spate of emails",
+      "spate of orders",
+      "spate of inquiries"
+    ],
+    "added": "2027-01-01"
+  },
+  {
+    "w": "tweak",
+    "ipa": "/twiːk/",
+    "pos": "verb",
+    "vi": "chỉnh sửa nhỏ, tối ưu nhẹ",
+    "ex": "Let’s tweak the headline to improve click-through rates.",
+    "col": [
+      "tweak the settings",
+      "tweak the copy",
+      "slight tweak"
+    ],
+    "added": "2027-01-01"
   }
 ]
