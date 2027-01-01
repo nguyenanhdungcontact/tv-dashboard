@@ -1,0 +1,121 @@
+{
+ "id": "d_1tpKUO5ls",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video thử nghiệm khả năng của các công cụ trí tuệ nhân tạo như ChatGPT và Claude trong việc thiết kế mạch điện tử và lập trình cho robot di chuyển tránh vật cản. Mặc dù AI đạt được những kết quả bất ngờ, tác giả khẳng định AI vẫn cần sự can thiệp của con người và chưa thể thay thế hoàn toàn tư duy sáng tạo của con người.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 10.24,
+   "d": 4.72,
+   "phrase": "menial job",
+   "ipa": "/ˈmiːniəl dʒɑːb/",
+   "quote": "menial jobs like dishwashing while the",
+   "meaning_vi": "công việc chân tay đơn điệu, ít cần kỹ năng",
+   "usage_vi": "Dùng trong IELTS Speaking/Writing khi thảo luận về chủ đề tự động hóa, công nghệ và thị trường lao động.",
+   "example_en": "Some worry that automation will leave humans with only menial jobs while machines handle complex tasks.",
+   "example_vi": "Một số người lo ngại rằng sự tự động hóa sẽ khiến con người chỉ còn làm những công việc chân tay đơn điệu trong khi máy móc xử lý các nhiệm vụ phức tạp."
+  },
+  {
+   "t": 46.8,
+   "d": 4.32,
+   "phrase": "groundbreaking",
+   "ipa": "/ˈɡraʊndˌbreɪkɪŋ/",
+   "quote": "isn't very groundbreaking because it's a",
+   "meaning_vi": "mang tính đột phá, kiến tạo bước tiến mới",
+   "usage_vi": "Tính từ trang trọng, rất hay dùng trong IELTS để miêu tả các phát minh, nghiên cứu hoặc công nghệ mới.",
+   "example_en": "The research team presented groundbreaking evidence that could revolutionize medical science.",
+   "example_vi": "Nhóm nghiên cứu đã đưa ra bằng chứng mang tính đột phá có thể cách mạng hóa y học."
+  },
+  {
+   "t": 79.76,
+   "d": 3.84,
+   "phrase": "get the memo",
+   "ipa": "/ɡɛt ðə ˈmɛmoʊ/",
+   "quote": "got the memo. It draws things a bit",
+   "meaning_vi": "hiểu ra vấn đề, cập nhật kịp thông tin",
+   "usage_vi": "Thành ngữ thân mật, thường dùng trong giao tiếp hằng ngày hoặc IELTS Speaking Part 1 & 2 khi nói về việc nắm bắt thông tin.",
+   "example_en": "It seems the design team didn't get the memo about the updated project deadlines.",
+   "example_vi": "Có vẻ như đội thiết kế đã không nắm được thông tin về thời hạn mới của dự án."
+  },
+  {
+   "t": 114.4,
+   "d": 4.0,
+   "phrase": "clue someone in on",
+   "ipa": "/kluː ˈsʌmwʌn ɪn ɑːn/",
+   "quote": "did, it would have clued me in on the",
+   "meaning_vi": "cung cấp thông tin / giải thích cho ai biết điều gì",
+   "usage_vi": "Cụm động từ tự nhiên trong giao tiếp, thích hợp dùng trong IELTS Speaking để thay thế cho 'tell' hoặc 'explain'.",
+   "example_en": "Could you clue me in on what happened during yesterday's staff meeting?",
+   "example_vi": "Bạn có thể giải thích cho tôi biết điều gì đã xảy ra trong cuộc họp nhân viên hôm qua không?"
+  },
+  {
+   "t": 189.12,
+   "d": 2.64,
+   "phrase": "hiccup",
+   "ipa": "/ˈhɪkʌp/",
+   "quote": "hiccups, mainly due to Claude",
+   "meaning_vi": "trục trặc nhỏ, sự cố tạm thời",
+   "usage_vi": "Danh từ tượng hình dùng để mô tả khó khăn nhỏ không làm ảnh hưởng lớn đến kết quả chung.",
+   "example_en": "We experienced a few minor hiccups during the product launch, but overall it was a success.",
+   "example_vi": "Chúng tôi gặp một vài trục trặc nhỏ trong đợt ra mắt sản phẩm, nhưng nhìn chung nó đã thành công."
+  },
+  {
+   "t": 297.28,
+   "d": 4.0,
+   "phrase": "trial and error",
+   "ipa": "/ˈtraɪəl ənd ˈɛrər/",
+   "quote": "I had I had trial and error. That That's",
+   "meaning_vi": "quá trình thử và sai để rút kinh nghiệm",
+   "usage_vi": "Thành ngữ rất phổ biến khi học kỹ năng mới, giải quyết vấn đề hoặc thực hiện nghiên cứu.",
+   "example_en": "Learning how to code often requires a great deal of trial and error.",
+   "example_vi": "Học cách viết mã thường đòi hỏi rất nhiều quá trình thử và sai."
+  },
+  {
+   "t": 318.16,
+   "d": 5.28,
+   "phrase": "bring someone to their knees",
+   "ipa": "/brɪŋ ˈsʌmwʌn tuː ðɛr niːz/",
+   "quote": "to try and bring AI to its knees, to its",
+   "meaning_vi": "khuất phục, đánh bại hoặc làm ai kiệt quệ",
+   "usage_vi": "Thành ngữ ẩn dụ mạnh mẽ, dùng khi nói về khó khăn, thách thức cực kỳ lớn làm sụp đổ một hệ thống hay đối thủ.",
+   "example_en": "The unexpected economic crisis brought several major airlines to their knees.",
+   "example_vi": "Cuộc khủng hoảng kinh tế bất ngờ đã làm nhiều hãng hàng không lớn phải gục ngã."
+  },
+  {
+   "t": 382.8,
+   "d": 4.56,
+   "phrase": "out of spite",
+   "ipa": "/aʊt əv spaɪt/",
+   "quote": "that that's legit, though. Out of spite",
+   "meaning_vi": "vì giận dỗi, cố tình làm hại/gây sự vì bực tức",
+   "usage_vi": "Cụm giới từ chỉ động cơ hành động xuất phát từ tâm lý trả đũa hoặc bực tức.",
+   "example_en": "He refused to collaborate on the project out of spite after his proposal was rejected.",
+   "example_vi": "Anh ấy từ chối hợp tác trong dự án vì giận dỗi sau khi đề xuất của mình bị bác bỏ."
+  },
+  {
+   "t": 407.12,
+   "d": 3.76,
+   "phrase": "hold someone's hand",
+   "ipa": "/hoʊld ˈsʌmwʌnz hænd/",
+   "quote": "need to hold its hand. But AI will get",
+   "meaning_vi": "cầm tay chỉ việc, hướng dẫn tỉ mỉ từng bước",
+   "usage_vi": "Thành ngữ bóng gió dùng khi miêu tả việc hỗ trợ ai đó quá chi tiết vì họ chưa tự lập được.",
+   "example_en": "Senior developers shouldn't have to hold your hand through every line of code.",
+   "example_vi": "Các lập trình viên cấp cao không nhất thiết phải cầm tay chỉ việc cho bạn từng dòng mã."
+  },
+  {
+   "t": 419.36,
+   "d": 3.48,
+   "phrase": "irreplaceable",
+   "ipa": "/ˌɪrɪˈpleɪsəbl/",
+   "quote": "we're irreplaceable.",
+   "meaning_vi": "không thể thay thế được",
+   "usage_vi": "Tính từ C1 đánh giá cao giá trị độc bản của con người, di sản hoặc tài nguyên.",
+   "example_en": "Human creativity and emotional intelligence remain irreplaceable in the modern workplace.",
+   "example_vi": "Sự sáng tạo và trí tuệ cảm xúc của con người vẫn là yếu tố không thể thay thế trong môi trường làm việc hiện đại."
+  }
+ ]
+}
