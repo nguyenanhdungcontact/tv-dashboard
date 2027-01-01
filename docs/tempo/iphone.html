@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#000000">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="tempo-build" content="d0ccacc99558">
+<meta name="tempo-build" content="45741a8319e9">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Tempo">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -749,6 +749,12 @@ html.focusing:not(.fawake) #v-focus .fseg,html.focusing:not(.fawake) #v-focus .f
 .mmenu button span{flex:1}.mmenu button small{display:block;color:var(--ink3);font-size:12px;margin-top:2px}
 .mmenu button::before{content:"";width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink3);flex:none}
 .mmenu button.on::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 10px var(--accent)}
+svg.spdr{width:26px;height:26px;flex:none;color:var(--accent);overflow:visible;transform-origin:50% 0}
+.mbtn svg.spdr{width:22px;height:22px}
+.spdr .th{opacity:.5;stroke-width:1.1}
+.mmenu button.on .spdr,html.mplay .mbtn .spdr{filter:drop-shadow(0 0 6px rgba(255,107,44,.6));animation:spdr 3.2s ease-in-out infinite}
+@keyframes spdr{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@media (prefers-reduced-motion:reduce){.spdr{animation:none!important}}
 .mmenu button:active{background:var(--panel2)}
 .mmenu p{margin:8px 12px 6px;font-size:12px;color:var(--ink3);line-height:1.5}
 #ytMini{position:fixed;right:calc(env(safe-area-inset-right,0px) + 16px);bottom:calc(var(--sab) + 96px);z-index:31;width:200px;height:113px;border-radius:14px;overflow:hidden;border:1px solid var(--line2);background:#000;opacity:.2;transition:opacity .8s,transform .45s cubic-bezier(.2,.8,.2,1);display:none;touch-action:pan-y}
@@ -1357,7 +1363,10 @@ const TRACKS=[
   {id:'rose',name:'Jazz cover ROSÉ',yt:'ZqL7hDxAlis',note:'PLYINK'},
   {id:'hardbop',name:'Hard bop vinyl · Blue Note',yt:'CHRWua94l8g',note:'Locabrary'},
   {id:'feelgood',name:'Feeling Good · nhạc chữa lành',yt:'_6a62x8me1w',note:'Music Drawing'},
-  {id:'xmas',name:'Jazz Giáng sinh vui nhộn',yt:'-JkQHm2VZbY',note:'Jolly Bounce'}];
+  {id:'xmas',name:'Jazz Giáng sinh vui nhộn',yt:'-JkQHm2VZbY',note:'Jolly Bounce'},
+  {id:'spidey',name:'Spider focus',yt:'FwoJpADsHt4',note:'nhạc tập trung đặc biệt',ic:'spider'}];
+// an original little spider hanging on its thread; it sways while it is the chosen track
+const SPIDER='<svg class="spdr" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="th" d="M16 1v10"/><path d="M13 15.5 8.5 12 7 7.5M12.5 18 7 16.5 3.5 18.5M12.5 20.5 7.5 22 5.5 26.5M14 23.5 11.5 26.5 12 30M19 15.5 23.5 12 25 7.5M19.5 18 25 16.5 28.5 18.5M19.5 20.5 24.5 22 26.5 26.5M18 23.5 20.5 26.5 20 30"/><circle cx="16" cy="13.5" r="2.7" fill="currentColor" stroke="none"/><ellipse cx="16" cy="20" rx="4.1" ry="5" fill="currentColor" stroke="none"/></svg>';
 const mget=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},mset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let music='off',vol=+mget('dash.vol',55),gen=null,yt=null,ytReady=null,autoTuck=false;
 const HC=document.documentElement.classList;
@@ -1384,8 +1393,8 @@ function setMusic(id){music=id;const t=TRACKS.find(x=>x.id===id)||TRACKS[0];stop
   if(yt&&yt.stopVideo&&!t.yt){yt.stopVideo();$('ytMini').classList.remove('show')}
   if(!t.yt)HC.remove('yt');
   if(t.yt)playYT(t.yt);else if(id==='rain'||id==='brown')startGen(id);
-  HC.toggle('mplay',id!=='off'&&!t.yt);$('mName').textContent=id==='off'?'Nhạc nền':t.name;mset('dash.music',id);paintMenu()}
-function paintMenu(){$('mMenu').innerHTML=TRACKS.map(t=>`<button type="button" data-m="${t.id}" class="${t.id===music?'on':''}"><span>${t.name}${t.note?`<small>${t.note}</small>`:''}</span></button>`).join('')+
+  HC.toggle('mplay',id!=='off'&&!t.yt);$('mName').textContent=id==='off'?'Nhạc nền':t.name;const ob=$('mBtn').querySelector('.spdr');if(ob)ob.remove();if(t.ic)$('mName').insertAdjacentHTML('beforebegin',SPIDER);mset('dash.music',id);paintMenu()}
+function paintMenu(){$('mMenu').innerHTML=TRACKS.map(t=>`<button type="button" data-m="${t.id}" class="${t.id===music?'on':''}">${t.ic?SPIDER:''}<span>${t.name}${t.note?`<small>${t.note}</small>`:''}</span></button>`).join('')+
   '<p>Nhạc YouTube có thể có quảng cáo; nếu không tự chạy, chạm vào khung video nhỏ. Mưa và tiếng ồn nâu tạo ngay trên máy. Muốn dùng Apple Music, Spotify hay Âm thanh nền của iPhone (Cài đặt › Trợ năng › Âm thanh) thì cứ bật ở đó.</p>'}
 paintMenu();
 const mClose=()=>{$('mMenu').classList.remove('open');$('mScrim').classList.remove('open')};
