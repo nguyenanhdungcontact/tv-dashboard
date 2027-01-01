@@ -5,6 +5,7 @@ import SwiftUI
 /// free, and show for a moment after a tap or a raised wrist.
 struct FocusView: View {
     let store: Store
+    let style: Store.Tab
     @State private var crown = 1.0
     @State private var picking = false
     @State private var discarding = false
@@ -12,6 +13,7 @@ struct FocusView: View {
     /// Changes whenever the buttons should show again, which restarts their time on screen.
     @State private var wakes = 0
     @Environment(\.isLuminanceReduced) private var dimmed
+    @Environment(\.accessibilityReduceMotion) private var still
 
     var body: some View {
         let timer = store.timer
@@ -20,8 +22,8 @@ struct FocusView: View {
             ZStack {
                 if !timer.idle { Color.black.onTapGesture { wakes += 1 } }
                 if let done = store.finished { finished(done) } else {
-                    TimelineView(.periodic(from: timer.end ?? .now, by: timer.running ? 1 : 60)) { time in
-                        dial(timer, left: timer.remaining(at: time.date), size: timer.idle ? small : full)
+                    TimelineView(schedule(timer)) { time in
+                        dial(timer, left: timer.remaining(at: time.date), size: timer.idle ? small : full, now: time.date)
                     }
                     .position(x: size.width / 2, y: timer.idle ? 20 + small / 2 : size.height / 2)
                     if timer.idle {
@@ -35,10 +37,12 @@ struct FocusView: View {
         .ignoresSafeArea()
         .animation(.spring(duration: 0.7, bounce: 0.18), value: timer.idle)
         .animation(.easeInOut(duration: 0.35), value: showsButtons)
-        .focusable(timer.idle && store.finished == nil)
+        .focusable(shown && timer.idle && store.finished == nil)
         .digitalCrownRotation($crown, from: 0, through: Double(FocusTimer.choices.count - 1), by: 1, sensitivity: .low)
         .onChange(of: crown) { store.pick(minutes: FocusTimer.choices[Int(crown.rounded())]) }
         .onAppear { crown = Double(FocusTimer.choices.firstIndex(of: timer.minutes) ?? 1); wakes += 1 }
+        .onChange(of: timer.minutes) { crown = Double(FocusTimer.choices.firstIndex(of: timer.minutes) ?? 1) }
+        .onChange(of: store.tab) { if shown { wakes += 1 } }
         .onChange(of: dimmed) { if !dimmed { wakes += 1 } }
         .onChange(of: timer.running) { wakes += 1 }
         .task(id: wakes) {
@@ -55,25 +59,26 @@ struct FocusView: View {
 
     private var showsButtons: Bool { !dimmed && (awake || store.timer.paused) }
 
-    private func dial(_ timer: FocusTimer, left: Double, size: Double) -> some View {
-        let scale = size / 133
-        return Button {
+    /// This page is the one on screen.
+    private var shown: Bool { store.tab == style }
+
+    /// The fuse and the rings move all the time while someone is looking; otherwise once a second is enough.
+    private func schedule(_ timer: FocusTimer) -> Beat {
+        let live = style == .orbit && shown && timer.running && !dimmed && !still
+        return Beat(anchor: timer.end ?? .now, step: live ? 1 / 30 : timer.running ? 1 : 60)
+    }
+
+    private func dial(_ timer: FocusTimer, left: Double, size: Double, now: Date) -> some View {
+        Button {
             if timer.running, !showsButtons { wakes += 1 } else if timer.running { store.pauseFocus() } else { store.startFocus() }
         } label: {
-            ZStack {
-                Ticks(part: left / timer.total, lit: !timer.idle, dimmed: dimmed)
-                ZStack {
-                    Text(timer.title ?? "Tập trung").font(.system(size: 11 * scale)).foregroundStyle(Color.ink2)
-                        .lineLimit(1).frame(maxWidth: 84 * scale).offset(y: -31 * scale)
-                    // With the wrist down the screen updates once a minute, so seconds would be wrong.
-                    Text(dimmed && timer.running ? "\(Int((left / 60).rounded(.up)))′" : FocusTimer.clock(left))
-                        .font(.system(size: 38 * scale, weight: .light)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
-                        .foregroundStyle(timer.paused ? Color.ink2 : .ink).contentTransition(.numericText(countsDown: true))
-                        .frame(maxWidth: 98 * scale)
-                    Image(systemName: timer.running ? "pause.fill" : "play.fill").font(.system(size: 13 * scale))
-                        .foregroundStyle(timer.running ? Color.ink3 : .accent)
-                        .opacity(timer.idle || showsButtons ? 1 : 0).offset(y: 31 * scale)
-                }
+            Group {
+                if style == .orbit {
+                    Orbit(left: left, total: timer.total, now: now, idle: timer.idle, running: timer.running, dimmed: dimmed,
+                          sparkling: timer.running && !dimmed && !still,
+                          glyph: timer.idle || showsButtons ? (timer.running ? "pause.fill" : "play.fill") : nil)
+                        .animation(.spring(duration: 0.8, bounce: 0.1), value: timer.minutes)
+                } else { ticks(timer, left: left, scale: size / 133) }
             }
             .frame(width: size, height: size)
             .contentShape(Circle())
@@ -81,7 +86,25 @@ struct FocusView: View {
         .buttonStyle(.plain)
         .accessibilityLabel(!timer.running ? "Bắt đầu" : showsButtons ? "Tạm dừng" : "Hiện nút")
         .accessibilityValue(FocusTimer.clock(left))
-        .handGestureShortcut(.primaryAction)
+        .handGestureShortcut(.primaryAction, isEnabled: shown)
+    }
+
+    private func ticks(_ timer: FocusTimer, left: Double, scale: Double) -> some View {
+        ZStack {
+            Ticks(part: left / timer.total, lit: !timer.idle, dimmed: dimmed)
+            ZStack {
+                Text(timer.title ?? "Tập trung").font(.system(size: 11 * scale)).foregroundStyle(Color.ink2)
+                    .lineLimit(1).frame(maxWidth: 84 * scale).offset(y: -31 * scale)
+                // With the wrist down the screen updates once a minute, so seconds would be wrong.
+                Text(dimmed && timer.running ? "\(Int((left / 60).rounded(.up)))′" : FocusTimer.clock(left))
+                    .font(.system(size: 38 * scale, weight: .light)).monospacedDigit().lineLimit(1).minimumScaleFactor(0.6)
+                    .foregroundStyle(timer.paused ? Color.ink2 : .ink).contentTransition(.numericText(countsDown: true))
+                    .frame(maxWidth: 98 * scale)
+                Image(systemName: timer.running ? "pause.fill" : "play.fill").font(.system(size: 13 * scale))
+                    .foregroundStyle(timer.running ? Color.ink3 : .accent)
+                    .opacity(timer.idle || showsButtons ? 1 : 0).offset(y: 31 * scale)
+            }
+        }
     }
 
     private func corners(_ timer: FocusTimer) -> some View {
@@ -165,6 +188,21 @@ struct FocusView: View {
                 Spacer()
                 if on { Image(systemName: "checkmark").foregroundStyle(Color.accent) }
             }
+        }
+    }
+}
+
+/// Steps counted from the moment the timer ends, so the seconds change on time.
+struct Beat: TimelineSchedule {
+    let anchor: Date
+    let step: Double
+
+    func entries(from start: Date, mode: Mode) -> AnyIterator<Date> {
+        let step = mode == .lowFrequency ? max(1, step) : step
+        var next = anchor.addingTimeInterval((start.timeIntervalSince(anchor) / step).rounded(.down) * step)
+        return AnyIterator {
+            defer { next += step }
+            return next
         }
     }
 }

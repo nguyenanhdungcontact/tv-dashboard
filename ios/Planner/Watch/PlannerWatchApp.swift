@@ -12,7 +12,8 @@ struct PlannerWatchApp: App {
         WindowGroup {
             TabView(selection: $store.tab) {
                 DayView(store: store).tag(Store.Tab.day)
-                FocusView(store: store).tag(Store.Tab.focus)
+                FocusView(store: store, style: .ticks).tag(Store.Tab.ticks)
+                FocusView(store: store, style: .orbit).tag(Store.Tab.orbit)
             }
             .tabViewStyle(.page)
             .tint(.accent)

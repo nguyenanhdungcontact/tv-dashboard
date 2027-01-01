@@ -11,8 +11,15 @@ final class Store {
     private(set) var timer = FocusTimer.current
     /// The session that just ended, until it is dismissed.
     private(set) var finished: FocusTimer?
-    var tab = FocusTimer.current.idle ? Tab.day : .focus
-    enum Tab { case day, focus }
+    var tab = FocusTimer.current.idle ? Tab.day : .focus {
+        didSet { if tab != .day { UserDefaults.standard.set(tab.rawValue, forKey: "focusStyle") } }
+    }
+    /// The day, then one page for each look of the focus dial.
+    enum Tab: String {
+        case day, ticks, orbit
+        /// The look used last.
+        static var focus: Tab { UserDefaults.standard.string(forKey: "focusStyle").flatMap(Tab.init) ?? .ticks }
+    }
     @ObservationIgnored private var edits = 0
     @ObservationIgnored private let stayOpen = StayOpen()
     @ObservationIgnored private var offered: [String] = []
