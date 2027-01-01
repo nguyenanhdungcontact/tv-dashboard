@@ -1,0 +1,165 @@
+{
+ "id": "EwdeXhT1Rrk",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video hướng dẫn loạt mẹo và tính năng mới trên Apple Watch Series 11, từ các cử chỉ điều khiển nhanh, nghe từ xa, nhận diện nhạc cho đến theo dõi sức khỏe và điểm năng lượng cơ thể. Người dẫn cũng giới thiệu các mặt đồng hồ mới, ứng dụng ghi chú và dịch trực tiếp, cách tìm thiết bị bị thất lạc cũng như tính năng trợ lý tập luyện thông minh.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 12.08,
+   "d": 3.36,
+   "phrase": "straight off the bat",
+   "ipa": "/streɪt ɔf ðə bæt/",
+   "quote": "Now, [music] straight off the bat,",
+   "meaning_vi": "ngay từ đầu, lập tức",
+   "usage_vi": "Thành ngữ rất tự nhiên trong IELTS Speaking để nhấn mạnh điều gì xảy ra hoặc cần làm ngay lập tức.",
+   "example_en": "She impressed the interviewer straight off the bat with her clear answers.",
+   "example_vi": "Cô ấy gây ấn tượng với người phỏng vấn ngay từ đầu nhờ những câu trả lời rõ ràng."
+  },
+  {
+   "t": 41.84,
+   "d": 4.48,
+   "phrase": "handy",
+   "ipa": "/ˈhændi/",
+   "quote": "super handy gesture. Okay, but there's",
+   "meaning_vi": "tiện lợi, hữu ích",
+   "usage_vi": "Dùng thay cho 'useful' khi nói về đồ vật, ứng dụng hoặc mẹo nhỏ trong đời sống hằng ngày.",
+   "example_en": "A portable charger is super handy when you spend the whole day sightseeing.",
+   "example_vi": "Sạc dự phòng cực kỳ tiện lợi khi bạn dành cả ngày để tham quan."
+  },
+  {
+   "t": 49.92,
+   "d": 3.04,
+   "phrase": "the name says it all",
+   "ipa": "/ðə neɪm sɛz ɪt ɔl/",
+   "quote": "can do with this gesture, but the name pretty much says it all. You just double",
+   "meaning_vi": "cái tên nói lên tất cả",
+   "usage_vi": "Dùng trong giao tiếp thân mật khi tên của sản phẩm, món ăn hoặc tính năng đã quá rõ nghĩa.",
+   "example_en": "The app is called QuietSpace, and the name says it all—it blocks every distraction.",
+   "example_vi": "Ứng dụng đó tên là QuietSpace, và cái tên nói lên tất cả—nó chặn mọi thứ gây xao nhãng."
+  },
+  {
+   "t": 71.84,
+   "d": 4.08,
+   "phrase": "nifty",
+   "ipa": "/ˈnɪfti/",
+   "quote": "niftiest [music] gesture you got to have",
+   "meaning_vi": "khéo léo, thông minh và tiện dụng",
+   "usage_vi": "Tính từ khẩu ngữ hay dùng khen một thiết kế, tính năng hoặc mẹo hay ho; giúp đa dạng từ vựng khi nói.",
+   "example_en": "My new backpack has a nifty hidden pocket for keeping my passport safe.",
+   "example_vi": "Ba lô mới của tôi có một ngăn ẩn rất tiện dụng để cất hộ chiếu an toàn."
+  },
+  {
+   "t": 134.0,
+   "d": 4.8,
+   "phrase": "pick up",
+   "ipa": "/pɪk ʌp/",
+   "quote": "microphones are picking up, but you can",
+   "meaning_vi": "thu được, phát hiện ra (âm thanh, tín hiệu, dấu hiệu)",
+   "usage_vi": "Cụm động từ đa năng khi nói về công nghệ hoặc sức khỏe; thường có tân ngữ là âm thanh, tín hiệu hoặc triệu chứng.",
+   "example_en": "The smart sensor can pick up even minor changes in room temperature.",
+   "example_vi": "Cảm biến thông minh có thể phát hiện ngay cả những thay đổi nhỏ về nhiệt độ phòng."
+  },
+  {
+   "t": 234.88,
+   "d": 4.72,
+   "phrase": "good to go",
+   "ipa": "/ɡʊd tə ɡoʊ/",
+   "quote": "good to go. Then once you've got that",
+   "meaning_vi": "sẵn sàng hết rồi",
+   "usage_vi": "Cách nói tự nhiên trong công việc, du lịch và đời sống khi mọi khâu chuẩn bị đã hoàn tất.",
+   "example_en": "Once we pack the passports and lock the back door, we're good to go.",
+   "example_vi": "Khi chúng ta cất xong hộ chiếu và khóa cửa sau là lên đường được rồi."
+  },
+  {
+   "t": 294.72,
+   "d": 3.44,
+   "phrase": "color scheme",
+   "ipa": "/ˈkʌlər skiːm/",
+   "quote": "a color scheme, what's so cool about",
+   "meaning_vi": "bảng màu, cách phối màu",
+   "usage_vi": "Cụm danh từ rất hữu ích trong IELTS Speaking khi miêu tả nội thất, trang web, ứng dụng hoặc trang phục.",
+   "example_en": "We chose a warm color scheme for our living room to make it feel cozier.",
+   "example_vi": "Chúng tôi chọn tông màu ấm cho phòng khách để không gian trông ấm cúng hơn."
+  },
+  {
+   "t": 366.8,
+   "d": 4.0,
+   "phrase": "increment",
+   "ipa": "/ˈɪnkrəmənt/",
+   "quote": "[music] increments,",
+   "meaning_vi": "mức tăng, bước tăng (theo từng khoảng)",
+   "usage_vi": "Từ vựng C1 giá trị cho cả IELTS Speaking và Writing, thường đi với giới từ 'in' (in increments of...).",
+   "example_en": "You should increase your weekly running distance in small increments to avoid injury.",
+   "example_vi": "Bạn nên tăng quãng đường chạy hằng tuần theo từng mức nhỏ để tránh chấn thương."
+  },
+  {
+   "t": 418.16,
+   "d": 2.96,
+   "phrase": "come pre-installed",
+   "ipa": "/kʌm ˌpriːɪnˈstɔld/",
+   "quote": "Vitals app, which [music] comes pre-installed on your watch, you'll find",
+   "meaning_vi": "được cài đặt sẵn",
+   "usage_vi": "Cụm từ chuyên chủ đề công nghệ, dùng cho ứng dụng hoặc phần mềm đã có sẵn khi mua thiết bị.",
+   "example_en": "Most modern laptops come pre-installed with basic security software.",
+   "example_vi": "Hầu hết máy tính xách tay hiện đại đều được cài sẵn phần mềm bảo mật cơ bản."
+  },
+  {
+   "t": 448.8,
+   "d": 3.92,
+   "phrase": "be on the lookout for",
+   "ipa": "/bi ɑn ðə ˈlʊkaʊt fɔr/",
+   "quote": "always be on the lookout for anything",
+   "meaning_vi": "luôn cảnh giác, để mắt tìm kiếm",
+   "usage_vi": "Thành ngữ rất hay cho IELTS khi nói về việc đề phòng rủi ro sức khỏe, lừa đảo du lịch hoặc tìm cơ hội mới.",
+   "example_en": "Travelers should always be on the lookout for hidden fees when booking flights online.",
+   "example_vi": "Du khách nên luôn để ý các khoản phí ẩn khi đặt vé máy bay trực tuyến."
+  },
+  {
+   "t": 491.52,
+   "d": 4.0,
+   "phrase": "write something up",
+   "ipa": "/raɪt ˈsʌmθɪŋ ʌp/",
+   "quote": "like to say and your watch will write it",
+   "meaning_vi": "ghi chép, soạn thảo lại thành văn bản",
+   "usage_vi": "Dùng nhiều trong công việc và học tập khi chuyển ý tưởng, lời nói hoặc ghi chú nháp thành bản hoàn chỉnh.",
+   "example_en": "I will write up the meeting notes and email them to the team before lunch.",
+   "example_vi": "Tôi sẽ soạn lại biên bản cuộc họp và gửi email cho cả nhóm trước giờ trưa."
+  },
+  {
+   "t": 633.12,
+   "d": 3.28,
+   "phrase": "upbeat",
+   "ipa": "/ˈʌpbiːt/",
+   "quote": "training, it'll choose something upbeat.",
+   "meaning_vi": "sôi động, lạc quan, phấn khởi",
+   "usage_vi": "Tính từ ăn điểm trong IELTS Speaking khi miêu tả giai điệu âm nhạc, không khí buổi tiệc hoặc thái độ sống.",
+   "example_en": "Listening to upbeat music during my morning commute always improves my mood.",
+   "example_vi": "Nghe nhạc sôi động trên đường đi làm buổi sáng luôn giúp tâm trạng tôi tốt hơn."
+  },
+  {
+   "t": 675.04,
+   "d": 2.8,
+   "phrase": "give someone a rundown",
+   "ipa": "/ɡɪv ˈsʌmwʌn ə ˈrʌndaʊn/",
+   "quote": "your workout, it'll give you a rundown",
+   "meaning_vi": "tóm tắt nhanh cho ai đó",
+   "usage_vi": "Cách diễn đạt tự nhiên nơi công sở và đời sống, hay đi với 'on/of' để nói về báo cáo hoặc điểm lại sự việc.",
+   "example_en": "Could you give me a quick rundown of the itinerary before we leave for the airport?",
+   "example_vi": "Bạn có thể tóm tắt nhanh lịch trình cho tôi trước khi chúng ta ra sân bay không?"
+  },
+  {
+   "t": 722.64,
+   "d": 4.56,
+   "phrase": "back to default",
+   "ipa": "/bæk tə dɪˈfɔlt/",
+   "quote": "and put it back to default for page.",
+   "meaning_vi": "quay về chế độ mặc định",
+   "usage_vi": "Cụm từ phổ biến khi nói về thiết bị điện tử, thường đi sau các động từ như 'put', 'set' hoặc 'reset'.",
+   "example_en": "If the display looks strange after the update, just switch the settings back to default.",
+   "example_vi": "Nếu màn hình trông lạ sau khi cập nhật, bạn chỉ cần chuyển cài đặt về mặc định."
+  }
+ ]
+}
