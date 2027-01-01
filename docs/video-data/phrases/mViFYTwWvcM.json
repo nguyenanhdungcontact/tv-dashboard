@@ -1,0 +1,165 @@
+{
+ "id": "mViFYTwWvcM",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video giải thích sự khác biệt giữa 'vibe coding' (lập trình dựa trên cảm hứng bằng các câu lệnh nhanh) và 'spec-driven development' (phát triển phần mềm dựa trên bản đặc tả yêu cầu rõ ràng) khi làm việc với AI. Cách tiếp cận theo đặc tả giúp giảm sự mơ hồ, bám sát quy trình phát triển truyền thống và kiểm soát kết quả đầu ra tốt hơn.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 4.88,
+   "d": 6.0,
+   "phrase": "effectively convey",
+   "ipa": "/ɪˈfɛktɪvli kənˈveɪ/",
+   "quote": "reviewing code was the hardest part. But now it's knowing how to effectively convey what you want",
+   "meaning_vi": "truyền đạt một cách hiệu quả",
+   "usage_vi": "Rất hay dùng trong IELTS Writing/Speaking khi nói về giao tiếp, thuyết trình hoặc nghệ thuật; nghe tự nhiên và học thuật hơn 'say clearly'.",
+   "example_en": "Good presenters use simple visuals to effectively convey complex ideas to their audience.",
+   "example_vi": "Những người thuyết trình giỏi dùng hình ảnh đơn giản để truyền đạt các ý tưởng phức tạp một cách hiệu quả đến khán giả."
+  },
+  {
+   "t": 113.04,
+   "d": 6.92,
+   "phrase": "go back and forth",
+   "ipa": "/ɡoʊ bæk ənd fɔːrθ/",
+   "quote": "editing over to the AI uh, still continuing to code, and we'll go back and forth until we",
+   "meaning_vi": "trao đổi qua lại, đi đi lại lại",
+   "usage_vi": "Dùng trong giao tiếp hằng ngày và công việc để mô tả việc thương lượng, sửa đổi hoặc nhắn tin nhiều lần trước khi chốt kết quả.",
+   "example_en": "We went back and forth by email for three days before finally agreeing on a meeting date.",
+   "example_vi": "Chúng tôi đã trao đổi email qua lại suốt ba ngày trước khi chốt được ngày họp."
+  },
+  {
+   "t": 161.2,
+   "d": 5.04,
+   "phrase": "take a different approach",
+   "ipa": "/teɪk ə ˈdɪfrənt əˈproʊtʃ/",
+   "quote": "engineering. So the software development lifecycle takes a little bit of a different approach,",
+   "meaning_vi": "áp dụng một cách tiếp cận khác",
+   "usage_vi": "Cụm kết hợp từ rất tự nhiên trong công việc và bài thi IELTS khi so sánh giải pháp hoặc đề xuất hướng đi mới.",
+   "example_en": "Since traditional advertising stopped working for young shoppers, the brand decided to take a different approach using short videos.",
+   "example_vi": "Vì quảng cáo truyền thống không còn hiệu quả với người mua trẻ, thương hiệu đã quyết định áp dụng một cách tiếp cận khác bằng video ngắn."
+  },
+  {
+   "t": 207.4,
+   "d": 5.44,
+   "phrase": "hypothetical scenario",
+   "ipa": "/ˌhaɪpəˈθɛtɪkəl sɪˈnɛrioʊ/",
+   "quote": "development. So let's take a look at what spec coding looks like in a hypothetical scenario. So",
+   "meaning_vi": "tình huống giả định",
+   "usage_vi": "Cụm từ ăn điểm cao trong IELTS Speaking Part 3 và Writing Task 2 khi bạn muốn đưa ra một ví dụ tưởng tượng để phân tích.",
+   "example_en": "In the interview, the manager asked me to explain how I would handle an angry customer in a hypothetical scenario.",
+   "example_vi": "Trong buổi phỏng vấn, người quản lý yêu cầu tôi giải thích cách xử lý một khách hàng giận dữ trong một tình huống giả định."
+  },
+  {
+   "t": 212.88,
+   "d": 5.32,
+   "phrase": "take into consideration",
+   "ipa": "/teɪk ˈɪntu kənˌsɪdəˈreɪʃən/",
+   "quote": "spec coding or spec-driven development n-again is going to take into consideration some of those",
+   "meaning_vi": "cân nhắc, tính đến yếu tố nào đó",
+   "usage_vi": "Cách nói trang trọng và đầy đủ hơn của 'consider', thường đi với tân ngữ ở giữa (take X into consideration) hoặc ở cuối.",
+   "example_en": "When choosing a city to live in, couples should take both career opportunities and living costs into consideration.",
+   "example_vi": "Khi chọn thành phố để sống, các cặp đôi nên cân nhắc cả cơ hội nghề nghiệp lẫn chi phí sinh hoạt."
+  },
+  {
+   "t": 236.48,
+   "d": 5.52,
+   "phrase": "constraint",
+   "ipa": "/kənˈstreɪnt/",
+   "quote": "want our system to do, so the behavior, the constraints that we want. And that specific uh,",
+   "meaning_vi": "sự ràng buộc, giới hạn",
+   "usage_vi": "Từ vựng trình độ C1 rất hữu ích khi bàn về ngân sách, thời gian hoặc quy định trong công việc và bài viết IELTS.",
+   "example_en": "Because of tight budget constraints, we had to postpone the office renovation until next year.",
+   "example_vi": "Vì những giới hạn ngân sách eo hẹp, chúng tôi buộc phải hoãn việc sửa sang văn phòng đến năm sau."
+  },
+  {
+   "t": 330.27,
+   "d": 6.76,
+   "phrase": "go from there",
+   "ipa": "/ɡoʊ frəm ðɛr/",
+   "quote": "kind of started by writing code, it was uh, first code, right? And then afterwards it",
+   "meaning_vi": "rồi tính tiếp từ đó",
+   "usage_vi": "Cụm nói cực kỳ tự nhiên khi lập kế hoạch du lịch, công việc hoặc trò chuyện: làm bước đầu tiên trước rồi xem tình hình để quyết định tiếp.",
+   "example_en": "Let's book our flights to Da Nang first, and we can check out nearby beaches and go from there.",
+   "example_vi": "Mình cứ đặt vé máy bay đi Đà Nẵng trước đi, rồi xem các bãi biển gần đó và tính tiếp từ đó."
+  },
+  {
+   "t": 366.43,
+   "d": 6.96,
+   "phrase": "turn something on its head",
+   "ipa": "/tɜːrn ˈsʌmθɪŋ ɑːn ɪts hɛd/",
+   "quote": "development. And the thing with uh, spec coding, so spec-driven development is it kind of turns it on its head. So we kind of go…",
+   "meaning_vi": "đảo ngược hoàn toàn, làm thay đổi triệt để",
+   "usage_vi": "Thành ngữ hay dùng để nhấn mạnh một xu hướng hoặc công nghệ mới đã làm đảo lộn cách nghĩ hay cách làm cũ.",
+   "example_en": "Remote work has turned the traditional nine-to-five office culture completely on its head.",
+   "example_vi": "Làm việc từ xa đã đảo lộn hoàn toàn văn hóa công sở giờ hành chính truyền thống."
+  },
+  {
+   "t": 386.51,
+   "d": 5.12,
+   "phrase": "on steroids",
+   "ipa": "/ɑːn ˈstɛrɔɪdz/",
+   "quote": "test-driven development and behavior devel ... driven development on steroids, which is really",
+   "meaning_vi": "phiên bản nâng cấp cực mạnh, siêu khủng",
+   "usage_vi": "Cách ví von thân mật, giàu hình ảnh trong văn nói (không dùng trong bài viết học thuật) để mô tả thứ gì đó mạnh hơn bản gốc rất nhiều.",
+   "example_en": "This new language app feels like traditional flashcards on steroids because it adapts to your memory in real time.",
+   "example_vi": "Ứng dụng học ngôn ngữ mới này giống như thẻ ghi nhớ truyền thống phiên bản siêu cấp vì nó tự điều chỉnh theo trí nhớ của bạn theo thời gian thực."
+  },
+  {
+   "t": 391.63,
+   "d": 4.64,
+   "phrase": "in practice",
+   "ipa": "/ɪn ˈpræktɪs/",
+   "quote": "cool. So let me give you a quick example of how this works in practice. So, we'll start off with",
+   "meaning_vi": "trong thực tế",
+   "usage_vi": "Từ nối rất hữu ích trong IELTS để đối lập giữa lý thuyết ('in theory') và những gì thực sự xảy ra ngoài đời.",
+   "example_en": "Sharing a kitchen sounds easy in theory, but in practice it requires clear rules and mutual respect.",
+   "example_vi": "Dùng chung bếp nghe có vẻ dễ trên lý thuyết, nhưng trong thực tế lại đòi hỏi quy tắc rõ ràng và sự tôn trọng lẫn nhau."
+  },
+  {
+   "t": 401.03,
+   "d": 5.2,
+   "phrase": "on the fly",
+   "ipa": "/ɑːn ðə flaɪ/",
+   "quote": "the fly. I think that's that's what it's best for, right? We're going to say hey we need um, let's see,",
+   "meaning_vi": "ứng biến ngay tại chỗ, làm gấp khi đang diễn ra",
+   "usage_vi": "Thành ngữ phổ biến trong môi trường làm việc và du lịch khi bạn phải xử lý hoặc điều chỉnh điều gì đó ngay lập tức mà không chuẩn bị trước.",
+   "example_en": "During a live tour, an experienced guide often has to answer unexpected questions on the fly.",
+   "example_vi": "Trong một chuyến tham quan trực tiếp, hướng dẫn viên có kinh nghiệm thường phải ứng biến trả lời những câu hỏi bất ngờ ngay tại chỗ."
+  },
+  {
+   "t": 483.39,
+   "d": 5.72,
+   "phrase": "fallback",
+   "ipa": "/ˈfɔːlbæk/",
+   "quote": "conclusion. Um, let's say for some reason if it doesn't work, we're going to have a fallback, a",
+   "meaning_vi": "phương án dự phòng",
+   "usage_vi": "Danh từ ngắn gọn và thực tế hơn 'backup plan', hay dùng khi lên kế hoạch công việc, tài chính hoặc đi du lịch.",
+   "example_en": "We booked a refundable hotel room as a fallback in case our visa approval gets delayed.",
+   "example_vi": "Chúng tôi đã đặt một phòng khách sạn có thể hoàn tiền làm phương án dự phòng phòng khi việc duyệt thị thực bị chậm."
+  },
+  {
+   "t": 509.03,
+   "d": 6.12,
+   "phrase": "ambiguity",
+   "ipa": "/ˌæmbɪˈɡjuːəti/",
+   "quote": "when we're doing AI-assisted coding, we now have less ambiguity for our coding agents. And we can",
+   "meaning_vi": "sự mơ hồ, thiếu rõ ràng",
+   "usage_vi": "Từ vựng trình độ C1 cực kỳ đắt giá cho IELTS Writing và môi trường làm việc quốc tế khi nói về quy định hoặc hướng dẫn dễ hiểu lầm.",
+   "example_en": "Clear instructions remove ambiguity and help international teams work together more smoothly.",
+   "example_vi": "Hướng dẫn rõ ràng giúp loại bỏ sự mơ hồ và giúp các đội nhóm quốc tế phối hợp suôn sẻ hơn."
+  },
+  {
+   "t": 519.99,
+   "d": 4.84,
+   "phrase": "downstream",
+   "ipa": "/ˌdaʊnˈstriːm/",
+   "quote": "have this spec and that becomes the primary artifact that drives all this downstream work",
+   "meaning_vi": "ở các khâu sau, kéo theo về sau",
+   "usage_vi": "Nghĩa gốc là 'hạ lưu', nhưng trong công nghệ và kinh doanh được dùng như tính từ để chỉ các bước hoặc hệ quả xảy ra tiếp theo trong quy trình.",
+   "example_en": "A minor mistake during the planning stage can cause serious downstream delays for the entire project.",
+   "example_vi": "Một sai sót nhỏ ở giai đoạn lập kế hoạch có thể gây ra những chậm trễ nghiêm trọng ở các khâu sau cho toàn bộ dự án."
+  }
+ ]
+}
