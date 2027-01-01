@@ -1,0 +1,143 @@
+{
+ "id": "Cbsk8ufLWJI",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video chia sẻ những mẹo, tính năng ẩn và ứng dụng hữu ích nhất trên Apple Watch giúp sinh viên tối ưu hóa việc học tập và quản lý thời gian. Qua đó, người dùng có thể tùy chỉnh thiết bị thông minh này để phục vụ hiệu quả cho cuộc sống học đường và công việc hàng ngày.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 7.24,
+   "d": 3.56,
+   "phrase": "stick around",
+   "ipa": "/stɪk əˈraʊnd/",
+   "quote": "easier. And stick around till the end",
+   "meaning_vi": "ở lại, tiếp tục theo dõi",
+   "usage_vi": "Thường dùng trong văn nói tự nhiên khi nhắn người nghe ở lại cho đến cuối sự kiện hoặc video.",
+   "example_en": "If you stick around after the seminar, you can ask the speakers some questions.",
+   "example_vi": "Nếu bạn ở lại sau hội thảo, bạn có thể đặt câu hỏi cho các diễn giả."
+  },
+  {
+   "t": 12.76,
+   "d": 3.48,
+   "phrase": "live without",
+   "ipa": "/lɪv wɪˈðaʊt/",
+   "quote": "be able to live without. Let's start",
+   "meaning_vi": "sống thiếu (cái gì/ai)",
+   "usage_vi": "Thường dùng ở dạng phủ định 'cannot live without' để nhấn mạnh thứ gì đó vô cùng thiết yếu.",
+   "example_en": "Many modern professionals feel they cannot live without their smartphone.",
+   "example_vi": "Nhiều chuyên gia hiện đại cảm thấy họ không thể sống thiếu chiếc điện thoại thông minh."
+  },
+  {
+   "t": 16.24,
+   "d": 4.4,
+   "phrase": "underrated",
+   "ipa": "/ˌʌndərˈreɪtɪd/",
+   "quote": "underrated features on the Apple Watch",
+   "meaning_vi": "bị đánh giá thấp hơn giá trị thực",
+   "usage_vi": "Dùng để miêu tả tính năng, dịch vụ hay trải nghiệm tốt hơn những gì mọi người thường nghĩ.",
+   "example_en": "Walking is an underrated form of exercise that brings great health benefits.",
+   "example_vi": "Đi bộ là một hình thức tập thể dục bị đánh giá thấp nhưng mang lại lợi ích sức khỏe lớn."
+  },
+  {
+   "t": 192.64,
+   "d": 4.2,
+   "phrase": "a game-changer",
+   "ipa": "/ə ˈɡeɪmˌtʃeɪn.dʒər/",
+   "quote": "game-changer in order to respect the",
+   "meaning_vi": "bước ngoặt, yếu tố thay đổi cuộc chơi",
+   "usage_vi": "Dùng khi nói về một công nghệ, ý tưởng hoặc quyết định làm thay đổi hoàn toàn cục diện.",
+   "example_en": "The introduction of remote work has been a total game-changer for working parents.",
+   "example_vi": "Việc áp dụng làm việc từ xa đã là một bước ngoặt lớn đối với các bậc phụ huynh đi làm."
+  },
+  {
+   "t": 213.48,
+   "d": 3.56,
+   "phrase": "convenient",
+   "ipa": "/kənˈviːniənt/",
+   "quote": "Apple Watch, it's just more convenient.",
+   "meaning_vi": "tiện lợi, thuận tiện",
+   "usage_vi": "Dùng để miêu tả công nghệ, vị trí hoặc phương pháp giúp tiết kiệm thời gian và sức lực.",
+   "example_en": "Online banking is far more convenient than visiting a physical branch.",
+   "example_vi": "Ngân hàng trực tuyến thuận tiện hơn nhiều so với việc đến chi nhánh trực tiếp."
+  },
+  {
+   "t": 319.72,
+   "d": 4.6,
+   "phrase": "record a lecture",
+   "ipa": "/rɪˈkɔːrd ə ˈlɛktʃər/",
+   "quote": "I was actually recording a lecture in",
+   "meaning_vi": "ghi âm bài giảng",
+   "usage_vi": "Cụm từ ngữ cảnh giáo dục, rất hay dùng khi nói về hoạt động học tập ở trường đại học.",
+   "example_en": "Students often ask for permission to record the lecture for later review.",
+   "example_vi": "Sinh viên thường xin phép ghi âm bài giảng để ôn tập sau."
+  },
+  {
+   "t": 336.92,
+   "d": 4.32,
+   "phrase": "accessible",
+   "ipa": "/əkˈsɛsəbəl/",
+   "quote": "simply have it so accessible for you is",
+   "meaning_vi": "dễ tiếp cận, dễ sử dụng",
+   "usage_vi": "Dùng để mô tả thông tin, công nghệ hoặc dịch vụ có thể đạt được một cách dễ dàng.",
+   "example_en": "The digital library makes research materials instantly accessible to all students.",
+   "example_vi": "Thư viện kỹ thuật số giúp tất cả sinh viên dễ dàng tiếp cận tài liệu nghiên cứu ngay lập tức."
+  },
+  {
+   "t": 460.76,
+   "d": 2.88,
+   "phrase": "in the middle of",
+   "ipa": "/ɪn ðə ˈmɪdəl ʌv/",
+   "quote": "middle of a lecture and you're stressing",
+   "meaning_vi": "đang ở giữa chừng, đang bận làm",
+   "usage_vi": "Dùng để diễn tả việc đang dở tay làm hành động gì đó thì có sự việc khác cắt ngang.",
+   "example_en": "Sorry I couldn't answer your call, I was in the middle of a meeting.",
+   "example_vi": "Xin lỗi tôi không thể nghe điện thoại của bạn, lúc đó tôi đang dở một cuộc họp."
+  },
+  {
+   "t": 474.08,
+   "d": 3.6,
+   "phrase": "troubling situation",
+   "ipa": "/ˈtrʌbəlɪŋ ˌsɪtʃuˈeɪʃən/",
+   "quote": "troubling situation, whether you're in a",
+   "meaning_vi": "tình huống rắc rối, trớ trêu",
+   "usage_vi": "Dùng trong văn viết hoặc nói bán trang trọng để mô tả hoàn cảnh gây khó khăn hay xấu hổ.",
+   "example_en": "Knowing how to stay calm can help save you in a troubling situation.",
+   "example_vi": "Biết cách giữ bình tĩnh có thể giúp giải cứu bạn trong một tình huống rắc rối."
+  },
+  {
+   "t": 640.24,
+   "d": 4.24,
+   "phrase": "tailor something to",
+   "ipa": "/ˈteɪlər ˈsʌmθɪŋ tuː/",
+   "quote": "tailor it to something student-focused.",
+   "meaning_vi": "điều chỉnh cái gì cho phù hợp với",
+   "usage_vi": "Động từ C1 rất tốt cho IELTS Speaking/Writing khi nói về việc cá nhân hóa thiết bị, kế hoạch.",
+   "example_en": "Good teachers tailor their lesson plans to suit the needs of individual students.",
+   "example_vi": "Những giáo viên giỏi sẽ điều chỉnh giáo án của mình cho phù hợp với nhu cầu của từng học sinh."
+  },
+  {
+   "t": 793.32,
+   "d": 4.52,
+   "phrase": "dedicated app",
+   "ipa": "/ˈdɛdəˌkeɪtɪd æp/",
+   "quote": "own dedicated Pomodoro app. You can set",
+   "meaning_vi": "ứng dụng chuyên dụng",
+   "usage_vi": "Cụm từ chủ đề công nghệ chỉ ứng dụng được thiết kế riêng cho một nhiệm vụ cụ thể.",
+   "example_en": "Instead of using general notes, she prefers a dedicated app for managing her budget.",
+   "example_vi": "Thay vì dùng ghi chú chung, cô ấy thích dùng một ứng dụng chuyên dụng để quản lý ngân sách."
+  },
+  {
+   "t": 890.84,
+   "d": 3.96,
+   "phrase": "keep yourself hydrated",
+   "ipa": "/kiːp jərˈsɛlf ˈhaɪdreɪtɪd/",
+   "quote": "and in high school, to keep yourself hydrated. It's something that when I was",
+   "meaning_vi": "giữ cơ thể đủ nước",
+   "usage_vi": "Cụm từ thuộc chủ đề sức khỏe và lối sống, thích hợp dùng trong giao tiếp hàng ngày hoặc IELTS Speaking.",
+   "example_en": "It is crucial to keep yourself hydrated when working in hot summer weather.",
+   "example_vi": "Giữ cho cơ thể đủ nước là cực kỳ quan trọng khi làm việc trong thời tiết hè oi nóng."
+  }
+ ]
+}
