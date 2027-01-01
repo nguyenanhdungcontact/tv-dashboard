@@ -15,6 +15,8 @@ Safety
   - If today's brief.json / today's words already exist, the task is skipped (use --force).
   - A batch that is still running when the job times out is saved in scripts/state.json and
     collected on the next run instead of being paid for twice.
+  - If Claude refuses the words request (out of credit, spend limit...), Gemini writes the words
+    instead, when GEMINI_API_KEY is set. The run then shows a warning with Claude's reason.
   - Anything that fails leaves the existing files untouched.
 """
 import argparse
@@ -25,6 +27,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,6 +38,7 @@ API = "https://api.anthropic.com/v1"
 SELECT_MODEL = os.environ.get("CLAUDE_SELECT_MODEL", "claude-haiku-5-5")
 NEWS_MODEL = os.environ.get("CLAUDE_NEWS_MODEL", "claude-sonnet-5-5")
 WORDS_MODEL = os.environ.get("CLAUDE_WORDS_MODEL", "claude-haiku-5-5")
+GEMINI_WORDS_MODEL = os.environ.get("GEMINI_WORDS_MODEL") or "gemini-flash-lite-latest"   # backup for the words
 WORDS_PER_DAY = int(os.environ.get("WORDS_PER_DAY", "10"))
 PER_GROUP = int(os.environ.get("NEWS_PER_GROUP", "3"))
 MAX_STORIES = int(os.environ.get("NEWS_MAX_STORIES", "12"))
@@ -81,9 +85,60 @@ def api(path, body=None, method=None, raw=False):
         headers={"content-type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01"},
         method=method or ("POST" if body is not None else "GET"),
     )
-    with urllib.request.urlopen(req, timeout=300) as r:
-        data = r.read().decode("utf-8")
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            data = r.read().decode("utf-8")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Claude HTTP {e.code}: {error_text(e)}") from e
     return data if raw else json.loads(data)
+
+
+def error_text(e):
+    """The reason the API gives in the error body ("HTTP Error 400" alone does not say why)."""
+    body = e.read().decode("utf-8", "replace")
+    try:
+        return str(json.loads(body)["error"]["message"])[:400]
+    except (ValueError, KeyError, TypeError):
+        return body[:400] or e.reason
+
+
+def gemini_words(words):
+    """Same request as words_request(), sent to Gemini. Returns a message shaped like Claude's."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY is not set, no backup for the words")
+    params = words_request(words)
+    body = {
+        "systemInstruction": {"parts": [{"text": WORDS_SYSTEM}]},
+        "contents": [{"parts": [{"text": params["messages"][0]["content"]}]}],
+        "generationConfig": {"responseMimeType": "application/json"},
+    }
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_WORDS_MODEL}:generateContent"
+    for attempt in range(3):
+        req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"), method="POST",
+                                     headers={"content-type": "application/json", "x-goog-api-key": key})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                data = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and attempt < 2:
+                time.sleep(30 * (attempt + 1))
+                continue
+            raise RuntimeError(f"Gemini HTTP {e.code}: {error_text(e)}") from e
+    parts = data["candidates"][0]["content"]["parts"]
+    return {"content": [{"type": "text", "text": "".join(p.get("text", "") for p in parts)}]}
+
+
+def words_from_gemini(words, reason):
+    """Backup for the daily words. Returns True when the words were added."""
+    print(f"::warning::Claude failed, using {GEMINI_WORDS_MODEL} for the words. Reason: {' '.join(str(reason).split())}")
+    try:
+        apply_words(gemini_words(words), words)
+        return True
+    except Exception as e:
+        print(f"[words] Gemini backup failed: {e}", file=sys.stderr)
+        return False
 
 
 def system_block(text):
@@ -562,7 +617,8 @@ def main():
         print(f"[batch] failed: {e}", file=sys.stderr)
         state.pop("pending", None)
         save_state(state)
-        return 1
+        ok = want_words and words_from_gemini(words, e)
+        return 0 if ok and not want_news else 1
 
     pending = state.get("pending", {})
     state.pop("pending", None)
@@ -582,6 +638,8 @@ def main():
         except Exception as e:
             ok = False
             print(f"[words] skipped: {e}", file=sys.stderr)
+    elif "words" in pending.get("ids", []):
+        ok = words_from_gemini(words, "the batch returned no result for the words") and ok
 
     total = 0.0
     print("== cost (estimate, assumed list prices)")

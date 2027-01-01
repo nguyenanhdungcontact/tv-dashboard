@@ -34,6 +34,7 @@ jobs:
       - name: Update content with Claude
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # backup for the words when Claude refuses the request
         run: |
           TASKS="${{ inputs.tasks }}"
           [ -z "$TASKS" ] && TASKS="words"
