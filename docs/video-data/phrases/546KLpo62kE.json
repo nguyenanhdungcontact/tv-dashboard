@@ -1,0 +1,143 @@
+{
+ "id": "546KLpo62kE",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video phân tích chi tiết tính liền mạch và các tính năng liên kết độc đáo trong hệ sinh thái Apple, từ AirDrop, Handoff đến Universal Control và các thủ thuật đồng bộ dữ liệu. Người hướng dẫn chia sẻ cách thiết lập và tận dụng tối đa những tính năng này để nâng cao hiệu suất làm việc và trải nghiệm sử dụng hàng ngày.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 13.2,
+   "d": 4.48,
+   "phrase": "bits and pieces",
+   "ipa": "/bɪts ənd ˈpiːsɪz/",
+   "quote": "definitely mimic bits and pieces of the",
+   "meaning_vi": "những chi tiết nhỏ lẻ, mẩu rời rạc",
+   "usage_vi": "Dùng khi nói về các thành phần hoặc chi tiết lặt vặt của một chỉnh thể lớn; rất tự nhiên trong văn nói và IELTS Speaking.",
+   "example_en": "She gathered bits and pieces of information from various websites to draft her proposal.",
+   "example_vi": "Cô ấy đã thu thập từng mẩu thông tin nhỏ từ nhiều trang web khác nhau để soạn thảo bản đề xuất."
+  },
+  {
+   "t": 28.88,
+   "d": 4.56,
+   "phrase": "set sth apart",
+   "ipa": "/sɛt ... əˈpɑːrt/",
+   "quote": "something that really sets Apple apart.",
+   "meaning_vi": "làm cho cái gì trở nên khác biệt, vượt trội",
+   "usage_vi": "Cực kỳ đắc lực trong IELTS Speaking và Writing khi giải thích lợi thế cạnh tranh hay nét độc đáo của một người, thương hiệu hoặc đồ vật.",
+   "example_en": "Outstanding customer service is what sets this boutique hotel apart from other competitors.",
+   "example_vi": "Dịch vụ khách hàng xuất sắc chính là điều tạo nên sự khác biệt cho khách sạn này so với các đối thủ khác."
+  },
+  {
+   "t": 47.6,
+   "d": 4.16,
+   "phrase": "get the most out of sth",
+   "ipa": "/ɡɛt ðə moʊst aʊt əv .../",
+   "quote": "operating systems to help you get the absolute most out of these products.",
+   "meaning_vi": "tận dụng tối đa, khai thác triệt để lợi ích",
+   "usage_vi": "Cụm diễn đạt tự nhiên khi nói về việc sử dụng thời gian, tiền bạc, cơ hội hoặc công nghệ sao cho hiệu quả nhất.",
+   "example_en": "Students should attend extracurricular workshops to get the most out of their university years.",
+   "example_vi": "Sinh viên nên tham gia các buổi hội thảo ngoại khóa để tận dụng tối đa những năm tháng đại học của mình."
+  },
+  {
+   "t": 76.72,
+   "d": 4.8,
+   "phrase": "jump through hoops",
+   "ipa": "/dʒʌmp θruː huːps/",
+   "quote": "jump through any hoops. Apple often",
+   "meaning_vi": "phải vượt qua nhiều thủ tục rắc rối, làm đủ thứ phiền hà",
+   "usage_vi": "Thành ngữ ghi điểm trong IELTS Speaking khi than phiền về các thủ tục giấy tờ hành chính hoặc quy trình rườm rà.",
+   "example_en": "Small business owners often have to jump through hoops just to secure a commercial loan.",
+   "example_vi": "Các chủ doanh nghiệp nhỏ thường phải trải qua đủ thứ thủ tục phiền phức chỉ để vay được vốn thương mại."
+  },
+  {
+   "t": 221.04,
+   "d": 4.64,
+   "phrase": "the other way around",
+   "ipa": "/ði ˈʌðər weɪ əˈraʊnd/",
+   "quote": "it works the other way around, too,",
+   "meaning_vi": "ngược lại, theo chiều ngược lại",
+   "usage_vi": "Cụm từ cố định tự nhiên dùng khi muốn khẳng định rằng tình huống hoặc mối quan hệ đảo ngược cũng hoàn toàn đúng.",
+   "example_en": "I assumed my supervisor would advise me, but surprisingly it worked the other way around.",
+   "example_vi": "Tôi cứ ngỡ người giám sát sẽ chỉ dẫn cho mình, nhưng ngạc nhiên thay điều ngược lại mới xảy ra."
+  },
+  {
+   "t": 246.24,
+   "d": 4.88,
+   "phrase": "on a semi-regular basis",
+   "ipa": "/ɑːn ə ˈsɛmi ˈrɛɡjələr ˈbeɪsɪs/",
+   "quote": "another one that I use on a semi-regular basis, and that is Continuity Camera.",
+   "meaning_vi": "khá thường xuyên, tương đối đều đặn",
+   "usage_vi": "Cách nói học thuật và tự nhiên hơn nhiều so với 'quite often' hay 'sometimes', thích hợp nâng điểm Lexical Resource trong IELTS Speaking.",
+   "example_en": "We organize team-building activities on a semi-regular basis to boost workplace morale.",
+   "example_vi": "Chúng tôi tổ chức các hoạt động gắn kết đội ngũ tương đối đều đặn để nâng cao tinh thần làm việc."
+  },
+  {
+   "t": 259.28,
+   "d": 4.88,
+   "phrase": "for starters",
+   "ipa": "/fər ˈstɑːrtərz/",
+   "quote": "starters, let's say that I'm writing an",
+   "meaning_vi": "trước hết, đầu tiên là",
+   "usage_vi": "Dùng như một từ nối mở đầu danh sách lý do, ví dụ hoặc giải pháp; tạo giọng điệu rất tự nhiên và trôi chảy trong văn nói.",
+   "example_en": "If you want to save money on groceries, for starters, avoid shopping when you are hungry.",
+   "example_vi": "Nếu bạn muốn tiết kiệm tiền mua thực phẩm, trước hết hãy tránh đi mua sắm khi đang đói bụng."
+  },
+  {
+   "t": 435.44,
+   "d": 4.8,
+   "phrase": "fair warning",
+   "ipa": "/fɛr ˈwɔːrnɪŋ/",
+   "quote": "fair warning, they can get annoying.",
+   "meaning_vi": "lời cảnh báo trước",
+   "usage_vi": "Thường dùng đầu câu trong giao tiếp thân mật để nhắc ai đó chuẩn bị tâm lý trước một phiền toái hay nguy cơ có thể xảy ra.",
+   "example_en": "Fair warning: the highway becomes heavily congested right after five in the afternoon.",
+   "example_vi": "Cảnh báo trước nhé: đường cao tốc sẽ bị tắc nghẽn nghiêm trọng ngay sau năm giờ chiều."
+  },
+  {
+   "t": 575.68,
+   "d": 4.56,
+   "phrase": "speaking of which",
+   "ipa": "/ˈspiːkɪŋ əv wɪtʃ/",
+   "quote": "connection. Speaking of which, there are",
+   "meaning_vi": "nhân tiện nhắc tới điều đó, tiện thể",
+   "usage_vi": "Từ nối liên kết ý tưởng tuyệt vời trong IELTS Speaking Part 2/3 để chuyển tiếp sang một chủ đề liên quan vừa được nhắc tới.",
+   "example_en": "The final deadline is next Monday; speaking of which, have you reviewed my draft yet?",
+   "example_vi": "Hạn chót cuối cùng là thứ Hai tới; nhân tiện nhắc tới việc đó, bạn đã xem qua bản nháp của mình chưa?"
+  },
+  {
+   "t": 771.44,
+   "d": 3.92,
+   "phrase": "alleviate",
+   "ipa": "/əˈliːvieɪt/",
+   "quote": "this will alleviate that. and the color",
+   "meaning_vi": "làm giảm bớt, xoa dịu (áp lực, vấn đề, khó khăn)",
+   "usage_vi": "Động từ học thuật cao cấp (C1), lý tưởng cho bài thi IELTS Writing Task 2 khi viết về giải pháp giảm kẹt xe, ô nhiễm hoặc căng thẳng.",
+   "example_en": "Investing in renewable energy will significantly alleviate environmental pressures in urban areas.",
+   "example_vi": "Đầu tư vào năng lượng tái tạo sẽ làm giảm bớt đáng kể những áp lực môi trường tại các khu vực đô thị."
+  },
+  {
+   "t": 795.68,
+   "d": 4.56,
+   "phrase": "fumble around",
+   "ipa": "/ˈfʌmbəl əˈraʊnd/",
+   "quote": "fumble around pressing characters on a",
+   "meaning_vi": "loay hoay mò mẫm, lóng ngóng thao tác",
+   "usage_vi": "Dùng để miêu tả hành động lúng túng dùng tay tìm đồ trong tối hoặc thao tác ngập ngừng, vụng về khi chưa quen.",
+   "example_en": "He had to fumble around in the dark for several minutes before finding the light switch.",
+   "example_vi": "Anh ấy đã phải loay hoay mò mẫm trong bóng tối vài phút trước khi tìm thấy công tắc đèn."
+  },
+  {
+   "t": 994.0,
+   "d": 4.08,
+   "phrase": "where things stand",
+   "ipa": "/wɛr θɪŋz stænd/",
+   "quote": "wanted to give a broad look at where things currently stand and how a lot of",
+   "meaning_vi": "tình hình hiện tại, thực trạng hiện nay",
+   "usage_vi": "Cụm diễn đạt tự nhiên trong cả công việc lẫn IELTS Speaking để cập nhật tình trạng hiện thời của một dự án hay vấn đề.",
+   "example_en": "The project manager called a meeting to clarify where things currently stand with the client.",
+   "example_vi": "Người quản lý dự án đã triệu tập một cuộc họp để làm rõ tình hình hiện tại với khách hàng."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "id": "uO6dowUfYlw",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-3.8-flash",
+ "summary_vi": "Video chia sẻ quy trình tự động hóa sản xuất video quảng cáo UGC chân thực bằng cách kết hợp hai công cụ AI là Claude Opus 5.6 và Muse Video 2 với chi phí cực kỳ tiết kiệm. Tác giả phân tích và đánh giá ba định dạng video phổ biến, đồng thời đưa ra chiến lược thử nghiệm nội dung hiệu quả cho các doanh nghiệp và kênh sáng tạo nội dung ẩn danh.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 7.46,
+   "d": 4.36,
+   "phrase": "take something to a whole new level",
+   "ipa": "/teɪk ˈsʌmθɪŋ tu ə hoʊl nu ˈlɛvəl/",
+   "quote": "And honestly, this new workflow takes AI UGC to a whole new level.",
+   "meaning_vi": "nâng cái gì lên một tầm cao mới",
+   "usage_vi": "Dùng để diễn tả một sự cải tiến hoặc tiến bộ vượt bậc so với trước đây; rất hữu ích trong IELTS Speaking khi đánh giá công nghệ hoặc trải nghiệm cá nhân.",
+   "example_en": "The integration of smart technology has taken modern home design to a whole new level.",
+   "example_vi": "Việc tích hợp công nghệ thông minh đã nâng thiết kế nhà ở hiện đại lên một tầm cao mới."
+  },
+  {
+   "t": 37.52,
+   "d": 4.68,
+   "phrase": "skeptical about something",
+   "ipa": "/ˈskɛptɪkəl əˈbaʊt ˈsʌmθɪŋ/",
+   "quote": "Still, as someone who’s deep into creative content, I’m pretty skeptical about this.",
+   "meaning_vi": "hoài nghi, nghi ngờ về điều gì",
+   "usage_vi": "Dùng để thể hiện thái độ thận trọng, chưa hoàn toàn tin tưởng vào một tuyên bố hay xu hướng nào đó; rất phổ biến trong cả IELTS Writing Task 2 và Speaking.",
+   "example_en": "Many consumers remain skeptical about the security of automated online transactions.",
+   "example_vi": "Nhiều người tiêu dùng vẫn còn hoài nghi về tính bảo mật của các giao dịch trực tuyến tự động."
+  },
+  {
+   "t": 162.39,
+   "d": 2.58,
+   "phrase": "tailor something to something",
+   "ipa": "/ˈteɪlər ˈsʌmθɪŋ tu ˈsʌmθɪŋ/",
+   "quote": "then tailors your ad to the country you sell in.",
+   "meaning_vi": "điều chỉnh cái gì cho phù hợp với cái gì",
+   "usage_vi": "Từ vựng học thuật C1 dùng khi muốn nói về việc biến đổi hoặc thiết kế một sản phẩm, giải pháp cho vừa vặn với một nhu cầu hay đối tượng cụ thể.",
+   "example_en": "Educators should tailor their teaching methods to the diverse needs of students.",
+   "example_vi": "Các nhà giáo dục nên điều chỉnh phương pháp giảng dạy sao cho phù hợp với nhu cầu đa dạng của học sinh."
+  },
+  {
+   "t": 225.04,
+   "d": 3.56,
+   "phrase": "golden window",
+   "ipa": "/ˈɡoʊldən ˈwɪndoʊ/",
+   "quote": "If you’ve put off your first ad, this is your golden window.",
+   "meaning_vi": "khung thời gian vàng, cơ hội vàng",
+   "usage_vi": "Chỉ một khoảng thời gian ngắn nhưng mang lại cơ hội thành công cao nhất nếu hành động ngay lập tức.",
+   "example_en": "Early childhood is considered a golden window for foreign language acquisition.",
+   "example_vi": "Thời thơ ấu được xem là giai đoạn vàng để tiếp thu một ngoại ngữ."
+  },
+  {
+   "t": 239.18,
+   "d": 3.0,
+   "phrase": "take off",
+   "ipa": "/teɪk ɔf/",
+   "quote": "If one of them takes off, that’s the one I’d pay to promote.",
+   "meaning_vi": "trở nên thành công nhanh chóng, thịnh hành",
+   "usage_vi": "Cụm động từ quen thuộc miêu tả sự bứt phá của một ý tưởng kinh doanh, một dự án, trào lưu hay sự nghiệp.",
+   "example_en": "Her career as a freelance illustrator really started to take off after she posted her portfolio online.",
+   "example_vi": "Sự nghiệp vẽ minh họa tự do của cô ấy thực sự cất cánh sau khi cô đăng tải hồ sơ tác phẩm lên mạng."
+  },
+  {
+   "t": 324.04,
+   "d": 3.78,
+   "phrase": "live up to the hype",
+   "ipa": "/lɪv ʌp tu ðə haɪp/",
+   "quote": "So yeah, Muse lives up to the hype. And Opus did a pretty good job too.",
+   "meaning_vi": "đáp ứng đúng kỳ vọng, xứng với sự tung hô",
+   "usage_vi": "Thành ngữ rất tự nhiên dùng để đánh giá sản phẩm, bộ phim, khóa học hoặc địa điểm du lịch có thực sự tốt như lời đồn hay không.",
+   "example_en": "Despite aggressive marketing, the newly launched flagship phone failed to live up to the hype.",
+   "example_vi": "Dù được tiếp thị rầm rộ, chiếc điện thoại đầu bảng mới ra mắt đã không đáp ứng được kỳ vọng."
+  },
+  {
+   "t": 375.54,
+   "d": 1.87,
+   "phrase": "learning curve",
+   "ipa": "/ˈlɜrnɪŋ kɜrv/",
+   "quote": "Learning curve? About a day.",
+   "meaning_vi": "đường cong học tập, độ khó khi học kỹ năng mới",
+   "usage_vi": "Dùng để chỉ tốc độ hoặc mức độ thử thách khi làm quen với công việc, công cụ hoặc kỹ năng mới (thường kết hợp: a steep learning curve).",
+   "example_en": "Switching to video editing software presented quite a steep learning curve for our team.",
+   "example_vi": "Chuyển sang phần mềm dựng video mang lại một quá trình học hỏi khá thử thách cho cả nhóm chúng tôi."
+  },
+  {
+   "t": 458.41,
+   "d": 3.71,
+   "phrase": "in one go",
+   "ipa": "/ɪn wʌn ɡoʊ/",
+   "quote": "And who said it has to be 15 seconds? Muse makes up to 30 in one go.",
+   "meaning_vi": "trong một lần duy nhất, làm một mạch",
+   "usage_vi": "Dùng trong văn phong đời thường khi một việc được hoàn tất trọn vẹn mà không cần chia nhỏ hay ngắt quãng.",
+   "example_en": "He managed to finish the entire IELTS practice test in one go without taking any breaks.",
+   "example_vi": "Anh ấy đã hoàn thành toàn bộ bài thi thử IELTS trong một lượt duy nhất mà không hề nghỉ giải lao."
+  },
+  {
+   "t": 564.32,
+   "d": 1.53,
+   "phrase": "pay off",
+   "ipa": "/peɪ ɔf/",
+   "quote": "And looking real does pay off.",
+   "meaning_vi": "đem lại kết quả xứng đáng, đền đáp công sức",
+   "usage_vi": "Cụm động từ chỉ những nỗ lực, sự đầu tư thời gian hoặc tiền bạc cuối cùng đã mang lại thành quả tốt đẹp.",
+   "example_en": "All those late nights studying vocabulary finally paid off when she received her band 8.0 result.",
+   "example_vi": "Tất cả những đêm thức khuya học từ vựng cuối cùng cũng được đền đáp xứng đáng khi cô nhận được kết quả 8.0."
+  },
+  {
+   "t": 711.35,
+   "d": 2.05,
+   "phrase": "get a slice of the pie",
+   "ipa": "/ɡɛt ə slaɪs əv ðə paɪ/",
+   "quote": "So you can get a slice of the pie too.",
+   "meaning_vi": "giành lấy một phần lợi ích, chia thị phần",
+   "usage_vi": "Thành ngữ mang tính hình tượng cao, thường dùng khi nói về kinh doanh hoặc thị trường nơi nhiều người cùng muốn có phần lợi nhuận.",
+   "example_en": "Small tech startups are eager to get a slice of the rapidly growing AI pie.",
+   "example_vi": "Các công ty khởi nghiệp công nghệ nhỏ đều khao khát giành lấy một phần từ miếng bánh thị trường AI đang phát triển nhanh chóng."
+  },
+  {
+   "t": 831.3,
+   "d": 1.81,
+   "phrase": "plenty of room",
+   "ipa": "/ˈplɛnti əv rum/",
+   "quote": "so there’s still plenty of room.",
+   "meaning_vi": "còn nhiều dư địa, còn nhiều cơ hội phát triển",
+   "usage_vi": "Dùng theo nghĩa bóng để chỉ một lĩnh vực, thị trường vẫn chưa bão hòa và còn nhiều tiềm năng khai thác.",
+   "example_en": "Even with intense competition, there is still plenty of room for eco-friendly brands to thrive.",
+   "example_vi": "Dù cạnh tranh khốc liệt, thị trường vẫn còn rất nhiều dư địa cho các thương hiệu thân thiện với môi trường phát triển."
+  }
+ ]
+}
