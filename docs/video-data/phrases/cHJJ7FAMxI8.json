@@ -1,0 +1,143 @@
+{
+ "id": "cHJJ7FAMxI8",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giới thiệu hành trình khám phá ẩm thực Việt Nam theo chiều dài ba miền Bắc, Trung, Nam. Qua đó, tác giả giải thích cách lịch sử, địa lý cùng sự giao thoa văn hóa nước ngoài đã tạo nên một nền ẩm thực vô cùng phong phú và độc đáo.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 11.12,
+   "d": 4.44,
+   "phrase": "in terms of",
+   "ipa": "/ɪn tɜrmz ʌv/",
+   "quote": "terms of size. Regardless, Vietnamese",
+   "meaning_vi": "xét về, về mặt",
+   "usage_vi": "Dùng để giới hạn phạm vi thảo luận hoặc so sánh vào một khía cạnh cụ thể, rất phổ biến trong IELTS Speaking và Writing.",
+   "example_en": "In terms of career growth, this tech startup offers unmatched opportunities for young professionals.",
+   "example_vi": "Xét về mặt phát triển sự nghiệp, công ty khởi nghiệp công nghệ này mang lại những cơ hội tuyệt vời cho các bạn trẻ."
+  },
+  {
+   "t": 36.24,
+   "d": 5.32,
+   "phrase": "make up for",
+   "ipa": "/meɪk ʌp fɔr/",
+   "quote": "makes up for with surprising diversity.",
+   "meaning_vi": "bù đắp cho",
+   "usage_vi": "Dùng khi một ưu điểm hoặc điểm mạnh đền bù lại cho một hạn chế hay thiếu sót.",
+   "example_en": "What the small hotel lacks in luxury, it makes up for with exceptionally warm hospitality.",
+   "example_vi": "Những gì khách sạn nhỏ này thiếu về độ sang trọng được bù đắp bằng sự hiếu khách cực kỳ ấm áp."
+  },
+  {
+   "t": 50.08,
+   "d": 4.34,
+   "phrase": "singular",
+   "ipa": "/ˈsɪŋɡjələr/",
+   "quote": "very singular cuisine.",
+   "meaning_vi": "độc đáo, khác biệt, có một không hai",
+   "usage_vi": "Tính từ trang trọng dùng để miêu tả trải nghiệm, phong cách hoặc văn hóa có nét đặc sắc riêng biệt.",
+   "example_en": "The artist has a singular style that blends ancient mythology with modern graphic design.",
+   "example_vi": "Họa sĩ này có một phong cách độc đáo kết hợp thần thoại cổ đại với thiết kế đồ họa hiện đại."
+  },
+  {
+   "t": 60.4,
+   "d": 6.12,
+   "phrase": "break down",
+   "ipa": "/breɪk daʊn/",
+   "quote": ">> As always, let's break down this cuisine",
+   "meaning_vi": "phân tích, chia nhỏ ra",
+   "usage_vi": "Dùng khi muốn chia một chủ đề lớn hoặc dữ liệu phức tạp thành nhiều phần nhỏ hơn để giải thích.",
+   "example_en": "Let's break down the project into manageable tasks for the whole team.",
+   "example_vi": "Hãy chia nhỏ dự án thành các nhiệm vụ vừa sức cho cả đội."
+  },
+  {
+   "t": 96.08,
+   "d": 5.56,
+   "phrase": "emulate",
+   "ipa": "/ˈɛmjəˌleɪt/",
+   "quote": "and many modern dishes here emulate",
+   "meaning_vi": "tái hiện, mô phỏng lại",
+   "usage_vi": "Từ vựng nâng cao (C1) thay cho 'copy' hay 'imitate', dùng khi nỗ lực đạt được hoặc tái hiện đặc điểm của cái gì đó.",
+   "example_en": "Many modern restaurants try to emulate the traditional cooking techniques of the past.",
+   "example_vi": "Nhiều nhà hàng hiện đại cố gắng tái hiện các kỹ thuật nấu ăn truyền thống của ngày xưa."
+  },
+  {
+   "t": 112.84,
+   "d": 4.41,
+   "phrase": "staple",
+   "ipa": "/ˈsteɪpəl/",
+   "quote": "north, as it's a staple for the Lunar",
+   "meaning_vi": "thực phẩm chủ lực, món ăn chính",
+   "usage_vi": "Dùng để chỉ nguyên liệu hoặc món ăn cơ bản không thể thiếu trong đời sống hàng ngày của một vùng miền.",
+   "example_en": "Rice remains a dietary staple for millions of people across Asia.",
+   "example_vi": "Cơm vẫn là thực phẩm chủ lực trong chế độ ăn của hàng triệu người khắp châu Á."
+  },
+  {
+   "t": 216.92,
+   "d": 5.36,
+   "phrase": "at an all-time high",
+   "ipa": "/æt ən ˌɔl taɪm ˈhaɪ/",
+   "quote": "all-time high in this region. With that,",
+   "meaning_vi": "ở mức cao kỷ lục",
+   "usage_vi": "Cụm từ rất hay dùng trong bài thi IELTS (đặc biệt là Writing Task 1) để diễn tả số liệu hoặc nhu cầu chạm đỉnh.",
+   "example_en": "Demand for renewable energy equipment reaches an all-time high this year.",
+   "example_vi": "Nhu cầu về thiết bị năng lượng tái tạo đạt mức cao kỷ lục trong năm nay."
+  },
+  {
+   "t": 286.28,
+   "d": 4.32,
+   "phrase": "versatility",
+   "ipa": "/ˌvɜrsəˈtɪləti/",
+   "quote": "versatility of rice by creating thin",
+   "meaning_vi": "sự linh hoạt, tính đa năng",
+   "usage_vi": "Danh từ dùng để khen ngợi khả năng ứng dụng đa dạng của nguyên liệu, công cụ hoặc kỹ năng của con người.",
+   "example_en": "Tofu is appreciated worldwide for its versatility in both savory and sweet dishes.",
+   "example_vi": "Đậu phụ được ưa chuộng trên toàn thế giới vì tính đa năng trong cả món mặn lẫn món ngọt."
+  },
+  {
+   "t": 307.04,
+   "d": 4.8,
+   "phrase": "derive from",
+   "ipa": "/dɪˈraɪv frʌm/",
+   "quote": "a Vietnamese spring roll, also derived",
+   "meaning_vi": "bắt nguồn từ, xuất phát từ",
+   "usage_vi": "Dùng để giải thích nguồn gốc lịch sử, từ vựng hoặc cảm hứng tạo nên một sự vật, hiện tượng.",
+   "example_en": "Many English words derive from Latin and ancient Greek roots.",
+   "example_vi": "Nhiều từ tiếng Anh bắt nguồn từ gốc tiếng La-tông và Tiếng Hy Lạp cổ đại."
+  },
+  {
+   "t": 672.4,
+   "d": 3.96,
+   "phrase": "tourist trap",
+   "ipa": "/ˈtʊrɪst træp/",
+   "quote": "a tourist trap, but this city is home to",
+   "meaning_vi": "bẫy du lịch (nơi đông đúc, đắt đỏ)",
+   "usage_vi": "Thành ngữ tự nhiên miêu tả địa điểm thu hút du khách nhưng dịch vụ kém hoặc giá đắt đỏ, hợp với IELTS Speaking Part 1 & 2.",
+   "example_en": "We avoided the big tourist traps and discovered a peaceful local market instead.",
+   "example_vi": "Chúng tôi đã tránh những bẫy du lịch đông đúc và thay vào đó khám phá một khu chợ địa phương thanh bình."
+  },
+  {
+   "t": 814.64,
+   "d": 4.52,
+   "phrase": "on the note of",
+   "ipa": "/ɑn ðə noʊt ʌv/",
+   "quote": "dish. On the note of French influence,",
+   "meaning_vi": "nhân đề cập đến, tiện đây nói về",
+   "usage_vi": "Cụm từ nối giúp chuyển tiếp tự nhiên giữa các ý có liên quan trong giao tiếp hoặc thuyết trình.",
+   "example_en": "On the note of budget allocation, let's review our marketing expenses for next quarter.",
+   "example_vi": "Nhân đề cập đến việc phân bổ ngân sách, hãy cùng xem lại chi phí marketing cho quý tới."
+  },
+  {
+   "t": 1059.68,
+   "d": 4.12,
+   "phrase": "abide by",
+   "ipa": "/əˈbaɪd baɪ/",
+   "quote": "of its dishes, abiding by colors [music]",
+   "meaning_vi": "tuân theo, tuân thủ",
+   "usage_vi": "Động từ đi kèm giới từ 'by', dùng để nói về việc tuân thủ nguyên tắc, luật lệ hoặc triết lý.",
+   "example_en": "All members of the club are required to abide by the safety rules.",
+   "example_vi": "Tất cả các thành viên của câu lạc bộ đều phải tuân thủ các quy tắc an toàn."
+  }
+ ]
+}

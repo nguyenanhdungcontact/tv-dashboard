@@ -1,0 +1,165 @@
+{
+ "id": "jiEcp2Ym000",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Người dẫn chương trình đi thuyền ra cửa sông Thames cùng nhóm tình nguyện viên Project Redsand để khám phá các pháo đài biển Redsand từ Thế chiến thứ hai, nơi từng được dùng để chống máy bay ném bom và sau đó trở thành trạm phát thanh lậu vào thập niên 1960. Video cho thấy lịch sử độc đáo của công trình cũng như những khó khăn lớn về thời tiết và hậu cần mà nhóm phải đối mặt khi trùng tu pháo đài ngoài khơi.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 0.04,
+   "d": 2.72,
+   "phrase": "rely on a technicality",
+   "ipa": "/rɪˈlaɪ ɑn ə ˌtɛknɪˈkæləti/",
+   "quote": "I am relying on a technicality for this video.",
+   "meaning_vi": "dựa vào một chi tiết kỹ thuật/kẽ hở trong quy định",
+   "usage_vi": "Dùng khi nói về việc tận dụng một quy định nhỏ hoặc cách hiểu chặt chẽ về câu chữ để biện minh cho hành động hay tránh bị phạt, rất hay khi bàn về luật pháp hoặc quy tắc.",
+   "example_en": "The driver avoided a fine by relying on a technicality about where the parking sign was placed.",
+   "example_vi": "Người tài xế đã tránh được tiền phạt nhờ dựa vào một kẽ hở quy định về vị trí đặt biển báo đỗ xe."
+  },
+  {
+   "t": 81.44,
+   "d": 4.0,
+   "phrase": "as far as I can tell",
+   "ipa": "/æz fɑr æz aɪ kæn tɛl/",
+   "quote": "as far as I can tell, isn’t really defined in law, because when they were built,",
+   "meaning_vi": "theo như tôi thấy / theo những gì tôi biết",
+   "usage_vi": "Cụm từ dẫn dắt (discourse marker) rất tự nhiên trong IELTS Speaking để rào đón ý kiến cá nhân khi bạn không chắc chắn 100%.",
+   "example_en": "As far as I can tell, the new software update has solved the battery drain issue.",
+   "example_vi": "Theo như tôi thấy, bản cập nhật phần mềm mới đã giải quyết được lỗi hao pin."
+  },
+  {
+   "t": 142.88,
+   "d": 1.52,
+   "phrase": "give something a clean bill of health",
+   "ipa": "/ɡɪv ˈsʌmθɪŋ ə klin bɪl əv hɛlθ/",
+   "quote": "And yeah, they gave them a clean bill of health.",
+   "meaning_vi": "xác nhận (người/vật) hoàn toàn khỏe mạnh hoặc ở tình trạng tốt",
+   "usage_vi": "Thành ngữ dùng sau khi kiểm tra y tế hoặc kiểm định kỹ thuật; giúp câu trả lời Speaking nghe rất tự nhiên và giàu hình ảnh.",
+   "example_en": "After a full inspection, the engineer gave the old bridge a clean bill of health.",
+   "example_vi": "Sau khi kiểm tra toàn diện, kỹ sư xác nhận cây cầu cũ vẫn ở tình trạng hoàn toàn an toàn."
+  },
+  {
+   "t": 247.6,
+   "d": 3.0,
+   "phrase": "derelict",
+   "ipa": "/ˈdɛrəlɪkt/",
+   "quote": "The other rooms on the floor are mostly just as derelict.",
+   "meaning_vi": "bỏ hoang, đổ nát, xuống cấp trầm trọng",
+   "usage_vi": "Tính từ học thuật (C1) dùng để miêu tả nhà cửa, khu công nghiệp hoặc vùng đô thị bị bỏ hoang; rất hữu ích cho chủ đề đô thị hóa trong IELTS Writing.",
+   "example_en": "The city council plans to turn the derelict warehouse into a community art center.",
+   "example_vi": "Hội đồng thành phố dự định biến nhà kho bỏ hoang thành một trung tâm nghệ thuật cộng đồng."
+  },
+  {
+   "t": 327.64,
+   "d": 2.52,
+   "phrase": "have a poke around",
+   "ipa": "/hæv ə poʊk əˈraʊnd/",
+   "quote": "While they were doing that, I had a poke around the rest of the fort:",
+   "meaning_vi": "đi loanh quanh xem xét, ngó nghiêng",
+   "usage_vi": "Cụm diễn đạt thân mật (phổ biến trong tiếng Anh-Anh) khi bạn tham quan hoặc tìm hiểu một nơi nào đó theo cách thoải mái, tò mò.",
+   "example_en": "We arrived early at the flea market so we could have a poke around before the crowds showed up.",
+   "example_vi": "Chúng tôi đến chợ đồ cũ sớm để có thể đi ngó nghiêng một vòng trước khi đông người."
+  },
+  {
+   "t": 376.64,
+   "d": 2.16,
+   "phrase": "do a sterling job",
+   "ipa": "/du ə ˈstɜrlɪŋ dʒɑb/",
+   "quote": "but they’ve done a sterling job of doing the others up.",
+   "meaning_vi": "làm việc xuất sắc, làm rất tốt",
+   "usage_vi": "Collocation trang trọng và giàu tính biểu cảm (C1) để khen ngợi ai đó đã hoàn thành xuất sắc một công việc khó khăn; thường đi với giới từ of + V-ing.",
+   "example_en": "The volunteers did a sterling job of organizing the charity run in such short notice.",
+   "example_vi": "Các tình nguyện viên đã hoàn thành xuất sắc việc tổ chức giải chạy từ thiện trong thời gian chuẩn bị ngắn như vậy."
+  },
+  {
+   "t": 414.56,
+   "d": 2.04,
+   "phrase": "soak up",
+   "ipa": "/soʊk ʌp/",
+   "quote": "the tower would move a bit to soak it up.",
+   "meaning_vi": "hấp thụ, hứng trọn (lực, chất lỏng, không khí, kiến thức)",
+   "usage_vi": "Cụm động từ linh hoạt: ngoài nghĩa vật lý (hấp thụ nước/lực chấn động), người bản xứ hay dùng để nói về du lịch như soak up the atmosphere hoặc soak up the sun.",
+   "example_en": "We spent the whole afternoon at the sidewalk cafe just soaking up the local atmosphere.",
+   "example_vi": "Chúng tôi dành cả buổi chiều ngồi ở quán cà phê vỉa hè chỉ để tận hưởng bầu không khí địa phương."
+  },
+  {
+   "t": 551.24,
+   "d": 3.04,
+   "phrase": "take a toll",
+   "ipa": "/teɪk ə toʊl/",
+   "quote": "Decades of saltwater and storms have taken their toll.",
+   "meaning_vi": "gây ra tác hại, bào mòn dần theo thời gian",
+   "usage_vi": "Collocation cực kỳ ăn điểm trong IELTS Writing và Speaking (cấu trúc: take a toll on sb/sth) khi nói về hậu quả lâu dài của stress, môi trường hoặc công việc.",
+   "example_en": "Working night shifts for five years has definitely taken a toll on his health.",
+   "example_vi": "Làm ca đêm suốt năm năm chắc chắn đã gây ảnh hưởng xấu đến sức khỏe của anh ấy."
+  },
+  {
+   "t": 558.6,
+   "d": 1.12,
+   "phrase": "be up against something",
+   "ipa": "/bi ʌp əˈɡɛnst ˈsʌmθɪŋ/",
+   "quote": "You can see the tasks we’re up against,",
+   "meaning_vi": "đang phải đối mặt với (khó khăn, thử thách, đối thủ)",
+   "usage_vi": "Cụm động từ tự nhiên để mô tả những trở ngại lớn trong công việc, dự án hay cuộc sống hàng ngày.",
+   "example_en": "Small local bookshops are up against tough competition from online retailers.",
+   "example_vi": "Các hiệu sách nhỏ ở địa phương đang phải đối mặt với sự cạnh tranh gay gắt từ các nhà bán lẻ trực tuyến."
+  },
+  {
+   "t": 590.28,
+   "d": 2.56,
+   "phrase": "be under the impression that",
+   "ipa": "/bi ˈʌndər ði ɪmˈprɛʃən ðæt/",
+   "quote": "I was under the impression that these were like lighthouses,",
+   "meaning_vi": "cứ tưởng rằng, có ấn tượng rằng (thường là hiểu nhầm)",
+   "usage_vi": "Mẫu câu B2/C1 rất hay dùng khi muốn đính chính một hiểu lầm trước đó hoặc kể lại điều bạn từng nghĩ.",
+   "example_en": "I was under the impression that the museum stayed open until eight on Fridays.",
+   "example_vi": "Tôi cứ tưởng là bảo tàng mở cửa đến tám giờ tối vào các ngày thứ Sáu."
+  },
+  {
+   "t": 622.2,
+   "d": 1.88,
+   "phrase": "in the depths of winter",
+   "ipa": "/ɪn ðə dɛpθs əv ˈwɪntər/",
+   "quote": "I can only imagine in the depths of winter,",
+   "meaning_vi": "giữa mùa đông lạnh giá nhất",
+   "usage_vi": "Collocation giàu hình ảnh giúp miêu tả thời tiết cực đoan một cách tự nhiên; có thể dùng khi kể về trải nghiệm du lịch hoặc khí hậu.",
+   "example_en": "Driving across the mountain pass in the depths of winter requires a lot of preparation.",
+   "example_vi": "Lái xe qua đèo núi vào giữa lúc mùa đông khắc nghiệt nhất đòi hỏi phải chuẩn bị rất kỹ lưỡng."
+  },
+  {
+   "t": 683.24,
+   "d": 2.48,
+   "phrase": "deck something out",
+   "ipa": "/dɛk ˈsʌmθɪŋ aʊt/",
+   "quote": "one fort decked out like the enemy planes are about to come over,",
+   "meaning_vi": "trang hoàng, bài trí, sắm sửa đầy đủ cho (một không gian/người)",
+   "usage_vi": "Cụm động từ sinh động, hay đi với in/like/with để tả phòng ốc, cửa hàng hoặc lễ hội được trang trí bắt mắt.",
+   "example_en": "The restaurant was decked out with vintage posters and warm string lights for the anniversary.",
+   "example_vi": "Nhà hàng được trang hoàng bằng những tấm áp phích cổ điển và dây đèn vàng ấm áp cho ngày kỷ niệm."
+  },
+  {
+   "t": 730.68,
+   "d": 2.88,
+   "phrase": "bugbear",
+   "ipa": "/ˈbʌɡbɛr/",
+   "quote": "And that is our big bugbear, is the whole logistics thing.",
+   "meaning_vi": "nỗi phiền toái dai dẳng, vấn đề gây bực mình thường xuyên",
+   "usage_vi": "Danh từ khá đặc trưng của tiếng Anh-Anh (C1/C2), dùng khi nói về một điểm khó chịu lặp đi lặp lại trong công việc hay sinh hoạt (chỉ nói đến phiền toái nhẹ, không phải bi kịch).",
+   "example_en": "Finding reliable Wi-Fi when traveling for work is always my biggest bugbear.",
+   "example_vi": "Tìm được Wi-Fi ổn định mỗi khi đi công tác luôn là nỗi phiền toái lớn nhất của tôi."
+  },
+  {
+   "t": 753.48,
+   "d": 3.44,
+   "phrase": "revamp",
+   "ipa": "/ˈrivæmp/",
+   "quote": "you know, we’ve had a bit of a revamp over the last couple of years",
+   "meaning_vi": "cuộc cải tổ, nâng cấp, làm mới toàn diện",
+   "usage_vi": "Dùng được cả làm danh từ (have a revamp) và động từ (revamp sth); rất phù hợp cho chủ đề công nghệ, giao diện web, kinh doanh hoặc cải tạo không gian.",
+   "example_en": "The company website is overdue for a complete revamp to attract younger customers.",
+   "example_vi": "Trang web của công ty đã đến lúc cần một đợt làm mới toàn diện để thu hút khách hàng trẻ hơn."
+  }
+ ]
+}

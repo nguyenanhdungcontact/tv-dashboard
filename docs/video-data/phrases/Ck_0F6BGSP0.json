@@ -1,0 +1,165 @@
+{
+ "id": "Ck_0F6BGSP0",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video hướng dẫn những người không rành kỹ thuật chuyển từ Claude Chat sang Claude Code bản desktop mới được thiết kế lại, với nhiều tính năng mạnh mẽ hơn như nested chat, sub agent và các lệnh tắt hữu ích. Tác giả cũng chỉ cách thiết lập hướng dẫn chung, bộ nhớ và tổ chức thư mục cục bộ theo cấu trúc AI OS để tối ưu hóa công việc mà không bị phụ thuộc vào một nền tảng AI duy nhất.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 37.68,
+   "d": 3.64,
+   "phrase": "trade-off",
+   "ipa": "/ˈtreɪ d.ɔːf/",
+   "quote": "with no tradeoffs. So, in this video,",
+   "meaning_vi": "sự đánh đổi",
+   "usage_vi": "Dùng trong Writing và Speaking khi phân tích ưu nhược điểm hoặc phải chấp nhận mất một thứ để được một thứ khác.",
+   "example_en": "Working remotely offers great flexibility, though the main trade-off is less face-to-face interaction with colleagues.",
+   "example_vi": "Làm việc từ xa mang lại sự linh hoạt tuyệt vời, dù sự đánh đổi lớn nhất là ít tương tác trực tiếp với đồng nghiệp hơn."
+  },
+  {
+   "t": 91.74,
+   "d": 4.08,
+   "phrase": "case in point",
+   "ipa": "/ˌkeɪ s ɪ n ˈpɔɪ nt/",
+   "quote": "everything app. Case in point, Claude",
+   "meaning_vi": "ví dụ điển hình, minh chứng cụ thể",
+   "usage_vi": "Dùng đầu câu để dẫn chứng ngay cho nhận định vừa nêu, rất hợp trong IELTS Speaking Part 3.",
+   "example_en": "Good preparation always makes travel smoother. Case in point, booking our train tickets early saved us two hours at the station.",
+   "example_vi": "Chuẩn bị kỹ luôn giúp chuyến đi suôn sẻ hơn. Ví dụ điển hình là việc đặt vé tàu sớm đã giúp chúng tôi tiết kiệm hai tiếng ở nhà ga."
+  },
+  {
+   "t": 106.5,
+   "d": 5.48,
+   "phrase": "ahead of the curve",
+   "ipa": "/əˈhɛ d əv ðə ˈkɜːrv/",
+   "quote": "ahead of a curve once Anthropic actually",
+   "meaning_vi": "đi trước xu hướng, đón đầu thời đại",
+   "usage_vi": "Thường đi với động từ be hoặc stay khi nói về công nghệ, kỹ năng hoặc kinh doanh.",
+   "example_en": "Companies that invest in green energy now will stay ahead of the curve as regulations tighten.",
+   "example_vi": "Các công ty đầu tư vào năng lượng xanh ngay từ bây giờ sẽ đi trước xu hướng khi các quy định ngày càng chặt chẽ hơn."
+  },
+  {
+   "t": 124.25,
+   "d": 4.56,
+   "phrase": "carry over",
+   "ipa": "/ˌkæri ˈoʊ vər/",
+   "quote": "in Claude chat do not carry over to",
+   "meaning_vi": "chuyển sang, tiếp tục áp dụng sang chỗ mới",
+   "usage_vi": "Dùng cho thói quen, quy tắc, dữ liệu hoặc ngày nghỉ phép được mang từ giai đoạn hay nơi cũ sang nơi mới.",
+   "example_en": "The study habits you build in university often carry over into your professional life.",
+   "example_vi": "Những thói quen học tập bạn xây dựng ở đại học thường tiếp tục theo bạn vào môi trường làm việc chuyên nghiệp."
+  },
+  {
+   "t": 161.65,
+   "d": 3.6,
+   "phrase": "on the same page",
+   "ipa": "/ɑːn ðə seɪ m ˈpeɪ dʒ/",
+   "quote": "we're on the same page before we move",
+   "meaning_vi": "cùng hiểu đúng một vấn đề, đồng quan điểm",
+   "usage_vi": "Rất tự nhiên trong họp nhóm hoặc bàn kế hoạch để đảm bảo mọi người đều nắm rõ và thống nhất.",
+   "example_en": "Before we finalize the hotel booking, let's have a quick call to make sure everyone is on the same page about the budget.",
+   "example_vi": "Trước khi chốt đặt khách sạn, hãy gọi nhanh một cuộc để chắc chắn rằng mọi người đều thống nhất về ngân sách."
+  },
+  {
+   "t": 220.09,
+   "d": 5.08,
+   "phrase": "in plain English",
+   "ipa": "/ɪ n pleɪ n ˈɪ ŋɡlɪ ʃ/",
+   "quote": "explaining the code back to me in plain English. Second, the rule section covers",
+   "meaning_vi": "bằng ngôn ngữ dễ hiểu, nói đơn giản",
+   "usage_vi": "Dùng khi muốn yêu cầu hoặc khen ai đó giải thích khái niệm chuyên môn phức tạp thật dễ hiểu.",
+   "example_en": "Could you explain how this insurance policy works in plain English without all the legal jargon?",
+   "example_vi": "Bạn có thể giải thích gói bảo hiểm này hoạt động thế nào bằng ngôn ngữ dễ hiểu, không dùng thuật ngữ pháp lý được không?"
+  },
+  {
+   "t": 426.18,
+   "d": 4.48,
+   "phrase": "clutter up",
+   "ipa": "/ˈklʌ tər ʌ p/",
+   "quote": "own context window so they don't clutter",
+   "meaning_vi": "làm bừa bộn, chất đầy gây rối mắt",
+   "usage_vi": "Dùng cho cả đồ đạc vật lý lẫn không gian số như màn hình máy tính, hộp thư hay cuộc trò chuyện.",
+   "example_en": "Too many unused apps clutter up my phone screen and make it harder to find what I need.",
+   "example_vi": "Quá nhiều ứng dụng không dùng đến làm rối màn hình điện thoại và khiến tôi khó tìm thứ mình cần hơn."
+  },
+  {
+   "t": 449.5,
+   "d": 3.88,
+   "phrase": "as a rule of thumb",
+   "ipa": "/æz ə ˌruːl əv ˈθʌ m/",
+   "quote": "here in the main chat. As a rule of thumb, use a sub agent for a quick",
+   "meaning_vi": "theo kinh nghiệm chung, như một nguyên tắc ước lượng",
+   "usage_vi": "Mở đầu câu khi đưa ra lời khuyên thực tế không phải quy tắc tuyệt đối nhưng thường đúng.",
+   "example_en": "As a rule of thumb, you should arrive at the airport at least three hours before an international flight.",
+   "example_vi": "Theo kinh nghiệm chung, bạn nên có mặt tại sân bay ít nhất ba tiếng trước chuyến bay quốc tế."
+  },
+  {
+   "t": 550.16,
+   "d": 3.48,
+   "phrase": "derail",
+   "ipa": "/ɪ ˈreɪ l/",
+   "quote": "derailing the main conversation.",
+   "meaning_vi": "làm chệch hướng, làm hỏng kế hoạch",
+   "usage_vi": "Ngoại động từ mạnh thay cho disrupt hoặc ruin khi nói về thảo luận, dự án hay lộ trình.",
+   "example_en": "A sudden change in weather can easily derail an outdoor wedding if there is no backup plan.",
+   "example_vi": "Thời tiết thay đổi đột ngột có thể dễ dàng làm hỏng một đám cưới ngoài trời nếu không có phương án dự phòng."
+  },
+  {
+   "t": 625.74,
+   "d": 4.8,
+   "phrase": "itinerary",
+   "ipa": "/ɑɪ ˈtɪ nərɛ ri/",
+   "quote": "and ask Claude to build our itinerary",
+   "meaning_vi": "lịch trình chuyến đi",
+   "usage_vi": "Từ vựng chủ đề du lịch rất hay gặp trong IELTS, thường đi với các động từ plan, build hoặc stick to.",
+   "example_en": "We kept our itinerary flexible in Kyoto so we could spend extra time at any café we liked.",
+   "example_vi": "Chúng tôi giữ lịch trình ở Kyoto thật linh hoạt để có thể ngồi lâu hơn ở bất kỳ quán cà phê nào mình thích."
+  },
+  {
+   "t": 710.3,
+   "d": 4.28,
+   "phrase": "lock someone into something",
+   "ipa": "/ˈlɑːk ˈsʌ mwʌ n ˈɪ ntuː ˈsʌ mθɪ ŋ/",
+   "quote": "what it saves and it locks you into",
+   "meaning_vi": "trói buộc ai vào hợp đồng hoặc nền tảng",
+   "usage_vi": "Thường dùng ở thể bị động (be locked into) khi nói về phần mềm, gói cước hoặc hợp đồng khó hủy.",
+   "example_en": "I prefer paying monthly for software because I don't want to be locked into an expensive annual plan.",
+   "example_vi": "Tôi thích trả tiền phần mềm theo tháng vì không muốn bị trói buộc vào một gói năm đắt đỏ."
+  },
+  {
+   "t": 898.38,
+   "d": 3.66,
+   "phrase": "drift apart",
+   "ipa": "/ˌdrɪ ft əˈpɑːrt/",
+   "quote": "will eventually drift apart. At this",
+   "meaning_vi": "dần xa cách, mất dần sự đồng bộ",
+   "usage_vi": "Phổ biến nhất khi nói về bạn bè, cặp đôi ít liên lạc dần, hoặc hai phiên bản tài liệu ngày càng lệch nhau.",
+   "example_en": "Even close friends can drift apart over time if they move to different cities and stop keeping in touch.",
+   "example_vi": "Ngay cả bạn thân cũng có thể dần xa cách theo thời gian nếu chuyển sang thành phố khác và ngừng giữ liên lạc."
+  },
+  {
+   "t": 957.54,
+   "d": 3.4,
+   "phrase": "from scratch",
+   "ipa": "/ˈfrʌ m ˈskrætʃ/",
+   "quote": "build all that from scratch, you might",
+   "meaning_vi": "từ con số không, làm lại từ đầu",
+   "usage_vi": "Thường đi với build, start, learn hoặc cook để nhấn mạnh không dùng sẵn mẫu hay nguyên liệu chế biến sẵn.",
+   "example_en": "Learning to bake sourdough bread from scratch takes patience, especially during the first few attempts.",
+   "example_vi": "Học làm bánh mì men tự nhiên từ đầu đòi hỏi sự kiên nhẫn, nhất là trong vài lần thử đầu tiên."
+  },
+  {
+   "t": 966.42,
+   "d": 3.64,
+   "phrase": "trial and error",
+   "ipa": "/ˌtraɪ əl ənd ˈɛ rər/",
+   "quote": "the months of trial and error. Link down",
+   "meaning_vi": "quá trình thử và sai",
+   "usage_vi": "Dùng sau giới từ by hoặc through để miêu tả cách học hỏi qua nhiều lần thử nghiệm thực tế.",
+   "example_en": "She eventually mastered the ideal coffee brewing ratio through months of careful trial and error.",
+   "example_vi": "Cuối cùng cô ấy cũng nắm được tỷ lệ pha cà phê lý tưởng nhờ nhiều tháng kiên trì thử và sai."
+  }
+ ]
+}

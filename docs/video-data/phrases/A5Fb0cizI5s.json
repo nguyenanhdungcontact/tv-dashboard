@@ -1,0 +1,154 @@
+{
+ "id": "A5Fb0cizI5s",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Trong video, người sáng tạo nội dung đánh giá chi tiết trải nghiệm nâng cấp từ MacBook Pro M1 Max lên chiếc M5 Max có RAM 128 GB, màn hình cảm ứng siêu sáng và logo Apple phát sáng để chạy AI cục bộ miễn phí. Anh cũng chia sẻ cách tận dụng máy cũ làm máy chủ tại nhà và bày tỏ hy vọng doanh thu từ kênh sẽ giúp gia đình tiếp tục thực hiện các chuyến thiện nguyện quay phim tài liệu tại những nơi đang gặp khó khăn.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 70.3,
+   "d": 7.2,
+   "phrase": "on a daily basis",
+   "ipa": "/ɑn ə ˈdeɪli ˈbeɪsɪs/",
+   "quote": "on a daily basis, this device is using",
+   "meaning_vi": "hằng ngày, thường xuyên mỗi ngày",
+   "usage_vi": "Cách nói tự nhiên và nâng cấp hơn every day, thường đặt cuối câu để tăng điểm từ vựng IELTS.",
+   "example_en": "Commuting by bicycle helps me stay active and clear my mind on a daily basis.",
+   "example_vi": "Đi làm bằng xe đạp giúp tôi giữ sự năng động và đầu óc thư thái mỗi ngày."
+  },
+  {
+   "t": 98.98,
+   "d": 6.52,
+   "phrase": "at the expense of",
+   "ipa": "/æt ði ɪkˈspɛns ʌv/",
+   "quote": "device at the expense of fan noise.",
+   "meaning_vi": "phải đánh đổi bằng, gây thiệt hại cho",
+   "usage_vi": "Cụm từ ăn điểm cao trong IELTS Writing Task 2 khi phân tích sự đánh đổi giữa hai yếu tố.",
+   "example_en": "Many young professionals chase rapid career growth at the expense of their mental health.",
+   "example_vi": "Nhiều người trẻ theo đuổi sự thăng tiến nhanh chóng trong sự nghiệp bằng việc đánh đổi sức khỏe tinh thần."
+  },
+  {
+   "t": 219.25,
+   "d": 4.48,
+   "phrase": "at first glance",
+   "ipa": "/æt fɜrst ɡlæns/",
+   "quote": "though at first glance, it looks like",
+   "meaning_vi": "thoạt nhìn, khi nhìn qua lần đầu",
+   "usage_vi": "Dùng để mở đầu nhận xét ban đầu trước khi đưa ra sự tương phản hoặc đánh giá sâu hơn.",
+   "example_en": "At first glance, the city looks crowded, yet its hidden alleys are surprisingly peaceful.",
+   "example_vi": "Thoạt nhìn thành phố có vẻ đông đúc, nhưng những con hẻm khuất của nó lại yên bình đến bất ngờ."
+  },
+  {
+   "t": 315.31,
+   "d": 4.92,
+   "phrase": "for the sake of",
+   "ipa": "/fɔr ðə seɪk ʌv/",
+   "quote": "that for the sake of thinness or",
+   "meaning_vi": "vì lợi ích của, vì mục đích gì đó",
+   "usage_vi": "Dùng để nêu lý do làm hoặc hy sinh điều gì, theo sau là danh từ hoặc cụm danh từ.",
+   "example_en": "We should not sacrifice local traditions merely for the sake of faster tourism development.",
+   "example_vi": "Chúng ta không nên hy sinh truyền thống địa phương chỉ vì sự phát triển du lịch nhanh hơn."
+  },
+  {
+   "t": 331.71,
+   "d": 4.08,
+   "phrase": "out and about",
+   "ipa": "/aʊt ænd əˈbaʊt/",
+   "quote": "especially when I'm out and about",
+   "meaning_vi": "ra ngoài, đi lại làm việc hoặc dạo chơi bên ngoài",
+   "usage_vi": "Thành ngữ giao tiếp tự nhiên để miêu tả việc rời nhà đi đây đi đó thay vì ở yên một chỗ.",
+   "example_en": "I prefer lightweight headphones when I am out and about exploring a new neighborhood.",
+   "example_vi": "Tôi thích tai nghe gọn nhẹ khi đi đây đi đó khám phá một khu phố mới."
+  },
+  {
+   "t": 360.55,
+   "d": 3.54,
+   "phrase": "muscle memory",
+   "ipa": "/ˈmʌsəl ˈmɛməri/",
+   "quote": "something to do with muscle memory. I'm",
+   "meaning_vi": "trí nhớ cơ bắp (phản xạ tự nhiên do lặp lại nhiều lần)",
+   "usage_vi": "Dùng khi nói về thói quen thao tác thiết bị, chơi nhạc cụ hoặc tập thể thao đến mức không cần suy nghĩ.",
+   "example_en": "Switching to a new keyboard layout takes patience until your muscle memory adjusts.",
+   "example_vi": "Chuyển sang bố cục bàn phím mới đòi hỏi sự kiên nhẫn cho đến khi trí nhớ cơ bắp của bạn thích nghi."
+  },
+  {
+   "t": 557.8,
+   "d": 3.36,
+   "phrase": "byproduct",
+   "ipa": "/ˈbaɪˌprɑdʌkt/",
+   "quote": "byproduct. That's what I said. Never",
+   "meaning_vi": "sản phẩm phụ, hệ quả đi kèm không chủ đích",
+   "usage_vi": "Từ vựng học thuật (C1) dùng tốt khi phân tích kết quả gián tiếp của công nghệ, kinh tế hoặc lối sống.",
+   "example_en": "Stronger community bonds are often a welcome byproduct of organizing neighborhood cleanups.",
+   "example_vi": "Sự gắn kết cộng đồng bền chặt hơn thường là một hệ quả tích cực đi kèm khi tổ chức dọn dẹp khu phố."
+  },
+  {
+   "t": 633.74,
+   "d": 3.72,
+   "phrase": "little to no",
+   "ipa": "/ˈlɪtəl tə noʊ/",
+   "quote": "compiling apps, there's [music] little",
+   "meaning_vi": "rất ít hoặc hầu như không có",
+   "usage_vi": "Cấu trúc súc tích giúp nhấn mạnh mức độ gần như bằng không, đi trước danh từ không đếm được.",
+   "example_en": "The remote mountain village had little to no mobile signal, which made our trip truly relaxing.",
+   "example_vi": "Ngôi làng miền núi hẻo lánh hầu như không có sóng điện thoại, khiến chuyến đi của chúng tôi thực sự thư giãn."
+  },
+  {
+   "t": 674.18,
+   "d": 6.16,
+   "phrase": "at full tilt",
+   "ipa": "/æt fʊl tɪlt/",
+   "quote": "the M5 Max does draw more power at full tilt. Now, the big difference I see is",
+   "meaning_vi": "hết công suất, hết tốc lực",
+   "usage_vi": "Thành ngữ sinh động miêu tả máy móc hoặc con người hoạt động ở mức cường độ cao nhất.",
+   "example_en": "During peak holiday season, the small family bakery runs at full tilt from dawn until evening.",
+   "example_vi": "Vào mùa lễ cao điểm, tiệm bánh nhỏ của gia đình hoạt động hết công suất từ bình minh đến tối."
+  },
+  {
+   "t": 715.08,
+   "d": 4.48,
+   "phrase": "chew through",
+   "ipa": "/tʃu θru/",
+   "quote": "and it chews through your 600 and",
+   "meaning_vi": "ngốn, tiêu thụ rất nhanh (pin, dữ liệu, tiền, thời gian)",
+   "usage_vi": "Cụm động từ tự nhiên nhấn mạnh tốc độ tiêu hao lớn, rất hợp khi nói về công nghệ hoặc chi phí sinh hoạt.",
+   "example_en": "Recording high-resolution video outdoors can chew through your phone battery in under two hours.",
+   "example_vi": "Quay video độ phân giải cao ngoài trời có thể ngốn sạch pin điện thoại của bạn trong chưa đầy hai giờ."
+  },
+  {
+   "t": 745.7,
+   "d": 4.64,
+   "phrase": "have aspirations to",
+   "ipa": "/hæv ˌæspəˈreɪʃənz tə/",
+   "quote": "you're not making money, but you have aspirations to create content or do",
+   "meaning_vi": "có khát vọng, hoài bão làm gì đó",
+   "usage_vi": "Cách diễn đạt trang trọng và nâng cấp hơn want to, rất hợp cho IELTS khi nói về mục tiêu nghề nghiệp.",
+   "example_en": "Even while working a full-time job, she still has aspirations to open a cozy bookstore someday.",
+   "example_vi": "Dù đang làm công việc toàn thời gian, cô ấy vẫn có khát vọng một ngày nào đó mở một hiệu sách ấm cúng."
+  },
+  {
+   "t": 839.5,
+   "d": 5.96,
+   "phrase": "hand over the baton",
+   "ipa": "/hænd ˈoʊvər ðə bəˈtɑn/",
+   "quote": "And it has handed over the baton to the",
+   "meaning_vi": "trao lại gậy tiếp sức, chuyển giao trách nhiệm hoặc vai trò",
+   "usage_vi": "Thành ngữ mượn từ chạy tiếp sức, dùng khi chuyển giao công việc, vị trí hoặc vai trò cho thế hệ mới.",
+   "example_en": "After leading the design studio for a decade, the founder decided to hand over the baton to his former intern.",
+   "example_vi": "Sau một thập kỷ dẫn dắt xưởng thiết kế, người sáng lập quyết định chuyển giao vai trò cho cựu thực tập sinh của mình."
+  },
+  {
+   "t": 900.84,
+   "d": 4.04,
+   "phrase": "make it one's mission to",
+   "ipa": "/meɪk ɪt wʌnz ˈmɪʃən tə/",
+   "quote": "with his hands and I made it my mission",
+   "meaning_vi": "coi việc gì đó là sứ mệnh, mục tiêu quyết tâm thực hiện",
+   "usage_vi": "Dùng khi bạn dành trọn tâm huyết để theo đuổi một mục đích cá nhân hoặc đóng góp cho cộng đồng.",
+   "example_en": "Since moving abroad, he has made it his mission to introduce traditional Vietnamese coffee to local friends.",
+   "example_vi": "Kể từ khi chuyển ra nước ngoài, anh ấy coi việc giới thiệu cà phê Việt truyền thống cho bạn bè địa phương là sứ mệnh của mình."
+  }
+ ]
+}

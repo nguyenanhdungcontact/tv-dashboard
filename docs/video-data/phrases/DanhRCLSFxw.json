@@ -1,0 +1,165 @@
+{
+ "id": "DanhRCLSFxw",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Azusa, một thành viên của bộ đôi nghệ sĩ Nhật Bản A A Murakami, chia sẻ về các tác phẩm sắp đặt theo trường phái 'công nghệ phù du' sử dụng sương mù, bong bóng, plasma và mây trôi. Qua đó, nhóm muốn tôn vinh tinh thần 'mono no aware' — vẻ đẹp của sự vô thường — và nhắc nhở người xem sống trọn vẹn trong những khoảnh khắc thoáng qua.",
+ "level": "C1",
+ "phrases": [
+  {
+   "t": 24.88,
+   "d": 6.76,
+   "phrase": "be absorbed in something",
+   "ipa": "/bi əbˈzɔːrbd ɪn ˈsʌmθɪŋ/",
+   "quote": "Both are completely absorbed in this",
+   "meaning_vi": "say mê, chìm đắm vào việc gì",
+   "usage_vi": "Dùng khi ai đó tập trung hoàn toàn vào một hoạt động đến mức quên xung quanh; rất hay dùng khi miêu tả sở thích hoặc nghệ thuật trong IELTS Speaking.",
+   "example_en": "During our train ride to Kyoto, I was so absorbed in my book that I almost missed our stop.",
+   "example_vi": "Trên chuyến tàu đến Kyoto, tôi mải mê đọc sách đến mức suýt lỡ ga."
+  },
+  {
+   "t": 56.16,
+   "d": 5.76,
+   "phrase": "draw attention to something",
+   "ipa": "/drɔː əˈtɛnʃən tə ˈsʌmθɪŋ/",
+   "quote": "creating work that draws attention to",
+   "meaning_vi": "thu hút sự chú ý vào điều gì",
+   "usage_vi": "Collocation trang trọng và tự nhiên, rất hữu ích trong IELTS Writing Task 2 khi nói về nghệ thuật, truyền thông hoặc vấn đề xã hội.",
+   "example_en": "The documentary aims to draw attention to the growing amount of plastic waste in our oceans.",
+   "example_vi": "Bộ phim tài liệu nhằm thu hút sự chú ý vào lượng rác thải nhựa ngày càng tăng trong đại dương."
+  },
+  {
+   "t": 59.04,
+   "d": 7.12,
+   "phrase": "transient nature",
+   "ipa": "/ˈtrænziənt ˈneɪtʃər/",
+   "quote": "the transient nature of things.",
+   "meaning_vi": "bản chất phù du, tính chất nhất thời",
+   "usage_vi": "Cụm từ học thuật để diễn tả những thứ đẹp nhưng không kéo dài mãi, thường đi với giới từ 'of'.",
+   "example_en": "Travelers often photograph sunsets because they want to capture the transient nature of the light.",
+   "example_vi": "Du khách thường chụp ảnh hoàng hôn vì muốn lưu giữ khoảnh khắc phù du của ánh sáng."
+  },
+  {
+   "t": 111.52,
+   "d": 5.96,
+   "phrase": "carefully calibrated",
+   "ipa": "/ˈkɛrfəli ˈkæləˌbreɪtɪd/",
+   "quote": "and a carefully calibrated environment.",
+   "meaning_vi": "được hiệu chỉnh, tính toán kỹ lưỡng",
+   "usage_vi": "Dùng cho thiết bị, hệ thống, môi trường hoặc chiến lược công việc đòi hỏi độ chính xác cao.",
+   "example_en": "Modern coffee shops rely on carefully calibrated espresso machines to keep the flavor consistent.",
+   "example_vi": "Các quán cà phê hiện đại dùng máy pha espresso được hiệu chỉnh kỹ lưỡng để giữ hương vị ổn định."
+  },
+  {
+   "t": 141.53,
+   "d": 4.48,
+   "phrase": "ephemeral",
+   "ipa": "/ɪˈfɛmərəl/",
+   "quote": "We call this approach ephemeral tech,",
+   "meaning_vi": "ngắn ngủi, sớm nở tối tàn",
+   "usage_vi": "Tính từ band cao (C1–C2) dùng khi nói về nghệ thuật, xu hướng mạng xã hội hoặc các khoảnh khắc thoáng qua.",
+   "example_en": "Many viral trends on social media are ephemeral and fade away within a few days.",
+   "example_vi": "Nhiều xu hướng lan truyền trên mạng xã hội chỉ mang tính nhất thời và nhanh chóng biến mất sau vài ngày."
+  },
+  {
+   "t": 158.13,
+   "d": 6.28,
+   "phrase": "be subject to something",
+   "ipa": "/bi ˈsʌbdʒɪkt tə ˈsʌmθɪŋ/",
+   "quote": "Ephemeral tech is subject to gravity,",
+   "meaning_vi": "chịu ảnh hưởng bởi, phụ thuộc vào điều gì",
+   "usage_vi": "Cấu trúc rất hay dùng trong văn viết học thuật và đời sống (ví dụ: chịu ảnh hưởng của thời tiết, quy định hoặc thay đổi).",
+   "example_en": "Outdoor wedding plans are always subject to sudden changes in the weather.",
+   "example_vi": "Các kế hoạch cưới ngoài trời luôn chịu ảnh hưởng bởi những thay đổi đột ngột của thời tiết."
+  },
+  {
+   "t": 198.83,
+   "d": 6.56,
+   "phrase": "draw from something",
+   "ipa": "/drɔː frəm ˈsʌmθɪŋ/",
+   "quote": "Its form draws from their microscopic",
+   "meaning_vi": "lấy cảm hứng từ, khai thác từ điều gì",
+   "usage_vi": "Thường dùng khi nói về nghệ thuật, thiết kế, ẩm thực hoặc kinh nghiệm sống kế thừa từ quá khứ hay văn hóa.",
+   "example_en": "The architect likes to draw from traditional Vietnamese courtyards when designing modern homes.",
+   "example_vi": "Kiến trúc sư thích lấy cảm hứng từ sân nhà truyền thống Việt Nam khi thiết kế nhà hiện đại."
+  },
+  {
+   "t": 205.39,
+   "d": 4.2,
+   "phrase": "custom-made",
+   "ipa": "/ˌkʌstəmˈmeɪd/",
+   "quote": "custom-made tiles inspired by the",
+   "meaning_vi": "đặt làm riêng, thiết kế theo yêu cầu",
+   "usage_vi": "Tính từ ghép phổ biến khi nói về quần áo, nội thất hoặc sản phẩm công nghệ được làm riêng cho một cá nhân hay dự án.",
+   "example_en": "They ordered a custom-made wooden dining table to fit their small apartment.",
+   "example_vi": "Họ đặt làm riêng một chiếc bàn ăn bằng gỗ cho vừa với căn hộ nhỏ của mình."
+  },
+  {
+   "t": 326.65,
+   "d": 5.12,
+   "phrase": "lose any sense of scale",
+   "ipa": "/luːz ˈɛni sɛns əv skeɪl/",
+   "quote": "You enter the space and lose any sense of scale.",
+   "meaning_vi": "mất cảm giác về kích thước, tỷ lệ không gian",
+   "usage_vi": "Rất gợi hình khi miêu tả trải nghiệm tham quan bảo tàng, hang động lớn hoặc cảnh quan thiên nhiên hùng vĩ.",
+   "example_en": "Walking inside the vast limestone cave made us completely lose any sense of scale.",
+   "example_vi": "Bước vào bên trong hang động đá vôi rộng lớn khiến chúng tôi hoàn toàn mất cảm giác về tỷ lệ không gian."
+  },
+  {
+   "t": 373.36,
+   "d": 6.0,
+   "phrase": "behind the curtain",
+   "ipa": "/bɪˈhaɪnd ðə ˈkɜːrtən/",
+   "quote": "them behind the curtain because we don't",
+   "meaning_vi": "sau hậu trường, ẩn phía sau",
+   "usage_vi": "Thành ngữ chỉ những công việc, hệ thống kỹ thuật hoặc nỗ lực diễn ra âm thầm mà người ngoài không nhìn thấy.",
+   "example_en": "A smooth software app always has hundreds of engineers working hard behind the curtain.",
+   "example_vi": "Một ứng dụng mượt mà luôn có hàng trăm kỹ sư làm việc chăm chỉ ở phía sau hậu trường."
+  },
+  {
+   "t": 388.68,
+   "d": 3.16,
+   "phrase": "on the verge of something",
+   "ipa": "/ɑːn ðə vɜːrdʒ əv ˈsʌmθɪŋ/",
+   "quote": "on the verge of collapse.",
+   "meaning_vi": "trên bờ vực, sắp sửa xảy ra điều gì",
+   "usage_vi": "Theo sau là danh từ hoặc V-ing; dùng khi một tình huống sắp chạm ngưỡng thay đổi lớn (tích cực hoặc tiêu cực).",
+   "example_en": "After months of nonstop work, he was on the verge of burning out and decided to take a week off.",
+   "example_vi": "Sau nhiều tháng làm việc không ngừng nghỉ, anh ấy sắp kiệt sức nên quyết định nghỉ một tuần."
+  },
+  {
+   "t": 420.18,
+   "d": 5.76,
+   "phrase": "all along",
+   "ipa": "/ɔːl əˈlɔːŋ/",
+   "quote": "same impulse all along,",
+   "meaning_vi": "ngay từ đầu, suốt từ trước đến nay",
+   "usage_vi": "Trạng từ rất tự nhiên trong giao tiếp hàng ngày, thường đặt cuối câu khi bạn nhận ra một sự thật vốn luôn tồn tại.",
+   "example_en": "We spent an hour searching for our passports before realizing they were in my coat pocket all along.",
+   "example_vi": "Chúng tôi mất cả tiếng tìm hộ chiếu trước khi nhận ra chúng vẫn nằm trong túi áo khoác của tôi suốt từ đầu."
+  },
+  {
+   "t": 439.8,
+   "d": 6.14,
+   "phrase": "at one's peak",
+   "ipa": "/æt wʌnz piːk/",
+   "quote": "Cherry blossoms that fall at their peak,",
+   "meaning_vi": "ở thời kỳ đỉnh cao, lúc rực rỡ nhất",
+   "usage_vi": "Dùng cho mùa hoa, du lịch cao điểm, sự nghiệp hoặc phong độ thể thao (thay 'one's' bằng tính từ sở hữu phù hợp).",
+   "example_en": "We flew to Hokkaido in late July to see the lavender fields at their peak.",
+   "example_vi": "Chúng tôi bay đến Hokkaido vào cuối tháng Bảy để ngắm những cánh đồng oải hương lúc nở rộ nhất."
+  },
+  {
+   "t": 443.3,
+   "d": 4.28,
+   "phrase": "seasonal ritual",
+   "ipa": "/ˈsiːzənəl ˈrɪtʃuəl/",
+   "quote": "seasonal rituals that happen once a",
+   "meaning_vi": "nghi thức, thói quen theo mùa",
+   "usage_vi": "Cụm từ giàu sắc thái văn hóa, rất hợp khi nói về phong tục, lễ hội hoặc nếp sinh hoạt gia đình trong IELTS Speaking.",
+   "example_en": "Making mooncakes together has become a cherished seasonal ritual for our family every autumn.",
+   "example_vi": "Cùng nhau làm bánh trung thu đã trở thành một nét sinh hoạt theo mùa đầy trân quý của gia đình tôi mỗi dịp thu về."
+  }
+ ]
+}

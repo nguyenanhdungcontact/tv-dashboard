@@ -1,0 +1,165 @@
+{
+ "id": "uZiPLKrlDgI",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video giới thiệu về người Ainu — cộng đồng bản địa ở Hokkaido, Nhật Bản — thông qua hành trình khám phá Bảo tàng và Công viên Quốc gia Ainu Upopoy. Người dẫn chương trình đan xen giữa tham quan triển lãm lịch sử và trải nghiệm thực tế để tìm hiểu về ngôn ngữ, âm nhạc, trang phục, tín ngưỡng tâm linh cũng như ẩm thực truyền thống của người Ainu.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 16.33,
+   "d": 5.51,
+   "phrase": "indigenous people",
+   "ipa": "/ɪnˈdɪdʒənəs ˈpiːpəl/",
+   "quote": "They’re an indigenous people from the northern region of the Japanese archipelago and nearby islands",
+   "meaning_vi": "người bản địa",
+   "usage_vi": "Dùng trong văn nói hoặc viết học thuật (như IELTS) khi bàn về lịch sử, văn hóa và quyền lợi của cộng đồng bản xứ.",
+   "example_en": "Preserving the languages of indigenous people is essential for maintaining global cultural diversity.",
+   "example_vi": "Việc bảo tồn ngôn ngữ của người bản địa là điều thiết yếu để duy trì sự đa dạng văn hóa toàn cầu."
+  },
+  {
+   "t": 21.84,
+   "d": 6.32,
+   "phrase": "trace back to",
+   "ipa": "/treɪs bæk tə/",
+   "quote": "whose origins can be traced back to around 30,000 years ago when humans first arrived in Hokkaido.",
+   "meaning_vi": "có nguồn gốc từ, bắt nguồn từ",
+   "usage_vi": "Thường dùng ở thể bị động (be traced back to + mốc thời gian hoặc sự kiện) để nói về lịch sử hình thành của một truyền thống, công ty hay công nghệ.",
+   "example_en": "The origins of this remote mountain village can be traced back to the 16th century.",
+   "example_vi": "Nguồn gốc của ngôi làng miền núi hẻo lánh này có thể bắt nguồn từ thế kỷ 16."
+  },
+  {
+   "t": 43.8,
+   "d": 6.8,
+   "phrase": "fast forward to",
+   "ipa": "/fæst ˈfɔːrwərd tə/",
+   "quote": "over the next few hundred years. Fast forward to the 19th and early 20th century however,",
+   "meaning_vi": "tua nhanh đến, chuyển nhanh sang",
+   "usage_vi": "Dùng để bỏ qua một khoảng thời gian dài khi kể chuyện hoặc trình bày lịch sử, rất tự nhiên trong IELTS Speaking.",
+   "example_en": "We started working in a tiny garage, and fast forward to today, we have offices in five countries.",
+   "example_vi": "Chúng tôi bắt đầu làm việc trong một nhà để xe nhỏ, và chuyển nhanh đến ngày hôm nay, chúng tôi đã có văn phòng ở năm quốc gia."
+  },
+  {
+   "t": 56.28,
+   "d": 5.8,
+   "phrase": "maintain a distinct identity",
+   "ipa": "/meɪnˈteɪn ə dɪˈstɪŋkt aɪˈdɛntəti/",
+   "quote": "the Ainu people have maintained their distinct identity, language and culture to this day.",
+   "meaning_vi": "duy trì bản sắc riêng biệt",
+   "usage_vi": "Cụm từ ăn điểm cho chủ đề văn hóa và toàn cầu hóa trong IELTS Writing và Speaking khi nói về việc giữ gìn nét đặc trưng riêng.",
+   "example_en": "Despite living abroad for decades, the community has managed to maintain a distinct identity.",
+   "example_vi": "Dù sống ở nước ngoài hàng thập kỷ, cộng đồng này vẫn giữ được bản sắc riêng biệt của mình."
+  },
+  {
+   "t": 86.84,
+   "d": 3.08,
+   "phrase": "be dedicated to",
+   "ipa": "/bi ˈdɛdəˌkeɪtɪd tə/",
+   "quote": "that is dedicated to Ainu history and culture.",
+   "meaning_vi": "được dành riêng cho, tận tụy với",
+   "usage_vi": "Theo sau bởi danh từ hoặc V-ing; dùng để mô tả bảo tàng, ứng dụng, dự án hoặc sự cống hiến của một người cho mục tiêu cụ thể.",
+   "example_en": "Our company recently launched a new platform that is dedicated to helping freelancers manage their finances.",
+   "example_vi": "Công ty chúng tôi vừa ra mắt một nền tảng mới dành riêng cho việc giúp người làm tự do quản lý tài chính."
+  },
+  {
+   "t": 139.36,
+   "d": 3.72,
+   "phrase": "for starters",
+   "ipa": "/fər ˈstɑːrtərz/",
+   "quote": "For starters, I think it would be good to learn about Ainu history and",
+   "meaning_vi": "trước hết, đầu tiên là",
+   "usage_vi": "Dùng đầu câu trong giao tiếp hoặc IELTS Speaking để nêu ý đầu tiên trong một danh sách, nghe tự nhiên và thân mật hơn firstly.",
+   "example_en": "Why don't I want to move to a bigger city? For starters, the cost of living is much higher.",
+   "example_vi": "Tại sao tôi không muốn chuyển đến thành phố lớn hơn? Trước hết là vì chi phí sinh hoạt đắt đỏ hơn nhiều."
+  },
+  {
+   "t": 222.56,
+   "d": 3.88,
+   "phrase": "pass down",
+   "ipa": "/pæs daʊn/",
+   "quote": "Traditionally, many Ainu stories were passed down orally.",
+   "meaning_vi": "truyền lại qua các thế hệ",
+   "usage_vi": "Cụm động từ thường dùng cho truyền thống, công thức nấu ăn, câu chuyện hoặc đồ gia truyền, hay gặp ở dạng bị động.",
+   "example_en": "My grandmother's pho recipe has been passed down through three generations in our family.",
+   "example_vi": "Công thức nấu phở của bà tôi đã được truyền lại qua ba thế hệ trong gia đình chúng tôi."
+  },
+  {
+   "t": 258.32,
+   "d": 4.16,
+   "phrase": "give someone a glimpse into",
+   "ipa": "/ɡɪv ˈsʌmwʌn ə ɡlɪmps ˈɪntuː/",
+   "quote": "and even today, they give us a glimpse into the lives of the Ainu people who lived there.",
+   "meaning_vi": "cho ai đó cái nhìn thoáng qua về",
+   "usage_vi": "Cụm từ hay để miêu tả sách, phim ảnh, chuyến du lịch hoặc bảo tàng giúp ta hiểu thêm phần nào về một nền văn hóa hay lối sống.",
+   "example_en": "Working as an intern gave me a glimpse into how a large tech startup operates daily.",
+   "example_vi": "Làm thực tập sinh đã cho tôi một cái nhìn thoáng qua về cách một công ty khởi nghiệp công nghệ lớn vận hành hằng ngày."
+  },
+  {
+   "t": 329.48,
+   "d": 4.64,
+   "phrase": "it has to be said",
+   "ipa": "/ɪt hæz tə bi sɛd/",
+   "quote": "It has to be said that Ainu songs and dances vary depending on the community,",
+   "meaning_vi": "phải thừa nhận rằng, công bằng mà nói",
+   "usage_vi": "Dùng trước mệnh đề that để nhấn mạnh một sự thật hiển nhiên hoặc đưa ra nhận xét thẳng thắn khi bàn luận hay đánh giá.",
+   "example_en": "The hotel is quite pricey, though it has to be said that the view from the balcony is unforgettable.",
+   "example_vi": "Khách sạn đó khá đắt đỏ, nhưng phải thừa nhận rằng quang cảnh từ ban công thật khó quên."
+  },
+  {
+   "t": 376.2,
+   "d": 2.6,
+   "phrase": "stop while you're ahead",
+   "ipa": "/stɑːp waɪl jʊr əˈhɛd/",
+   "quote": "I’ll stop while I’m ahead.",
+   "meaning_vi": "dừng lại khi đang thuận lợi",
+   "usage_vi": "Thành ngữ giao tiếp dùng một cách vui vẻ hoặc thực tế khi muốn kết thúc sớm để giữ thành quả hiện tại thay vì cố quá hóa hỏng.",
+   "example_en": "We've already closed three great deals this morning, so maybe we should stop while we're ahead.",
+   "example_vi": "Sáng nay chúng ta đã chốt được ba hợp đồng tuyệt vời rồi, vậy nên có lẽ ta nên dừng lại khi mọi thứ đang thuận lợi."
+  },
+  {
+   "t": 459.96,
+   "d": 4.84,
+   "phrase": "place great emphasis on",
+   "ipa": "/pleɪs ɡreɪt ˈɛmfəsɪs ɑːn/",
+   "quote": "Great emphasis was placed on respecting the environment and rituals often expressed",
+   "meaning_vi": "rất chú trọng vào, đặt nặng tầm quan trọng vào",
+   "usage_vi": "Cụm từ trang trọng và học thuật, rất hợp cho IELTS Writing Task 2 để nhấn mạnh điều được coi trọng trong giáo dục, công việc hay văn hóa.",
+   "example_en": "Modern workplaces place great emphasis on work-life balance and mental health.",
+   "example_vi": "Các nơi làm việc hiện đại rất chú trọng vào sự cân bằng giữa công việc và cuộc sống cũng như sức khỏe tinh thần."
+  },
+  {
+   "t": 519.28,
+   "d": 6.08,
+   "phrase": "not to mention",
+   "ipa": "/nɑːt tə ˈmɛnʃən/",
+   "quote": "So I’ve tried spear fishing before, and it was really difficult and not to mention dangerous.",
+   "meaning_vi": "chưa kể đến, huống hồ là",
+   "usage_vi": "Dùng để thêm một ý bổ sung thường còn ấn tượng, quan trọng hoặc đáng chú ý hơn ý vừa nêu trước đó.",
+   "example_en": "Remote work saves hours of commuting every week, not to mention the money saved on fuel.",
+   "example_vi": "Làm việc từ xa tiết kiệm hàng giờ đi lại mỗi tuần, chưa kể đến số tiền tiết kiệm được cho xăng xe."
+  },
+  {
+   "t": 525.88,
+   "d": 2.08,
+   "phrase": "give something a go",
+   "ipa": "/ɡɪv ˈsʌmθɪŋ ə ɡoʊ/",
+   "quote": "So I’m gonna give archery a go.",
+   "meaning_vi": "thử làm gì đó",
+   "usage_vi": "Cách diễn đạt tự nhiên và sinh động hơn try khi nói về việc trải nghiệm một hoạt động, món ăn hay sở thích mới.",
+   "example_en": "I've never tried pottery before, but I'd love to give it a go during our weekend trip.",
+   "example_vi": "Tôi chưa từng thử làm gốm bao giờ, nhưng tôi rất muốn thử một lần trong chuyến đi cuối tuần này."
+  },
+  {
+   "t": 590.8,
+   "d": 5.28,
+   "phrase": "cultural exchange",
+   "ipa": "/ˈkʌltʃərəl ɪksˈtʃeɪndʒ/",
+   "quote": "And I’ve had such a great cultural exchange here at Upopoy learning more about Ainu culture.",
+   "meaning_vi": "giao lưu văn hóa",
+   "usage_vi": "Thuật ngữ quen thuộc trong chủ đề du lịch, giáo dục và toàn cầu hóa để nói về việc chia sẻ, học hỏi giữa các nền văn hóa.",
+   "example_en": "Studying abroad is one of the best ways to promote meaningful cultural exchange among young people.",
+   "example_vi": "Du học là một trong những cách tốt nhất để thúc đẩy sự giao lưu văn hóa đầy ý nghĩa giữa giới trẻ."
+  }
+ ]
+}

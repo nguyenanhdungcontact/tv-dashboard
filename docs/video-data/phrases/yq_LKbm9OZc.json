@@ -1,0 +1,143 @@
+{
+ "id": "yq_LKbm9OZc",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-3.6-flash",
+ "summary_vi": "Video giới thiệu 12 từ vựng tiếng Nhật mô tả các phong tục đón Năm Mới đặc trưng tại Nhật Bản từ giữa tháng 12 đến đầu tháng 1. Đồng thời, người nói đưa ra những lời khuyên hữu ích giúp du khách trải nghiệm văn hóa bản địa một cách trọn vẹn và tránh gặp rắc rối.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 27.4,
+   "d": 3.46,
+   "phrase": "get caught out",
+   "ipa": "/ɡɛt kɔːt aʊt/",
+   "quote": "With each one, a tip, so you don't miss it, or get caught out.",
+   "meaning_vi": "bị bất ngờ gặp rắc rối, rơi vào thế khó",
+   "usage_vi": "Dùng khi cảnh báo ai đó có thể gặp sự cố ngoài dự kiến do không chuẩn bị trước.",
+   "example_en": "Always bring an umbrella in London, or you might get caught out by a sudden shower.",
+   "example_vi": "Hãy luôn mang theo ô khi ở London, nếu không bạn có thể gặp rắc rối vì một cơn mưa rào đột ngột."
+  },
+  {
+   "t": 31.11,
+   "d": 2.81,
+   "phrase": "out of date",
+   "ipa": "/aʊt əv deɪt/",
+   "quote": "Because some things you've probably heard are out of date.",
+   "meaning_vi": "lỗi thời, không còn đúng hoặc hiệu lực",
+   "usage_vi": "Dùng để miêu tả thông tin, quy định, thiết bị hoặc quan điểm đã cũ không còn phù hợp.",
+   "example_en": "The travel guide I bought three years ago turned out to be completely out of date.",
+   "example_vi": "Cuốn sách hướng dẫn du lịch tôi mua ba năm trước hóa ra đã hoàn toàn lỗi thời."
+  },
+  {
+   "t": 102.58,
+   "d": 3.16,
+   "phrase": "book ahead",
+   "ipa": "/bʊk əˈhɛd/",
+   "quote": "Saturday nights fill up with big groups. Book ahead,",
+   "meaning_vi": "đặt chỗ trước",
+   "usage_vi": "Rất phổ biến trong chủ đề du lịch và nhà hàng, khuyên ai đó nên đặt trước để giữ chỗ.",
+   "example_en": "If you plan to visit the museum during peak season, make sure to book ahead online.",
+   "example_vi": "Nếu bạn định tham quan bảo tàng vào mùa cao điểm, hãy chắc chắn đặt vé trước trên mạng."
+  },
+  {
+   "t": 229.31,
+   "d": 4.05,
+   "phrase": "keep well",
+   "ipa": "/kiːp wɛl/",
+   "quote": "Every dish keeps well and tastes fine cold, so nobody has to",
+   "meaning_vi": "giữ được lâu (thực phẩm không hỏng)",
+   "usage_vi": "Dùng để mô tả đồ ăn hoặc nguyên liệu có thể bảo quản lâu mà vẫn duy trì chất lượng tốt.",
+   "example_en": "Dried mushrooms keep well in an airtight jar for several months.",
+   "example_vi": "Nấm khô giữ được rất lâu trong lọ kín khí suốt vài tháng."
+  },
+  {
+   "t": 247.7,
+   "d": 1.68,
+   "phrase": "run short of",
+   "ipa": "/rʌn ʃɔːrt əv/",
+   "quote": "so you never run short of clothes.",
+   "meaning_vi": "bị thiếu hụt, sắp hết cái gì",
+   "usage_vi": "Thường dùng trong IELTS Speaking khi nói về sự thiếu hụt tài nguyên, tiền bạc hoặc thời gian.",
+   "example_en": "We had to cut our road trip short because we were running short of cash.",
+   "example_vi": "Chúng tôi phải rút ngắn chuyến đi đường bộ vì sắp hết tiền mặt."
+  },
+  {
+   "t": 273.85,
+   "d": 3.25,
+   "phrase": "cut off",
+   "ipa": "/kʌt ɒf/",
+   "quote": "And soba breaks easily. So you cut off the bad luck of",
+   "meaning_vi": "cắt bỏ, chấm dứt hoàn toàn",
+   "usage_vi": "Dùng theo cả nghĩa đen lẫn nghĩa bóng để dừng một mối quan hệ, thói quen hoặc yếu tố tiêu cực.",
+   "example_en": "Starting a new year is a great opportunity to cut off bad habits and focus on health.",
+   "example_vi": "Bắt đầu một năm mới là cơ hội tuyệt vời để cắt bỏ thói quen xấu và tập trung vào sức khỏe."
+  },
+  {
+   "t": 288.14,
+   "d": 2.7,
+   "phrase": "run out",
+   "ipa": "/rʌn aʊt/",
+   "quote": "and some close early when the noodles run out.",
+   "meaning_vi": "cạn kiệt, dùng hết sạch",
+   "usage_vi": "Cụm động từ rất quen thuộc dùng khi nguồn cung, đồ đạc hoặc thời gian không còn nữa.",
+   "example_en": "The baker apologized to customers after his fresh bread ran out early in the morning.",
+   "example_vi": "Thợ bánh đã xin lỗi khách hàng sau khi bánh mì tươi của ông bán hết sạch từ sớm."
+  },
+  {
+   "t": 329.9,
+   "d": 4.24,
+   "phrase": "sell out",
+   "ipa": "/sɛl aʊt/",
+   "quote": "sell out early. Check the temple's website in early December,",
+   "meaning_vi": "bán hết sạch (vé, hàng hóa)",
+   "usage_vi": "Dùng khi đề cập đến vé xem ca nhạc, sự kiện hay sản phẩm hot bị mua sạch.",
+   "example_en": "Concert tickets for the famous band usually sell out within a few minutes.",
+   "example_vi": "Vé xem hòa nhạc của ban nhạc nổi tiếng thường bán hết sạch chỉ trong vài phút."
+  },
+  {
+   "t": 345.46,
+   "d": 3.27,
+   "phrase": "not counting",
+   "ipa": "/nɑːt ˈkaʊntɪŋ/",
+   "quote": "The earliest one in Japan, not counting mountaintops",
+   "meaning_vi": "ngoại trừ, chưa tính đến",
+   "usage_vi": "Dùng như một cụm từ loại trừ khi trình bày số liệu hoặc danh sách.",
+   "example_en": "There were over fifty people at the party, not counting the staff who served food.",
+   "example_vi": "Có hơn năm mươi người ở bữa tiệc, chưa tính nhân viên phục vụ đồ ăn."
+  },
+  {
+   "t": 459.76,
+   "d": 3.38,
+   "phrase": "leave behind",
+   "ipa": "/liːv bɪˈhaɪnd/",
+   "quote": "especially the bad ones, to leave that luck behind.",
+   "meaning_vi": "bỏ lại phía sau, rũ bỏ",
+   "usage_vi": "Dùng theo nghĩa bóng khi muốn để lại lo âu, xui xẻo hay quá khứ cũ để tiến về phía trước.",
+   "example_en": "Moving to a new city allowed her to leave behind stress and start a fresh career.",
+   "example_vi": "Chuyển đến một thành phố mới giúp cô ấy bỏ lại áp lực phía sau và bắt đầu sự nghiệp mới."
+  },
+  {
+   "t": 504.26,
+   "d": 3.78,
+   "phrase": "hand over",
+   "ipa": "/hænd ˈoʊvər/",
+   "quote": "clean bills. Never hand over loose cash.",
+   "meaning_vi": "trao tận tay, giao lại",
+   "usage_vi": "Dùng khi trao tiền, quà, tài liệu hoặc quyền kiểm soát cho ai đó một cách trực tiếp.",
+   "example_en": "In many cultures, it is polite to hand over a business card with both hands.",
+   "example_vi": "Ở nhiều văn hóa, việc đưa danh thiếp bằng cả hai tay là hành động lịch sự."
+  },
+  {
+   "t": 528.4,
+   "d": 1.3,
+   "phrase": "take a break",
+   "ipa": "/teɪk ə breɪk/",
+   "quote": "museums take a break.",
+   "meaning_vi": "nghỉ ngơi, tạm dừng hoạt động",
+   "usage_vi": "Rất tự nhiên khi nói về thời gian nghỉ lễ của công ty hoặc việc tạm dừng công việc cá nhân.",
+   "example_en": "After working non-stop for five hours, we decided to take a short break for coffee.",
+   "example_vi": "Sau khi làm việc liên tục năm tiếng, chúng tôi quyết định nghỉ giải lao một chút để uống cà phê."
+  }
+ ]
+}

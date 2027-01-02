@@ -1,0 +1,165 @@
+{
+ "id": "--c3jT8R_VA",
+ "created": "2027-01-02",
+ "source": "youtube-auto",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video kể về thử nghiệm tập cardio Zone 2 (150 phút mỗi tuần) trong hơn 30 ngày của một người bố bận rộn, kết hợp với việc đi kiểm tra VO2 max và tìm hiểu các nghiên cứu khoa học mới nhất. Dù nhận ra Zone 2 không phải thần dược như lời đồn, anh vẫn thấy việc tập tại nhà giúp duy trì thói quen bền vững và dự định sẽ tăng cường độ tập luyện trong thử thách tiếp theo.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 19.28,
+   "d": 3.12,
+   "phrase": "foundational principle",
+   "ipa": "/faʊnˈdeɪʃənəl ˈprɪnsəpəl/",
+   "quote": "foundational principles for longevity",
+   "meaning_vi": "nguyên tắc nền tảng",
+   "usage_vi": "Dùng trong văn nói trang trọng hoặc IELTS Writing khi nói về cơ sở cốt lõi của một hệ thống, phương pháp hay lối sống.",
+   "example_en": "Respect and clear communication are foundational principles of a healthy marriage.",
+   "example_vi": "Sự tôn trọng và giao tiếp rõ ràng là những nguyên tắc nền tảng của một cuộc hôn nhân lành mạnh."
+  },
+  {
+   "t": 81.2,
+   "d": 4.72,
+   "phrase": "hold oneself back",
+   "ipa": "/hoʊld wʌnˈsɛlf bæk/",
+   "quote": "almost have to hold myself back, remind",
+   "meaning_vi": "tự kìm hãm bản thân",
+   "usage_vi": "Cụm động từ dùng khi bạn cố ngăn mình làm gì đó quá nhanh, quá mạnh hoặc vì do dự (đổi oneself thành myself, yourself...).",
+   "example_en": "I wanted to reply angrily to the email, but I held myself back until I calmed down.",
+   "example_vi": "Tôi đã muốn trả lời email một cách giận dữ, nhưng tôi tự kìm lại cho đến khi bình tĩnh hơn."
+  },
+  {
+   "t": 121.6,
+   "d": 3.44,
+   "phrase": "become a staple",
+   "ipa": "/bɪˈkʌm ə ˈsteɪpəl/",
+   "quote": "become a staple in health circles",
+   "meaning_vi": "trở thành một phần quen thuộc, thiết yếu",
+   "usage_vi": "Thường đi với giới từ in hoặc of để nói về điều gì đó trở nên rất phổ biến và không thể thiếu trong một lĩnh vực hay đời sống.",
+   "example_en": "Video calls have become a staple of remote work around the world.",
+   "example_vi": "Gọi video đã trở thành một phần thiết yếu của công việc từ xa trên toàn thế giới."
+  },
+  {
+   "t": 238.24,
+   "d": 5.04,
+   "phrase": "that's not to say",
+   "ipa": "/ðæts nɑt tə seɪ/",
+   "quote": "gains. That's not to say zone 2 is a",
+   "meaning_vi": "nói vậy không có nghĩa là",
+   "usage_vi": "Cụm nối rất hữu ích cho IELTS Speaking và Writing để đưa ra góc nhìn cân bằng, tránh khẳng định quá tuyệt đối (+ mệnh đề).",
+   "example_en": "Online learning is flexible, but that's not to say it works well for every student.",
+   "example_vi": "Học trực tuyến rất linh hoạt, nhưng nói vậy không có nghĩa là nó phù hợp với mọi học sinh."
+  },
+  {
+   "t": 289.92,
+   "d": 3.76,
+   "phrase": "brisk walk",
+   "ipa": "/brɪsk wɔk/",
+   "quote": "incline and aimed for more of a brisk walk so I could keep my heart rate in",
+   "meaning_vi": "đi bộ nhanh",
+   "usage_vi": "Collocation quen thuộc khi nói về chủ đề sức khỏe và thói quen hằng ngày, hay đi kèm go for a hoặc take a.",
+   "example_en": "Going for a brisk walk after dinner helps me digest my food and clear my head.",
+   "example_vi": "Đi bộ nhanh sau bữa tối giúp tôi tiêu hóa tốt hơn và thư giãn đầu óc."
+  },
+  {
+   "t": 308.48,
+   "d": 4.56,
+   "phrase": "push back against",
+   "ipa": "/pʊʃ bæk əˈɡɛnst/",
+   "quote": "trying to push back against that trend.",
+   "meaning_vi": "phản đối, chống lại",
+   "usage_vi": "Dùng khi cá nhân hoặc xã hội không đồng tình và kháng cự một xu hướng, quy định hay thay đổi nào đó.",
+   "example_en": "Many local residents are pushing back against the plan to build a mall in the park.",
+   "example_vi": "Nhiều cư dân địa phương đang phản đối kế hoạch xây trung tâm thương mại trong công viên."
+  },
+  {
+   "t": 370.16,
+   "d": 3.92,
+   "phrase": "a battery of tests",
+   "ipa": "/ə ˈbætəri əv tɛsts/",
+   "quote": "they're running me through a battery of tests including a DEXA scan. Main",
+   "meaning_vi": "một loạt bài kiểm tra hoặc xét nghiệm",
+   "usage_vi": "Cấu trúc a battery of + danh từ số nhiều mang sắc thái chuyên nghiệp, chỉ hàng loạt bài kiểm tra, câu hỏi hay thử nghiệm liên tiếp.",
+   "example_en": "Before launching the new software, our team ran a battery of tests to catch major bugs.",
+   "example_vi": "Trước khi ra mắt phần mềm mới, nhóm chúng tôi đã chạy một loạt bài kiểm tra để phát hiện các lỗi lớn."
+  },
+  {
+   "t": 400.56,
+   "d": 3.68,
+   "phrase": "walk away with",
+   "ipa": "/wɔk əˈweɪ wɪð/",
+   "quote": "looking to walk away with for the",
+   "meaning_vi": "rút ra được, thu về được",
+   "usage_vi": "Dùng khi nói về kết quả, bài học hoặc lợi ích giá trị mà bạn nhận được sau một trải nghiệm hay sự kiện.",
+   "example_en": "We did not win the pitch, but we walked away with valuable feedback from the clients.",
+   "example_vi": "Chúng tôi không thắng buổi thuyết trình dự án, nhưng đã thu về được những phản hồi quý giá từ khách hàng."
+  },
+  {
+   "t": 427.36,
+   "d": 3.2,
+   "phrase": "ramp up",
+   "ipa": "/ræmp ʌp/",
+   "quote": "then it sort of ramps up to that point",
+   "meaning_vi": "tăng cường, đẩy mạnh dần lên",
+   "usage_vi": "Rất hay dùng trong công việc, kinh doanh và công nghệ khi mức độ, tốc độ hoặc sản lượng tăng lên mạnh mẽ.",
+   "example_en": "The company plans to ramp up production ahead of the holiday season.",
+   "example_vi": "Công ty dự định tăng cường sản xuất trước mùa lễ hội."
+  },
+  {
+   "t": 520.4,
+   "d": 3.64,
+   "phrase": "overkill",
+   "ipa": "/ˈoʊvərˌkɪl/",
+   "quote": "it's a little bit overkill.",
+   "meaning_vi": "quá mức cần thiết, làm quá tay",
+   "usage_vi": "Thường dùng dạng be (a bit) overkill trong giao tiếp tự nhiên khi một giải pháp hay thiết bị phức tạp hơn mức cần thiết.",
+   "example_en": "Buying a professional camera just for vacation photos might be a bit overkill.",
+   "example_vi": "Mua một chiếc máy ảnh chuyên nghiệp chỉ để chụp ảnh du lịch thì có lẽ hơi quá mức cần thiết."
+  },
+  {
+   "t": 540.32,
+   "d": 5.6,
+   "phrase": "squeeze in",
+   "ipa": "/skwiz ɪn/",
+   "quote": "squeezing in hopefully an hour session.",
+   "meaning_vi": "tranh thủ, chen vào lịch trình",
+   "usage_vi": "Dùng khi bạn rất bận nhưng vẫn cố sắp xếp thời gian cho một việc gì đó như cuộc hẹn, chuyến thăm hay buổi tập.",
+   "example_en": "Even during a packed work trip, we managed to squeeze in a visit to the local museum.",
+   "example_vi": "Ngay cả trong chuyến công tác kín lịch, chúng tôi vẫn tranh thủ ghé thăm bảo tàng địa phương."
+  },
+  {
+   "t": 760.64,
+   "d": 4.32,
+   "phrase": "get off to a slow start",
+   "ipa": "/ɡɛt ɔf tu ə sloʊ stɑrt/",
+   "quote": "got off to a slow start, I extended this",
+   "meaning_vi": "khởi đầu chậm chạp",
+   "usage_vi": "Thành ngữ tự nhiên dùng khi một dự án, chuyến đi hay thói quen mới lúc ban đầu chưa suôn sẻ hoặc tiến độ còn chậm.",
+   "example_en": "Our neighborhood cafe got off to a slow start, but regular customers arrived after a month.",
+   "example_vi": "Quán cà phê gần nhà của chúng tôi khởi đầu khá chậm, nhưng khách quen bắt đầu ghé đến sau một tháng."
+  },
+  {
+   "t": 824.08,
+   "d": 4.48,
+   "phrase": "knock-on effect",
+   "ipa": "/ˈnɑk ɑn ɪˈfɛkt/",
+   "quote": "haven't felt any kind of like knock-on effect. During my sessions themselves,",
+   "meaning_vi": "hiệu ứng dây chuyền, tác động kéo theo",
+   "usage_vi": "Collocation rất ghi điểm trong IELTS Writing Task 2 và Speaking Part 3 khi phân tích hệ quả (have a knock-on effect on...).",
+   "example_en": "Rising fuel prices can have a knock-on effect on food and travel costs.",
+   "example_vi": "Giá nhiên liệu tăng có thể tạo ra tác động dây chuyền lên chi phí thực phẩm và đi lại."
+  },
+  {
+   "t": 872.48,
+   "d": 3.28,
+   "phrase": "dial up",
+   "ipa": "/ˈdaɪəl ʌp/",
+   "quote": "planning to dial up my intensity going",
+   "meaning_vi": "tăng mức độ, đẩy mạnh hơn",
+   "usage_vi": "Nghĩa bóng của việc vặn núm chỉnh lên, dùng tự nhiên khi muốn tăng cường độ, nỗ lực hay sự tập trung vào một việc.",
+   "example_en": "With the deadline only two days away, we need to dial up our focus and finish the report.",
+   "example_vi": "Chỉ còn hai ngày nữa là đến hạn chót, chúng ta cần tăng cường sự tập trung và hoàn thành báo cáo."
+  }
+ ]
+}

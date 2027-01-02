@@ -1,0 +1,165 @@
+{
+ "id": "5g4SA8XJKTc",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en-US",
+ "ai": "gemini-helium",
+ "summary_vi": "Người nói chia sẻ những trải nghiệm thực tế khi sống tại miền bắc nước Ý (Torino và Alessandria), từ chuyện nhà cửa, văn hóa cà phê, đi chợ theo mùa, giao thông công cộng đến thủ tục hành chính và rào cản ngôn ngữ. Video nhấn mạnh rằng sống ở Ý đòi hỏi sự kiên nhẫn, điều chỉnh kỳ vọng và cởi mở đón nhận nền văn hóa bản địa.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 17.21,
+   "d": 1.67,
+   "phrase": "expectations meet reality",
+   "ipa": "/ˌɛkspekˈteɪʃənz miːt riˈæləti/",
+   "quote": "expectations meet reality,",
+   "meaning_vi": "kỳ vọng chạm trán thực tế",
+   "usage_vi": "Dùng khi muốn nói về khoảng cách giữa điều bạn tưởng tượng trước đó và thực tế xảy ra, rất hợp cho IELTS Speaking khi kể chuyện du lịch hoặc chuyển nơi ở.",
+   "example_en": "Moving abroad sounded glamorous at first, but I soon experienced the moment when expectations meet reality.",
+   "example_vi": "Ban đầu chuyện ra nước ngoài sống nghe rất hào nhoáng, nhưng chẳng bao lâu tôi đã nếm trải khoảnh khắc kỳ vọng chạm trán thực tế."
+  },
+  {
+   "t": 36.33,
+   "d": 1.7,
+   "phrase": "take something with a grain of salt",
+   "ipa": "/ˈteɪʀ? no/",
+   "quote": "So take that with a grain of salt.",
+   "meaning_vi": "nghe có chọn lọc, đừng tin hoàn toàn",
+   "usage_vi": "Thành ngữ quen thuộc dùng để khuyên người nghe tiếp nhận một ý kiến hay kinh nghiệm cá nhân một cách dè dặt vì nó có thể không đúng với mọi trường hợp.",
+   "example_en": "Online hotel reviews can be biased, so I always take them with a grain of salt.",
+   "example_vi": "Những đánh giá khách sạn trên mạng có thể mang tính chủ quan, nên tôi luôn đọc có chọn lọc thôi."
+  },
+  {
+   "t": 71.1,
+   "d": 1.07,
+   "phrase": "on someone's behalf",
+   "ipa": "/ɑːn ˈsʌmwʌnz bɪˈhæf/",
+   "quote": "who spoke on our behalf",
+   "meaning_vi": "thay mặt cho ai đó",
+   "usage_vi": "Cụm từ hơi trang trọng, thường dùng khi nói về công việc, giấy tờ hoặc nhờ người đại diện giải quyết thủ tục.",
+   "example_en": "Our lawyer attended the meeting on our behalf to sign the rental contract.",
+   "example_vi": "Luật sư của chúng tôi đã tham dự cuộc họp thay mặt chúng tôi để ký hợp đồng thuê nhà."
+  },
+  {
+   "t": 95.62,
+   "d": 2.04,
+   "phrase": "part of the charm",
+   "ipa": "/ˈpɑːrt əv ðə ˈtʃɑːrm/",
+   "quote": "I think it's part of the charm, honestly.",
+   "meaning_vi": "một phần tạo nên nét duyên dáng/sức hút",
+   "usage_vi": "Rất hay khi miêu tả một địa điểm hoặc nét văn hóa có điểm hơi bất tiện nhưng lại làm nên vẻ thú vị riêng (ghi điểm tốt trong IELTS Speaking).",
+   "example_en": "The narrow cobblestone streets make cycling bumpy, but honestly that is part of the charm of the old town.",
+   "example_vi": "Những con đường lát đá cuội hẹp làm việc đạp xe hơi xóc, nhưng thật lòng đó chính là một phần sức hút của khu phố cổ."
+  },
+  {
+   "t": 136.16,
+   "d": 1.44,
+   "phrase": "unwritten guidelines",
+   "ipa": "/ˌʌnrɪtn ˈɡaɪ dlaɪ nz/",
+   "quote": "and there's unwritten guidelines, I suppose.",
+   "meaning_vi": "những quy tắc bất thành văn",
+   "usage_vi": "Dùng để chỉ những phép tắc xã hội hoặc văn hóa không được ghi thành luật nhưng mọi người đều ngầm hiểu và làm theo.",
+   "example_en": "Every workplace has unwritten guidelines about how quickly you should reply to messages after hours.",
+   "example_vi": "Môi trường làm việc nào cũng có những quy tắc bất thành văn về việc bạn nên trả lời tin nhắn ngoài giờ nhanh cỡ nào."
+  },
+  {
+   "t": 175.64,
+   "d": 1.47,
+   "phrase": "seasonal produce",
+   "ipa": "/ˈsiːzənəl ˈproʊduːs/",
+   "quote": "Sticking to local and seasonal produce is the best way to go.",
+   "meaning_vi": "nông sản theo mùa",
+   "usage_vi": "Collocation rất chuẩn cho chủ đề ẩm thực, sức khỏe và môi trường trong IELTS Writing/Speaking (lưu ý 'produce' là danh từ nhấn âm 1).",
+   "example_en": "Buying seasonal produce from neighborhood markets is usually fresher and has a lower carbon footprint.",
+   "example_vi": "Mua nông sản theo mùa ở chợ khu dân cư thường tươi hơn và ít gây phát thải carbon hơn."
+  },
+  {
+   "t": 246.01,
+   "d": 0.8,
+   "phrase": "walk someone through",
+   "ipa": "/ˈwɔːk ˈsʌmwʌ n ˈθruː/",
+   "quote": "I will walk you through",
+   "meaning_vi": "hướng dẫn chi tiết từng bước cho ai",
+   "usage_vi": "Cụm động từ cực kỳ tự nhiên trong công việc và đời sống khi bạn giải thích quy trình hoặc cách sử dụng thứ gì đó.",
+   "example_en": "Could you walk me through the registration steps before the deadline tomorrow?",
+   "example_vi": "Bạn có thể hướng dẫn tôi từng bước đăng ký trước hạn chót ngày mai được không?"
+  },
+  {
+   "t": 282.71,
+   "d": 1.37,
+   "phrase": "completely deserted",
+   "ipa": "/ə? kəmˈpliːtli dɪˈzɜːrtɪ d/",
+   "quote": "completely deserted to",
+   "meaning_vi": "hoàn toàn vắng tanh",
+   "usage_vi": "Cụm tính từ giúp nâng band khi miêu tả nơi chốn trong IELTS Speaking thay vì chỉ nói 'very empty'.",
+   "example_en": "By six in the morning, the usually crowded beach was completely deserted.",
+   "example_vi": "Vào lúc sáu giờ sáng, bãi biển thường đông đúc lại hoàn toàn vắng tanh."
+  },
+  {
+   "t": 340.6,
+   "d": 0.97,
+   "phrase": "navigate bureaucracy",
+   "ipa": "/ˈnævɪɡeɪ t bjʊˈrɑːkrəsi/",
+   "quote": "navigating bureaucracy",
+   "meaning_vi": "xoay xở với các thủ tục hành chính",
+   "usage_vi": "Collocation mang sắc thái trang trọng, rất đắt giá khi nói về định cư, du học, khởi nghiệp hoặc làm việc với cơ quan nhà nước.",
+   "example_en": "Small business owners often struggle to navigate bureaucracy when applying for local permits.",
+   "example_vi": "Các chủ doanh nghiệp nhỏ thường chật vật khi xoay xở với các thủ tục hành chính để xin giấy phép tại địa phương."
+  },
+  {
+   "t": 361.49,
+   "d": 1.14,
+   "phrase": "peace of mind",
+   "ipa": "/ˈpiːs əv ˈmaɪ nd/",
+   "quote": "It's essential for peace of mind and avoiding isolation.",
+   "meaning_vi": "sự an tâm, thanh thản đầu óc",
+   "usage_vi": "Dùng rộng rãi trong đời sống khi nói về bảo hiểm, sức khỏe, tài chính hoặc sự chuẩn bị kỹ lưỡng.",
+   "example_en": "Getting comprehensive travel insurance gave us real peace of mind during the two-week trip.",
+   "example_vi": "Mua bảo hiểm du lịch toàn diện giúp chúng tôi thực sự an tâm trong suốt chuyến đi hai tuần."
+  },
+  {
+   "t": 415.34,
+   "d": 2.0,
+   "phrase": "it takes two to tango",
+   "ipa": "/ɪ t ˈteɪ ks ˈtuː tə ˈtæŋɡoʊ/",
+   "quote": "blame, but take Stu to tango.",
+   "meaning_vi": "có lửa mới có khói; lỗi từ hai phía",
+   "usage_vi": "Thành ngữ dùng khi kết quả xấu là do cả hai bên chứ không riêng ai (lưu ý phụ đề dòng 260 bị gõ nhầm thành 'take Stu to tango').",
+   "example_en": "The communication broke down between the two teams, and in the end, it takes two to tango.",
+   "example_vi": "Sự trao đổi giữa hai nhóm đã đổ vỡ, và suy cho cùng thì lỗi cũng xuất phát từ cả hai phía."
+  },
+  {
+   "t": 451.98,
+   "d": 0.83,
+   "phrase": "pay for itself",
+   "ipa": "/ˈpeɪ fər ɪ tˈsɛ lf/",
+   "quote": "this pays for itself.",
+   "meaning_vi": "tự hoàn vốn, xứng đáng với số tiền bỏ ra",
+   "usage_vi": "Rất tự nhiên khi đánh giá một món đồ, thẻ thành viên hay thiết bị tiết kiệm chi phí về lâu dài.",
+   "example_en": "A good espresso machine is pricey at first, but it pays for itself within a year if you skip cafes.",
+   "example_vi": "Một chiếc máy pha espresso xịn ban đầu khá đắt, nhưng sẽ nhanh chóng hoàn vốn trong một năm nếu bạn bớt ra quán."
+  },
+  {
+   "t": 543.47,
+   "d": 1.57,
+   "phrase": "embrace a culture",
+   "ipa": "/ɪ mˈbreɪ s ə ˈkʌ ltʃər/",
+   "quote": "and embracing another culture, a very complex culture,",
+   "meaning_vi": "cởi mở đón nhận và hòa nhập với một nền văn hóa",
+   "usage_vi": "Collocation nâng cao rất hữu ích cho các đề IELTS Writing/Speaking về toàn cầu hóa, du lịch và đa văn hóa.",
+   "example_en": "Studying in Kyoto taught him to embrace a culture that values quiet respect and patience.",
+   "example_vi": "Thời gian học ở Kyoto đã dạy anh ấy cách cởi mở đón nhận một nền văn hóa đề cao sự tôn trọng nhẹ nhàng và tính kiên nhẫn."
+  },
+  {
+   "t": 553.75,
+   "d": 1.3,
+   "phrase": "go a long way",
+   "ipa": "/ˈɡoʊ ə ˈlɔːŋ ˈweɪ/",
+   "quote": "A little bit can go a long way.",
+   "meaning_vi": "có tác dụng lớn, rất hữu ích",
+   "usage_vi": "Dùng để nói một hành động hoặc nỗ lực nhỏ nhưng lại mang đến hiệu quả tích cực bất ngờ.",
+   "example_en": "Learning even a few polite phrases in the local language can go a long way when meeting new people.",
+   "example_vi": "Chỉ cần học vài câu giao tiếp lịch sự bằng tiếng địa phương cũng rất có tác dụng khi làm quen với người mới."
+  }
+ ]
+}
