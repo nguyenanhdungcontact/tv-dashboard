@@ -6208,5 +6208,135 @@
       "slight tweak"
     ],
     "added": "2027-01-01"
+  },
+  {
+    "w": "bolster",
+    "ipa": "/ˈbəʊlstə/",
+    "pos": "verb",
+    "vi": "củng cố, tăng cường",
+    "ex": "Strong customer reviews can bolster conversion rates on our new landing page.",
+    "col": [
+      "bolster confidence",
+      "bolster a case",
+      "bolster performance"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "extrapolate",
+    "ipa": "/ɪkˈstræpəleɪt/",
+    "pos": "verb",
+    "vi": "ngoại suy, suy rộng từ dữ liệu",
+    "ex": "It’s risky to extrapolate yearly growth from just one strong campaign.",
+    "col": [
+      "extrapolate from data",
+      "extrapolate trends",
+      "extrapolate results"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "friction",
+    "ipa": "/ˈfrɪkʃn/",
+    "pos": "noun",
+    "vi": "sự cản trở, xích mích",
+    "ex": "Removing extra form fields reduced friction during checkout and boosted leads.",
+    "col": [
+      "reduce friction",
+      "friction point",
+      "cause friction"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "momentum",
+    "ipa": "/məˈmentəm/",
+    "pos": "noun",
+    "vi": "đà tăng trưởng, động lực",
+    "ex": "Let’s keep the momentum going by launching fresh creatives next Monday.",
+    "col": [
+      "gain momentum",
+      "lose momentum",
+      "build momentum"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "parameter",
+    "ipa": "/pəˈræmɪtə/",
+    "pos": "noun",
+    "vi": "thông số, giới hạn quy định",
+    "ex": "Please double-check every tracking parameter before pushing these ads live.",
+    "col": [
+      "within parameters",
+      "set parameters",
+      "tracking parameter"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "rectify",
+    "ipa": "/ˈrektɪfaɪ/",
+    "pos": "verb",
+    "vi": "khắc phục, sửa chữa sai sót",
+    "ex": "We spotted the billing error early and rectified it within an hour.",
+    "col": [
+      "rectify a mistake",
+      "rectify the situation",
+      "rectify an issue"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "defensive",
+    "ipa": "/dɪˈfensɪv/",
+    "pos": "adjective",
+    "vi": "có thái độ phòng thủ, hay tự vệ",
+    "ex": "Try not to get defensive when friends offer honest feedback.",
+    "col": [
+      "get defensive",
+      "defensive reaction",
+      "defensive attitude"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "endearing",
+    "ipa": "/ɪnˈdɪərɪŋ/",
+    "pos": "adjective",
+    "vi": "đáng mến, dễ thương",
+    "ex": "His habit of remembering everyone’s coffee order is genuinely endearing.",
+    "col": [
+      "endearing quality",
+      "endearing habit",
+      "endearing smile"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "petty",
+    "ipa": "/ˈpeti/",
+    "pos": "adjective",
+    "vi": "nhỏ nhen, vụn vặt",
+    "ex": "They stopped speaking over a petty argument about splitting the dinner bill.",
+    "col": [
+      "petty argument",
+      "petty jealousy",
+      "petty complaint"
+    ],
+    "added": "2027-01-02"
+  },
+  {
+    "w": "self-conscious",
+    "ipa": "/ˌself ˈkɒnʃəs/",
+    "pos": "adjective",
+    "vi": "ngại ngùng, mất tự nhiên",
+    "ex": "I always feel self-conscious speaking English in front of native speakers.",
+    "col": [
+      "feel self-conscious",
+      "become self-conscious",
+      "self-conscious smile"
+    ],
+    "added": "2027-01-02"
   }
 ]
