@@ -1,69 +1,52 @@
 {
  "date": "2027-01-02",
- "updated": "Cập nhật 00:57 thứ Bảy, 02/01/2027",
- "generated_at": "2027-01-02T00:57+07:00",
+ "updated": "Cập nhật 10:06 thứ Bảy, 02/01/2027",
+ "generated_at": "2027-01-02T10:06+07:00",
  "model": "gemini-flash-lite-latest",
  "sections": [
-  {
-   "id": "hot",
-   "name": "Nổi bật",
-   "color": "--c-hot",
-   "items": [
-    {
-     "title": "Hà Nội cấm xe máy xăng và ôtô không đạt chuẩn vào vùng phát thải thấp",
-     "summary": "Các nền tảng gọi xe và giao hàng công nghệ phải tắt tính năng nhận chuyến, điều hướng tránh vùng phát thải thấp đối với xe không đạt chuẩn.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "01/01",
-     "time": "17:47",
-     "link": "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html"
-    },
-    {
-     "title": "Hà Nội đặt mục tiêu nâng GRDP bình quân lên 229 triệu đồng trong năm 2027",
-     "summary": "Thủ đô phấn đấu đạt tăng trưởng hai con số, đẩy mạnh phát triển đường sắt đô thị và tập trung giải quyết năm điểm nghẽn lớn trong năm nay.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "01/01",
-     "time": "08:18",
-     "link": "https://vnexpress.net/chu-tich-ha-noi-nam-2027-nang-grdp-binh-quan-len-229-trieu-dong-5162209.html"
-    }
-   ]
-  },
   {
    "id": "money",
    "name": "Kinh tế",
    "color": "--c-work",
    "items": [
     {
-     "title": "Thu ngân sách nhà nước tại TP.HCM năm 2026 đạt mốc kỷ lục hơn 1 triệu tỷ đồng",
-     "summary": "Khu vực TP.HCM ghi nhận 31 doanh nghiệp nộp thuế trên 3.000 tỷ đồng, tạo thêm nguồn lực quan trọng cho sự phát triển kinh tế địa phương.",
+     "title": "Tổng thu ngân sách nhà nước tại TP.HCM năm 2026 cán mốc một triệu tỷ đồng",
+     "summary": "TP.HCM ghi nhận mức thu ngân sách kỷ lục với hơn một triệu tỷ đồng trong năm 2026, tạo thêm nguồn lực tài chính quan trọng để thành phố phát triển.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "02/01",
-     "time": "00:57",
+     "time": "10:06",
      "link": "https://tuoitre.vn/thu-ngan-sach-vuot-1-trieu-ti-dong-tphcm-co-them-du-dia-de-phat-trien-10027010119433013.htm"
     },
     {
-     "title": "Nhiều ngân hàng đẩy lãi suất tiết kiệm trực tuyến lên mức 9,5% mỗi năm",
-     "summary": "Lãi suất huy động kỳ hạn 12 đến 13 tháng bất ngờ tăng mạnh trong ngày đầu năm mới nhờ các chương trình ưu đãi thu hút dòng tiền.",
+     "title": "Thủ tục nhập cảnh cho công dân Việt Nam tại Tân Sơn Nhất chỉ mất 20 giây",
+     "summary": "Nhờ áp dụng công nghệ mới, công dân Việt Nam khi làm thủ tục nhập cảnh tại sân bay Tân Sơn Nhất có thể hoàn tất nhanh chóng mà không cần đăng ký trước.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "02/01",
-     "time": "00:57",
-     "link": "https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm"
+     "time": "10:06",
+     "link": "https://tuoitre.vn/nhap-canh-20-giay-o-tan-son-nhat-nhanh-den-bat-ngo-100270101130213559.htm"
     },
     {
-     "title": "Thuế tiêu thụ đặc biệt mới làm tăng giá bán bia rượu và nước ngọt có đường",
-     "summary": "Mặt hàng bia rượu chịu mức thuế tăng thêm 5%, trong khi nước giải khát có đường lần đầu tiên áp dụng mức thuế suất 8% từ đầu năm.",
+     "title": "Nhà ga quốc tế T2 sân bay Nội Bài chính thức đạt chứng nhận 4 sao",
+     "summary": "Nhà ga T2 Nội Bài được Skytrax xếp hạng 4 sao sau khi hoàn thành mở rộng hạ tầng, nâng cao chất lượng dịch vụ và đẩy mạnh các ứng dụng công nghệ tự động.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "02/01",
-     "time": "00:57",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/nha-ga-t2-noi-bai-duoc-skytrax-xep-hang-4-sao-100270101131318362.htm"
+    },
+    {
+     "title": "Thuế tiêu thụ đặc biệt mới làm giá bia rượu và nước ngọt tăng lên",
+     "summary": "Từ đầu năm 2027, thuế tiêu thụ đặc biệt đối với bia rượu tăng thêm 5% và nước giải khắt có đường bắt đầu chịu mức thuế suất 8% làm áp lực tăng giá bán.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
      "link": "https://tuoitre.vn/thue-tieu-thu-dac-biet-tang-gia-bia-ruou-nuoc-ngot-bat-dau-nhich-len-100261231223339049.htm"
     }
    ]
@@ -74,44 +57,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Cốc Cốc ra mắt ứng dụng bản đồ cạnh tranh trực tiếp với Google Maps",
-     "summary": "Ứng dụng bản đồ mới cung cấp hoàn toàn miễn phí các tính năng tìm kiếm địa điểm, dẫn đường và cảnh báo giao thông cho người dùng trong nước.",
-     "points": [],
-     "why": "",
-     "source": "VnExpress",
-     "date": "01/01",
-     "time": "14:00",
-     "link": "https://vnexpress.net/coc-coc-ra-mat-ung-dung-ban-do-canh-tranh-google-maps-5162620.html"
-    },
-    {
-     "title": "Thiết bị mạng 5G do doanh nghiệp Việt Nam phát triển xuất khẩu sang Mỹ và Ấn Độ",
-     "summary": "Hạ tầng 5G nội địa đã phủ sóng rộng khắp trong nước và bắt đầu ghi nhận những đơn hàng thương mại đầu tiên từ thị trường quốc tế.",
+     "title": "Sinh viên Việt Nam làm ứng dụng AI giúp ngư dân ghi nhật ký giọng nói",
+     "summary": "Nhóm sinh viên phát triển ứng dụng sử dụng AI để hỗ trợ ngư dân ghi chép nhật ký khai thác thủy sản bằng giọng nói và nhận tài trợ lớn để đưa vào thực tế.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "02/01",
-     "time": "00:57",
-     "link": "https://tuoitre.vn/thiet-bi-5g-viet-nam-phu-2800-tram-nhan-don-hang-tu-my-an-do-uae-100261222095730421.htm"
+     "time": "10:06",
+     "link": "https://tuoitre.vn/sinh-vien-lam-ung-dung-ai-giup-ngu-dan-ghi-nhat-ky-bang-giong-noi-nhan-tai-tro-150-trieu-dong-100261231141659854.htm"
     },
     {
-     "title": "Tin tặc xâm nhập Google và đánh cắp mã nguồn của hai mô hình AI Gemini",
-     "summary": "Cơ quan điều tra Liên bang Mỹ đãvào cuộc sau khi Google xác nhận sự cố rò rỉ mã nguồn tại môi trường thử nghiệm trên nền tảng đám mây.",
+     "title": "Google xác nhận tin tặc xâm nhập đánh cắp mã nguồn mô hình AI Gemini",
+     "summary": "Google cho biết tin tặc đã xâm nhập môi trường thử nghiệm trên đám mây và sao chép mã nguồn của hai mô hình AI Gemini, khiến lực lượng FBI phải vào cuộc.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "02/01",
-     "time": "00:57",
+     "time": "10:06",
      "link": "https://tuoitre.vn/tin-tac-xam-nhap-google-danh-cap-ma-nguon-hai-mo-hinh-ai-gemini-100261230100912211.htm"
     },
     {
-     "title": "Mô hình doanh nghiệp một người vận hành toàn bộ nhờ AI bùng nổ trong năm 2027",
-     "summary": "Sự phát triển vượt bậc của các công cụ trí tuệ nhân tạo đang giúp một cá nhân có thể quản lý và điều hành hiệu quả cả một doanh nghiệp.",
+     "title": "Sân giao dịch tài sản mã hóa đầu tiên được cấp phép hoạt động tại Việt Nam",
+     "summary": "Công ty Cổ phần Sàn Giao dịch Tài sản Mã hóa Sacom chính thức nhận giấy phép cung cấp dịch vụ tổ chức thị trường giao dịch tài sản mã hóa trong nước.",
      "points": [],
      "why": "",
      "source": "Tuổi Trẻ",
      "date": "02/01",
-     "time": "00:57",
-     "link": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm"
+     "time": "10:06",
+     "link": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm"
+    },
+    {
+     "title": "Trump International trao tặng 4.000 thiết bị Internet Starlink cho Việt Nam",
+     "summary": "Số thiết bị kết nối Internet vệ tinh này được bàn giao qua Bộ Khoa học và Công nghệ nhằm hỗ trợ kết nối tại những khu vực khó triển khai hạ tầng viễn thông.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/trump-international-tang-viet-nam-4000-thiet-bi-internet-ve-tinh-starlink-100261217165955714.htm"
     }
    ]
   },
@@ -121,14 +104,44 @@
    "color": "--c-work",
    "items": [
     {
-     "title": "Chuyên gia Google John Mueller hỗ trợ cộng đồng làm SEO ngay ngày đầu năm",
-     "summary": "Đại diện nhóm quan hệ tìm kiếm của Google duy trì thói quen giải đáp thắc mắc cho giới làm tối ưu hóa công cụ tìm kiếm trong dịp lễ.",
+     "title": "Tiền lương làm căn cứ đóng bảo hiểm xã hội bắt buộc tăng từ 1/1/2027",
+     "summary": "Mức tiền lương thấp nhất làm căn cứ đóng bảo hiểm xã hội bắt buộc tăng theo lương tối thiểu, lên 4,04 đến 5,7 triệu đồng mỗi tháng tùy theo từng vùng.",
      "points": [],
      "why": "",
-     "source": "Search Engine Roundtable",
+     "source": "VnExpress",
+     "date": "02/01",
+     "time": "06:00",
+     "link": "https://vnexpress.net/tien-luong-lam-can-cu-dong-bhxh-thay-doi-the-nao-tu-1-1-2027-5162242.html"
+    },
+    {
+     "title": "Nền tảng gọi xe phải chặn điều hướng xe xăng vào vùng phát thải thấp",
+     "summary": "Grab, Be và các nền tảng giao hàng phải tắt tính năng nhận chuyến đối với xe máy xăng không đạt chuẩn đi vào khu vực vùng phát thải thấp tại Hà Nội.",
+     "points": [],
+     "why": "",
+     "source": "VnExpress",
      "date": "01/01",
-     "time": "18:35",
-     "link": "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html"
+     "time": "17:47",
+     "link": "https://vnexpress.net/chan-dieu-huong-xe-xang-vao-vung-phat-thai-thap-5162671.html"
+    },
+    {
+     "title": "Ông Andy Nguyễn Anh Dũng làm Tổng giám đốc Bosch Việt Nam",
+     "summary": "Từ ngày 1/1/2027, ông Andy Nguyễn Anh Dũng chính thức đảm nhận vị trí Tổng giám đốc Bosch Việt Nam, trở thành người Việt thứ hai giữ chức vụ này.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/bosch-viet-nam-co-tong-giam-doc-nguoi-viet-thu-hai-100270101190821644.htm"
+    },
+    {
+     "title": "Mô hình doanh nghiệp một người vận hành nhờ AI được dự báo bùng nổ",
+     "summary": "Năm 2027 chứng kiến sự phát triển mạnh mẽ của mô hình doanh nghiệp siêu nhỏ chỉ gồm một người chủ nhờ sự hỗ trợ đắc lực từ các công cụ trí tuệ nhân tạo.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/nam-2027-mot-nguoi-co-the-van-hanh-ca-doanh-nghiep-nho-ai-100261226173243274.htm"
     }
    ]
   },
@@ -138,24 +151,44 @@
    "color": "--c-life",
    "items": [
     {
-     "title": "Gia đình ở TP.HCM tiết kiệm chi phí sinh hoạt nhờ tự trồng vườn dược liệu",
-     "summary": "Mô hình vườn cây thuốc quanh nhà mang lại giải pháp chăm sóc sức khỏe tự nhiên và giúp giảm bớt một phần chi phí tiêu dùng hàng ngày.",
+     "title": "Đường Nguyễn Thị Định tại TP.HCM thông thoáng sau khi mở rộng gấp ba",
+     "summary": "Đoạn đường dẫn vào cảng Cát Lái được mở rộng lên 30 mét với tổng vốn đầu tư hơn 2.000 tỷ đồng giúp giải quyết tình trạng ùn tắc giao thông ở khu vực phía đông.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
-     "date": "01/01",
-     "time": "20:00",
-     "link": "https://thanhnien.vn/cung-song-xanh-181-song-khoe-nho-vuon-xanh-tren-pho-185270101183205798.htm"
+     "source": "VnExpress",
+     "date": "02/01",
+     "time": "09:00",
+     "link": "https://vnexpress.net/duong-vao-cang-cat-lai-lot-xac-sau-mo-rong-gap-ba-5161846.html"
     },
     {
-     "title": "Nhiều người trẻ đối mặt nguy cơ đột quỵ do lối sống thiếu lành mạnh",
-     "summary": "Tình trạng thừa cân, mỡ máu cao, hút thuốc và huyết áp cao xuất hiện ngày càng phổ biến khiến bệnh lý đột quỵ trẻ hóa nhanh chóng.",
+     "title": "Tháng 12/2026 là tháng 12 có nền nhiệt nóng nhất trong 40 năm tại TP.HCM",
+     "summary": "TP.HCM và Đồng Nai ghi nhận hơn 15 ngày nắng nóng trong tháng 12/2026, trở thành tháng 12 có nền nhiệt độ cao nhất trong suốt bốn thập kỷ qua.",
      "points": [],
      "why": "",
-     "source": "Thanh Niên",
-     "date": "01/01",
-     "time": "21:09",
-     "link": "https://thanhnien.vn/vi-sao-nguoi-tre-van-bi-dot-quy-185270101211238789.htm"
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/thang-12-2026-la-thang-12-nong-nhat-40-nam-qua-o-tphcm-dong-nai-100270102072700503.htm"
+    },
+    {
+     "title": "Miền Bắc chuyển rét đậm diện rộng còn Nam Bộ đón không khí se lạnh",
+     "summary": "Không khí lạnh tăng cường khiến vùng núi phía Bắc giảm sâu nhiệt độ, trong khi thời tiết TP.HCM và Nam Bộ giảm nhẹ 1 đến 2 độ C vào đêm và sáng sớm.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/thoi-tiet-hom-nay-2-1-vung-nui-bac-bo-ret-dam-nam-bo-sang-mat-me-100270101160224796.htm"
+    },
+    {
+     "title": "Ngành du lịch TP.HCM đặt mục tiêu đón 13 triệu lượt khách quốc tế",
+     "summary": "Ngành du lịch thành phố kỳ vọng tiếp tục bứt phá trong năm mới bằng việc thu hút lượng lớn khách quốc tế và nâng cao mức chi tiêu của du khách lưu trú.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/tphcm-ron-rang-don-khach-quoc-te-dau-nam-ky-vong-but-pha-du-lich-2027-100270101093421477.htm"
     }
    ]
   },
@@ -165,14 +198,44 @@
    "color": "--c-heart",
    "items": [
     {
-     "title": "Công dân dũng cảm cứu người trên đường ray trích tiền thưởng giúp người nghèo",
-     "summary": "Nhân vật được trao Huân chương Dũng cảm sau khi cứu người trước mũi tàu đã dùng một phần tiền thưởng để chia sẻ khó khăn với bà con.",
+     "title": "Cậu bé mồ côi ở Làng trẻ em SOS TP.HCM trúng tuyển đại học Oxford",
+     "summary": "Lê Hoàng Phong, lớn lên từ Làng trẻ em SOS TP.HCM, hiện đang theo học chương trình thạc sĩ ngành giáo dục tại trường Đại học Oxford danh tiếng của Anh.",
+     "points": [],
+     "why": "",
+     "source": "Thanh Niên",
+     "date": "02/01",
+     "time": "09:15",
+     "link": "https://thanhnien.vn/tuong-lai-moi-cua-phong-mo-coi-dang-hoc-tai-dh-oxford-185270102073024626.htm"
+    },
+    {
+     "title": "Quỹ từ thiện hỗ trợ thành công ca phẫu thuật tim cho 13.000 trẻ em",
+     "summary": "Hành trình hai thập kỷ của quỹ cộng đồng đã giúp nối dài nhịp đập sự sống cho hàng nghìn trẻ em mắc bệnh tim bẩm sinh hoàn cảnh khó khăn trên cả nước.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/vinacapital-foundation-va-hanh-trinh-20-nam-noi-dai-nhung-nhip-tim-100270101100729398.htm"
+    },
+    {
+     "title": "Ông Thân Nhơn trao tặng tiền thưởng cứu người cho bà con nghèo",
+     "summary": "Nhân vật được trao Huân chương Dũng cảm sau hành động cứu người trên đường sắt đã trích toàn bộ tiền thưởng để mua quà hỗ trợ các hộ gia đình khó khăn.",
      "points": [],
      "why": "",
      "source": "VnExpress",
      "date": "01/01",
      "time": "18:09",
      "link": "https://vnexpress.net/ong-than-nhon-tang-qua-nguoi-ngheo-dau-nam-5162679.html"
+    },
+    {
+     "title": "Kỹ sư người Việt sinh sống tại Canada giành chiến thắng Vua tiếng Việt",
+     "summary": "Anh Hoàng Song Bách vượt qua nhiều vòng thi để giành kết quả áp đảo trong chương trình truyền hình tôn vinh sự phong phú của tiếng mẹ đẻ đầu năm mới.",
+     "points": [],
+     "why": "",
+     "source": "Tuổi Trẻ",
+     "date": "02/01",
+     "time": "10:06",
+     "link": "https://tuoitre.vn/vua-tieng-viet-tap-dau-nam-2027-ky-su-nguoi-viet-song-tai-canada-thang-ap-dao-100270102005116382.htm"
     }
    ]
   }
