@@ -1,0 +1,165 @@
+{
+ "id": "SxOFSd3bxg0",
+ "created": "2027-01-02",
+ "source": "youtube-manual",
+ "language": "en",
+ "ai": "gemini-helium",
+ "summary_vi": "Video đưa người xem khám phá 4 thành phố nổi bật thuộc Khu vực Vịnh Lớn của Trung Quốc là Quảng Châu, Ma Cao (đi qua Chu Hải), Hồng Kông và Thâm Quyến. Qua ẩm thực đặc sắc, di sản lịch sử, những công trình hạ tầng kỷ lục và công nghệ taxi tự lái, hành trình khắc họa cách truyền thống và tương lai cùng hòa quyện trong vùng kinh tế hơn 86 triệu dân này.",
+ "level": "B2",
+ "phrases": [
+  {
+   "t": 0.24,
+   "d": 4.16,
+   "phrase": "take shape",
+   "ipa": "/teɪk ʃeɪp/",
+   "quote": "At the mouth of the Pearl River, something remarkable is taking shape.",
+   "meaning_vi": "dần thành hình, trở nên rõ ràng",
+   "usage_vi": "Dùng khi nói về một kế hoạch, dự án, thành phố hoặc ý tưởng đang dần hình thành và phát triển rõ rệt.",
+   "example_en": "After months of negotiations, a new trade agreement between the two nations is finally starting to take shape.",
+   "example_vi": "Sau nhiều tháng đàm phán, một thỏa thuận thương mại mới giữa hai quốc gia cuối cùng cũng bắt đầu thành hình."
+  },
+  {
+   "t": 48.72,
+   "d": 3.57,
+   "phrase": "can't get over something",
+   "ipa": "/kænt ɡɛt ˈoʊvər ˈsʌmθɪŋ/",
+   "quote": "The first detail we couldn't get over is that even the metro tells you",
+   "meaning_vi": "không thể tin nổi, cứ ngạc nhiên mãi về điều gì",
+   "usage_vi": "Rất tự nhiên trong văn nói (như IELTS Speaking) để bày tỏ sự bất ngờ mạnh mẽ trước một điều thú vị hoặc khó tin.",
+   "example_en": "I still can't get over how clean and punctual the trains were during our trip to Kyoto.",
+   "example_vi": "Tôi vẫn không thể tin nổi tàu hỏa sạch sẽ và đúng giờ đến mức nào trong chuyến đi Kyoto của chúng tôi."
+  },
+  {
+   "t": 107.24,
+   "d": 2.88,
+   "phrase": "nothing goes to waste",
+   "ipa": "/ˈnʌθɪŋ ɡoʊz tu weɪst/",
+   "quote": "In Cantonese cuisine, nothing goes to waste.",
+   "meaning_vi": "không thứ gì bị lãng phí",
+   "usage_vi": "Dùng khi nói về ẩm thực, lối sống tiết kiệm hoặc bảo vệ môi trường, rất hợp với chủ đề bền vững trong IELTS.",
+   "example_en": "My grandmother cooks so creatively with leftovers that nothing ever goes to waste in her kitchen.",
+   "example_vi": "Bà tôi nấu ăn từ thức ăn thừa rất sáng tạo nên chẳng bao giờ có thứ gì bị lãng phí trong bếp nhà bà."
+  },
+  {
+   "t": 139.52,
+   "d": 5.32,
+   "phrase": "wash something down with",
+   "ipa": "/wɑʃ ˈsʌmθɪŋ daʊn wɪð/",
+   "quote": "And alas, We washed all of the food down with these famed desserts from Nanxin",
+   "meaning_vi": "uống kèm thức uống để trôi đồ ăn",
+   "usage_vi": "Cụm động từ tự nhiên khi kể về trải nghiệm ẩm thực và du lịch, chỉ việc uống gì đó trong hoặc ngay sau bữa ăn.",
+   "example_en": "We ordered a plate of spicy street tacos and washed them down with ice-cold lemonade.",
+   "example_vi": "Chúng tôi gọi một đĩa taco đường phố cay rồi uống kèm nước chanh đá lạnh cho trôi."
+  },
+  {
+   "t": 208.2,
+   "d": 3.6,
+   "phrase": "a grasp of something",
+   "ipa": "/ə ɡræsp əv ˈsʌmθɪŋ/",
+   "quote": "We thought being up so high would give us a grasp of the scale of the city,",
+   "meaning_vi": "sự hiểu rõ, nắm bắt được quy mô hoặc bản chất vấn đề",
+   "usage_vi": "Thường đi với get, have hoặc give để diễn đạt sự hiểu biết sâu sắc, giúp nâng điểm từ vựng IELTS.",
+   "example_en": "Working as an intern gave me a much better grasp of how international logistics actually operate.",
+   "example_vi": "Làm thực tập sinh giúp tôi nắm rõ hơn nhiều về cách ngành hậu cần quốc tế thực sự vận hành."
+  },
+  {
+   "t": 274.8,
+   "d": 4.24,
+   "phrase": "cultural fusion",
+   "ipa": "/ˈkʌltʃərəl ˈfjuːʒən/",
+   "quote": "A simple sandwich that reflects the same cultural fusion that defines the city.",
+   "meaning_vi": "sự giao thoa, hòa quyện văn hóa",
+   "usage_vi": "Cụm từ tự nhiên và học thuật dùng khi mô tả ẩm thực, kiến trúc hoặc lối sống kết hợp nhiều nền văn hóa.",
+   "example_en": "Modern Vietnamese coffee shops often reflect an exciting cultural fusion of French heritage and local creativity.",
+   "example_vi": "Các quán cà phê Việt Nam hiện đại thường thể hiện sự giao thoa văn hóa thú vị giữa di sản Pháp và sự sáng tạo bản địa."
+  },
+  {
+   "t": 350.36,
+   "d": 2.28,
+   "phrase": "shed light on something",
+   "ipa": "/ʃɛd laɪt ɑn ˈsʌmθɪŋ/",
+   "quote": "is here to shed some light on the issues.",
+   "meaning_vi": "làm sáng tỏ, giúp giải thích rõ vấn đề gì",
+   "usage_vi": "Thành ngữ rất ghi điểm trong IELTS Writing và Speaking khi giới thiệu thông tin hoặc người giúp giải thích một vấn đề phức tạp.",
+   "example_en": "The latest survey sheds light on why so many young professionals are leaving crowded city centers.",
+   "example_vi": "Cuộc khảo sát mới nhất làm sáng tỏ lý do vì sao rất nhiều người đi làm trẻ đang rời bỏ các trung tâm thành phố đông đúc."
+  },
+  {
+   "t": 458.64,
+   "d": 4.0,
+   "phrase": "be packed into",
+   "ipa": "/bi pækt ˈɪntu/",
+   "quote": "Over 7 million people live here, packed into one of the most expensive",
+   "meaning_vi": "chen chúc, tập trung đông đúc trong một không gian nhỏ",
+   "usage_vi": "Hữu ích khi mô tả mật độ dân số cao, không gian sống chật hẹp hoặc giao thông quá tải.",
+   "example_en": "During rush hour, hundreds of commuters are packed into each subway carriage with barely enough room to move.",
+   "example_vi": "Vào giờ cao điểm, hàng trăm người đi làm chen chúc trong mỗi toa tàu điện ngầm đến mức hầu như không có chỗ xoay xở."
+  },
+  {
+   "t": 517.56,
+   "d": 1.2,
+   "phrase": "for that matter",
+   "ipa": "/fɔr ðæt ˈmætər/",
+   "quote": "our lives for that matter.",
+   "meaning_vi": "nói rộng ra là, xét về mặt đó thì",
+   "usage_vi": "Từ nối đặt ở cuối câu để nhấn mạnh hoặc mở rộng thêm một ý liên quan vừa nhắc đến.",
+   "example_en": "I don't think that restaurant is worth waiting an hour for, or paying fifty dollars for, for that matter.",
+   "example_vi": "Tôi không nghĩ nhà hàng đó đáng để chờ một tiếng đồng hồ, hay nói rộng ra là đáng để trả 50 đô la."
+  },
+  {
+   "t": 536.44,
+   "d": 2.08,
+   "phrase": "an open question",
+   "ipa": "/ən ˈoʊpən ˈkwɛstʃən/",
+   "quote": "What happens after that is still an open question,",
+   "meaning_vi": "một câu hỏi còn bỏ ngỏ, chưa có lời giải chắc chắn",
+   "usage_vi": "Cụm từ trang trọng, phù hợp trong IELTS Writing Task 2 khi bàn về tương lai hoặc vấn đề còn tranh cãi.",
+   "example_en": "Whether artificial intelligence will create more jobs than it replaces remains an open question.",
+   "example_vi": "Liệu trí tuệ nhân tạo có tạo ra nhiều việc làm hơn số việc nó thay thế hay không vẫn là một câu hỏi còn bỏ ngỏ."
+  },
+  {
+   "t": 580.32,
+   "d": 4.48,
+   "phrase": "at first glance",
+   "ipa": "/æt fɜːrst ɡlæns/",
+   "quote": "At first glance, it lacks the historical depth the other previous cities had,",
+   "meaning_vi": "thoạt nhìn ban đầu",
+   "usage_vi": "Dùng để nêu nhận định bề nổi trước khi chuyển sang góc nhìn sâu sắc hoặc đối lập ở vế sau.",
+   "example_en": "At first glance, the startup's business model seems simple, yet it relies on complex data analysis behind the scenes.",
+   "example_vi": "Thoạt nhìn, mô hình kinh doanh của công ty khởi nghiệp này có vẻ đơn giản, nhưng đằng sau lại dựa vào phân tích dữ liệu phức tạp."
+  },
+  {
+   "t": 599.12,
+   "d": 1.64,
+   "phrase": "tech hub",
+   "ipa": "/tɛk hʌb/",
+   "quote": "growing tech hubs on Earth.",
+   "meaning_vi": "trung tâm công nghệ",
+   "usage_vi": "Từ vựng chủ đề đô thị và công nghệ, dùng để chỉ khu vực hoặc thành phố tập trung nhiều công ty công nghệ và khởi nghiệp.",
+   "example_en": "With generous government incentives, Austin has rapidly transformed into a major tech hub over the past decade.",
+   "example_vi": "Nhờ các chính sách ưu đãi hào phóng của chính phủ, Austin đã nhanh chóng chuyển mình thành một trung tâm công nghệ lớn trong thập kỷ qua."
+  },
+  {
+   "t": 664.88,
+   "d": 1.04,
+   "phrase": "nail it",
+   "ipa": "/neɪl ɪt/",
+   "quote": "Really nailed it.",
+   "meaning_vi": "làm cực kỳ xuất sắc, thành công mỹ mãn",
+   "usage_vi": "Cách nói thân mật rất tự nhiên trong giao tiếp hằng ngày để khen ai đó hoàn thành một việc gì đó hoàn hảo.",
+   "example_en": "She was nervous before the presentation, but she walked in and completely nailed it.",
+   "example_vi": "Cô ấy khá lo lắng trước buổi thuyết trình, nhưng khi bước vào cô ấy đã làm xuất sắc ngoài mong đợi."
+  },
+  {
+   "t": 716.8,
+   "d": 5.28,
+   "phrase": "may very well",
+   "ipa": "/meɪ ˈvɛri wɛl/",
+   "quote": "But one thing's certain: the future of cities may very well be written here.",
+   "meaning_vi": "rất có thể sẽ",
+   "usage_vi": "Cấu trúc dự đoán mềm (hedging) rất ghi điểm trong IELTS khi đưa ra nhận định có cơ sở nhưng không quá tuyệt đối.",
+   "example_en": "Remote work may very well become the standard model for many global companies in the coming years.",
+   "example_vi": "Làm việc từ xa rất có thể sẽ trở thành mô hình tiêu chuẩn cho nhiều công ty toàn cầu trong những năm tới."
+  }
+ ]
+}
