@@ -48,3 +48,14 @@ jobs:
         with:
           name: tv-dashboard-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
+      # Hai app riêng cho Google TV (thư mục learn/): Sao băng từ vựng và học tiếng Anh qua video
+      - name: Build Sao bang + Video APKs
+        run: |
+          OWNER=$(echo "${{ github.repository_owner }}" | tr '[:upper:]' '[:lower:]')
+          gradle :learn:assembleRelease -PdashboardUrl="https://${OWNER}.github.io/${{ github.event.repository.name }}/"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: learn-apks
+          path: learn/build/outputs/apk/*/release/*.apk

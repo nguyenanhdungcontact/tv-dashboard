@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "TvDashboard"
 include(":app")
+include(":learn")

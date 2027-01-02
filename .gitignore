@@ -11,3 +11,4 @@ app/src/main/assets/
 .cache/
 .venv/
 .env.local
+learn/build/
